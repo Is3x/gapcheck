@@ -39,16 +39,20 @@ function diffText(q, a){
   var diff = Math.abs(a.guess - q.actual);
   return diff === 0 ? 'Exactly right.' : (q.unit === '%' ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit) + ' off.';
 }
-// block 'nearest' scrolls only as far as needed to show el (used for results, so the guess above stays in view).
-function scrollToEl(el, block){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: block || 'start'}); }
-// Posts scrolled into view keep clear of the sticky top bar, whose height changes (the tally wraps on phones,
-// the tabs hide on check pages); styles.css reads it as --topbar-h.
-(function(){
-  var bar = document.querySelector('.topbar');
-  function track(){ document.documentElement.style.setProperty('--topbar-h', bar.offsetHeight + 'px'); }
-  track();
-  if (window.ResizeObserver) new ResizeObserver(track).observe(bar); else window.addEventListener('resize', track);
-})();
+// Scrolls el into view just below the sticky top bar. The bar's height changes (the tally appears with the first
+// check and wraps on phones; the tabs hide on check pages), so it's measured at the moment of scrolling, and the
+// position is worked out here rather than left to scroll-margin, which a smooth scroll reads once at its start.
+// block 'nearest': scroll only as far as needed to show all of el, so the guess above a result stays in view.
+var topbar = document.querySelector('.topbar');
+function scrollToEl(el, block){
+  var top = topbar.offsetHeight + 8, bottom = window.innerHeight - 12, r = el.getBoundingClientRect();
+  var y = window.scrollY + r.top - top;
+  if (block === 'nearest') {
+    if (r.top >= top && r.bottom <= bottom) return; // already fully in view
+    if (r.top >= top && r.height <= bottom - top) y = window.scrollY + r.bottom - bottom; // reveal its bottom edge
+  }
+  window.scrollTo({top: Math.max(0, y), behavior: reduceMotion ? 'auto' : 'smooth'});
+}
 // Data files are cached by browsers (see _headers), so every request carries the app version from this
 // script's own ?v= tag: a deploy that changes data or the search index is picked up straight away.
 var VERSION = (function(){

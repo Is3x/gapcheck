@@ -275,12 +275,15 @@ try {
   // A shared link opens straight onto that check; Back from there lands on the feed.
   console.log('\n== check links');
   errors = [];
+  await send('Emulation.setDeviceMetricsOverride', { width: 390, height: 844, deviceScaleFactor: 1, mobile: true });
   const linkId = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'dhs-marriage-fertility', 'KE.json'), 'utf8'))[0].id;
   await send('Page.navigate', { url: BASE + '?c=' + encodeURIComponent(linkId) });
   check(await waitFor(`!document.getElementById('check').hidden && document.querySelector('#check [data-action="lock"]') && items[Number(document.querySelector('#check article[id^="q"]').id.slice(1))].id === '${linkId}'`), 'a check’s link opens that check');
   check(await evaluate(`!items[Number(document.querySelector('#check article[id^="q"]').id.slice(1))].claim && !document.querySelector('#check .cc-mark') && /Out of|How many/.test(document.querySelector('#check .cc-q').textContent) && !/The Feed/.test(document.getElementById('check').textContent)`), 'a generated check leads with its question, not a made-up take');
   const lm = await evaluate(`Number(document.querySelector('#check article[id^="q"]').id.slice(1))`);
   check(await answer(lm) && await waitFor(`document.getElementById('res${lm}')`), 'it can be answered there, with the full breakdown');
+  // The first check of a visit makes the tally appear, so the top bar grows just as the result scrolls into view.
+  check(await waitFor(`(() => { const bar = document.querySelector('.topbar').getBoundingClientRect(), r = document.getElementById('r${lm}').getBoundingClientRect(); return r.top >= bar.bottom - 1; })()`, 3000), 'its result lands clear of the top bar, which grew with the first check');
   await evaluate(`document.querySelector('[data-action="back"]').click()`);
   check(await waitFor(`location.search === '' && !document.getElementById('feed').hidden && document.getElementById('intro')`), 'Back from a shared link lands on the feed');
   await send('Page.navigate', { url: BASE + '?c=no-such-check' });
