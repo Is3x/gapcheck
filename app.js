@@ -155,7 +155,7 @@ function renderFoot(){
     'Gapcheck v0.2 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
-    '<li>Nigeria Demographic and Health Survey 2023–24 — Key Indicators Report (NPC/ICF); final report FR395 published Oct 2025 confirms the national rate</li>' +
+    '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +
     '<li>Ipsos — Perils of Perception (2023), 10,000 adults in 10 countries; immigrant-share actuals from the IOM World Migration Report 2022</li>' +
     '<li>UN DESA — World Population Prospects 2024 (world average fertility, 2.25)</li>' +
     '</ul>';
