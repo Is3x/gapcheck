@@ -261,6 +261,8 @@ try {
     await evaluate(`document.querySelector('[data-tab="saved"]').click()`);
     check(await waitFor(`/Nothing saved yet/.test(document.getElementById('feedEnd').textContent)`), 'an empty Saved tab explains how to save');
     check(!(await evaluate('document.documentElement.scrollWidth > document.documentElement.clientWidth')), 'no horizontal overflow');
+    await evaluate(`document.querySelector('[data-tab="foryou"]').click()`); await waitFor(`document.getElementById('placePick')`);
+    check(await evaluate(`[...document.querySelectorAll('input:not([type=range]), textarea, select')].every(el => parseFloat(getComputedStyle(el).fontSize) >= 16)`), 'text fields use 16px or more, so iOS doesn’t zoom in on them');
     await shot(`end-${width}-${scheme}`);
     const csp = await evaluate('window.__csp || []');
     check(csp.length === 0, 'no Content-Security-Policy violations' + (csp.length ? ': ' + csp.join(' | ') : ''));

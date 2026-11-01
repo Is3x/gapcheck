@@ -194,7 +194,8 @@ input[type=range]{width:100%; accent-color:var(--mark-you); margin:14px 0 6px; h
 .explore{padding:12px 16px 14px; border-bottom:1px solid var(--line);}
 .explore-head{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;}
 .explore-title{font-weight:700; font-size:15px;}
-#placePick{flex:0 1 220px; min-width:0; font:inherit; font-size:14px; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:999px; padding:7px 14px;}
+/* 16px or more: iOS Safari zooms the page into any text field with smaller text, and stays zoomed. */
+#placePick{flex:0 1 220px; min-width:0; font:inherit; font-size:16px; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:999px; padding:7px 14px;}
 #placePick:focus{outline:2px solid var(--truth); outline-offset:1px;}
 .chips{display:flex; flex-wrap:wrap; gap:8px;}
 .chip{background:transparent; color:var(--truth); border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:13.5px; font-weight:600;}
