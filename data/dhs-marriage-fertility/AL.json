@@ -1,0 +1,2916 @@
+[
+ {
+  "id": "dhs-tfr-al2017dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Albania.",
+  "question": "How many children would the average woman in Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 1.6. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 282003,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-berat-507009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Berat, Albania.",
+  "question": "How many children would the average woman in Berat, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Berat, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Berat, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2094488,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-dibe-r-507010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Dibër, Albania.",
+  "question": "How many children would the average woman in Dibër, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Dibër, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2074199,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-durre-s-507011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Durrës, Albania.",
+  "question": "How many children would the average woman in Durrës, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Durrës, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2088530,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-elbasan-507012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Elbasan, Albania.",
+  "question": "How many children would the average woman in Elbasan, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Elbasan, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2088546,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-fier-507013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Fier, Albania.",
+  "question": "How many children would the average woman in Fier, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Fier, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Fier, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2088554,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-gjirokaste-r-507014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gjirokastër, Albania.",
+  "question": "How many children would the average woman in Gjirokastër, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Gjirokastër, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2088534,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-korc-e-507015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Korçë, Albania.",
+  "question": "How many children would the average woman in Korçë, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Korçë, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 943076,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-kukes-507016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kukes, Albania.",
+  "question": "How many children would the average woman in Kukes, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Kukes, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2080984,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-lezhe-507017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Lezhë, Albania.",
+  "question": "How many children would the average woman in Lezhë, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Lezhë, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 1103313,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-shkode-r-507018",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Shkodër, Albania.",
+  "question": "How many children would the average woman in Shkodër, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.4,
+  "why": "1.4 children per woman in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Shkodër, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2080987,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-tirana-507019",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Tirana, Albania.",
+  "question": "How many children would the average woman in Tirana, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Tirana, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2081003,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-al2017dhs-vlore-507020",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Vlorë, Albania.",
+  "question": "How many children would the average woman in Vlorë, Albania have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 1.8. Across 12 regions in this survey it ranges from 1.4 (Shkodër) to 2.2 (Dibër). Wanted fertility rate in the same survey: 1.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Vlorë, Albania; rate for the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2094516,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 1.4. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 1.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 362499,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-berat-507009",
+  "category": "Fertility",
+  "claim": "Women in Berat, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Berat, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Berat, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Berat, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2949854,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-dibe-r-507010",
+  "category": "Fertility",
+  "claim": "Women in Dibër, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Dibër, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Dibër, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2942457,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-durre-s-507011",
+  "category": "Fertility",
+  "claim": "Women in Durrës, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Durrës, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Durrës, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935411,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-elbasan-507012",
+  "category": "Fertility",
+  "claim": "Women in Elbasan, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Elbasan, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Elbasan, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935417,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-fier-507013",
+  "category": "Fertility",
+  "claim": "Women in Fier, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Fier, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Fier, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Fier, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935420,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-gjirokaste-r-507014",
+  "category": "Fertility",
+  "claim": "Women in Gjirokastër, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gjirokastër, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 1.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Gjirokastër, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935412,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-korc-e-507015",
+  "category": "Fertility",
+  "claim": "Women in Korçë, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Korçë, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 1.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Korçë, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 943637,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-kukes-507016",
+  "category": "Fertility",
+  "claim": "Women in Kukes, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kukes, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Kukes, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2927458,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-lezhe-507017",
+  "category": "Fertility",
+  "claim": "Women in Lezhë, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lezhë, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Lezhë, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 1103436,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-shkode-r-507018",
+  "category": "Fertility",
+  "claim": "Women in Shkodër, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Shkodër, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2 children per woman in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 1.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Shkodër, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2927470,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-tirana-507019",
+  "category": "Fertility",
+  "claim": "Women in Tirana, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Tirana, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.4,
+  "why": "1.4 children per woman in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 1.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Tirana, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2927541,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-al2017dhs-vlore-507020",
+  "category": "Fertility",
+  "claim": "Women in Vlorë, Albania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Vlorë, Albania have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3 children per woman in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 1.6. Across 12 regions in this survey it ranges from 1.2 (Shkodër) to 2.0 (Berat). Actual total fertility rate in the same survey: 1.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Vlorë, Albania; births in the three years before the survey; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "AL2017DHS",
+   "dataId": 2949906,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-al2017dhs-national",
+  "category": "Children",
+  "claim": "Women in Albania don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Albania (2017-18 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children (ideal) in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 2.6. Men’s average ideal in the same survey: 2.3. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Albania who gave a numeric answer; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "AL2017DHS",
+   "dataId": 617089,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-al2017dhs-national",
+  "category": "Children",
+  "claim": "Men in Albania all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Albania (2017-18 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children (ideal) in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 2.6. Women’s average ideal in the same survey: 2.4. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Men age 15–49 in Albania who gave a numeric answer; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "AL2017DHS",
+   "dataId": 362397,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-national",
+  "category": "Children",
+  "claim": "Married women in Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.5,
+  "why": "64.5% in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 72.8%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 66.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 648615,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-berat-507009",
+  "category": "Children",
+  "claim": "Married women in Berat, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Berat, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 67.7,
+  "why": "67.7% in Berat, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 60.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Berat, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 5973654,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-dibe-r-507010",
+  "category": "Children",
+  "claim": "Married women in Dibër, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Dibër, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 67,
+  "why": "67.0% in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 70.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Dibër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 7335154,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-durre-s-507011",
+  "category": "Children",
+  "claim": "Married women in Durrës, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Durrës, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 67.7,
+  "why": "67.7% in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 72.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Durrës, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 7817132,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-elbasan-507012",
+  "category": "Children",
+  "claim": "Married women in Elbasan, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Elbasan, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.5,
+  "why": "61.5% in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 83.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Elbasan, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935064,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-fier-507013",
+  "category": "Children",
+  "claim": "Married women in Fier, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Fier, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65.9,
+  "why": "65.9% in Fier, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 55.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Fier, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 42732,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-gjirokaste-r-507014",
+  "category": "Children",
+  "claim": "Married women in Gjirokastër, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gjirokastër, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.7,
+  "why": "55.7% in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 48.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Gjirokastër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935085,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-korc-e-507015",
+  "category": "Children",
+  "claim": "Married women in Korçë, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Korçë, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.8,
+  "why": "62.8% in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 86.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Korçë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 5668171,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-kukes-507016",
+  "category": "Children",
+  "claim": "Married women in Kukes, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kukes, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.4,
+  "why": "63.4% in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 66.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Kukes, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2926878,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-lezhe-507017",
+  "category": "Children",
+  "claim": "Married women in Lezhë, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Lezhë, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55,
+  "why": "55.0% in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 59.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Lezhë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 5831082,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-shkode-r-507018",
+  "category": "Children",
+  "claim": "Married women in Shkodër, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Shkodër, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.5,
+  "why": "61.5% in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 63.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Shkodër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 7634713,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-tirana-507019",
+  "category": "Children",
+  "claim": "Married women in Tirana, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Tirana, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 67.2,
+  "why": "67.2% in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 63.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Tirana, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2926898,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-al2017dhs-vlore-507020",
+  "category": "Children",
+  "claim": "Married women in Vlorë, Albania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Vlorë, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.2,
+  "why": "60.2% in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 64.5%. Across 12 regions in this survey it ranges from 55.0% (Lezhë) to 67.7% (Berat). Currently married men, same survey: 56.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Vlorë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 6438422,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-national",
+  "category": "Children",
+  "claim": "Married men in Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 66.9,
+  "why": "66.9% in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 69.4%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 64.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 101634,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-berat-507009",
+  "category": "Children",
+  "claim": "Married men in Berat, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Berat, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60,
+  "why": "60.0% in Berat, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 67.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Berat, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 7984736,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-dibe-r-507010",
+  "category": "Children",
+  "claim": "Married men in Dibër, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Dibër, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 70.2,
+  "why": "70.2% in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 67.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Dibër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 6431825,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-durre-s-507011",
+  "category": "Children",
+  "claim": "Married men in Durrës, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Durrës, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 72.6,
+  "why": "72.6% in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 67.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Durrës, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 7900589,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-elbasan-507012",
+  "category": "Children",
+  "claim": "Married men in Elbasan, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Elbasan, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 83.5,
+  "why": "83.5% in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 61.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Elbasan, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 5251960,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-fier-507013",
+  "category": "Children",
+  "claim": "Married men in Fier, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Fier, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.6,
+  "why": "55.6% in Fier, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 65.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Fier, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935116,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-gjirokaste-r-507014",
+  "category": "Children",
+  "claim": "Married men in Gjirokastër, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gjirokastër, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48,
+  "why": "48.0% in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 55.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Gjirokastër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2935088,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-korc-e-507015",
+  "category": "Children",
+  "claim": "Married men in Korçë, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Korçë, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 86.4,
+  "why": "86.4% in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 62.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Korçë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 6908120,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-kukes-507016",
+  "category": "Children",
+  "claim": "Married men in Kukes, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kukes, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 66.9,
+  "why": "66.9% in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 63.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Kukes, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2926910,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-lezhe-507017",
+  "category": "Children",
+  "claim": "Married men in Lezhë, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Lezhë, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.2,
+  "why": "59.2% in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 55.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Lezhë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 1434777,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-shkode-r-507018",
+  "category": "Children",
+  "claim": "Married men in Shkodër, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Shkodër, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.4,
+  "why": "63.4% in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 61.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Shkodër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 5967569,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-tirana-507019",
+  "category": "Children",
+  "claim": "Married men in Tirana, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Tirana, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.9,
+  "why": "63.9% in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 67.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Tirana, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 7319537,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-al2017dhs-vlore-507020",
+  "category": "Children",
+  "claim": "Married men in Vlorë, Albania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Vlorë, Albania, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.9,
+  "why": "56.9% in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 66.9%. Across 12 regions in this survey it ranges from 48.0% (Gjirokastër) to 86.4% (Korçë). Currently married women, same survey: 60.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Vlorë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "AL2017DHS",
+   "dataId": 2941444,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5% in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 2.8%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 67671,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-berat-507009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Berat, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Berat, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8% in Berat, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Berat, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 4495335,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-dibe-r-507010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Dibër, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Dibër, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0% in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Dibër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 1510369,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-durre-s-507011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Durrës, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Durrës, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6% in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Durrës, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 5782630,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-elbasan-507012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Elbasan, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Elbasan, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.5,
+  "why": "5.5% in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Elbasan, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 5690098,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-fier-507013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Fier, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Fier, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.5,
+  "why": "6.5% in Fier, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Fier, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 246162,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-gjirokaste-r-507014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gjirokastër, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Gjirokastër, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1% in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Gjirokastër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 5345753,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-korc-e-507015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Korçë, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Korçë, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9% in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Korçë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 941429,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-kukes-507016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kukes, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Kukes, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8% in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Kukes, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 7658138,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-lezhe-507017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Lezhë, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Lezhë, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.9,
+  "why": "0.9% in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Lezhë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 1102105,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-shkode-r-507018",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Shkodër, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Shkodër, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2% in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Shkodër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 3520848,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-tirana-507019",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Tirana, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Tirana, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8% in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Tirana, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 7402995,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-al2017dhs-vlore-507020",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Vlorë, Albania.",
+  "question": "Out of 100 teenage girls (15–19) in Vlorë, Albania, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.3,
+  "why": "6.3% in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 3.5%. Across 12 regions in this survey it ranges from 0.9% (Lezhë) to 6.5% (Fier). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Vlorë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "AL2017DHS",
+   "dataId": 317439,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.8,
+  "why": "11.8% in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 9.6%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 748740,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-berat-507009",
+  "category": "Marriage",
+  "claim": "Girls in Berat, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Berat, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.2,
+  "why": "27.2% in Berat, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Berat, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 7614493,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-dibe-r-507010",
+  "category": "Marriage",
+  "claim": "Girls in Dibër, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Dibër, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Dibër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 3812409,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-durre-s-507011",
+  "category": "Marriage",
+  "claim": "Girls in Durrës, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Durrës, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.1,
+  "why": "7.1% in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Durrës, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 3739413,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-elbasan-507012",
+  "category": "Marriage",
+  "claim": "Girls in Elbasan, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Elbasan, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.9,
+  "why": "16.9% in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Elbasan, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 5223851,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-fier-507013",
+  "category": "Marriage",
+  "claim": "Girls in Fier, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Fier, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5% in Fier, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Fier, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 4274406,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-gjirokaste-r-507014",
+  "category": "Marriage",
+  "claim": "Girls in Gjirokastër, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Gjirokastër, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.2,
+  "why": "12.2% in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Gjirokastër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 6699189,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-korc-e-507015",
+  "category": "Marriage",
+  "claim": "Girls in Korçë, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Korçë, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5% in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Korçë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 942198,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-kukes-507016",
+  "category": "Marriage",
+  "claim": "Girls in Kukes, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kukes, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4% in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Kukes, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 6255134,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-lezhe-507017",
+  "category": "Marriage",
+  "claim": "Girls in Lezhë, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Lezhë, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Lezhë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 1104388,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-shkode-r-507018",
+  "category": "Marriage",
+  "claim": "Girls in Shkodër, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Shkodër, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4% in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Shkodër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 3525129,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-tirana-507019",
+  "category": "Marriage",
+  "claim": "Girls in Tirana, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Tirana, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Tirana, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 7206120,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-al2017dhs-vlore-507020",
+  "category": "Marriage",
+  "claim": "Girls in Vlorë, Albania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Vlorë, Albania, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 11.8%. Across 12 regions in this survey it ranges from 3.4% (Shkodër) to 27.2% (Berat). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Vlorë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "AL2017DHS",
+   "dataId": 4298662,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0 years in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 21.8. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 210859,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-berat-507009",
+  "category": "Marriage",
+  "claim": "Women in Berat, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Berat, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0 years in Berat, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Berat, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1667860,
+   "characteristicId": 507009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-dibe-r-507010",
+  "category": "Marriage",
+  "claim": "Women in Dibër, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Dibër, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.3,
+  "why": "21.3 years in Dibër, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Dibër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1652511,
+   "characteristicId": 507010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-durre-s-507011",
+  "category": "Marriage",
+  "claim": "Women in Durrës, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Durrës, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0 years in Durrës, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Durrës, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1659690,
+   "characteristicId": 507011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-elbasan-507012",
+  "category": "Marriage",
+  "claim": "Women in Elbasan, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Elbasan, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.3,
+  "why": "21.3 years in Elbasan, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Elbasan, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1659675,
+   "characteristicId": 507012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-fier-507013",
+  "category": "Marriage",
+  "claim": "Women in Fier, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Fier, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5 years in Fier, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Fier, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1659687,
+   "characteristicId": 507013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-gjirokaste-r-507014",
+  "category": "Marriage",
+  "claim": "Women in Gjirokastër, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Gjirokastër, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8 years in Gjirokastër, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Gjirokastër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1659692,
+   "characteristicId": 507014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-korc-e-507015",
+  "category": "Marriage",
+  "claim": "Women in Korçë, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Korçë, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7 years in Korçë, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Korçë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 943451,
+   "characteristicId": 507015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-kukes-507016",
+  "category": "Marriage",
+  "claim": "Women in Kukes, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kukes, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6 years in Kukes, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Kukes, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1642683,
+   "characteristicId": 507016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-lezhe-507017",
+  "category": "Marriage",
+  "claim": "Women in Lezhë, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Lezhë, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5 years in Lezhë, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Lezhë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1103495,
+   "characteristicId": 507017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-shkode-r-507018",
+  "category": "Marriage",
+  "claim": "Women in Shkodër, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Shkodër, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0 years in Shkodër, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Shkodër, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1642688,
+   "characteristicId": 507018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-tirana-507019",
+  "category": "Marriage",
+  "claim": "Women in Tirana, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Tirana, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.8,
+  "why": "22.8 years in Tirana, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Tirana, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1642778,
+   "characteristicId": 507019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-al2017dhs-vlore-507020",
+  "category": "Marriage",
+  "claim": "Women in Vlorë, Albania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Vlorë, Albania (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8 years in Vlorë, Albania, according to the 2017-18 DHS. Albania overall: 22.0. Across 12 regions in this survey it ranges from 21.0 (Berat) to 22.8 (Tirana). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=AL2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Vlorë, Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "AL2017DHS",
+   "dataId": 1667892,
+   "characteristicId": 507020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-al2017dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Albania stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Albania, how many have never married (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.1,
+  "why": "29.1% in Albania, according to the 2017-18 DHS. The previous DHS (2008-09) found 31.1%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Albania DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR348/FR348.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=AL2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 interviewed in Albania; fieldwork 2017-09 to 2017-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "AL2017DHS",
+   "dataId": 480865,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

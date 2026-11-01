@@ -1,0 +1,1924 @@
+[
+ {
+  "id": "dhs-tfr-dr2013dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Dominican Republic.",
+  "question": "How many children would the average woman in Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 2.4. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 262128,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-0-401001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Dominican Republic.",
+  "question": "How many children would the average woman in Region 0, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Region 0, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region 0, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2012393,
+   "characteristicId": 401001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-i-401002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region I, Dominican Republic.",
+  "question": "How many children would the average woman in Region I, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Region I, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region I, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 6229323,
+   "characteristicId": 401002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-ii-401003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region II, Dominican Republic.",
+  "question": "How many children would the average woman in Region II, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Region II, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region II, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 994316,
+   "characteristicId": 401003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-iii-401004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region III, Dominican Republic.",
+  "question": "How many children would the average woman in Region III, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Region III, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region III, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2019083,
+   "characteristicId": 401004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-iv-401005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region IV, Dominican Republic.",
+  "question": "How many children would the average woman in Region IV, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Region IV, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 2.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region IV, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2018945,
+   "characteristicId": 401005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-v-401006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region V, Dominican Republic.",
+  "question": "How many children would the average woman in Region V, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Region V, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region V, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2012405,
+   "characteristicId": 401006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-vi-401007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region VI, Dominican Republic.",
+  "question": "How many children would the average woman in Region VI, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Region VI, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region VI, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2018959,
+   "characteristicId": 401007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-vii-401008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region VII, Dominican Republic.",
+  "question": "How many children would the average woman in Region VII, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Region VII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region VII, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2018985,
+   "characteristicId": 401008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-dr2013dhs-region-viii-401009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Region VIII, Dominican Republic.",
+  "question": "How many children would the average woman in Region VIII, Dominican Republic have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Region VIII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.5. Across 9 regions in this survey it ranges from 2.1 (Region II) to 3.5 (Region IV). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region VIII, Dominican Republic; rate for the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 1999041,
+   "characteristicId": 401009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 1.9. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 365936,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-0-401001",
+  "category": "Fertility",
+  "claim": "Women in Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region 0, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Region 0, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region 0, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2983884,
+   "characteristicId": 401001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-i-401002",
+  "category": "Fertility",
+  "claim": "Women in Region I, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region I, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Region I, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region I, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 6228400,
+   "characteristicId": 401002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-ii-401003",
+  "category": "Fertility",
+  "claim": "Women in Region II, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region II, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Region II, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region II, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 994603,
+   "characteristicId": 401003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-iii-401004",
+  "category": "Fertility",
+  "claim": "Women in Region III, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region III, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Region III, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region III, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2975601,
+   "characteristicId": 401004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-iv-401005",
+  "category": "Fertility",
+  "claim": "Women in Region IV, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region IV, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Region IV, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region IV, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2982578,
+   "characteristicId": 401005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-v-401006",
+  "category": "Fertility",
+  "claim": "Women in Region V, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region V, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Region V, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region V, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2983923,
+   "characteristicId": 401006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-vi-401007",
+  "category": "Fertility",
+  "claim": "Women in Region VI, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region VI, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Region VI, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region VI, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2982585,
+   "characteristicId": 401007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-vii-401008",
+  "category": "Fertility",
+  "claim": "Women in Region VII, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region VII, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Region VII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region VII, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2982538,
+   "characteristicId": 401008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-dr2013dhs-region-viii-401009",
+  "category": "Fertility",
+  "claim": "Women in Region VIII, Dominican Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Region VIII, Dominican Republic have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Region VIII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 2.0. Across 9 regions in this survey it ranges from 1.8 (Region I) to 2.6 (Region IV). Actual total fertility rate in the same survey: 2.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Region VIII, Dominican Republic; births in the three years before the survey; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2990799,
+   "characteristicId": 401009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-dr2013dhs-national",
+  "category": "Children",
+  "claim": "Women in Dominican Republic don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Dominican Republic (2013 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children (ideal) in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 3.0. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Dominican Republic who gave a numeric answer; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "DR2013DHS",
+   "dataId": 427290,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-national",
+  "category": "Children",
+  "claim": "Married women in Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.6,
+  "why": "61.6% in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 65.7%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 834076,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-0-401001",
+  "category": "Children",
+  "claim": "Married women in Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region 0, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.4,
+  "why": "60.4% in Region 0, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region 0, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 2983814,
+   "characteristicId": 401001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-i-401002",
+  "category": "Children",
+  "claim": "Married women in Region I, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region I, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.4,
+  "why": "62.4% in Region I, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region I, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 5266229,
+   "characteristicId": 401002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-ii-401003",
+  "category": "Children",
+  "claim": "Married women in Region II, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region II, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.3,
+  "why": "61.3% in Region II, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region II, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 3612541,
+   "characteristicId": 401003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-iii-401004",
+  "category": "Children",
+  "claim": "Married women in Region III, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region III, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65.1,
+  "why": "65.1% in Region III, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region III, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 6716044,
+   "characteristicId": 401004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-iv-401005",
+  "category": "Children",
+  "claim": "Married women in Region IV, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region IV, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.5,
+  "why": "58.5% in Region IV, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region IV, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 4300422,
+   "characteristicId": 401005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-v-401006",
+  "category": "Children",
+  "claim": "Married women in Region V, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region V, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.1,
+  "why": "61.1% in Region V, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region V, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 4686569,
+   "characteristicId": 401006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-vi-401007",
+  "category": "Children",
+  "claim": "Married women in Region VI, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region VI, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.3,
+  "why": "60.3% in Region VI, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region VI, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 111276,
+   "characteristicId": 401007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-vii-401008",
+  "category": "Children",
+  "claim": "Married women in Region VII, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region VII, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.3,
+  "why": "63.3% in Region VII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region VII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 2982542,
+   "characteristicId": 401008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-dr2013dhs-region-viii-401009",
+  "category": "Children",
+  "claim": "Married women in Region VIII, Dominican Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Region VIII, Dominican Republic, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 66.1,
+  "why": "66.1% in Region VIII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 61.6%. Across 9 regions in this survey it ranges from 58.5% (Region IV) to 66.1% (Region VIII). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Region VIII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "DR2013DHS",
+   "dataId": 5083528,
+   "characteristicId": 401009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.5,
+  "why": "20.5% in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 20.6%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 478311,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-0-401001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region 0, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4% in Region 0, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region 0, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2012584,
+   "characteristicId": 401001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-i-401002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region I, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region I, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8% in Region I, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region I, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 6713183,
+   "characteristicId": 401002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-ii-401003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region II, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region II, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.3,
+  "why": "16.3% in Region II, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region II, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 993785,
+   "characteristicId": 401003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-iii-401004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region III, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region III, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5% in Region III, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region III, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 5775452,
+   "characteristicId": 401004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-iv-401005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region IV, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region IV, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.5,
+  "why": "38.5% in Region IV, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region IV, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 7683676,
+   "characteristicId": 401005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-v-401006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region V, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region V, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.3,
+  "why": "22.3% in Region V, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region V, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 5651492,
+   "characteristicId": 401006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-vi-401007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region VI, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region VI, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.8,
+  "why": "25.8% in Region VI, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region VI, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 7484934,
+   "characteristicId": 401007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-vii-401008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region VII, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region VII, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.9,
+  "why": "24.9% in Region VII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region VII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 2025233,
+   "characteristicId": 401008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-dr2013dhs-region-viii-401009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Region VIII, Dominican Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Region VIII, Dominican Republic, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6% in Region VIII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 20.5%. Across 9 regions in this survey it ranges from 16.3% (Region II) to 38.5% (Region IV). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Region VIII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "DR2013DHS",
+   "dataId": 3815826,
+   "characteristicId": 401009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.5,
+  "why": "36.5% in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 39.6%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 543689,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-0-401001",
+  "category": "Marriage",
+  "claim": "Girls in Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region 0, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.1,
+  "why": "31.1% in Region 0, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region 0, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 3669467,
+   "characteristicId": 401001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-i-401002",
+  "category": "Marriage",
+  "claim": "Girls in Region I, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region I, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.2,
+  "why": "39.2% in Region I, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region I, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 6125922,
+   "characteristicId": 401002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-ii-401003",
+  "category": "Marriage",
+  "claim": "Girls in Region II, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region II, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.7,
+  "why": "31.7% in Region II, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region II, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 992870,
+   "characteristicId": 401003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-iii-401004",
+  "category": "Marriage",
+  "claim": "Girls in Region III, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region III, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39,
+  "why": "39.0% in Region III, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region III, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 1685403,
+   "characteristicId": 401004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-iv-401005",
+  "category": "Marriage",
+  "claim": "Girls in Region IV, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region IV, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46,
+  "why": "46.0% in Region IV, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region IV, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 4804915,
+   "characteristicId": 401005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-v-401006",
+  "category": "Marriage",
+  "claim": "Girls in Region V, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region V, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.4,
+  "why": "43.4% in Region V, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region V, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 5971092,
+   "characteristicId": 401006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-vi-401007",
+  "category": "Marriage",
+  "claim": "Girls in Region VI, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region VI, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.5,
+  "why": "43.5% in Region VI, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region VI, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 5278711,
+   "characteristicId": 401007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-vii-401008",
+  "category": "Marriage",
+  "claim": "Girls in Region VII, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region VII, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.7,
+  "why": "46.7% in Region VII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region VII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 3331163,
+   "characteristicId": 401008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-dr2013dhs-region-viii-401009",
+  "category": "Marriage",
+  "claim": "Girls in Region VIII, Dominican Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Region VIII, Dominican Republic, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.6,
+  "why": "44.6% in Region VIII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 36.5%. Across 9 regions in this survey it ranges from 31.1% (Region 0) to 46.7% (Region VII). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Region VIII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "DR2013DHS",
+   "dataId": 385584,
+   "characteristicId": 401009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.2,
+  "why": "19.2 years in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 18.8. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 214699,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-0-401001",
+  "category": "Marriage",
+  "claim": "Women in Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region 0, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0 years in Region 0, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region 0, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1702618,
+   "characteristicId": 401001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-i-401002",
+  "category": "Marriage",
+  "claim": "Women in Region I, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region I, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0 years in Region I, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region I, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 6228797,
+   "characteristicId": 401002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-ii-401003",
+  "category": "Marriage",
+  "claim": "Women in Region II, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region II, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5 years in Region II, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region II, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 994284,
+   "characteristicId": 401003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-iii-401004",
+  "category": "Marriage",
+  "claim": "Women in Region III, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region III, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3 years in Region III, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region III, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1685681,
+   "characteristicId": 401004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-iv-401005",
+  "category": "Marriage",
+  "claim": "Women in Region IV, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region IV, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6 years in Region IV, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region IV, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1701831,
+   "characteristicId": 401005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-v-401006",
+  "category": "Marriage",
+  "claim": "Women in Region V, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region V, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5 years in Region V, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region V, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1702729,
+   "characteristicId": 401006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-vi-401007",
+  "category": "Marriage",
+  "claim": "Women in Region VI, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region VI, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4 years in Region VI, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region VI, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1701837,
+   "characteristicId": 401007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-vii-401008",
+  "category": "Marriage",
+  "claim": "Women in Region VII, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region VII, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8 years in Region VII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region VII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1701858,
+   "characteristicId": 401008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-dr2013dhs-region-viii-401009",
+  "category": "Marriage",
+  "claim": "Women in Region VIII, Dominican Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Region VIII, Dominican Republic (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.6,
+  "why": "18.6 years in Region VIII, Dominican Republic, according to the 2013 DHS. Dominican Republic overall: 19.2. Across 9 regions in this survey it ranges from 17.6 (Region IV) to 20.0 (Region 0). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=DR2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Region VIII, Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "DR2013DHS",
+   "dataId": 1694259,
+   "characteristicId": 401009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-dr2013dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Dominican Republic stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Dominican Republic, how many have never married (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.7,
+  "why": "23.7% in Dominican Republic, according to the 2013 DHS. The previous DHS (2007) found 24.0%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Dominican Republic DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR292/FR292.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=DR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 interviewed in Dominican Republic; fieldwork 2013-07 to 2013-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "DR2013DHS",
+   "dataId": 635365,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

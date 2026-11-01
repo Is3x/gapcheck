@@ -13,7 +13,8 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
+    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023",
+    "dataKind": "survey"
   },
   {
     "id": "us-young-adults-dont-want-marriage",
@@ -29,7 +30,8 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
+    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023",
+    "dataKind": "survey"
   },
   {
     "id": "us-young-adults-want-children",
@@ -45,7 +47,8 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "Respondents without children (n=978). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
+    "population": "Respondents without children (n=978). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023",
+    "dataKind": "survey"
   },
   {
     "id": "us-young-women-want-children",
@@ -61,7 +64,8 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "Women without children. U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
+    "population": "Women without children. U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023",
+    "dataKind": "survey"
   },
   {
     "id": "ng-total-fertility-rate",
@@ -73,7 +77,7 @@
     "max": 10,
     "step": 0.1,
     "actual": 4.8,
-    "why": "4.8 — down from 5.3 in 2018 and 6.0 in 1990, yet still more than double the world average of 2.25 (UN World Population Prospects 2024). Both popular stories are wrong: Nigerians are not “done with children”, and the “seven kids each” stereotype outruns the record — the national survey series peaked at 6.0, back in 1990.",
+    "why": "4.8 — down from 5.3 in 2018 and 6.0 in 1990, yet still more than double the world average of 2.25 (UN World Population Prospects 2024). Both popular stories are wrong: Nigerians are not “done with children”, and the “seven kids each” stereotype outruns the record — the DHS survey series peaked at 6.0, back in 1990.",
     "sourceName": "Nigeria DHS 2024 Final Report (NPC/ICF), Table 5.1 & Fig. 5.1",
     "sourceUrl": "https://dhsprogram.com/pubs/pdf/FR395/FR395.pdf",
     "extraSources": [
@@ -83,7 +87,8 @@
       }
     ],
     "surveyYear": "2023-24",
-    "population": "Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024"
+    "population": "Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024",
+    "dataKind": "survey"
   },
   {
     "id": "ng-yobe-total-fertility-rate",
@@ -105,7 +110,8 @@
       }
     ],
     "surveyYear": "2023-24",
-    "population": "Yobe State, Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024"
+    "population": "Yobe State, Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024",
+    "dataKind": "survey"
   },
   {
     "id": "intl-immigrant-population-share",
@@ -123,7 +129,8 @@
     "sourceName": "Ipsos, Perils of Perception 2023 (actuals: IOM World Migration Report 2022)",
     "sourceUrl": "https://www.ipsos.com/sites/default/files/ct/news/documents/2023-12/ipsos-perils-perception-prejudice-conspiracy-theories-december-2023.pdf",
     "surveyYear": "2023",
-    "population": "10,000 adults in Australia, UK, Germany, Poland, France, Japan, Argentina, Italy, Turkey, US; Nov 2023"
+    "population": "10,000 adults in Australia, UK, Germany, Poland, France, Japan, Argentina, Italy, Turkey, US; Nov 2023",
+    "dataKind": "estimate"
   },
   {
     "id": "us-12th-grade-girls-want-marriage",
@@ -139,7 +146,8 @@
     "sourceName": "Pew Research Center / Monitoring the Future, 2025",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/",
     "surveyYear": "2023",
-    "population": "U.S. 12th-grade girls (Monitoring the Future survey, University of Michigan)"
+    "population": "U.S. 12th-grade girls (Monitoring the Future survey, University of Michigan)",
+    "dataKind": "survey"
   },
   {
     "id": "us-young-adults-no-parental-marriage-pressure",
@@ -161,6 +169,7 @@
       }
     ],
     "surveyYear": "2023",
-    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
+    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023",
+    "dataKind": "survey"
   }
 ]

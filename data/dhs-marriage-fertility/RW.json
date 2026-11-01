@@ -1,0 +1,1366 @@
+[
+ {
+  "id": "dhs-tfr-rw2025dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Rwanda.",
+  "question": "How many children would the average woman in Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 4.1. Across 5 regions in this survey it ranges from 3.1 (Kigali) to 4.0 (East). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in Rwanda; rate for the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 150807,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-rw2025dhs-kigali-442001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kigali, Rwanda.",
+  "question": "How many children would the average woman in Kigali, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Kigali, Rwanda, according to the 2025 DHS. Rwanda overall: 3.7. Across 5 regions in this survey it ranges from 3.1 (Kigali) to 4.0 (East). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in Kigali, Rwanda; rate for the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841016,
+   "characteristicId": 442001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-rw2025dhs-south-442002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South, Rwanda.",
+  "question": "How many children would the average woman in South, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in South, Rwanda, according to the 2025 DHS. Rwanda overall: 3.7. Across 5 regions in this survey it ranges from 3.1 (Kigali) to 4.0 (East). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in South, Rwanda; rate for the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 4087063,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-rw2025dhs-west-442003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in West, Rwanda.",
+  "question": "How many children would the average woman in West, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in West, Rwanda, according to the 2025 DHS. Rwanda overall: 3.7. Across 5 regions in this survey it ranges from 3.1 (Kigali) to 4.0 (East). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in West, Rwanda; rate for the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841024,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-rw2025dhs-north-442004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North, Rwanda.",
+  "question": "How many children would the average woman in North, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in North, Rwanda, according to the 2025 DHS. Rwanda overall: 3.7. Across 5 regions in this survey it ranges from 3.1 (Kigali) to 4.0 (East). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in North, Rwanda; rate for the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2825743,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-rw2025dhs-east-442005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in East, Rwanda.",
+  "question": "How many children would the average woman in East, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in East, Rwanda, according to the 2025 DHS. Rwanda overall: 3.7. Across 5 regions in this survey it ranges from 3.1 (Kigali) to 4.0 (East). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in East, Rwanda; rate for the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2834350,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-rw2025dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Rwanda have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Rwanda have (wanted fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 3.1. Across 5 regions in this survey it ranges from 2.3 (Kigali) to 3.1 (East). Actual total fertility rate in the same survey: 3.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in Rwanda; births in the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 150233,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-rw2025dhs-kigali-442001",
+  "category": "Fertility",
+  "claim": "Women in Kigali, Rwanda have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kigali, Rwanda have (wanted fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Kigali, Rwanda, according to the 2025 DHS. Rwanda overall: 2.8. Across 5 regions in this survey it ranges from 2.3 (Kigali) to 3.1 (East). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in Kigali, Rwanda; births in the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841130,
+   "characteristicId": 442001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-rw2025dhs-south-442002",
+  "category": "Fertility",
+  "claim": "Women in South, Rwanda have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South, Rwanda have (wanted fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in South, Rwanda, according to the 2025 DHS. Rwanda overall: 2.8. Across 5 regions in this survey it ranges from 2.3 (Kigali) to 3.1 (East). Actual total fertility rate in the same survey: 3.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in South, Rwanda; births in the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 4087090,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-rw2025dhs-west-442003",
+  "category": "Fertility",
+  "claim": "Women in West, Rwanda have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in West, Rwanda have (wanted fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in West, Rwanda, according to the 2025 DHS. Rwanda overall: 2.8. Across 5 regions in this survey it ranges from 2.3 (Kigali) to 3.1 (East). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in West, Rwanda; births in the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841151,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-rw2025dhs-north-442004",
+  "category": "Fertility",
+  "claim": "Women in North, Rwanda have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North, Rwanda have (wanted fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in North, Rwanda, according to the 2025 DHS. Rwanda overall: 2.8. Across 5 regions in this survey it ranges from 2.3 (Kigali) to 3.1 (East). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in North, Rwanda; births in the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2825793,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-rw2025dhs-east-442005",
+  "category": "Fertility",
+  "claim": "Women in East, Rwanda have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in East, Rwanda have (wanted fertility rate, 2025 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in East, Rwanda, according to the 2025 DHS. Rwanda overall: 2.8. Across 5 regions in this survey it ranges from 2.3 (Kigali) to 3.1 (East). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in East, Rwanda; births in the three years before the survey; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "RW2025DHS",
+   "dataId": 2834378,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-rw2025dhs-national",
+  "category": "Children",
+  "claim": "Women in Rwanda don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Rwanda (2025 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children (ideal) in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 3.5. Men’s average ideal in the same survey: 3.2. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 in Rwanda who gave a numeric answer; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "RW2025DHS",
+   "dataId": 153408,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-rw2025dhs-national",
+  "category": "Children",
+  "claim": "Men in Rwanda all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Rwanda (2025 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children (ideal) in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 3.1. Women’s average ideal in the same survey: 3.2. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Men age 15–49 in Rwanda who gave a numeric answer; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "RW2025DHS",
+   "dataId": 153918,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-rw2025dhs-national",
+  "category": "Children",
+  "claim": "Married women in Rwanda just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.5,
+  "why": "46.5% in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 50.9%. Across 5 regions in this survey it ranges from 41.1% (Kigali) to 52.4% (South). Currently married men, same survey: 43.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union women in Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 53057,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-rw2025dhs-kigali-442001",
+  "category": "Children",
+  "claim": "Married women in Kigali, Rwanda just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kigali, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.1,
+  "why": "41.1% in Kigali, Rwanda, according to the 2025 DHS. Rwanda overall: 46.5%. Across 5 regions in this survey it ranges from 41.1% (Kigali) to 52.4% (South). Currently married men, same survey: 40.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union women in Kigali, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841118,
+   "characteristicId": 442001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-rw2025dhs-south-442002",
+  "category": "Children",
+  "claim": "Married women in South, Rwanda just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.4,
+  "why": "52.4% in South, Rwanda, according to the 2025 DHS. Rwanda overall: 46.5%. Across 5 regions in this survey it ranges from 41.1% (Kigali) to 52.4% (South). Currently married men, same survey: 48.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union women in South, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841096,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-rw2025dhs-west-442003",
+  "category": "Children",
+  "claim": "Married women in West, Rwanda just keep wanting more kids.",
+  "question": "Out of 100 currently married women in West, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45,
+  "why": "45.0% in West, Rwanda, according to the 2025 DHS. Rwanda overall: 46.5%. Across 5 regions in this survey it ranges from 41.1% (Kigali) to 52.4% (South). Currently married men, same survey: 44.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union women in West, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 281023,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-rw2025dhs-north-442004",
+  "category": "Children",
+  "claim": "Married women in North, Rwanda just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.5,
+  "why": "46.5% in North, Rwanda, according to the 2025 DHS. Rwanda overall: 46.5%. Across 5 regions in this survey it ranges from 41.1% (Kigali) to 52.4% (South). Currently married men, same survey: 40.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union women in North, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 1379383,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-rw2025dhs-east-442005",
+  "category": "Children",
+  "claim": "Married women in East, Rwanda just keep wanting more kids.",
+  "question": "Out of 100 currently married women in East, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.8,
+  "why": "45.8% in East, Rwanda, according to the 2025 DHS. Rwanda overall: 46.5%. Across 5 regions in this survey it ranges from 41.1% (Kigali) to 52.4% (South). Currently married men, same survey: 41.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union women in East, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 5454252,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-rw2025dhs-national",
+  "category": "Children",
+  "claim": "Married men in Rwanda never want to stop having kids.",
+  "question": "Out of 100 currently married men in Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.3,
+  "why": "43.3% in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 52.1%. Across 5 regions in this survey it ranges from 40.3% (Kigali) to 48.1% (South). Currently married women, same survey: 46.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union men in Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 676754,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-rw2025dhs-kigali-442001",
+  "category": "Children",
+  "claim": "Married men in Kigali, Rwanda never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kigali, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.3,
+  "why": "40.3% in Kigali, Rwanda, according to the 2025 DHS. Rwanda overall: 43.3%. Across 5 regions in this survey it ranges from 40.3% (Kigali) to 48.1% (South). Currently married women, same survey: 41.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union men in Kigali, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 6992753,
+   "characteristicId": 442001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-rw2025dhs-south-442002",
+  "category": "Children",
+  "claim": "Married men in South, Rwanda never want to stop having kids.",
+  "question": "Out of 100 currently married men in South, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.1,
+  "why": "48.1% in South, Rwanda, according to the 2025 DHS. Rwanda overall: 43.3%. Across 5 regions in this survey it ranges from 40.3% (Kigali) to 48.1% (South). Currently married women, same survey: 52.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union men in South, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 2841095,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-rw2025dhs-west-442003",
+  "category": "Children",
+  "claim": "Married men in West, Rwanda never want to stop having kids.",
+  "question": "Out of 100 currently married men in West, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.9,
+  "why": "44.9% in West, Rwanda, according to the 2025 DHS. Rwanda overall: 43.3%. Across 5 regions in this survey it ranges from 40.3% (Kigali) to 48.1% (South). Currently married women, same survey: 45.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union men in West, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 7880078,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-rw2025dhs-north-442004",
+  "category": "Children",
+  "claim": "Married men in North, Rwanda never want to stop having kids.",
+  "question": "Out of 100 currently married men in North, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.9,
+  "why": "40.9% in North, Rwanda, according to the 2025 DHS. Rwanda overall: 43.3%. Across 5 regions in this survey it ranges from 40.3% (Kigali) to 48.1% (South). Currently married women, same survey: 46.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union men in North, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 2825775,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-rw2025dhs-east-442005",
+  "category": "Children",
+  "claim": "Married men in East, Rwanda never want to stop having kids.",
+  "question": "Out of 100 currently married men in East, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.8,
+  "why": "41.8% in East, Rwanda, according to the 2025 DHS. Rwanda overall: 43.3%. Across 5 regions in this survey it ranges from 40.3% (Kigali) to 48.1% (South). Currently married women, same survey: 45.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Currently married or in-union men in East, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "RW2025DHS",
+   "dataId": 6282481,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-rw2025dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Rwanda.",
+  "question": "Out of 100 teenage girls (15–19) in Rwanda, how many have already begun childbearing (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.8,
+  "why": "7.8% in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 5.2%. Across 5 regions in this survey it ranges from 3.9% (North) to 12.0% (East). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–19 in Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "RW2025DHS",
+   "dataId": 150331,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-rw2025dhs-kigali-442001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kigali, Rwanda.",
+  "question": "Out of 100 teenage girls (15–19) in Kigali, Rwanda, how many have already begun childbearing (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.6,
+  "why": "6.6% in Kigali, Rwanda, according to the 2025 DHS. Rwanda overall: 7.8%. Across 5 regions in this survey it ranges from 3.9% (North) to 12.0% (East). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–19 in Kigali, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "RW2025DHS",
+   "dataId": 7108745,
+   "characteristicId": 442001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-rw2025dhs-south-442002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South, Rwanda.",
+  "question": "Out of 100 teenage girls (15–19) in South, Rwanda, how many have already begun childbearing (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.7,
+  "why": "6.7% in South, Rwanda, according to the 2025 DHS. Rwanda overall: 7.8%. Across 5 regions in this survey it ranges from 3.9% (North) to 12.0% (East). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–19 in South, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "RW2025DHS",
+   "dataId": 5832546,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-rw2025dhs-west-442003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in West, Rwanda.",
+  "question": "Out of 100 teenage girls (15–19) in West, Rwanda, how many have already begun childbearing (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2% in West, Rwanda, according to the 2025 DHS. Rwanda overall: 7.8%. Across 5 regions in this survey it ranges from 3.9% (North) to 12.0% (East). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–19 in West, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "RW2025DHS",
+   "dataId": 138943,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-rw2025dhs-north-442004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North, Rwanda.",
+  "question": "Out of 100 teenage girls (15–19) in North, Rwanda, how many have already begun childbearing (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9% in North, Rwanda, according to the 2025 DHS. Rwanda overall: 7.8%. Across 5 regions in this survey it ranges from 3.9% (North) to 12.0% (East). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–19 in North, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "RW2025DHS",
+   "dataId": 3532946,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-rw2025dhs-east-442005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in East, Rwanda.",
+  "question": "Out of 100 teenage girls (15–19) in East, Rwanda, how many have already begun childbearing (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12,
+  "why": "12.0% in East, Rwanda, according to the 2025 DHS. Rwanda overall: 7.8%. Across 5 regions in this survey it ranges from 3.9% (North) to 12.0% (East). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–19 in East, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "RW2025DHS",
+   "dataId": 6854745,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-rw2025dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Rwanda are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Rwanda, how many were first married by age 18 (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6% in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 5.5%. Across 5 regions in this survey it ranges from 4.0% (South) to 8.2% (East). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 20–24 in Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "RW2025DHS",
+   "dataId": 151836,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-rw2025dhs-kigali-442001",
+  "category": "Marriage",
+  "claim": "Girls in Kigali, Rwanda are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kigali, Rwanda, how many were first married by age 18 (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3% in Kigali, Rwanda, according to the 2025 DHS. Rwanda overall: 5.6%. Across 5 regions in this survey it ranges from 4.0% (South) to 8.2% (East). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 20–24 in Kigali, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "RW2025DHS",
+   "dataId": 550486,
+   "characteristicId": 442001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-rw2025dhs-south-442002",
+  "category": "Marriage",
+  "claim": "Girls in South, Rwanda are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South, Rwanda, how many were first married by age 18 (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0% in South, Rwanda, according to the 2025 DHS. Rwanda overall: 5.6%. Across 5 regions in this survey it ranges from 4.0% (South) to 8.2% (East). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 20–24 in South, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "RW2025DHS",
+   "dataId": 5542048,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-rw2025dhs-west-442003",
+  "category": "Marriage",
+  "claim": "Girls in West, Rwanda are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in West, Rwanda, how many were first married by age 18 (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0% in West, Rwanda, according to the 2025 DHS. Rwanda overall: 5.6%. Across 5 regions in this survey it ranges from 4.0% (South) to 8.2% (East). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 20–24 in West, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "RW2025DHS",
+   "dataId": 7708263,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-rw2025dhs-north-442004",
+  "category": "Marriage",
+  "claim": "Girls in North, Rwanda are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North, Rwanda, how many were first married by age 18 (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6% in North, Rwanda, according to the 2025 DHS. Rwanda overall: 5.6%. Across 5 regions in this survey it ranges from 4.0% (South) to 8.2% (East). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 20–24 in North, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "RW2025DHS",
+   "dataId": 2825699,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-rw2025dhs-east-442005",
+  "category": "Marriage",
+  "claim": "Girls in East, Rwanda are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in East, Rwanda, how many were first married by age 18 (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.2,
+  "why": "8.2% in East, Rwanda, according to the 2025 DHS. Rwanda overall: 5.6%. Across 5 regions in this survey it ranges from 4.0% (South) to 8.2% (East). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 20–24 in East, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "RW2025DHS",
+   "dataId": 6678866,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-rw2025dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Rwanda marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Rwanda (2025 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.3,
+  "why": "23.3 years in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 22.8. Across 4 regions in this survey it ranges from 22.3 (East) to 24.0 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 25–49 in Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "RW2025DHS",
+   "dataId": 150770,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-rw2025dhs-south-442002",
+  "category": "Marriage",
+  "claim": "Women in South, Rwanda marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South, Rwanda (2025 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 24,
+  "why": "24.0 years in South, Rwanda, according to the 2025 DHS. Rwanda overall: 23.3. Across 4 regions in this survey it ranges from 22.3 (East) to 24.0 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 25–49 in South, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "RW2025DHS",
+   "dataId": 3973829,
+   "characteristicId": 442002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-rw2025dhs-west-442003",
+  "category": "Marriage",
+  "claim": "Women in West, Rwanda marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in West, Rwanda (2025 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.9,
+  "why": "22.9 years in West, Rwanda, according to the 2025 DHS. Rwanda overall: 23.3. Across 4 regions in this survey it ranges from 22.3 (East) to 24.0 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 25–49 in West, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "RW2025DHS",
+   "dataId": 2840937,
+   "characteristicId": 442003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-rw2025dhs-north-442004",
+  "category": "Marriage",
+  "claim": "Women in North, Rwanda marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in North, Rwanda (2025 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.9,
+  "why": "22.9 years in North, Rwanda, according to the 2025 DHS. Rwanda overall: 23.3. Across 4 regions in this survey it ranges from 22.3 (East) to 24.0 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 25–49 in North, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "RW2025DHS",
+   "dataId": 2825710,
+   "characteristicId": 442004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-rw2025dhs-east-442005",
+  "category": "Marriage",
+  "claim": "Women in East, Rwanda marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in East, Rwanda (2025 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.3,
+  "why": "22.3 years in East, Rwanda, according to the 2025 DHS. Rwanda overall: 23.3. Across 4 regions in this survey it ranges from 22.3 (East) to 24.0 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=RW2025DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 25–49 in East, Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "RW2025DHS",
+   "dataId": 2834314,
+   "characteristicId": 442005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-rw2025dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Rwanda stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Rwanda, how many have never married (2025 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.5,
+  "why": "38.5% in Rwanda, according to the 2025 DHS. The previous DHS (2019-20) found 40.4%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Rwanda DHS 2025 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR401/FR401.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=RW2025DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women age 15–49 interviewed in Rwanda; fieldwork 2025-07 to 2025-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "RW2025DHS",
+   "dataId": 105986,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

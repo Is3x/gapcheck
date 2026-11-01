@@ -1,0 +1,14 @@
+[
+  {
+    "id": "featured",
+    "title": "Featured",
+    "subtitle": "Hand-picked from Pew, NDHS and Ipsos",
+    "file": "questions.json"
+  },
+  {
+    "id": "dhs-marriage-fertility",
+    "title": "Marriage & fertility",
+    "subtitle": "DHS surveys · national and regional",
+    "manifest": "data/dhs-marriage-fertility/manifest.json"
+  }
+]

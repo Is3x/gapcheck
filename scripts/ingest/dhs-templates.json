@@ -1,0 +1,152 @@
+{
+  "pack": "dhs-marriage-fertility",
+  "title": "Marriage & fertility",
+  "subtitle": "DHS surveys · national and regional",
+  "notes": "Each template is reviewed by hand once, then filled for every country's latest DHS survey (national + every region). {place} is 'Region, Country' or the country; {year} is the DHS survey label. Claims must not contain digits. Every number in generated text comes from the DHS Program API. 'definition' is the indicator's official DHS definition, copied verbatim from the API's indicators endpoint; question wording must not go beyond it. {womenAges}/{menAges} come from the survey record (MinAgeWomen–MaxAgeWomen etc.).",
+  "templates": [
+    {
+      "key": "tfr",
+      "indicatorId": "FE_FRTR_W_TFR",
+      "category": "Fertility",
+      "claim": "Big families are still the norm in {place}.",
+      "question": "How many children would the average woman in {place} have over her lifetime at current birth rates (total fertility rate, {year} DHS)?",
+      "unit": "children per woman",
+      "min": 0,
+      "max": 10,
+      "population": "Women age 15–49 in {place}; rate for the three years before the survey",
+      "definition": "Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman",
+      "pair": {
+        "indicatorId": "PR_WTFR_W_WFR",
+        "label": "Wanted fertility rate in the same survey"
+      }
+    },
+    {
+      "key": "wfr",
+      "indicatorId": "PR_WTFR_W_WFR",
+      "category": "Fertility",
+      "claim": "Women in {place} have exactly as many kids as they want.",
+      "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in {place} have (wanted fertility rate, {year} DHS)?",
+      "unit": "children per woman",
+      "min": 0,
+      "max": 10,
+      "population": "Women age 15–49 in {place}; births in the three years before the survey",
+      "definition": "Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children",
+      "pair": {
+        "indicatorId": "FE_FRTR_W_TFR",
+        "label": "Actual total fertility rate in the same survey"
+      }
+    },
+    {
+      "key": "ideal-women",
+      "indicatorId": "PR_IDLC_W_MNA",
+      "category": "Children",
+      "claim": "Women in {place} don’t want big families anymore.",
+      "question": "Asked their ideal number of children, what’s the average answer from women in {place} ({year} DHS)?",
+      "unit": "children (ideal)",
+      "min": 0,
+      "max": 15,
+      "population": "Women age {womenAges} in {place} who gave a numeric answer",
+      "definition": "Mean ideal number of children for all women",
+      "pair": {
+        "indicatorId": "PR_IDLC_M_MNA",
+        "label": "Men’s average ideal in the same survey"
+      }
+    },
+    {
+      "key": "ideal-men",
+      "indicatorId": "PR_IDLC_M_MNA",
+      "category": "Children",
+      "claim": "Men in {place} all want huge families.",
+      "question": "Asked their ideal number of children, what’s the average answer from men in {place} ({year} DHS)?",
+      "unit": "children (ideal)",
+      "min": 0,
+      "max": 15,
+      "population": "Men age 15–49 in {place} who gave a numeric answer",
+      "definition": "Mean ideal number of children for all men",
+      "pair": {
+        "indicatorId": "PR_IDLC_W_MNA",
+        "label": "Women’s average ideal in the same survey"
+      }
+    },
+    {
+      "key": "nomore-women",
+      "indicatorId": "PR_DESL_W_WNM",
+      "category": "Children",
+      "claim": "Married women in {place} just keep wanting more kids.",
+      "question": "Out of 100 currently married women in {place}, how many want no more children or are sterilised ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Currently married or in-union women in {place}",
+      "definition": "Percentage of currently married or in union women who want no more children or are sterilized",
+      "pair": {
+        "indicatorId": "PR_DESL_M_WNM",
+        "label": "Currently married men, same survey"
+      }
+    },
+    {
+      "key": "nomore-men",
+      "indicatorId": "PR_DESL_M_WNM",
+      "category": "Children",
+      "claim": "Married men in {place} never want to stop having kids.",
+      "question": "Out of 100 currently married men in {place}, how many want no more children or are sterilised ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Currently married or in-union men in {place}",
+      "definition": "Percentage of currently married or in union men who want no more children or are sterilized",
+      "pair": {
+        "indicatorId": "PR_DESL_W_WNM",
+        "label": "Currently married women, same survey"
+      }
+    },
+    {
+      "key": "teen-births",
+      "indicatorId": "FE_TNPG_W_CBR",
+      "category": "Fertility",
+      "claim": "Teen motherhood is everywhere in {place}.",
+      "question": "Out of 100 teenage girls (15–19) in {place}, how many have already begun childbearing ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Women age 15–19 in {place}",
+      "definition": "Percentage of teenage women who have begun childbearing"
+    },
+    {
+      "key": "child-marriage",
+      "indicatorId": "MA_MBAY_W_B18",
+      "category": "Marriage",
+      "claim": "Girls in {place} are still married off as children.",
+      "question": "Out of 100 women aged 20–24 in {place}, how many were first married by age 18 ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Women age 20–24 in {place}",
+      "definition": "Percentage of young women age 20-24 who were first married by exact age 18"
+    },
+    {
+      "key": "marriage-age",
+      "indicatorId": "MA_AAFM_W_M2B",
+      "category": "Marriage",
+      "claim": "Women in {place} marry really young.",
+      "question": "What’s the median age at first marriage or union for women aged 25–49 in {place} ({year} DHS)?",
+      "unit": "years",
+      "min": 10,
+      "max": 35,
+      "population": "Women age 25–49 in {place}",
+      "definition": "Median age at first marriage or union in years among women age 25-49"
+    },
+    {
+      "key": "never-married",
+      "indicatorId": "MA_MSTA_W_NMA",
+      "category": "Marriage",
+      "claim": "Hardly any woman in {place} stays unmarried.",
+      "question": "Out of 100 women aged {womenAges} in {place}, how many have never married ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Women age {womenAges} interviewed in {place}",
+      "definition": "Percentage of women never married"
+    }
+  ]
+}

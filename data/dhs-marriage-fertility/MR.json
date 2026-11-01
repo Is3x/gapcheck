@@ -1,0 +1,3350 @@
+[
+ {
+  "id": "dhs-tfr-mr2020dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mauritania.",
+  "question": "How many children would the average woman in Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2 children per woman in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 4.5. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 4.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 291899,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-hodh-echargui-428006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Hodh Echargui, Mauritania.",
+  "question": "How many children would the average woman in Hodh Echargui, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.3,
+  "why": "6.3 children per woman in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 5.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Hodh Echargui, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2174598,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-hodh-gharbi-428007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Hodh Gharbi, Mauritania.",
+  "question": "How many children would the average woman in Hodh Gharbi, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.1,
+  "why": "6.1 children per woman in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 5.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Hodh Gharbi, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2174610,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-assaba-428008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Assaba, Mauritania.",
+  "question": "How many children would the average woman in Assaba, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7 children per woman in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 4.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Assaba, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2165566,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-gorgol-428009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gorgol, Mauritania.",
+  "question": "How many children would the average woman in Gorgol, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0 children per woman in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 5.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Gorgol, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 551311,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-brakna-428010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Brakna, Mauritania.",
+  "question": "How many children would the average woman in Brakna, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0 children per woman in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 5.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Brakna, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2157540,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-trarza-428011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Trarza, Mauritania.",
+  "question": "How many children would the average woman in Trarza, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Trarza, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2157545,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-adrar-428012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Adrar, Mauritania.",
+  "question": "How many children would the average woman in Adrar, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Adrar, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2165583,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Dakhlet Nouadhibou, Mauritania.",
+  "question": "How many children would the average woman in Dakhlet Nouadhibou, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Dakhlet Nouadhibou, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 6125899,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-tagant-428014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Tagant, Mauritania.",
+  "question": "How many children would the average woman in Tagant, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0 children per woman in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Tagant, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2182845,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-guidimagha-428015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Guidimagha, Mauritania.",
+  "question": "How many children would the average woman in Guidimagha, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.5,
+  "why": "6.5 children per woman in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 5.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Guidimagha, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2157556,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Tiris Zemour et Inchiri, Mauritania.",
+  "question": "How many children would the average woman in Tiris Zemour et Inchiri, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Tiris Zemour et Inchiri, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2174620,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nouakchott Ouest, Mauritania.",
+  "question": "How many children would the average woman in Nouakchott Ouest, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nouakchott Ouest, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2157530,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-nouakchott-nord-428018",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nouakchott Nord, Mauritania.",
+  "question": "How many children would the average woman in Nouakchott Nord, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nouakchott Nord, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2165598,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mr2020dhs-nouakchott-sud-428019",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nouakchott Sud, Mauritania.",
+  "question": "How many children would the average woman in Nouakchott Sud, Mauritania have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 5.2. Across 14 regions in this survey it ranges from 3.8 (Nouakchott Sud) to 6.5 (Guidimagha). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nouakchott Sud, Mauritania; rate for the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2165576,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 4.1. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 5.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 241599,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-hodh-echargui-428006",
+  "category": "Fertility",
+  "claim": "Women in Hodh Echargui, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Hodh Echargui, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children per woman in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 6.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Hodh Echargui, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883535,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-hodh-gharbi-428007",
+  "category": "Fertility",
+  "claim": "Women in Hodh Gharbi, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Hodh Gharbi, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8 children per woman in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 6.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Hodh Gharbi, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883540,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-assaba-428008",
+  "category": "Fertility",
+  "claim": "Women in Assaba, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Assaba, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 5.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Assaba, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890704,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-gorgol-428009",
+  "category": "Fertility",
+  "claim": "Women in Gorgol, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gorgol, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7 children per woman in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 6.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Gorgol, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 551245,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-brakna-428010",
+  "category": "Fertility",
+  "claim": "Women in Brakna, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Brakna, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2 children per woman in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 6.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Brakna, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898534,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-trarza-428011",
+  "category": "Fertility",
+  "claim": "Women in Trarza, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Trarza, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Trarza, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898495,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-adrar-428012",
+  "category": "Fertility",
+  "claim": "Women in Adrar, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Adrar, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Adrar, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890678,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Fertility",
+  "claim": "Women in Dakhlet Nouadhibou, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Dakhlet Nouadhibou, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Dakhlet Nouadhibou, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 6127442,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-tagant-428014",
+  "category": "Fertility",
+  "claim": "Women in Tagant, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Tagant, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 6.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Tagant, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1905703,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-guidimagha-428015",
+  "category": "Fertility",
+  "claim": "Women in Guidimagha, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Guidimagha, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1 children per woman in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 6.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Guidimagha, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898521,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Fertility",
+  "claim": "Women in Tiris Zemour et Inchiri, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Tiris Zemour et Inchiri, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Tiris Zemour et Inchiri, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883562,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Fertility",
+  "claim": "Women in Nouakchott Ouest, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nouakchott Ouest, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nouakchott Ouest, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898507,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-nouakchott-nord-428018",
+  "category": "Fertility",
+  "claim": "Women in Nouakchott Nord, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nouakchott Nord, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nouakchott Nord, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890679,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mr2020dhs-nouakchott-sud-428019",
+  "category": "Fertility",
+  "claim": "Women in Nouakchott Sud, Mauritania have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nouakchott Sud, Mauritania have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 4.5. Across 14 regions in this survey it ranges from 3.2 (Nouakchott Nord) to 5.8 (Hodh Gharbi). Actual total fertility rate in the same survey: 3.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nouakchott Sud, Mauritania; births in the three years before the survey; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890669,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-mr2020dhs-national",
+  "category": "Children",
+  "claim": "Women in Mauritania don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Mauritania (2019-21 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3 children (ideal) in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 6.2. Men’s average ideal in the same survey: 6.0. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Mauritania who gave a numeric answer; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "MR2020DHS",
+   "dataId": 706946,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-mr2020dhs-national",
+  "category": "Children",
+  "claim": "Men in Mauritania all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Mauritania (2019-21 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0 children (ideal) in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 7.4. Women’s average ideal in the same survey: 5.3. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Men age 15–49 in Mauritania who gave a numeric answer; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "MR2020DHS",
+   "dataId": 621798,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-national",
+  "category": "Children",
+  "claim": "Married women in Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.9,
+  "why": "17.9% in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 19.1%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 11.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 241564,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-hodh-echargui-428006",
+  "category": "Children",
+  "claim": "Married women in Hodh Echargui, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Hodh Echargui, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 6.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Hodh Echargui, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1426325,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-hodh-gharbi-428007",
+  "category": "Children",
+  "claim": "Married women in Hodh Gharbi, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Hodh Gharbi, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.8,
+  "why": "10.8% in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 5.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Hodh Gharbi, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883469,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-assaba-428008",
+  "category": "Children",
+  "claim": "Married women in Assaba, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Assaba, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5% in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 22.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Assaba, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 7030997,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-gorgol-428009",
+  "category": "Children",
+  "claim": "Married women in Gorgol, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gorgol, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.9,
+  "why": "13.9% in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 13.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Gorgol, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1905650,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-brakna-428010",
+  "category": "Children",
+  "claim": "Married women in Brakna, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Brakna, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.6,
+  "why": "12.6% in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 7.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Brakna, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 6247587,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-trarza-428011",
+  "category": "Children",
+  "claim": "Married women in Trarza, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Trarza, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.3,
+  "why": "16.3% in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 19.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Trarza, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 7503915,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-adrar-428012",
+  "category": "Children",
+  "claim": "Married women in Adrar, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Adrar, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25,
+  "why": "25.0% in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 14.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Adrar, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 7860208,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Children",
+  "claim": "Married women in Dakhlet Nouadhibou, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Dakhlet Nouadhibou, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.2,
+  "why": "26.2% in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 2.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Dakhlet Nouadhibou, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1582268,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-tagant-428014",
+  "category": "Children",
+  "claim": "Married women in Tagant, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Tagant, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5% in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 16.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Tagant, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1905639,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-guidimagha-428015",
+  "category": "Children",
+  "claim": "Married women in Guidimagha, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Guidimagha, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.7,
+  "why": "26.7% in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 13.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Guidimagha, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 7582598,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Children",
+  "claim": "Married women in Tiris Zemour et Inchiri, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Tiris Zemour et Inchiri, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.7,
+  "why": "27.7% in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 9.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Tiris Zemour et Inchiri, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883490,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Children",
+  "claim": "Married women in Nouakchott Ouest, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nouakchott Ouest, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7% in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 11.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Nouakchott Ouest, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 6105822,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-nouakchott-nord-428018",
+  "category": "Children",
+  "claim": "Married women in Nouakchott Nord, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nouakchott Nord, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4% in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 9.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Nouakchott Nord, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 5071723,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mr2020dhs-nouakchott-sud-428019",
+  "category": "Children",
+  "claim": "Married women in Nouakchott Sud, Mauritania just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nouakchott Sud, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.9%. Across 14 regions in this survey it ranges from 10.8% (Hodh Gharbi) to 27.7% (Tiris Zemour et Inchiri). Currently married men, same survey: 16.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Nouakchott Sud, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890623,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-national",
+  "category": "Children",
+  "claim": "Married men in Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11,
+  "why": "11.0% in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 7.5%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 17.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 24380,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-hodh-echargui-428006",
+  "category": "Children",
+  "claim": "Married men in Hodh Echargui, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Hodh Echargui, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4% in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 17.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Hodh Echargui, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883519,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-hodh-gharbi-428007",
+  "category": "Children",
+  "claim": "Married men in Hodh Gharbi, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Hodh Gharbi, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4% in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 10.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Hodh Gharbi, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 40429,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-assaba-428008",
+  "category": "Children",
+  "claim": "Married men in Assaba, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Assaba, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6% in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 18.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Assaba, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 5071725,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-gorgol-428009",
+  "category": "Children",
+  "claim": "Married men in Gorgol, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gorgol, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.4,
+  "why": "13.4% in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 13.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Gorgol, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1905663,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-brakna-428010",
+  "category": "Children",
+  "claim": "Married men in Brakna, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Brakna, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.5,
+  "why": "7.5% in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 12.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Brakna, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 7014158,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-trarza-428011",
+  "category": "Children",
+  "claim": "Married men in Trarza, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Trarza, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.8,
+  "why": "19.8% in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 16.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Trarza, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898445,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-adrar-428012",
+  "category": "Children",
+  "claim": "Married men in Adrar, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Adrar, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.9,
+  "why": "14.9% in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 25.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Adrar, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 6747149,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Children",
+  "claim": "Married men in Dakhlet Nouadhibou, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Dakhlet Nouadhibou, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5% in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 26.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Dakhlet Nouadhibou, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 5379265,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-tagant-428014",
+  "category": "Children",
+  "claim": "Married men in Tagant, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Tagant, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.1,
+  "why": "16.1% in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 19.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Tagant, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 587775,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-guidimagha-428015",
+  "category": "Children",
+  "claim": "Married men in Guidimagha, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Guidimagha, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.7,
+  "why": "13.7% in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 26.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Guidimagha, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 5387374,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Children",
+  "claim": "Married men in Tiris Zemour et Inchiri, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Tiris Zemour et Inchiri, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.4,
+  "why": "9.4% in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 27.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Tiris Zemour et Inchiri, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883491,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Children",
+  "claim": "Married men in Nouakchott Ouest, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nouakchott Ouest, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.7,
+  "why": "11.7% in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 17.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Nouakchott Ouest, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 372122,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-nouakchott-nord-428018",
+  "category": "Children",
+  "claim": "Married men in Nouakchott Nord, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nouakchott Nord, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9,
+  "why": "9.0% in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 21.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Nouakchott Nord, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890638,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mr2020dhs-nouakchott-sud-428019",
+  "category": "Children",
+  "claim": "Married men in Nouakchott Sud, Mauritania never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nouakchott Sud, Mauritania, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.5,
+  "why": "16.5% in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 11.0%. Across 14 regions in this survey it ranges from 2.5% (Dakhlet Nouadhibou) to 22.6% (Assaba). Currently married women, same survey: 17.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Nouakchott Sud, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MR2020DHS",
+   "dataId": 6398086,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 15.8%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 292026,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-hodh-echargui-428006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Hodh Echargui, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Hodh Echargui, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.4,
+  "why": "27.4% in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Hodh Echargui, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 7096300,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-hodh-gharbi-428007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Hodh Gharbi, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Hodh Gharbi, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7% in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Hodh Gharbi, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2174732,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-assaba-428008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Assaba, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Assaba, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.4,
+  "why": "20.4% in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Assaba, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 5563258,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-gorgol-428009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gorgol, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Gorgol, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.7,
+  "why": "24.7% in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Gorgol, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1365089,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-brakna-428010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Brakna, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Brakna, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.7,
+  "why": "14.7% in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Brakna, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 288437,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-trarza-428011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Trarza, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Trarza, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.8,
+  "why": "10.8% in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Trarza, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 1319125,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-adrar-428012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Adrar, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Adrar, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.6,
+  "why": "16.6% in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Adrar, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 6481243,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Dakhlet Nouadhibou, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Dakhlet Nouadhibou, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.5,
+  "why": "8.5% in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Dakhlet Nouadhibou, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 4974671,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-tagant-428014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Tagant, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Tagant, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7% in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Tagant, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 7908815,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-guidimagha-428015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Guidimagha, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Guidimagha, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.8,
+  "why": "26.8% in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Guidimagha, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 7280522,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Tiris Zemour et Inchiri, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Tiris Zemour et Inchiri, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.4,
+  "why": "11.4% in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Tiris Zemour et Inchiri, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2174713,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nouakchott Ouest, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Nouakchott Ouest, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.7,
+  "why": "15.7% in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Nouakchott Ouest, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 236566,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-nouakchott-nord-428018",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nouakchott Nord, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Nouakchott Nord, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7,
+  "why": "7.0% in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Nouakchott Nord, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2165797,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mr2020dhs-nouakchott-sud-428019",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nouakchott Sud, Mauritania.",
+  "question": "Out of 100 teenage girls (15–19) in Nouakchott Sud, Mauritania, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.2,
+  "why": "11.2% in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 17.6%. Across 14 regions in this survey it ranges from 7.0% (Nouakchott Nord) to 27.4% (Hodh Echargui). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Nouakchott Sud, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MR2020DHS",
+   "dataId": 2165973,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.6,
+  "why": "36.6% in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 37.2%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 670362,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-hodh-echargui-428006",
+  "category": "Marriage",
+  "claim": "Girls in Hodh Echargui, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Hodh Echargui, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.7,
+  "why": "49.7% in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Hodh Echargui, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 4762683,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-hodh-gharbi-428007",
+  "category": "Marriage",
+  "claim": "Girls in Hodh Gharbi, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Hodh Gharbi, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.7,
+  "why": "43.7% in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Hodh Gharbi, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 7731461,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-assaba-428008",
+  "category": "Marriage",
+  "claim": "Girls in Assaba, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Assaba, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.2,
+  "why": "46.2% in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Assaba, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 378169,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-gorgol-428009",
+  "category": "Marriage",
+  "claim": "Girls in Gorgol, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Gorgol, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.2,
+  "why": "50.2% in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Gorgol, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 7767827,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-brakna-428010",
+  "category": "Marriage",
+  "claim": "Girls in Brakna, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Brakna, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.5,
+  "why": "34.5% in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Brakna, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898279,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-trarza-428011",
+  "category": "Marriage",
+  "claim": "Girls in Trarza, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Trarza, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.5,
+  "why": "27.5% in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Trarza, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 3924141,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-adrar-428012",
+  "category": "Marriage",
+  "claim": "Girls in Adrar, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Adrar, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.4,
+  "why": "30.4% in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Adrar, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 6746770,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Marriage",
+  "claim": "Girls in Dakhlet Nouadhibou, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Dakhlet Nouadhibou, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5% in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Dakhlet Nouadhibou, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 5670717,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-tagant-428014",
+  "category": "Marriage",
+  "claim": "Girls in Tagant, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Tagant, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.2,
+  "why": "38.2% in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Tagant, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 5409163,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-guidimagha-428015",
+  "category": "Marriage",
+  "claim": "Girls in Guidimagha, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Guidimagha, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.3,
+  "why": "57.3% in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Guidimagha, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 6047949,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Marriage",
+  "claim": "Girls in Tiris Zemour et Inchiri, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Tiris Zemour et Inchiri, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.6,
+  "why": "25.6% in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Tiris Zemour et Inchiri, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 3544025,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Marriage",
+  "claim": "Girls in Nouakchott Ouest, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nouakchott Ouest, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.5,
+  "why": "16.5% in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Nouakchott Ouest, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 6244151,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-nouakchott-nord-428018",
+  "category": "Marriage",
+  "claim": "Girls in Nouakchott Nord, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nouakchott Nord, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.8,
+  "why": "23.8% in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Nouakchott Nord, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 4402546,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mr2020dhs-nouakchott-sud-428019",
+  "category": "Marriage",
+  "claim": "Girls in Nouakchott Sud, Mauritania are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nouakchott Sud, Mauritania, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.5,
+  "why": "23.5% in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 36.6%. Across 14 regions in this survey it ranges from 16.5% (Nouakchott Ouest) to 57.3% (Guidimagha). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Nouakchott Sud, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MR2020DHS",
+   "dataId": 6509148,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 17.1. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 241537,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-hodh-echargui-428006",
+  "category": "Marriage",
+  "claim": "Women in Hodh Echargui, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Hodh Echargui, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.7,
+  "why": "18.7 years in Hodh Echargui, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Hodh Echargui, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883411,
+   "characteristicId": 428006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-hodh-gharbi-428007",
+  "category": "Marriage",
+  "claim": "Women in Hodh Gharbi, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Hodh Gharbi, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.2,
+  "why": "20.2 years in Hodh Gharbi, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Hodh Gharbi, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883393,
+   "characteristicId": 428007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-assaba-428008",
+  "category": "Marriage",
+  "claim": "Women in Assaba, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Assaba, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8 years in Assaba, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Assaba, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890528,
+   "characteristicId": 428008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-gorgol-428009",
+  "category": "Marriage",
+  "claim": "Women in Gorgol, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Gorgol, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.9,
+  "why": "17.9 years in Gorgol, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Gorgol, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 551233,
+   "characteristicId": 428009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-brakna-428010",
+  "category": "Marriage",
+  "claim": "Women in Brakna, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Brakna, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.2,
+  "why": "20.2 years in Brakna, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Brakna, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898353,
+   "characteristicId": 428010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-trarza-428011",
+  "category": "Marriage",
+  "claim": "Women in Trarza, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Trarza, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.8,
+  "why": "19.8 years in Trarza, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Trarza, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898357,
+   "characteristicId": 428011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-adrar-428012",
+  "category": "Marriage",
+  "claim": "Women in Adrar, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Adrar, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5 years in Adrar, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Adrar, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890533,
+   "characteristicId": 428012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-dakhlet-nouadhibou-428013",
+  "category": "Marriage",
+  "claim": "Women in Dakhlet Nouadhibou, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Dakhlet Nouadhibou, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0 years in Dakhlet Nouadhibou, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Dakhlet Nouadhibou, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 6127431,
+   "characteristicId": 428013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-tagant-428014",
+  "category": "Marriage",
+  "claim": "Women in Tagant, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Tagant, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.5,
+  "why": "20.5 years in Tagant, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Tagant, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1905596,
+   "characteristicId": 428014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-guidimagha-428015",
+  "category": "Marriage",
+  "claim": "Women in Guidimagha, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Guidimagha, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.7,
+  "why": "16.7 years in Guidimagha, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Guidimagha, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898373,
+   "characteristicId": 428015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-tiris-zemour-et-inchiri-428016",
+  "category": "Marriage",
+  "claim": "Women in Tiris Zemour et Inchiri, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Tiris Zemour et Inchiri, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5 years in Tiris Zemour et Inchiri, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Tiris Zemour et Inchiri, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1883404,
+   "characteristicId": 428016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-nouakchott-ouest-428017",
+  "category": "Marriage",
+  "claim": "Women in Nouakchott Ouest, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nouakchott Ouest, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0 years in Nouakchott Ouest, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Nouakchott Ouest, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1898367,
+   "characteristicId": 428017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-nouakchott-nord-428018",
+  "category": "Marriage",
+  "claim": "Women in Nouakchott Nord, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nouakchott Nord, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.2,
+  "why": "21.2 years in Nouakchott Nord, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Nouakchott Nord, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890514,
+   "characteristicId": 428018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mr2020dhs-nouakchott-sud-428019",
+  "category": "Marriage",
+  "claim": "Women in Nouakchott Sud, Mauritania marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nouakchott Sud, Mauritania (2019-21 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Nouakchott Sud, Mauritania, according to the 2019-21 DHS. Mauritania overall: 19.4. Across 14 regions in this survey it ranges from 16.7 (Guidimagha) to 21.5 (Tiris Zemour et Inchiri). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MR2020DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 25–49 in Nouakchott Sud, Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MR2020DHS",
+   "dataId": 1890553,
+   "characteristicId": 428019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-mr2020dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Mauritania stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Mauritania, how many have never married (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.6,
+  "why": "26.6% in Mauritania, according to the 2019-21 DHS. The previous DHS (2000-01) found 28.6%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Mauritania DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR373/FR373.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=MR2020DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 interviewed in Mauritania; fieldwork 2019-11 to 2021-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "MR2020DHS",
+   "dataId": 241369,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

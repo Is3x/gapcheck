@@ -1,0 +1,3567 @@
+[
+ {
+  "id": "dhs-tfr-mm2016dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Myanmar.",
+  "question": "How many children would the average woman in Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 291797,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-kachin-535001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kachin, Myanmar.",
+  "question": "How many children would the average woman in Kachin, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Kachin, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2157189,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-kayah-535002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kayah, Myanmar.",
+  "question": "How many children would the average woman in Kayah, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Kayah, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 774127,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-kayin-535003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kayin, Myanmar.",
+  "question": "How many children would the average woman in Kayin, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Kayin, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2173675,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-chin-535004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Chin, Myanmar.",
+  "question": "How many children would the average woman in Chin, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 3.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Chin, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165071,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-sagaing-535005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sagaing, Myanmar.",
+  "question": "How many children would the average woman in Sagaing, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Sagaing, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2173713,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-taninthayi-535006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Taninthayi, Myanmar.",
+  "question": "How many children would the average woman in Taninthayi, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Taninthayi, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2173687,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-bago-535007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Bago, Myanmar.",
+  "question": "How many children would the average woman in Bago, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 1.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Bago, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165048,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-magway-535008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Magway, Myanmar.",
+  "question": "How many children would the average woman in Magway, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 1.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Magway, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2173700,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-mandalay-535009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mandalay, Myanmar.",
+  "question": "How many children would the average woman in Mandalay, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Mandalay, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165036,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-mon-535010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mon, Myanmar.",
+  "question": "How many children would the average woman in Mon, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Mon, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165030,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-rakhine-535011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Rakhine, Myanmar.",
+  "question": "How many children would the average woman in Rakhine, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Rakhine, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2174246,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-yangon-535012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Yangon, Myanmar.",
+  "question": "How many children would the average woman in Yangon, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 1.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Yangon, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2174248,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-shan-535013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Shan, Myanmar.",
+  "question": "How many children would the average woman in Shan, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Shan, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2157205,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ayeyarwaddy, Myanmar.",
+  "question": "How many children would the average woman in Ayeyarwaddy, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Ayeyarwaddy, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165081,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mm2016dhs-naypyitaw-535015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in NayPyitaw, Myanmar.",
+  "question": "How many children would the average woman in NayPyitaw, Myanmar have over her lifetime at current birth rates (total fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.3. Across 15 regions in this survey it ranges from 1.8 (Magway) to 4.6 (Chin). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in NayPyitaw, Myanmar; rate for the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165098,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 372079,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-kachin-535001",
+  "category": "Fertility",
+  "claim": "Women in Kachin, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kachin, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Kachin, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3036098,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-kayah-535002",
+  "category": "Fertility",
+  "claim": "Women in Kayah, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kayah, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 3.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Kayah, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 774585,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-kayin-535003",
+  "category": "Fertility",
+  "claim": "Women in Kayin, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kayin, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Kayin, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3034667,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-chin-535004",
+  "category": "Fertility",
+  "claim": "Women in Chin, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Chin, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Chin, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019247,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-sagaing-535005",
+  "category": "Fertility",
+  "claim": "Women in Sagaing, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sagaing, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Sagaing, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3034661,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-taninthayi-535006",
+  "category": "Fertility",
+  "claim": "Women in Taninthayi, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Taninthayi, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Taninthayi, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3034655,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-bago-535007",
+  "category": "Fertility",
+  "claim": "Women in Bago, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Bago, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 1.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Bago, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019239,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-magway-535008",
+  "category": "Fertility",
+  "claim": "Women in Magway, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Magway, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 1.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Magway, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3034662,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-mandalay-535009",
+  "category": "Fertility",
+  "claim": "Women in Mandalay, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mandalay, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Mandalay, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019300,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-mon-535010",
+  "category": "Fertility",
+  "claim": "Women in Mon, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mon, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Mon, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019290,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-rakhine-535011",
+  "category": "Fertility",
+  "claim": "Women in Rakhine, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Rakhine, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Rakhine, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3026939,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-yangon-535012",
+  "category": "Fertility",
+  "claim": "Women in Yangon, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Yangon, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 1.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Yangon, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3026934,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-shan-535013",
+  "category": "Fertility",
+  "claim": "Women in Shan, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Shan, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Shan, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3036089,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Fertility",
+  "claim": "Women in Ayeyarwaddy, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ayeyarwaddy, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Ayeyarwaddy, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019308,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mm2016dhs-naypyitaw-535015",
+  "category": "Fertility",
+  "claim": "Women in NayPyitaw, Myanmar have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in NayPyitaw, Myanmar have (wanted fertility rate, 2015-16 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 2.0. Across 15 regions in this survey it ranges from 1.5 (Bago) to 3.8 (Chin). Actual total fertility rate in the same survey: 2.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in NayPyitaw, Myanmar; births in the three years before the survey; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019297,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-mm2016dhs-national",
+  "category": "Children",
+  "claim": "Women in Myanmar don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Myanmar (2015-16 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children (ideal) in Myanmar, according to the 2015-16 DHS. Men’s average ideal in the same survey: 2.8. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 in Myanmar who gave a numeric answer; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "MM2016DHS",
+   "dataId": 750169,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-mm2016dhs-national",
+  "category": "Children",
+  "claim": "Men in Myanmar all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Myanmar (2015-16 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children (ideal) in Myanmar, according to the 2015-16 DHS. Women’s average ideal in the same survey: 2.5. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Men age 15–49 in Myanmar who gave a numeric answer; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "MM2016DHS",
+   "dataId": 106450,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-national",
+  "category": "Children",
+  "claim": "Married women in Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.5,
+  "why": "60.5% in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 45.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 371828,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-kachin-535001",
+  "category": "Children",
+  "claim": "Married women in Kachin, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kachin, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.8,
+  "why": "57.8% in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 44.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Kachin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1352214,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-kayah-535002",
+  "category": "Children",
+  "claim": "Married women in Kayah, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kayah, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.1,
+  "why": "58.1% in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 41.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Kayah, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 6621557,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-kayin-535003",
+  "category": "Children",
+  "claim": "Married women in Kayin, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kayin, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.2,
+  "why": "55.2% in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 44.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Kayin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1201415,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-chin-535004",
+  "category": "Children",
+  "claim": "Married women in Chin, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Chin, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.2,
+  "why": "50.2% in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 42.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Chin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 521504,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-sagaing-535005",
+  "category": "Children",
+  "claim": "Married women in Sagaing, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sagaing, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.5,
+  "why": "59.5% in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 48.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Sagaing, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 7823950,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-taninthayi-535006",
+  "category": "Children",
+  "claim": "Married women in Taninthayi, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Taninthayi, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.8,
+  "why": "48.8% in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 34.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Taninthayi, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 7333612,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-bago-535007",
+  "category": "Children",
+  "claim": "Married women in Bago, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Bago, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.2,
+  "why": "64.2% in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 39.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Bago, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1081738,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-magway-535008",
+  "category": "Children",
+  "claim": "Married women in Magway, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Magway, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60,
+  "why": "60.0% in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 51.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Magway, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 3034516,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-mandalay-535009",
+  "category": "Children",
+  "claim": "Married women in Mandalay, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mandalay, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.6,
+  "why": "56.6% in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 42.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Mandalay, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019094,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-mon-535010",
+  "category": "Children",
+  "claim": "Married women in Mon, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mon, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.9,
+  "why": "58.9% in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 35.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Mon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 575617,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-rakhine-535011",
+  "category": "Children",
+  "claim": "Married women in Rakhine, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Rakhine, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.1,
+  "why": "47.1% in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 33.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Rakhine, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 5223773,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-yangon-535012",
+  "category": "Children",
+  "claim": "Married women in Yangon, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Yangon, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.9,
+  "why": "64.9% in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 49.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Yangon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 3026828,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-shan-535013",
+  "category": "Children",
+  "claim": "Married women in Shan, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Shan, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 66,
+  "why": "66.0% in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 50.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Shan, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1483164,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Children",
+  "claim": "Married women in Ayeyarwaddy, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ayeyarwaddy, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64,
+  "why": "64.0% in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 49.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in Ayeyarwaddy, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 6859914,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mm2016dhs-naypyitaw-535015",
+  "category": "Children",
+  "claim": "Married women in NayPyitaw, Myanmar just keep wanting more kids.",
+  "question": "Out of 100 currently married women in NayPyitaw, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.1,
+  "why": "57.1% in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 60.5%. Across 15 regions in this survey it ranges from 47.1% (Rakhine) to 66.0% (Shan). Currently married men, same survey: 41.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union women in NayPyitaw, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019122,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-national",
+  "category": "Children",
+  "claim": "Married men in Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.6,
+  "why": "45.6% in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 60.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 604543,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-kachin-535001",
+  "category": "Children",
+  "claim": "Married men in Kachin, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kachin, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.9,
+  "why": "44.9% in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 57.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Kachin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 5231499,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-kayah-535002",
+  "category": "Children",
+  "claim": "Married men in Kayah, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kayah, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.9,
+  "why": "41.9% in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 58.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Kayah, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 5678563,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-kayin-535003",
+  "category": "Children",
+  "claim": "Married men in Kayin, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kayin, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.5,
+  "why": "44.5% in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 55.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Kayin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1188821,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-chin-535004",
+  "category": "Children",
+  "claim": "Married men in Chin, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Chin, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.5,
+  "why": "42.5% in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 50.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Chin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 7744270,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-sagaing-535005",
+  "category": "Children",
+  "claim": "Married men in Sagaing, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sagaing, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.2,
+  "why": "48.2% in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 59.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Sagaing, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 3034515,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-taninthayi-535006",
+  "category": "Children",
+  "claim": "Married men in Taninthayi, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Taninthayi, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.8,
+  "why": "34.8% in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 48.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Taninthayi, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 5265935,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-bago-535007",
+  "category": "Children",
+  "claim": "Married men in Bago, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Bago, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.5,
+  "why": "39.5% in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 64.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Bago, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1078961,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-magway-535008",
+  "category": "Children",
+  "claim": "Married men in Magway, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Magway, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 51.5,
+  "why": "51.5% in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 60.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Magway, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1583754,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-mandalay-535009",
+  "category": "Children",
+  "claim": "Married men in Mandalay, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mandalay, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.1,
+  "why": "42.1% in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 56.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Mandalay, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1385173,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-mon-535010",
+  "category": "Children",
+  "claim": "Married men in Mon, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mon, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.4,
+  "why": "35.4% in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 58.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Mon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 1359663,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-rakhine-535011",
+  "category": "Children",
+  "claim": "Married men in Rakhine, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Rakhine, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.6,
+  "why": "33.6% in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 47.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Rakhine, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 74404,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-yangon-535012",
+  "category": "Children",
+  "claim": "Married men in Yangon, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Yangon, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.4,
+  "why": "49.4% in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 64.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Yangon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 7181700,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-shan-535013",
+  "category": "Children",
+  "claim": "Married men in Shan, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Shan, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.1,
+  "why": "50.1% in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 66.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Shan, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 5093434,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Children",
+  "claim": "Married men in Ayeyarwaddy, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ayeyarwaddy, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.2,
+  "why": "49.2% in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 64.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in Ayeyarwaddy, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 3019138,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mm2016dhs-naypyitaw-535015",
+  "category": "Children",
+  "claim": "Married men in NayPyitaw, Myanmar never want to stop having kids.",
+  "question": "Out of 100 currently married men in NayPyitaw, Myanmar, how many want no more children or are sterilised (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.6,
+  "why": "41.6% in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 45.6%. Across 15 regions in this survey it ranges from 33.6% (Rakhine) to 51.5% (Magway). Currently married women, same survey: 57.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Currently married or in-union men in NayPyitaw, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MM2016DHS",
+   "dataId": 7319114,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9% in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 121277,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-kachin-535001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kachin, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Kachin, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.1,
+  "why": "11.1% in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Kachin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 1516192,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-kayah-535002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kayah, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Kayah, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.5,
+  "why": "7.5% in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Kayah, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 796885,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-kayin-535003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kayin, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Kayin, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.3,
+  "why": "7.3% in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Kayin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2182576,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-chin-535004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Chin, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Chin, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.5,
+  "why": "10.5% in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Chin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 141704,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-sagaing-535005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sagaing, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Sagaing, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8% in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Sagaing, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2182583,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-taninthayi-535006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Taninthayi, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Taninthayi, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8% in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Taninthayi, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 5446620,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-bago-535007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Bago, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Bago, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8% in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Bago, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 3575701,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-magway-535008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Magway, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Magway, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0% in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Magway, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 439736,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-mandalay-535009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mandalay, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Mandalay, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8% in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Mandalay, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 6683844,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-mon-535010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mon, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Mon, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.1,
+  "why": "7.1% in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Mon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165371,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-rakhine-535011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Rakhine, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Rakhine, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.2,
+  "why": "8.2% in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Rakhine, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 37016,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-yangon-535012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Yangon, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Yangon, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5% in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Yangon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 5976077,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-shan-535013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Shan, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Shan, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.1,
+  "why": "11.1% in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Shan, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 6959216,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ayeyarwaddy, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in Ayeyarwaddy, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9% in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in Ayeyarwaddy, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 4380034,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mm2016dhs-naypyitaw-535015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in NayPyitaw, Myanmar.",
+  "question": "Out of 100 teenage girls (15–19) in NayPyitaw, Myanmar, how many have already begun childbearing (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7% in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 5.9%. Across 15 regions in this survey it ranges from 1.8% (Mandalay) to 11.1% (Kachin). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–19 in NayPyitaw, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MM2016DHS",
+   "dataId": 2165349,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16,
+  "why": "16.0% in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 798069,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-kachin-535001",
+  "category": "Marriage",
+  "claim": "Girls in Kachin, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kachin, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.1,
+  "why": "13.1% in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Kachin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 6602928,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-kayah-535002",
+  "category": "Marriage",
+  "claim": "Girls in Kayah, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kayah, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10,
+  "why": "10.0% in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Kayah, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 794880,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-kayin-535003",
+  "category": "Marriage",
+  "claim": "Girls in Kayin, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kayin, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.7,
+  "why": "25.7% in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Kayin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 5918089,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-chin-535004",
+  "category": "Marriage",
+  "claim": "Girls in Chin, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Chin, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Chin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 7635261,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-sagaing-535005",
+  "category": "Marriage",
+  "claim": "Girls in Sagaing, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sagaing, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.3,
+  "why": "9.3% in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Sagaing, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 4153903,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-taninthayi-535006",
+  "category": "Marriage",
+  "claim": "Girls in Taninthayi, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Taninthayi, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.6,
+  "why": "14.6% in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Taninthayi, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 299999,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-bago-535007",
+  "category": "Marriage",
+  "claim": "Girls in Bago, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Bago, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.9,
+  "why": "15.9% in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Bago, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 3939958,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-magway-535008",
+  "category": "Marriage",
+  "claim": "Girls in Magway, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Magway, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.7,
+  "why": "15.7% in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Magway, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 6361782,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-mandalay-535009",
+  "category": "Marriage",
+  "claim": "Girls in Mandalay, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mandalay, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.9,
+  "why": "9.9% in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Mandalay, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 5421038,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-mon-535010",
+  "category": "Marriage",
+  "claim": "Girls in Mon, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mon, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.8,
+  "why": "11.8% in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Mon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 4406590,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-rakhine-535011",
+  "category": "Marriage",
+  "claim": "Girls in Rakhine, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Rakhine, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8% in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Rakhine, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 5784206,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-yangon-535012",
+  "category": "Marriage",
+  "claim": "Girls in Yangon, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Yangon, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.5,
+  "why": "11.5% in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Yangon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 1726446,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-shan-535013",
+  "category": "Marriage",
+  "claim": "Girls in Shan, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Shan, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.6,
+  "why": "24.6% in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Shan, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 6077192,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Marriage",
+  "claim": "Girls in Ayeyarwaddy, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ayeyarwaddy, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1% in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in Ayeyarwaddy, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 3883343,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mm2016dhs-naypyitaw-535015",
+  "category": "Marriage",
+  "claim": "Girls in NayPyitaw, Myanmar are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in NayPyitaw, Myanmar, how many were first married by age 18 (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.3,
+  "why": "23.3% in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 16.0%. Across 15 regions in this survey it ranges from 9.3% (Sagaing) to 25.7% (Kayin). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 20–24 in NayPyitaw, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MM2016DHS",
+   "dataId": 630748,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.1,
+  "why": "22.1 years in Myanmar, according to the 2015-16 DHS. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 217342,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-kachin-535001",
+  "category": "Marriage",
+  "claim": "Women in Kachin, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kachin, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7 years in Kachin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Kachin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1717626,
+   "characteristicId": 535001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-kayah-535002",
+  "category": "Marriage",
+  "claim": "Women in Kayah, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kayah, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.1,
+  "why": "22.1 years in Kayah, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Kayah, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 774399,
+   "characteristicId": 535002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-kayin-535003",
+  "category": "Marriage",
+  "claim": "Women in Kayin, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kayin, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8 years in Kayin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Kayin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1734222,
+   "characteristicId": 535003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-chin-535004",
+  "category": "Marriage",
+  "claim": "Women in Chin, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Chin, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.3,
+  "why": "21.3 years in Chin, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Chin, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1709742,
+   "characteristicId": 535004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-sagaing-535005",
+  "category": "Marriage",
+  "claim": "Women in Sagaing, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sagaing, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0 years in Sagaing, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Sagaing, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1734244,
+   "characteristicId": 535005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-taninthayi-535006",
+  "category": "Marriage",
+  "claim": "Women in Taninthayi, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Taninthayi, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.1,
+  "why": "22.1 years in Taninthayi, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Taninthayi, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1734252,
+   "characteristicId": 535006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-bago-535007",
+  "category": "Marriage",
+  "claim": "Women in Bago, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Bago, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8 years in Bago, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Bago, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1709829,
+   "characteristicId": 535007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-magway-535008",
+  "category": "Marriage",
+  "claim": "Women in Magway, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Magway, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.9,
+  "why": "22.9 years in Magway, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Magway, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1734230,
+   "characteristicId": 535008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-mandalay-535009",
+  "category": "Marriage",
+  "claim": "Women in Mandalay, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mandalay, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 24,
+  "why": "24.0 years in Mandalay, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Mandalay, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1709836,
+   "characteristicId": 535009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-mon-535010",
+  "category": "Marriage",
+  "claim": "Women in Mon, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mon, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.3,
+  "why": "22.3 years in Mon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Mon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1709853,
+   "characteristicId": 535010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-rakhine-535011",
+  "category": "Marriage",
+  "claim": "Women in Rakhine, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Rakhine, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.3,
+  "why": "20.3 years in Rakhine, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Rakhine, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1726538,
+   "characteristicId": 535011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-yangon-535012",
+  "category": "Marriage",
+  "claim": "Women in Yangon, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Yangon, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 24.2,
+  "why": "24.2 years in Yangon, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Yangon, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1726530,
+   "characteristicId": 535012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-shan-535013",
+  "category": "Marriage",
+  "claim": "Women in Shan, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Shan, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.4,
+  "why": "20.4 years in Shan, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Shan, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1717690,
+   "characteristicId": 535013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-ayeyarwaddy-535014",
+  "category": "Marriage",
+  "claim": "Women in Ayeyarwaddy, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ayeyarwaddy, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.3,
+  "why": "21.3 years in Ayeyarwaddy, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in Ayeyarwaddy, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1709888,
+   "characteristicId": 535014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mm2016dhs-naypyitaw-535015",
+  "category": "Marriage",
+  "claim": "Women in NayPyitaw, Myanmar marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in NayPyitaw, Myanmar (2015-16 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7 years in NayPyitaw, Myanmar, according to the 2015-16 DHS. Myanmar overall: 22.1. Across 15 regions in this survey it ranges from 20.3 (Rakhine) to 24.2 (Yangon). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MM2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 25–49 in NayPyitaw, Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MM2016DHS",
+   "dataId": 1709881,
+   "characteristicId": 535015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-mm2016dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Myanmar stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Myanmar, how many have never married (2015-16 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.2,
+  "why": "33.2% in Myanmar, according to the 2015-16 DHS. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Myanmar DHS 2015-16 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR324/FR324.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=MM2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015-16",
+  "population": "Women age 15–49 interviewed in Myanmar; fieldwork 2015-12 to 2016-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "MM2016DHS",
+   "dataId": 33378,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

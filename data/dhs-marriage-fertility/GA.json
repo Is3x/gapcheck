@@ -1,0 +1,2668 @@
+[
+ {
+  "id": "dhs-tfr-ga2019dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gabon.",
+  "question": "How many children would the average woman in Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 4.1. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 299711,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-libreville-407015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Libreville, Gabon.",
+  "question": "How many children would the average woman in Libreville, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Libreville, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Libreville, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2271663,
+   "characteristicId": 407015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-port-gentil-407016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Port-Gentil, Gabon.",
+  "question": "How many children would the average woman in Port-Gentil, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Port-Gentil, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Port-Gentil, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2285174,
+   "characteristicId": 407016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-ogooue-ivindo-407003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ogooué Ivindo, Gabon.",
+  "question": "How many children would the average woman in Ogooué Ivindo, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6 children per woman in Ogooué Ivindo, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ogooué Ivindo, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2271615,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-woleu-ntem-407004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Woleu Ntem, Gabon.",
+  "question": "How many children would the average woman in Woleu Ntem, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children per woman in Woleu Ntem, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Woleu Ntem, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2278050,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-ogooue-lolo-407006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ogooué-Lolo, Gabon.",
+  "question": "How many children would the average woman in Ogooué-Lolo, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1 children per woman in Ogooué-Lolo, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ogooué-Lolo, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2278057,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-haut-ogooue-407007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Haut-Ogooué, Gabon.",
+  "question": "How many children would the average woman in Haut-Ogooué, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Haut-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Haut-Ogooué, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2263092,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-estuaire-excluding-libreville-407009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Estuaire (excluding Libreville), Gabon.",
+  "question": "How many children would the average woman in Estuaire (excluding Libreville), Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Estuaire (excluding Libreville), Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Estuaire (excluding Libreville), Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2285169,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-moyen-ogooue-407010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Moyen-Ogooué, Gabon.",
+  "question": "How many children would the average woman in Moyen-Ogooué, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Moyen-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Moyen-Ogooué, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2271585,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ogooué-Maritime (excluding Port-Gentil), Gabon.",
+  "question": "How many children would the average woman in Ogooué-Maritime (excluding Port-Gentil), Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1 children per woman in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2263098,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-ngounie-407013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ngounié, Gabon.",
+  "question": "How many children would the average woman in Ngounié, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Ngounié, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ngounié, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2278077,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ga2019dhs-nyanga-407014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nyanga, Gabon.",
+  "question": "How many children would the average woman in Nyanga, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Nyanga, Gabon, according to the 2019-21 DHS. Gabon overall: 3.9. Across 11 regions in this survey it ranges from 3.6 (Libreville) to 5.6 (Ogooué Ivindo). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nyanga, Gabon; rate for the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2263113,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 3.4. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 302305,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-libreville-407015",
+  "category": "Fertility",
+  "claim": "Women in Libreville, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Libreville, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Libreville, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Libreville, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2300167,
+   "characteristicId": 407015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-port-gentil-407016",
+  "category": "Fertility",
+  "claim": "Women in Port-Gentil, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Port-Gentil, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Port-Gentil, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Port-Gentil, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2312328,
+   "characteristicId": 407016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-ogooue-ivindo-407003",
+  "category": "Fertility",
+  "claim": "Women in Ogooué Ivindo, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ogooué Ivindo, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Ogooué Ivindo, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 5.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ogooué Ivindo, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2300191,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-woleu-ntem-407004",
+  "category": "Fertility",
+  "claim": "Women in Woleu Ntem, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Woleu Ntem, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Woleu Ntem, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 4.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Woleu Ntem, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2306293,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-ogooue-lolo-407006",
+  "category": "Fertility",
+  "claim": "Women in Ogooué-Lolo, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ogooué-Lolo, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Ogooué-Lolo, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 5.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ogooué-Lolo, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2306342,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-haut-ogooue-407007",
+  "category": "Fertility",
+  "claim": "Women in Haut-Ogooué, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Haut-Ogooué, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Haut-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 4.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Haut-Ogooué, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2293823,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-estuaire-excluding-libreville-407009",
+  "category": "Fertility",
+  "claim": "Women in Estuaire (excluding Libreville), Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Estuaire (excluding Libreville), Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Estuaire (excluding Libreville), Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 3.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Estuaire (excluding Libreville), Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2312299,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-moyen-ogooue-407010",
+  "category": "Fertility",
+  "claim": "Women in Moyen-Ogooué, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Moyen-Ogooué, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Moyen-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Moyen-Ogooué, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2300151,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Fertility",
+  "claim": "Women in Ogooué-Maritime (excluding Port-Gentil), Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ogooué-Maritime (excluding Port-Gentil), Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 5.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2293794,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-ngounie-407013",
+  "category": "Fertility",
+  "claim": "Women in Ngounié, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ngounié, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Ngounié, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Ngounié, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2306291,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ga2019dhs-nyanga-407014",
+  "category": "Fertility",
+  "claim": "Women in Nyanga, Gabon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nyanga, Gabon have (wanted fertility rate, 2019-21 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Nyanga, Gabon, according to the 2019-21 DHS. Gabon overall: 3.2. Across 11 regions in this survey it ranges from 2.9 (Estuaire (excluding Libreville)) to 4.2 (Ogooué Ivindo). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–49 in Nyanga, Gabon; births in the three years before the survey; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2293795,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-ga2019dhs-national",
+  "category": "Children",
+  "claim": "Women in Gabon don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Gabon (2019-21 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children (ideal) in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 4.6. Men’s average ideal in the same survey: 4.9. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–64 in Gabon who gave a numeric answer; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "GA2019DHS",
+   "dataId": 41376,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-ga2019dhs-national",
+  "category": "Children",
+  "claim": "Men in Gabon all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Gabon (2019-21 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children (ideal) in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 5.1. Women’s average ideal in the same survey: 4.3. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Men age 15–49 in Gabon who gave a numeric answer; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "GA2019DHS",
+   "dataId": 826803,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-national",
+  "category": "Children",
+  "claim": "Married women in Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.7,
+  "why": "25.7% in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 23.2%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 22.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 301509,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-libreville-407015",
+  "category": "Children",
+  "claim": "Married women in Libreville, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Libreville, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.9,
+  "why": "25.9% in Libreville, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 24.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Libreville, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 7588291,
+   "characteristicId": 407015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-port-gentil-407016",
+  "category": "Children",
+  "claim": "Married women in Port-Gentil, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Port-Gentil, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7% in Port-Gentil, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 19.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Port-Gentil, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 766700,
+   "characteristicId": 407016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-ogooue-ivindo-407003",
+  "category": "Children",
+  "claim": "Married women in Ogooué Ivindo, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ogooué Ivindo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.3,
+  "why": "33.3% in Ogooué Ivindo, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 23.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Ogooué Ivindo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 6752402,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-woleu-ntem-407004",
+  "category": "Children",
+  "claim": "Married women in Woleu Ntem, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Woleu Ntem, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.1,
+  "why": "25.1% in Woleu Ntem, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 22.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Woleu Ntem, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 7434612,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-ogooue-lolo-407006",
+  "category": "Children",
+  "claim": "Married women in Ogooué-Lolo, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ogooué-Lolo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.2,
+  "why": "24.2% in Ogooué-Lolo, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 35.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Ogooué-Lolo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 7432546,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-haut-ogooue-407007",
+  "category": "Children",
+  "claim": "Married women in Haut-Ogooué, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Haut-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29,
+  "why": "29.0% in Haut-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 16.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Haut-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 1123786,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-estuaire-excluding-libreville-407009",
+  "category": "Children",
+  "claim": "Married women in Estuaire (excluding Libreville), Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Estuaire (excluding Libreville), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.8,
+  "why": "25.8% in Estuaire (excluding Libreville), Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 21.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Estuaire (excluding Libreville), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2310745,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-moyen-ogooue-407010",
+  "category": "Children",
+  "claim": "Married women in Moyen-Ogooué, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Moyen-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.1,
+  "why": "26.1% in Moyen-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 15.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Moyen-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2297991,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Children",
+  "claim": "Married women in Ogooué-Maritime (excluding Port-Gentil), Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.5,
+  "why": "35.5% in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 18.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Ogooué-Maritime (excluding Port-Gentil), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 371304,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-ngounie-407013",
+  "category": "Children",
+  "claim": "Married women in Ngounié, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ngounié, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5% in Ngounié, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 20.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Ngounié, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 5393128,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ga2019dhs-nyanga-407014",
+  "category": "Children",
+  "claim": "Married women in Nyanga, Gabon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nyanga, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.4,
+  "why": "28.4% in Nyanga, Gabon, according to the 2019-21 DHS. Gabon overall: 25.7%. Across 11 regions in this survey it ranges from 18.5% (Ngounié) to 35.5% (Ogooué-Maritime (excluding Port-Gentil)). Currently married men, same survey: 25.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union women in Nyanga, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2291784,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-national",
+  "category": "Children",
+  "claim": "Married men in Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.4,
+  "why": "22.4% in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 18.9%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 25.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 301518,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-libreville-407015",
+  "category": "Children",
+  "claim": "Married men in Libreville, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Libreville, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.2,
+  "why": "24.2% in Libreville, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 25.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Libreville, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 7439249,
+   "characteristicId": 407015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-port-gentil-407016",
+  "category": "Children",
+  "claim": "Married men in Port-Gentil, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Port-Gentil, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5% in Port-Gentil, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 22.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Port-Gentil, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 749648,
+   "characteristicId": 407016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-ogooue-ivindo-407003",
+  "category": "Children",
+  "claim": "Married men in Ogooué Ivindo, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ogooué Ivindo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.1,
+  "why": "23.1% in Ogooué Ivindo, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 33.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Ogooué Ivindo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 1425738,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-woleu-ntem-407004",
+  "category": "Children",
+  "claim": "Married men in Woleu Ntem, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Woleu Ntem, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7% in Woleu Ntem, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 25.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Woleu Ntem, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2304750,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-ogooue-lolo-407006",
+  "category": "Children",
+  "claim": "Married men in Ogooué-Lolo, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ogooué-Lolo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.6,
+  "why": "35.6% in Ogooué-Lolo, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 24.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Ogooué-Lolo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 660927,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-haut-ogooue-407007",
+  "category": "Children",
+  "claim": "Married men in Haut-Ogooué, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Haut-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16,
+  "why": "16.0% in Haut-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 29.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Haut-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 1123921,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-estuaire-excluding-libreville-407009",
+  "category": "Children",
+  "claim": "Married men in Estuaire (excluding Libreville), Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Estuaire (excluding Libreville), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5% in Estuaire (excluding Libreville), Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 25.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Estuaire (excluding Libreville), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2310810,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-moyen-ogooue-407010",
+  "category": "Children",
+  "claim": "Married men in Moyen-Ogooué, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Moyen-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15,
+  "why": "15.0% in Moyen-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 26.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Moyen-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 6236178,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Children",
+  "claim": "Married men in Ogooué-Maritime (excluding Port-Gentil), Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 35.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Ogooué-Maritime (excluding Port-Gentil), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2291812,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-ngounie-407013",
+  "category": "Children",
+  "claim": "Married men in Ngounié, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ngounié, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.9,
+  "why": "20.9% in Ngounié, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 18.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Ngounié, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 7434617,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ga2019dhs-nyanga-407014",
+  "category": "Children",
+  "claim": "Married men in Nyanga, Gabon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nyanga, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.1,
+  "why": "25.1% in Nyanga, Gabon, according to the 2019-21 DHS. Gabon overall: 22.4%. Across 11 regions in this survey it ranges from 15.0% (Moyen-Ogooué) to 35.6% (Ogooué-Lolo). Currently married women, same survey: 28.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Currently married or in-union men in Nyanga, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GA2019DHS",
+   "dataId": 2291809,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4% in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 27.6%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 733726,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-libreville-407015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Libreville, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Libreville, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0% in Libreville, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Libreville, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 75399,
+   "characteristicId": 407015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-port-gentil-407016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Port-Gentil, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Port-Gentil, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16,
+  "why": "16.0% in Port-Gentil, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Port-Gentil, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 4011598,
+   "characteristicId": 407016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-ogooue-ivindo-407003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ogooué Ivindo, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Ogooué Ivindo, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31,
+  "why": "31.0% in Ogooué Ivindo, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Ogooué Ivindo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 6295873,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-woleu-ntem-407004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Woleu Ntem, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Woleu Ntem, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.6,
+  "why": "25.6% in Woleu Ntem, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Woleu Ntem, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 7855140,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-ogooue-lolo-407006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ogooué-Lolo, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Ogooué-Lolo, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.3,
+  "why": "21.3% in Ogooué-Lolo, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Ogooué-Lolo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 5732510,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-haut-ogooue-407007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Haut-Ogooué, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Haut-Ogooué, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9% in Haut-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Haut-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2263423,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-estuaire-excluding-libreville-407009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Estuaire (excluding Libreville), Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Estuaire (excluding Libreville), Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in Estuaire (excluding Libreville), Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Estuaire (excluding Libreville), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 2285254,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-moyen-ogooue-407010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Moyen-Ogooué, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Moyen-Ogooué, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6% in Moyen-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Moyen-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 6472109,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ogooué-Maritime (excluding Port-Gentil), Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.3,
+  "why": "22.3% in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Ogooué-Maritime (excluding Port-Gentil), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 7917595,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-ngounie-407013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ngounié, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Ngounié, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7% in Ngounié, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Ngounié, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 6971905,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ga2019dhs-nyanga-407014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nyanga, Gabon.",
+  "question": "Out of 100 teenage girls (15–19) in Nyanga, Gabon, how many have already begun childbearing (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.6,
+  "why": "21.6% in Nyanga, Gabon, according to the 2019-21 DHS. Gabon overall: 19.4%. Across 11 regions in this survey it ranges from 16.0% (Port-Gentil) to 31.0% (Ogooué Ivindo). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–19 in Nyanga, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GA2019DHS",
+   "dataId": 5857710,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 21.9%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 493808,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-libreville-407015",
+  "category": "Marriage",
+  "claim": "Girls in Libreville, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Libreville, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.1,
+  "why": "12.1% in Libreville, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Libreville, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 5222867,
+   "characteristicId": 407015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-port-gentil-407016",
+  "category": "Marriage",
+  "claim": "Girls in Port-Gentil, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Port-Gentil, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.7,
+  "why": "10.7% in Port-Gentil, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Port-Gentil, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 3538199,
+   "characteristicId": 407016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-ogooue-ivindo-407003",
+  "category": "Marriage",
+  "claim": "Girls in Ogooué Ivindo, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ogooué Ivindo, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.1,
+  "why": "12.1% in Ogooué Ivindo, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Ogooué Ivindo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 4989549,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-woleu-ntem-407004",
+  "category": "Marriage",
+  "claim": "Girls in Woleu Ntem, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Woleu Ntem, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.5,
+  "why": "20.5% in Woleu Ntem, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Woleu Ntem, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 4517031,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-ogooue-lolo-407006",
+  "category": "Marriage",
+  "claim": "Girls in Ogooué-Lolo, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ogooué-Lolo, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.7,
+  "why": "29.7% in Ogooué-Lolo, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Ogooué-Lolo, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 7572808,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-haut-ogooue-407007",
+  "category": "Marriage",
+  "claim": "Girls in Haut-Ogooué, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Haut-Ogooué, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.4,
+  "why": "13.4% in Haut-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Haut-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 2262673,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-estuaire-excluding-libreville-407009",
+  "category": "Marriage",
+  "claim": "Girls in Estuaire (excluding Libreville), Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Estuaire (excluding Libreville), Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.6,
+  "why": "9.6% in Estuaire (excluding Libreville), Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Estuaire (excluding Libreville), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 3482964,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-moyen-ogooue-407010",
+  "category": "Marriage",
+  "claim": "Girls in Moyen-Ogooué, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Moyen-Ogooué, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.7,
+  "why": "16.7% in Moyen-Ogooué, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Moyen-Ogooué, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 7929513,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Marriage",
+  "claim": "Girls in Ogooué-Maritime (excluding Port-Gentil), Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.4,
+  "why": "24.4% in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Ogooué-Maritime (excluding Port-Gentil), Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 4119741,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-ngounie-407013",
+  "category": "Marriage",
+  "claim": "Girls in Ngounié, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ngounié, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.3,
+  "why": "20.3% in Ngounié, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Ngounié, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 199708,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ga2019dhs-nyanga-407014",
+  "category": "Marriage",
+  "claim": "Girls in Nyanga, Gabon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nyanga, Gabon, how many were first married by age 18 (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.9,
+  "why": "12.9% in Nyanga, Gabon, according to the 2019-21 DHS. Gabon overall: 13.3%. Across 11 regions in this survey it ranges from 9.6% (Estuaire (excluding Libreville)) to 29.7% (Ogooué-Lolo). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GA2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 20–24 in Nyanga, Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GA2019DHS",
+   "dataId": 4060616,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0 years in Gabon, according to the 2012 DHS. The previous DHS (2000) found 19.7. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 215049,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-libreville-port-gentil-407001",
+  "category": "Marriage",
+  "claim": "Women in Libreville,Port-Gentil, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Libreville,Port-Gentil, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7 years in Libreville,Port-Gentil, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Libreville,Port-Gentil, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1695115,
+   "characteristicId": 407001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-ogooue-ivindo-407003",
+  "category": "Marriage",
+  "claim": "Women in Ogooué Ivindo, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ogooué Ivindo, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0 years in Ogooué Ivindo, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Ogooué Ivindo, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1695167,
+   "characteristicId": 407003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-woleu-ntem-407004",
+  "category": "Marriage",
+  "claim": "Women in Woleu Ntem, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Woleu Ntem, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Woleu Ntem, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Woleu Ntem, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1695118,
+   "characteristicId": 407004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-ogooue-lolo-407006",
+  "category": "Marriage",
+  "claim": "Women in Ogooué-Lolo, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ogooué-Lolo, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.1,
+  "why": "21.1 years in Ogooué-Lolo, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Ogooué-Lolo, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1686599,
+   "characteristicId": 407006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-haut-ogooue-407007",
+  "category": "Marriage",
+  "claim": "Women in Haut-Ogooué, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Haut-Ogooué, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.2,
+  "why": "21.2 years in Haut-Ogooué, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Haut-Ogooué, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1686590,
+   "characteristicId": 407007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-estuaire-excluding-libreville-407009",
+  "category": "Marriage",
+  "claim": "Women in Estuaire (excluding Libreville), Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Estuaire (excluding Libreville), Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0 years in Estuaire (excluding Libreville), Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Estuaire (excluding Libreville), Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 7913412,
+   "characteristicId": 407009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-moyen-ogooue-407010",
+  "category": "Marriage",
+  "claim": "Women in Moyen-Ogooué, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Moyen-Ogooué, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.9,
+  "why": "21.9 years in Moyen-Ogooué, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Moyen-Ogooué, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1703538,
+   "characteristicId": 407010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-ogooue-maritime-excluding-port-gentil-407011",
+  "category": "Marriage",
+  "claim": "Women in Ogooué-Maritime (excluding Port-Gentil), Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.9,
+  "why": "20.9 years in Ogooué-Maritime (excluding Port-Gentil), Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1686635,
+   "characteristicId": 407011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-ngounie-407013",
+  "category": "Marriage",
+  "claim": "Women in Ngounié, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ngounié, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1 years in Ngounié, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Ngounié, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1710834,
+   "characteristicId": 407013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ga2012dhs-nyanga-407014",
+  "category": "Marriage",
+  "claim": "Women in Nyanga, Gabon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nyanga, Gabon (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0 years in Nyanga, Gabon, according to the 2012 DHS. Gabon overall: 22.0. Across 10 regions in this survey it ranges from 19.4 (Woleu Ntem) to 22.7 (Libreville,Port-Gentil). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gabon DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR276/FR276.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GA2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Nyanga, Gabon; fieldwork 2012-01 to 2012-05",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GA2012DHS",
+   "dataId": 1710832,
+   "characteristicId": 407014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-ga2019dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Gabon stays unmarried.",
+  "question": "Out of 100 women aged 15–64 in Gabon, how many have never married (2019-21 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.3,
+  "why": "41.3% in Gabon, according to the 2019-21 DHS. The previous DHS (2012) found 36.2%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Gabon DHS 2019-21 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR371/FR371.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=GA2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-21",
+  "population": "Women age 15–64 interviewed in Gabon; fieldwork 2020-01 to 2021-10",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "GA2019DHS",
+   "dataId": 787016,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

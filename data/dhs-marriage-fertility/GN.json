@@ -1,0 +1,2048 @@
+[
+ {
+  "id": "dhs-tfr-gn2018dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Guinea.",
+  "question": "How many children would the average woman in Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Guinea, according to the 2018 DHS. The previous DHS (2012) found 5.1. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 274555,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-conakry-409005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Conakry, Guinea.",
+  "question": "How many children would the average woman in Conakry, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Conakry, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2066819,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-boke-409011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Boké, Guinea.",
+  "question": "How many children would the average woman in Boké, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Boké, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Boké, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2060821,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-faranah-409013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Faranah, Guinea.",
+  "question": "How many children would the average woman in Faranah, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8 children per woman in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 5.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Faranah, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2060831,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-kankan-409014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kankan, Guinea.",
+  "question": "How many children would the average woman in Kankan, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.5,
+  "why": "6.5 children per woman in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 5.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Kankan, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2055127,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-kindia-409015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kindia, Guinea.",
+  "question": "How many children would the average woman in Kindia, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0 children per woman in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 4.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Kindia, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 1251447,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-labe-409016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Labé, Guinea.",
+  "question": "How many children would the average woman in Labé, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6 children per woman in Labé, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 4.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Labé, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2066799,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-mamou-409017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mamou, Guinea.",
+  "question": "How many children would the average woman in Mamou, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Mamou, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2066836,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in N'Zérékoré, Guinea.",
+  "question": "How many children would the average woman in N'Zérékoré, Guinea have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 4.8. Across 8 regions in this survey it ranges from 3.2 (Conakry) to 6.5 (Kankan). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in N'Zérékoré, Guinea; rate for the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2066851,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Guinea, according to the 2018 DHS. The previous DHS (2012) found 4.6. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 368293,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-conakry-409005",
+  "category": "Fertility",
+  "claim": "Women in Conakry, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Conakry, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 3.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Conakry, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011979,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-boke-409011",
+  "category": "Fertility",
+  "claim": "Women in Boké, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Boké, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Boké, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Boké, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2995819,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-faranah-409013",
+  "category": "Fertility",
+  "claim": "Women in Faranah, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Faranah, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3 children per woman in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 5.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Faranah, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2995813,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-kankan-409014",
+  "category": "Fertility",
+  "claim": "Women in Kankan, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kankan, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8 children per woman in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 6.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Kankan, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2989818,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-kindia-409015",
+  "category": "Fertility",
+  "claim": "Women in Kindia, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kindia, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 5.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Kindia, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 3811876,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-labe-409016",
+  "category": "Fertility",
+  "claim": "Women in Labé, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Labé, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Labé, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 5.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Labé, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011986,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-mamou-409017",
+  "category": "Fertility",
+  "claim": "Women in Mamou, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mamou, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 4.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Mamou, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011983,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Fertility",
+  "claim": "Women in N'Zérékoré, Guinea have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in N'Zérékoré, Guinea have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 4.3. Across 8 regions in this survey it ranges from 2.7 (Conakry) to 5.8 (Kankan). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in N'Zérékoré, Guinea; births in the three years before the survey; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011978,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-gn2018dhs-national",
+  "category": "Children",
+  "claim": "Women in Guinea don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Guinea (2018 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children (ideal) in Guinea, according to the 2018 DHS. The previous DHS (2012) found 5.8. Men’s average ideal in the same survey: 7.1. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Guinea who gave a numeric answer; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "GN2018DHS",
+   "dataId": 1935,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-gn2018dhs-national",
+  "category": "Children",
+  "claim": "Men in Guinea all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Guinea (2018 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 7.1,
+  "why": "7.1 children (ideal) in Guinea, according to the 2018 DHS. The previous DHS (2012) found 7.0. Women’s average ideal in the same survey: 5.4. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Men age 15–49 in Guinea who gave a numeric answer; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "GN2018DHS",
+   "dataId": 37732,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-national",
+  "category": "Children",
+  "claim": "Married women in Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Guinea, according to the 2018 DHS. The previous DHS (2012) found 19.8%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 6.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 368058,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-conakry-409005",
+  "category": "Children",
+  "claim": "Married women in Conakry, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Conakry, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0% in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 12.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Conakry, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 7322542,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-boke-409011",
+  "category": "Children",
+  "claim": "Married women in Boké, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Boké, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.6,
+  "why": "21.6% in Boké, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 4.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Boké, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 2995495,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-faranah-409013",
+  "category": "Children",
+  "claim": "Married women in Faranah, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Faranah, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0% in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 5.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Faranah, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 7760146,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-kankan-409014",
+  "category": "Children",
+  "claim": "Married women in Kankan, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kankan, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.7,
+  "why": "18.7% in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 1.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Kankan, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 521586,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-kindia-409015",
+  "category": "Children",
+  "claim": "Married women in Kindia, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kindia, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7% in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 5.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Kindia, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 1185854,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-labe-409016",
+  "category": "Children",
+  "claim": "Married women in Labé, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Labé, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.8,
+  "why": "15.8% in Labé, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 2.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Labé, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 6741790,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-mamou-409017",
+  "category": "Children",
+  "claim": "Married women in Mamou, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mamou, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.9,
+  "why": "18.9% in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 3.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Mamou, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011676,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Children",
+  "claim": "Married women in N'Zérékoré, Guinea just keep wanting more kids.",
+  "question": "Out of 100 currently married women in N'Zérékoré, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.2,
+  "why": "12.2% in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 17.6%. Across 8 regions in this survey it ranges from 12.2% (N'Zérékoré) to 21.6% (Boké). Currently married men, same survey: 8.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in N'Zérékoré, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011686,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-national",
+  "category": "Children",
+  "claim": "Married men in Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2% in Guinea, according to the 2018 DHS. The previous DHS (2012) found 4.4%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 17.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 591739,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-conakry-409005",
+  "category": "Children",
+  "claim": "Married men in Conakry, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Conakry, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12,
+  "why": "12.0% in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 18.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Conakry, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011697,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-boke-409011",
+  "category": "Children",
+  "claim": "Married men in Boké, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Boké, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3% in Boké, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 21.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Boké, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 6263080,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-faranah-409013",
+  "category": "Children",
+  "claim": "Married men in Faranah, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Faranah, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8% in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 21.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Faranah, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 6922509,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-kankan-409014",
+  "category": "Children",
+  "claim": "Married men in Kankan, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kankan, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7% in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 18.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Kankan, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 7207809,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-kindia-409015",
+  "category": "Children",
+  "claim": "Married men in Kindia, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kindia, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9% in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 17.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Kindia, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 1185695,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-labe-409016",
+  "category": "Children",
+  "claim": "Married men in Labé, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Labé, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5% in Labé, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 15.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Labé, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 5266072,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-mamou-409017",
+  "category": "Children",
+  "claim": "Married men in Mamou, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mamou, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5% in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 18.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Mamou, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 3011773,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Children",
+  "claim": "Married men in N'Zérékoré, Guinea never want to stop having kids.",
+  "question": "Out of 100 currently married men in N'Zérékoré, Guinea, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 6.2%. Across 8 regions in this survey it ranges from 1.7% (Kankan) to 12.0% (Conakry). Currently married women, same survey: 12.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in N'Zérékoré, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GN2018DHS",
+   "dataId": 158381,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26,
+  "why": "26.0% in Guinea, according to the 2018 DHS. The previous DHS (2012) found 34.3%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 683459,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-conakry-409005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Conakry, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Conakry, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.8,
+  "why": "12.8% in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Conakry, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 682050,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-boke-409011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Boké, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Boké, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.9,
+  "why": "31.9% in Boké, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Boké, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 163854,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-faranah-409013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Faranah, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Faranah, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.3,
+  "why": "31.3% in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Faranah, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 3572632,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-kankan-409014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kankan, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Kankan, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.2,
+  "why": "40.2% in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Kankan, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 1557914,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-kindia-409015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kindia, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Kindia, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.7,
+  "why": "30.7% in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Kindia, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 4810040,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-labe-409016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Labé, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Labé, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.3,
+  "why": "35.3% in Labé, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Labé, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 6231595,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-mamou-409017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mamou, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in Mamou, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0% in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Mamou, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 2066938,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in N'Zérékoré, Guinea.",
+  "question": "Out of 100 teenage girls (15–19) in N'Zérékoré, Guinea, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0% in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 26.0%. Across 8 regions in this survey it ranges from 12.8% (Conakry) to 40.2% (Kankan). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in N'Zérékoré, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GN2018DHS",
+   "dataId": 6713163,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.5,
+  "why": "46.5% in Guinea, according to the 2018 DHS. The previous DHS (2012) found 51.7%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 199115,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-conakry-409005",
+  "category": "Marriage",
+  "claim": "Girls in Conakry, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Conakry, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0% in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Conakry, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 3452929,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-boke-409011",
+  "category": "Marriage",
+  "claim": "Girls in Boké, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Boké, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.1,
+  "why": "41.1% in Boké, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Boké, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 4962002,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-faranah-409013",
+  "category": "Marriage",
+  "claim": "Girls in Faranah, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Faranah, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.8,
+  "why": "61.8% in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Faranah, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 7299267,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-kankan-409014",
+  "category": "Marriage",
+  "claim": "Girls in Kankan, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kankan, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 69,
+  "why": "69.0% in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Kankan, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 4169726,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-kindia-409015",
+  "category": "Marriage",
+  "claim": "Girls in Kindia, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kindia, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.8,
+  "why": "48.8% in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Kindia, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 6572133,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-labe-409016",
+  "category": "Marriage",
+  "claim": "Girls in Labé, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Labé, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.5,
+  "why": "61.5% in Labé, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Labé, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 4212449,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-mamou-409017",
+  "category": "Marriage",
+  "claim": "Girls in Mamou, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mamou, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.7,
+  "why": "52.7% in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Mamou, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 6117911,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Marriage",
+  "claim": "Girls in N'Zérékoré, Guinea are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in N'Zérékoré, Guinea, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.1,
+  "why": "47.1% in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 46.5%. Across 8 regions in this survey it ranges from 21.0% (Conakry) to 69.0% (Kankan). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in N'Zérékoré, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GN2018DHS",
+   "dataId": 7785052,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5 years in Guinea, according to the 2018 DHS. The previous DHS (2012) found 17.0. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 216008,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-conakry-409005",
+  "category": "Marriage",
+  "claim": "Women in Conakry, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Conakry, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.2,
+  "why": "21.2 years in Conakry, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Conakry, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1721563,
+   "characteristicId": 409005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-boke-409011",
+  "category": "Marriage",
+  "claim": "Women in Boké, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Boké, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.2,
+  "why": "18.2 years in Boké, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Boké, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1697699,
+   "characteristicId": 409011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-faranah-409013",
+  "category": "Marriage",
+  "claim": "Women in Faranah, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Faranah, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8 years in Faranah, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Faranah, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1697686,
+   "characteristicId": 409013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-kankan-409014",
+  "category": "Marriage",
+  "claim": "Women in Kankan, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kankan, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6 years in Kankan, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Kankan, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1706139,
+   "characteristicId": 409014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-kindia-409015",
+  "category": "Marriage",
+  "claim": "Women in Kindia, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kindia, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8 years in Kindia, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Kindia, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 3786332,
+   "characteristicId": 409015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-labe-409016",
+  "category": "Marriage",
+  "claim": "Women in Labé, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Labé, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4 years in Labé, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Labé, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1721567,
+   "characteristicId": 409016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-mamou-409017",
+  "category": "Marriage",
+  "claim": "Women in Mamou, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mamou, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1 years in Mamou, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Mamou, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1721592,
+   "characteristicId": 409017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gn2018dhs-n-ze-re-kore-409018",
+  "category": "Marriage",
+  "claim": "Women in N'Zérékoré, Guinea marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in N'Zérékoré, Guinea (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.1,
+  "why": "19.1 years in N'Zérékoré, Guinea, according to the 2018 DHS. Guinea overall: 18.5. Across 8 regions in this survey it ranges from 17.4 (Labé) to 21.2 (Conakry). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GN2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in N'Zérékoré, Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GN2018DHS",
+   "dataId": 1721622,
+   "characteristicId": 409018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-gn2018dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Guinea stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Guinea, how many have never married (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.2,
+  "why": "25.2% in Guinea, according to the 2018 DHS. The previous DHS (2012) found 22.5%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Guinea DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR353/FR353.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=GN2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 interviewed in Guinea; fieldwork 2018-02 to 2018-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "GN2018DHS",
+   "dataId": 181467,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

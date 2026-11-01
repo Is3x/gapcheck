@@ -1,0 +1,3567 @@
+[
+ {
+  "id": "dhs-tfr-jo2023dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Jordan.",
+  "question": "How many children would the average woman in Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 2.7. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 313562,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-central-415001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Central, Jordan.",
+  "question": "How many children would the average woman in Central, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Central, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Central, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403351,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-amman-415002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Amman, Jordan.",
+  "question": "How many children would the average woman in Amman, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Amman, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Amman, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403368,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-balqa-415003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Balqa, Jordan.",
+  "question": "How many children would the average woman in Balqa, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Balqa, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397674,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-zarqa-415004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Zarqa, Jordan.",
+  "question": "How many children would the average woman in Zarqa, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Zarqa, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391118,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-madaba-415005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Madaba, Jordan.",
+  "question": "How many children would the average woman in Madaba, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Madaba, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 3881159,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-north-415007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North, Jordan.",
+  "question": "How many children would the average woman in North, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in North, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in North, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391163,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-irbid-415008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Irbid, Jordan.",
+  "question": "How many children would the average woman in Irbid, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Irbid, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397706,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-mafraq-415009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mafraq, Jordan.",
+  "question": "How many children would the average woman in Mafraq, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 2.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Mafraq, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397664,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-jarash-415010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Jarash, Jordan.",
+  "question": "How many children would the average woman in Jarash, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 2.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Jarash, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383121,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-ajloun-415011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ajloun, Jordan.",
+  "question": "How many children would the average woman in Ajloun, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Ajloun, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403346,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-south-415012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South, Jordan.",
+  "question": "How many children would the average woman in South, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in South, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in South, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383151,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-karak-415013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Karak, Jordan.",
+  "question": "How many children would the average woman in Karak, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Karak, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Karak, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 735007,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-tafiela-415014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Tafiela, Jordan.",
+  "question": "How many children would the average woman in Tafiela, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Tafiela, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397721,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-ma-an-415015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ma'an, Jordan.",
+  "question": "How many children would the average woman in Ma'an, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Ma'an, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391150,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-jo2023dhs-aqaba-415016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Aqaba, Jordan.",
+  "question": "How many children would the average woman in Aqaba, Jordan have over her lifetime at current birth rates (total fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 2.6. Across 3 regions in this survey it ranges from 2.3 (South) to 3.0 (North). Wanted fertility rate in the same survey: 1.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Aqaba, Jordan; rate for the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397731,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 2.2. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 313631,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-central-415001",
+  "category": "Fertility",
+  "claim": "Women in Central, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Central, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Central, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Central, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403589,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-amman-415002",
+  "category": "Fertility",
+  "claim": "Women in Amman, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Amman, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Amman, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Amman, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403618,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-balqa-415003",
+  "category": "Fertility",
+  "claim": "Women in Balqa, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Balqa, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3 children per woman in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Balqa, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2398108,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-zarqa-415004",
+  "category": "Fertility",
+  "claim": "Women in Zarqa, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Zarqa, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Zarqa, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391379,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-madaba-415005",
+  "category": "Fertility",
+  "claim": "Women in Madaba, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Madaba, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Madaba, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 3881107,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-north-415007",
+  "category": "Fertility",
+  "claim": "Women in North, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in North, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in North, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391406,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-irbid-415008",
+  "category": "Fertility",
+  "claim": "Women in Irbid, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Irbid, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Irbid, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2398119,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-mafraq-415009",
+  "category": "Fertility",
+  "claim": "Women in Mafraq, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mafraq, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Mafraq, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2398111,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-jarash-415010",
+  "category": "Fertility",
+  "claim": "Women in Jarash, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Jarash, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Jarash, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383332,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-ajloun-415011",
+  "category": "Fertility",
+  "claim": "Women in Ajloun, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ajloun, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Ajloun, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403590,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-south-415012",
+  "category": "Fertility",
+  "claim": "Women in South, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in South, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in South, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383367,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-karak-415013",
+  "category": "Fertility",
+  "claim": "Women in Karak, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Karak, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Karak, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Karak, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 734999,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-tafiela-415014",
+  "category": "Fertility",
+  "claim": "Women in Tafiela, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Tafiela, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Tafiela, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2398139,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-ma-an-415015",
+  "category": "Fertility",
+  "claim": "Women in Ma'an, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ma'an, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Ma'an, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391412,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-jo2023dhs-aqaba-415016",
+  "category": "Fertility",
+  "claim": "Women in Aqaba, Jordan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Aqaba, Jordan have (wanted fertility rate, 2023 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2 children per woman in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 1.9. Across 3 regions in this survey it ranges from 1.6 (South) to 2.3 (North). Actual total fertility rate in the same survey: 1.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Aqaba, Jordan; births in the three years before the survey; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2398112,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-jo2023dhs-national",
+  "category": "Children",
+  "claim": "Women in Jordan don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Jordan (2023 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children (ideal) in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 3.8. Men’s average ideal in the same survey: 4.1. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 in Jordan who gave a numeric answer; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "JO2023DHS",
+   "dataId": 518936,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-jo2023dhs-national",
+  "category": "Children",
+  "claim": "Men in Jordan all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Jordan (2023 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children (ideal) in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 3.3. Women’s average ideal in the same survey: 3.7. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Men age 15–49 in Jordan who gave a numeric answer; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "JO2023DHS",
+   "dataId": 697596,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-national",
+  "category": "Children",
+  "claim": "Married women in Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.5,
+  "why": "56.5% in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 49.2%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 49.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 1114,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-central-415001",
+  "category": "Children",
+  "claim": "Married women in Central, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Central, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.5,
+  "why": "59.5% in Central, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 52.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Central, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 627219,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-amman-415002",
+  "category": "Children",
+  "claim": "Married women in Amman, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Amman, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.1,
+  "why": "62.1% in Amman, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 50.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Amman, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 746048,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-balqa-415003",
+  "category": "Children",
+  "claim": "Married women in Balqa, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Balqa, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.1,
+  "why": "52.1% in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 67.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Balqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397953,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-zarqa-415004",
+  "category": "Children",
+  "claim": "Married women in Zarqa, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Zarqa, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 53.9,
+  "why": "53.9% in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 54.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Zarqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 235902,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-madaba-415005",
+  "category": "Children",
+  "claim": "Married women in Madaba, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Madaba, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.2,
+  "why": "59.2% in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 49.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Madaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383272,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-north-415007",
+  "category": "Children",
+  "claim": "Married women in North, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.9,
+  "why": "48.9% in North, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 44.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in North, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 5934661,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-irbid-415008",
+  "category": "Children",
+  "claim": "Married women in Irbid, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Irbid, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.3,
+  "why": "48.3% in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 40.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Irbid, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 3711283,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-mafraq-415009",
+  "category": "Children",
+  "claim": "Married women in Mafraq, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mafraq, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.6,
+  "why": "44.6% in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 44.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Mafraq, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 7622626,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-jarash-415010",
+  "category": "Children",
+  "claim": "Married women in Jarash, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Jarash, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.8,
+  "why": "52.8% in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 56.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Jarash, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 1473411,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-ajloun-415011",
+  "category": "Children",
+  "claim": "Married women in Ajloun, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ajloun, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.3,
+  "why": "60.3% in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 55.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Ajloun, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 7735662,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-south-415012",
+  "category": "Children",
+  "claim": "Married women in South, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59,
+  "why": "59.0% in South, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 39.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in South, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383235,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-karak-415013",
+  "category": "Children",
+  "claim": "Married women in Karak, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Karak, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.6,
+  "why": "60.6% in Karak, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 39.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Karak, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 5953785,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-tafiela-415014",
+  "category": "Children",
+  "claim": "Married women in Tafiela, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Tafiela, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.5,
+  "why": "64.5% in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 48.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Tafiela, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 5633786,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-ma-an-415015",
+  "category": "Children",
+  "claim": "Married women in Ma'an, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ma'an, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.5,
+  "why": "50.5% in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 31.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Ma'an, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 7776387,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-jo2023dhs-aqaba-415016",
+  "category": "Children",
+  "claim": "Married women in Aqaba, Jordan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Aqaba, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.1,
+  "why": "60.1% in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 56.5%. Across 3 regions in this survey it ranges from 48.9% (North) to 59.5% (Central). Currently married men, same survey: 39.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union women in Aqaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 754885,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-national",
+  "category": "Children",
+  "claim": "Married men in Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.1,
+  "why": "49.1% in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 27.7%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 56.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 62536,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-central-415001",
+  "category": "Children",
+  "claim": "Married men in Central, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Central, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.4,
+  "why": "52.4% in Central, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 59.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Central, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 7735663,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-amman-415002",
+  "category": "Children",
+  "claim": "Married men in Amman, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Amman, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.3,
+  "why": "50.3% in Amman, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 62.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Amman, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 746380,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-balqa-415003",
+  "category": "Children",
+  "claim": "Married men in Balqa, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Balqa, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 67.6,
+  "why": "67.6% in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 52.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Balqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 6124929,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-zarqa-415004",
+  "category": "Children",
+  "claim": "Married men in Zarqa, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Zarqa, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.7,
+  "why": "54.7% in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 53.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Zarqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 5640993,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-madaba-415005",
+  "category": "Children",
+  "claim": "Married men in Madaba, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Madaba, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.7,
+  "why": "49.7% in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 59.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Madaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383274,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-north-415007",
+  "category": "Children",
+  "claim": "Married men in North, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in North, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44,
+  "why": "44.0% in North, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 48.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in North, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391347,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-irbid-415008",
+  "category": "Children",
+  "claim": "Married men in Irbid, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Irbid, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.7,
+  "why": "40.7% in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 48.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Irbid, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 102224,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-mafraq-415009",
+  "category": "Children",
+  "claim": "Married men in Mafraq, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mafraq, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.6,
+  "why": "44.6% in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 44.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Mafraq, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397992,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-jarash-415010",
+  "category": "Children",
+  "claim": "Married men in Jarash, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Jarash, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.4,
+  "why": "56.4% in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 52.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Jarash, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 5791088,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-ajloun-415011",
+  "category": "Children",
+  "claim": "Married men in Ajloun, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ajloun, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.2,
+  "why": "55.2% in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 60.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Ajloun, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 1574211,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-south-415012",
+  "category": "Children",
+  "claim": "Married men in South, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in South, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.1,
+  "why": "39.1% in South, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 59.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in South, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383292,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-karak-415013",
+  "category": "Children",
+  "claim": "Married men in Karak, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Karak, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.7,
+  "why": "39.7% in Karak, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 60.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Karak, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 6893458,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-tafiela-415014",
+  "category": "Children",
+  "claim": "Married men in Tafiela, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Tafiela, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.8,
+  "why": "48.8% in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 64.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Tafiela, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 2398022,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-ma-an-415015",
+  "category": "Children",
+  "claim": "Married men in Ma'an, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ma'an, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.3,
+  "why": "31.3% in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 50.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Ma'an, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 6102780,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-jo2023dhs-aqaba-415016",
+  "category": "Children",
+  "claim": "Married men in Aqaba, Jordan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Aqaba, Jordan, how many want no more children or are sterilised (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.4,
+  "why": "39.4% in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 49.1%. Across 3 regions in this survey it ranges from 39.1% (South) to 52.4% (Central). Currently married women, same survey: 60.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Currently married or in-union men in Aqaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "JO2023DHS",
+   "dataId": 754087,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7% in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 5.2%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 758224,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-central-415001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Central, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Central, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8% in Central, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Central, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 34943,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-amman-415002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Amman, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Amman, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4% in Amman, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Amman, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 4975307,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-balqa-415003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Balqa, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Balqa, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3% in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Balqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 3511028,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-zarqa-415004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Zarqa, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Zarqa, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4% in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Zarqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 6935997,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-madaba-415005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Madaba, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Madaba, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1% in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Madaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383213,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-north-415007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in North, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2% in North, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in North, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391247,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-irbid-415008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Irbid, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Irbid, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7% in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Irbid, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 1604104,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-mafraq-415009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mafraq, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Mafraq, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8% in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Mafraq, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 5312218,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-jarash-415010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Jarash, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Jarash, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8% in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Jarash, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383220,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-ajloun-415011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ajloun, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Ajloun, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.1,
+  "why": "1.1% in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Ajloun, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 365077,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-south-415012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in South, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5% in South, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in South, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 1238142,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-karak-415013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Karak, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Karak, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5% in Karak, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Karak, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 735566,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-tafiela-415014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Tafiela, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Tafiela, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3% in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Tafiela, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 3343875,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-ma-an-415015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ma'an, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Ma'an, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.7,
+  "why": "0.7% in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Ma'an, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391245,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-jo2023dhs-aqaba-415016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Aqaba, Jordan.",
+  "question": "Out of 100 teenage girls (15–19) in Aqaba, Jordan, how many have already begun childbearing (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.7,
+  "why": "0.7% in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 2.7%. Across 3 regions in this survey it ranges from 1.5% (South) to 2.8% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–19 in Aqaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "JO2023DHS",
+   "dataId": 5456397,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.9,
+  "why": "9.9% in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 9.7%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 313491,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-central-415001",
+  "category": "Marriage",
+  "claim": "Girls in Central, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Central, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.4,
+  "why": "10.4% in Central, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Central, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 7193339,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-amman-415002",
+  "category": "Marriage",
+  "claim": "Girls in Amman, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Amman, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.8,
+  "why": "9.8% in Amman, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Amman, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 3414591,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-balqa-415003",
+  "category": "Marriage",
+  "claim": "Girls in Balqa, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Balqa, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.4,
+  "why": "10.4% in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Balqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 6526515,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-zarqa-415004",
+  "category": "Marriage",
+  "claim": "Girls in Zarqa, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Zarqa, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.9,
+  "why": "11.9% in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Zarqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 3785165,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-madaba-415005",
+  "category": "Marriage",
+  "claim": "Girls in Madaba, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Madaba, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2% in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Madaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 6832140,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-north-415007",
+  "category": "Marriage",
+  "claim": "Girls in North, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.7,
+  "why": "9.7% in North, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in North, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 4256441,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-irbid-415008",
+  "category": "Marriage",
+  "claim": "Girls in Irbid, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Irbid, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.2,
+  "why": "9.2% in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Irbid, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 4989854,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-mafraq-415009",
+  "category": "Marriage",
+  "claim": "Girls in Mafraq, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mafraq, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.9,
+  "why": "12.9% in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Mafraq, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 3489420,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-jarash-415010",
+  "category": "Marriage",
+  "claim": "Girls in Jarash, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Jarash, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.9,
+  "why": "7.9% in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Jarash, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 6368236,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-ajloun-415011",
+  "category": "Marriage",
+  "claim": "Girls in Ajloun, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ajloun, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9,
+  "why": "9.0% in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Ajloun, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 3778469,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-south-415012",
+  "category": "Marriage",
+  "claim": "Girls in South, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6% in South, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in South, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 229153,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-karak-415013",
+  "category": "Marriage",
+  "claim": "Girls in Karak, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Karak, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4% in Karak, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Karak, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 735866,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-tafiela-415014",
+  "category": "Marriage",
+  "claim": "Girls in Tafiela, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Tafiela, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2% in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Tafiela, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 4213328,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-ma-an-415015",
+  "category": "Marriage",
+  "claim": "Girls in Ma'an, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ma'an, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.5,
+  "why": "5.5% in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Ma'an, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 7779162,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-jo2023dhs-aqaba-415016",
+  "category": "Marriage",
+  "claim": "Girls in Aqaba, Jordan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Aqaba, Jordan, how many were first married by age 18 (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7,
+  "why": "7.0% in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 9.9%. Across 3 regions in this survey it ranges from 5.6% (South) to 10.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 20–24 in Aqaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397558,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5 years in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 22.7. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 313515,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-central-415001",
+  "category": "Marriage",
+  "claim": "Women in Central, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Central, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.2,
+  "why": "22.2 years in Central, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Central, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403286,
+   "characteristicId": 415001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-amman-415002",
+  "category": "Marriage",
+  "claim": "Women in Amman, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Amman, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.3,
+  "why": "22.3 years in Amman, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Amman, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403299,
+   "characteristicId": 415002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-balqa-415003",
+  "category": "Marriage",
+  "claim": "Women in Balqa, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Balqa, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.4,
+  "why": "23.4 years in Balqa, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Balqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397536,
+   "characteristicId": 415003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-zarqa-415004",
+  "category": "Marriage",
+  "claim": "Women in Zarqa, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Zarqa, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.1,
+  "why": "21.1 years in Zarqa, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Zarqa, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391005,
+   "characteristicId": 415004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-madaba-415005",
+  "category": "Marriage",
+  "claim": "Women in Madaba, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Madaba, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 24.6,
+  "why": "24.6 years in Madaba, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Madaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 3881128,
+   "characteristicId": 415005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-north-415007",
+  "category": "Marriage",
+  "claim": "Women in North, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in North, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.8,
+  "why": "22.8 years in North, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in North, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391014,
+   "characteristicId": 415007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-irbid-415008",
+  "category": "Marriage",
+  "claim": "Women in Irbid, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Irbid, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.8,
+  "why": "22.8 years in Irbid, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Irbid, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397551,
+   "characteristicId": 415008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-mafraq-415009",
+  "category": "Marriage",
+  "claim": "Women in Mafraq, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mafraq, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23,
+  "why": "23.0 years in Mafraq, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Mafraq, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397541,
+   "characteristicId": 415009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-jarash-415010",
+  "category": "Marriage",
+  "claim": "Women in Jarash, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Jarash, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6 years in Jarash, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Jarash, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383053,
+   "characteristicId": 415010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-ajloun-415011",
+  "category": "Marriage",
+  "claim": "Women in Ajloun, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ajloun, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.3,
+  "why": "23.3 years in Ajloun, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Ajloun, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2403290,
+   "characteristicId": 415011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-south-415012",
+  "category": "Marriage",
+  "claim": "Women in South, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.9,
+  "why": "23.9 years in South, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in South, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2383057,
+   "characteristicId": 415012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-karak-415013",
+  "category": "Marriage",
+  "claim": "Women in Karak, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Karak, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 25,
+  "why": "25.0 years in Karak, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Karak, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 735023,
+   "characteristicId": 415013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-tafiela-415014",
+  "category": "Marriage",
+  "claim": "Women in Tafiela, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Tafiela, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.4,
+  "why": "23.4 years in Tafiela, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Tafiela, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397527,
+   "characteristicId": 415014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-ma-an-415015",
+  "category": "Marriage",
+  "claim": "Women in Ma'an, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ma'an, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 24.3,
+  "why": "24.3 years in Ma'an, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Ma'an, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2391043,
+   "characteristicId": 415015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-jo2023dhs-aqaba-415016",
+  "category": "Marriage",
+  "claim": "Women in Aqaba, Jordan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Aqaba, Jordan (2023 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.9,
+  "why": "22.9 years in Aqaba, Jordan, according to the 2023 DHS. Jordan overall: 22.5. Across 3 regions in this survey it ranges from 22.2 (Central) to 23.9 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=JO2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 25–49 in Aqaba, Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "JO2023DHS",
+   "dataId": 2397524,
+   "characteristicId": 415016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-jo2023dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Jordan stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Jordan, how many have never married (2023 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.3,
+  "why": "42.3% in Jordan, according to the 2023 DHS. The previous DHS (2017-18) found 39.8%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Jordan DHS 2023 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR388/FR388.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=JO2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Women age 15–49 interviewed in Jordan; fieldwork 2023-01 to 2023-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "JO2023DHS",
+   "dataId": 663751,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

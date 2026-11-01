@@ -1,0 +1,2482 @@
+[
+ {
+  "id": "dhs-tfr-ls2023dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Lesotho.",
+  "question": "How many children would the average woman in Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 3.3. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 129881,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-butha-buthe-423001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Butha-Buthe, Lesotho.",
+  "question": "How many children would the average woman in Butha-Buthe, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Butha-Buthe, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594534,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-leribe-423002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Leribe, Lesotho.",
+  "question": "How many children would the average woman in Leribe, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Leribe, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2600898,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-berea-423003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Berea, Lesotho.",
+  "question": "How many children would the average woman in Berea, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Berea, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2600909,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-maseru-423004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Maseru, Lesotho.",
+  "question": "How many children would the average woman in Maseru, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Maseru, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2600889,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-mafeteng-423005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mafeteng, Lesotho.",
+  "question": "How many children would the average woman in Mafeteng, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Mafeteng, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 359542,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mohale's Hoek, Lesotho.",
+  "question": "How many children would the average woman in Mohale's Hoek, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Mohale's Hoek, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594552,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-quthing-423007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Quthing, Lesotho.",
+  "question": "How many children would the average woman in Quthing, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Quthing, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2589046,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-qasha-s-nek-423008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Qasha's Nek, Lesotho.",
+  "question": "How many children would the average woman in Qasha's Nek, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Qasha's Nek, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594555,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-mokhotlong-423009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mokhotlong, Lesotho.",
+  "question": "How many children would the average woman in Mokhotlong, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Mokhotlong, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2589052,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ls2023dhs-thaba-tseka-423010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Thaba-Tseka, Lesotho.",
+  "question": "How many children would the average woman in Thaba-Tseka, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 2.5. Across 10 regions in this survey it ranges from 2.2 (Mafeteng) to 3.6 (Thaba-Tseka). Wanted fertility rate in the same survey: 2.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Thaba-Tseka, Lesotho; rate for the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2606286,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 2.3. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 129948,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-butha-buthe-423001",
+  "category": "Fertility",
+  "claim": "Women in Butha-Buthe, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Butha-Buthe, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Butha-Buthe, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594796,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-leribe-423002",
+  "category": "Fertility",
+  "claim": "Women in Leribe, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Leribe, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Leribe, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601190,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-berea-423003",
+  "category": "Fertility",
+  "claim": "Women in Berea, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Berea, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Berea, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601225,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-maseru-423004",
+  "category": "Fertility",
+  "claim": "Women in Maseru, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Maseru, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Maseru, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601192,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-mafeteng-423005",
+  "category": "Fertility",
+  "claim": "Women in Mafeteng, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mafeteng, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Mafeteng, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 359519,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Fertility",
+  "claim": "Women in Mohale's Hoek, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mohale's Hoek, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Mohale's Hoek, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594768,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-quthing-423007",
+  "category": "Fertility",
+  "claim": "Women in Quthing, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Quthing, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Quthing, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2589218,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-qasha-s-nek-423008",
+  "category": "Fertility",
+  "claim": "Women in Qasha's Nek, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Qasha's Nek, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Qasha's Nek, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594764,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-mokhotlong-423009",
+  "category": "Fertility",
+  "claim": "Women in Mokhotlong, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mokhotlong, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Mokhotlong, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2589236,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ls2023dhs-thaba-tseka-423010",
+  "category": "Fertility",
+  "claim": "Women in Thaba-Tseka, Lesotho have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Thaba-Tseka, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 1.9. Across 10 regions in this survey it ranges from 1.7 (Leribe) to 2.4 (Thaba-Tseka). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Thaba-Tseka, Lesotho; births in the three years before the survey; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2606331,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-ls2023dhs-national",
+  "category": "Children",
+  "claim": "Women in Lesotho don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Lesotho (2023-24 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children (ideal) in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 2.6. Men’s average ideal in the same survey: 3.1. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 in Lesotho who gave a numeric answer; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "LS2023DHS",
+   "dataId": 127610,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-ls2023dhs-national",
+  "category": "Children",
+  "claim": "Men in Lesotho all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Lesotho (2023-24 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children (ideal) in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 3.0. Women’s average ideal in the same survey: 2.5. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Men age 15–49 in Lesotho who gave a numeric answer; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "LS2023DHS",
+   "dataId": 129180,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-national",
+  "category": "Children",
+  "claim": "Married women in Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.3,
+  "why": "62.3% in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 57.8%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 42.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 67227,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-butha-buthe-423001",
+  "category": "Children",
+  "claim": "Married women in Butha-Buthe, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Butha-Buthe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.2,
+  "why": "54.2% in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 37.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Butha-Buthe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 7461180,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-leribe-423002",
+  "category": "Children",
+  "claim": "Married women in Leribe, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Leribe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.8,
+  "why": "62.8% in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 48.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Leribe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 132708,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-berea-423003",
+  "category": "Children",
+  "claim": "Married women in Berea, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Berea, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65.6,
+  "why": "65.6% in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 44.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Berea, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 5197011,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-maseru-423004",
+  "category": "Children",
+  "claim": "Married women in Maseru, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Maseru, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.4,
+  "why": "64.4% in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 39.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Maseru, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601066,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-mafeteng-423005",
+  "category": "Children",
+  "claim": "Married women in Mafeteng, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mafeteng, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65,
+  "why": "65.0% in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 37.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Mafeteng, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 5809055,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Children",
+  "claim": "Married women in Mohale's Hoek, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mohale's Hoek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65.1,
+  "why": "65.1% in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 41.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Mohale's Hoek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594670,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-quthing-423007",
+  "category": "Children",
+  "claim": "Married women in Quthing, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Quthing, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.5,
+  "why": "56.5% in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 39.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Quthing, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 6277203,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-qasha-s-nek-423008",
+  "category": "Children",
+  "claim": "Married women in Qasha's Nek, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Qasha's Nek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.3,
+  "why": "62.3% in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 39.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Qasha's Nek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 5331844,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-mokhotlong-423009",
+  "category": "Children",
+  "claim": "Married women in Mokhotlong, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mokhotlong, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.4,
+  "why": "57.4% in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 45.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Mokhotlong, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 617423,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ls2023dhs-thaba-tseka-423010",
+  "category": "Children",
+  "claim": "Married women in Thaba-Tseka, Lesotho just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Thaba-Tseka, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.4,
+  "why": "54.4% in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 62.3%. Across 10 regions in this survey it ranges from 54.2% (Butha-Buthe) to 65.6% (Berea). Currently married men, same survey: 40.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union women in Thaba-Tseka, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 5094227,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-national",
+  "category": "Children",
+  "claim": "Married men in Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.1,
+  "why": "42.1% in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 40.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 62.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 22713,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-butha-buthe-423001",
+  "category": "Children",
+  "claim": "Married men in Butha-Buthe, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Butha-Buthe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.7,
+  "why": "37.7% in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 54.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Butha-Buthe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594665,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-leribe-423002",
+  "category": "Children",
+  "claim": "Married men in Leribe, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Leribe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.9,
+  "why": "48.9% in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 62.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Leribe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 6728354,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-berea-423003",
+  "category": "Children",
+  "claim": "Married men in Berea, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Berea, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.2,
+  "why": "44.2% in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 65.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Berea, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601075,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-maseru-423004",
+  "category": "Children",
+  "claim": "Married men in Maseru, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Maseru, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.5,
+  "why": "39.5% in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 64.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Maseru, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 6093885,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-mafeteng-423005",
+  "category": "Children",
+  "claim": "Married men in Mafeteng, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mafeteng, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.8,
+  "why": "37.8% in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 65.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Mafeteng, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 5515838,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Children",
+  "claim": "Married men in Mohale's Hoek, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mohale's Hoek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.1,
+  "why": "41.1% in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 65.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Mohale's Hoek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 5761174,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-quthing-423007",
+  "category": "Children",
+  "claim": "Married men in Quthing, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Quthing, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.8,
+  "why": "39.8% in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 56.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Quthing, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 6961180,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-qasha-s-nek-423008",
+  "category": "Children",
+  "claim": "Married men in Qasha's Nek, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Qasha's Nek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.3,
+  "why": "39.3% in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 62.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Qasha's Nek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594705,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-mokhotlong-423009",
+  "category": "Children",
+  "claim": "Married men in Mokhotlong, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mokhotlong, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.7,
+  "why": "45.7% in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 57.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Mokhotlong, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 7578074,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ls2023dhs-thaba-tseka-423010",
+  "category": "Children",
+  "claim": "Married men in Thaba-Tseka, Lesotho never want to stop having kids.",
+  "question": "Out of 100 currently married men in Thaba-Tseka, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.7,
+  "why": "40.7% in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 42.1%. Across 10 regions in this survey it ranges from 37.7% (Butha-Buthe) to 48.9% (Leribe). Currently married women, same survey: 54.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Currently married or in-union men in Thaba-Tseka, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "LS2023DHS",
+   "dataId": 7097971,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.2,
+  "why": "16.2% in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 19.1%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 128783,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-butha-buthe-423001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Butha-Buthe, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Butha-Buthe, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.3,
+  "why": "15.3% in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Butha-Buthe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 1354773,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-leribe-423002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Leribe, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Leribe, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.1,
+  "why": "12.1% in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Leribe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601042,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-berea-423003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Berea, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Berea, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.5,
+  "why": "15.5% in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Berea, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601033,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-maseru-423004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Maseru, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Maseru, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.3,
+  "why": "15.3% in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Maseru, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 2601037,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-mafeteng-423005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mafeteng, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Mafeteng, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7% in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Mafeteng, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 4963605,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mohale's Hoek, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Mohale's Hoek, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Mohale's Hoek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 1269707,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-quthing-423007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Quthing, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Quthing, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.5,
+  "why": "14.5% in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Quthing, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 5714544,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-qasha-s-nek-423008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Qasha's Nek, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Qasha's Nek, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.3,
+  "why": "17.3% in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Qasha's Nek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 7922926,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-mokhotlong-423009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mokhotlong, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Mokhotlong, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1% in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Mokhotlong, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 1596145,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ls2023dhs-thaba-tseka-423010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Thaba-Tseka, Lesotho.",
+  "question": "Out of 100 teenage girls (15–19) in Thaba-Tseka, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.4,
+  "why": "30.4% in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 16.2%. Across 10 regions in this survey it ranges from 12.1% (Leribe) to 30.4% (Thaba-Tseka). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–19 in Thaba-Tseka, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "LS2023DHS",
+   "dataId": 4920590,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.4,
+  "why": "13.4% in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 17.3%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 127871,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-butha-buthe-423001",
+  "category": "Marriage",
+  "claim": "Girls in Butha-Buthe, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Butha-Buthe, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.8,
+  "why": "16.8% in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Butha-Buthe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 6397577,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-leribe-423002",
+  "category": "Marriage",
+  "claim": "Girls in Leribe, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Leribe, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.8,
+  "why": "9.8% in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Leribe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 6499258,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-berea-423003",
+  "category": "Marriage",
+  "claim": "Girls in Berea, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Berea, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4% in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Berea, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 4016979,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-maseru-423004",
+  "category": "Marriage",
+  "claim": "Girls in Maseru, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Maseru, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Maseru, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 4419434,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-mafeteng-423005",
+  "category": "Marriage",
+  "claim": "Girls in Mafeteng, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mafeteng, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.7,
+  "why": "14.7% in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Mafeteng, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 6981848,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Marriage",
+  "claim": "Girls in Mohale's Hoek, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mohale's Hoek, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.4,
+  "why": "16.4% in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Mohale's Hoek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 5818035,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-quthing-423007",
+  "category": "Marriage",
+  "claim": "Girls in Quthing, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Quthing, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6% in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Quthing, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 506065,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-qasha-s-nek-423008",
+  "category": "Marriage",
+  "claim": "Girls in Qasha's Nek, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Qasha's Nek, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.6,
+  "why": "16.6% in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Qasha's Nek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 3970593,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-mokhotlong-423009",
+  "category": "Marriage",
+  "claim": "Girls in Mokhotlong, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mokhotlong, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16,
+  "why": "16.0% in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Mokhotlong, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 6656436,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ls2023dhs-thaba-tseka-423010",
+  "category": "Marriage",
+  "claim": "Girls in Thaba-Tseka, Lesotho are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Thaba-Tseka, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.5,
+  "why": "35.5% in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 13.4%. Across 10 regions in this survey it ranges from 5.6% (Quthing) to 35.5% (Thaba-Tseka). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 20–24 in Thaba-Tseka, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "LS2023DHS",
+   "dataId": 4861440,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5 years in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 20.3. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 129955,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-butha-buthe-423001",
+  "category": "Marriage",
+  "claim": "Women in Butha-Buthe, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Butha-Buthe, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.2,
+  "why": "21.2 years in Butha-Buthe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Butha-Buthe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594336,
+   "characteristicId": 423001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-leribe-423002",
+  "category": "Marriage",
+  "claim": "Women in Leribe, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Leribe, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.2,
+  "why": "22.2 years in Leribe, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Leribe, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2600626,
+   "characteristicId": 423002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-berea-423003",
+  "category": "Marriage",
+  "claim": "Women in Berea, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Berea, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.2,
+  "why": "23.2 years in Berea, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Berea, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2600638,
+   "characteristicId": 423003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-maseru-423004",
+  "category": "Marriage",
+  "claim": "Women in Maseru, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Maseru, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.6,
+  "why": "23.6 years in Maseru, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Maseru, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2600651,
+   "characteristicId": 423004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-mafeteng-423005",
+  "category": "Marriage",
+  "claim": "Women in Mafeteng, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mafeteng, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5 years in Mafeteng, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Mafeteng, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 359555,
+   "characteristicId": 423005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-mohale-s-hoek-423006",
+  "category": "Marriage",
+  "claim": "Women in Mohale's Hoek, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mohale's Hoek, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7 years in Mohale's Hoek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Mohale's Hoek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594371,
+   "characteristicId": 423006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-quthing-423007",
+  "category": "Marriage",
+  "claim": "Women in Quthing, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Quthing, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.1,
+  "why": "22.1 years in Quthing, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Quthing, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2588924,
+   "characteristicId": 423007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-qasha-s-nek-423008",
+  "category": "Marriage",
+  "claim": "Women in Qasha's Nek, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Qasha's Nek, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.6,
+  "why": "21.6 years in Qasha's Nek, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Qasha's Nek, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2594363,
+   "characteristicId": 423008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-mokhotlong-423009",
+  "category": "Marriage",
+  "claim": "Women in Mokhotlong, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mokhotlong, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.3,
+  "why": "21.3 years in Mokhotlong, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Mokhotlong, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2588938,
+   "characteristicId": 423009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ls2023dhs-thaba-tseka-423010",
+  "category": "Marriage",
+  "claim": "Women in Thaba-Tseka, Lesotho marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Thaba-Tseka, Lesotho (2023-24 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9 years in Thaba-Tseka, Lesotho, according to the 2023-24 DHS. Lesotho overall: 22.5. Across 10 regions in this survey it ranges from 19.9 (Thaba-Tseka) to 23.6 (Maseru). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=LS2023DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 25–49 in Thaba-Tseka, Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "LS2023DHS",
+   "dataId": 2606252,
+   "characteristicId": 423010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-ls2023dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Lesotho stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Lesotho, how many have never married (2023-24 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.9,
+  "why": "35.9% in Lesotho, according to the 2023-24 DHS. The previous DHS (2014) found 33.1%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Lesotho DHS 2023-24 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR391/FR391.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=LS2023DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2023-24",
+  "population": "Women age 15–49 interviewed in Lesotho; fieldwork 2023-11 to 2024-02",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "LS2023DHS",
+   "dataId": 709120,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

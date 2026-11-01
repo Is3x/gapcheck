@@ -1,0 +1,1955 @@
+[
+ {
+  "id": "dhs-tfr-za2016dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South Africa.",
+  "question": "How many children would the average woman in South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in South Africa, according to the 2016 DHS. The previous DHS (1998) found 2.9. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 285813,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-western-cape-455001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Western  Cape, South Africa.",
+  "question": "How many children would the average woman in Western  Cape, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Western  Cape, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 1.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Western  Cape, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2113355,
+   "characteristicId": 455001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-eastern-cape-455002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Eastern Cape, South Africa.",
+  "question": "How many children would the average woman in Eastern Cape, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Eastern Cape, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Eastern Cape, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2113400,
+   "characteristicId": 455002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-northern-cape-455003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Northern Cape, South Africa.",
+  "question": "How many children would the average woman in Northern Cape, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Northern Cape, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Northern Cape, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2099836,
+   "characteristicId": 455003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-free-state-455004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Free State, South Africa.",
+  "question": "How many children would the average woman in Free State, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Free State, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 1.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Free State, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2099865,
+   "characteristicId": 455004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-kwazulu-natal-455005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in KwaZulu Natal, South Africa.",
+  "question": "How many children would the average woman in KwaZulu Natal, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in KwaZulu Natal, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in KwaZulu Natal, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2106626,
+   "characteristicId": 455005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-north-west-455006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North West, South Africa.",
+  "question": "How many children would the average woman in North West, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in North West, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 2.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in North West, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2099891,
+   "characteristicId": 455006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-gauteng-455007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gauteng, South Africa.",
+  "question": "How many children would the average woman in Gauteng, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Gauteng, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Gauteng, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2113367,
+   "characteristicId": 455007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-mpumalanga-455008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mpumalanga, South Africa.",
+  "question": "How many children would the average woman in Mpumalanga, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Mpumalanga, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Mpumalanga, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2113373,
+   "characteristicId": 455008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-za2016dhs-northern-province-455009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Northern Province, South Africa.",
+  "question": "How many children would the average woman in Northern Province, South Africa have over her lifetime at current birth rates (total fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Northern Province, South Africa, according to the 2016 DHS. South Africa overall: 2.6. Across 9 regions in this survey it ranges from 2.1 (Western  Cape) to 3.1 (North West). Wanted fertility rate in the same survey: 2.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Northern Province, South Africa; rate for the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 960055,
+   "characteristicId": 455009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-national",
+  "category": "Fertility",
+  "claim": "Women in South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in South Africa, according to the 2016 DHS. The previous DHS (1998) found 2.3. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 377779,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-western-cape-455001",
+  "category": "Fertility",
+  "claim": "Women in Western  Cape, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Western  Cape, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in Western  Cape, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Western  Cape, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088318,
+   "characteristicId": 455001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-eastern-cape-455002",
+  "category": "Fertility",
+  "claim": "Women in Eastern Cape, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Eastern Cape, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Eastern Cape, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Eastern Cape, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088306,
+   "characteristicId": 455002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-northern-cape-455003",
+  "category": "Fertility",
+  "claim": "Women in Northern Cape, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Northern Cape, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Northern Cape, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Northern Cape, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3070529,
+   "characteristicId": 455003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-free-state-455004",
+  "category": "Fertility",
+  "claim": "Women in Free State, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Free State, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.7,
+  "why": "1.7 children per woman in Free State, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Free State, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3070516,
+   "characteristicId": 455004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-kwazulu-natal-455005",
+  "category": "Fertility",
+  "claim": "Women in KwaZulu Natal, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in KwaZulu Natal, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in KwaZulu Natal, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in KwaZulu Natal, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3080101,
+   "characteristicId": 455005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-north-west-455006",
+  "category": "Fertility",
+  "claim": "Women in North West, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North West, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in North West, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in North West, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3070533,
+   "characteristicId": 455006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-gauteng-455007",
+  "category": "Fertility",
+  "claim": "Women in Gauteng, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gauteng, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Gauteng, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Gauteng, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088302,
+   "characteristicId": 455007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-mpumalanga-455008",
+  "category": "Fertility",
+  "claim": "Women in Mpumalanga, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mpumalanga, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Mpumalanga, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Mpumalanga, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088309,
+   "characteristicId": 455008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-za2016dhs-northern-province-455009",
+  "category": "Fertility",
+  "claim": "Women in Northern Province, South Africa have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Northern Province, South Africa have (wanted fertility rate, 2016 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Northern Province, South Africa, according to the 2016 DHS. South Africa overall: 2.0. Across 9 regions in this survey it ranges from 1.6 (Western  Cape) to 2.6 (Northern Province). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in Northern Province, South Africa; births in the three years before the survey; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 959996,
+   "characteristicId": 455009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-za2016dhs-national",
+  "category": "Children",
+  "claim": "Women in South Africa don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in South Africa (2016 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children (ideal) in South Africa, according to the 2016 DHS. The previous DHS (1998) found 2.9. Men’s average ideal in the same survey: 3.2. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 in South Africa who gave a numeric answer; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "ZA2016DHS",
+   "dataId": 780847,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-za2016dhs-national",
+  "category": "Children",
+  "claim": "Men in South Africa all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in South Africa (2016 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children (ideal) in South Africa, according to the 2016 DHS. Women’s average ideal in the same survey: 2.6. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Men age 15–49 in South Africa who gave a numeric answer; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "ZA2016DHS",
+   "dataId": 429536,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-national",
+  "category": "Children",
+  "claim": "Married women in South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58,
+  "why": "58.0% in South Africa, according to the 2016 DHS. The previous DHS (1998) found 61.6%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 45.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 377557,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-western-cape-455001",
+  "category": "Children",
+  "claim": "Married women in Western  Cape, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Western  Cape, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.2,
+  "why": "64.2% in Western  Cape, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 57.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Western  Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 6415692,
+   "characteristicId": 455001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-eastern-cape-455002",
+  "category": "Children",
+  "claim": "Married women in Eastern Cape, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Eastern Cape, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.5,
+  "why": "60.5% in Eastern Cape, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 52.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Eastern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 1427272,
+   "characteristicId": 455002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-northern-cape-455003",
+  "category": "Children",
+  "claim": "Married women in Northern Cape, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Northern Cape, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 68.1,
+  "why": "68.1% in Northern Cape, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 40.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Northern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 5987140,
+   "characteristicId": 455003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-free-state-455004",
+  "category": "Children",
+  "claim": "Married women in Free State, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Free State, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.4,
+  "why": "59.4% in Free State, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 44.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Free State, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 7018050,
+   "characteristicId": 455004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-kwazulu-natal-455005",
+  "category": "Children",
+  "claim": "Married women in KwaZulu Natal, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in KwaZulu Natal, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.8,
+  "why": "60.8% in KwaZulu Natal, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 45.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in KwaZulu Natal, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 662460,
+   "characteristicId": 455005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-north-west-455006",
+  "category": "Children",
+  "claim": "Married women in North West, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North West, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.8,
+  "why": "56.8% in North West, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 36.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in North West, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 7610472,
+   "characteristicId": 455006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-gauteng-455007",
+  "category": "Children",
+  "claim": "Married women in Gauteng, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gauteng, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.9,
+  "why": "54.9% in Gauteng, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 43.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Gauteng, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088036,
+   "characteristicId": 455007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-mpumalanga-455008",
+  "category": "Children",
+  "claim": "Married women in Mpumalanga, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mpumalanga, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.5,
+  "why": "55.5% in Mpumalanga, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 45.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Mpumalanga, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088120,
+   "characteristicId": 455008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-za2016dhs-northern-province-455009",
+  "category": "Children",
+  "claim": "Married women in Northern Province, South Africa just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Northern Province, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.4,
+  "why": "52.4% in Northern Province, South Africa, according to the 2016 DHS. South Africa overall: 58.0%. Across 9 regions in this survey it ranges from 52.4% (Northern Province) to 68.1% (Northern Cape). Currently married men, same survey: 35.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union women in Northern Province, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 5083117,
+   "characteristicId": 455009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-national",
+  "category": "Children",
+  "claim": "Married men in South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.2,
+  "why": "45.2% in South Africa, according to the 2016 DHS. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 58.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 806819,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-western-cape-455001",
+  "category": "Children",
+  "claim": "Married men in Western  Cape, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Western  Cape, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.5,
+  "why": "57.5% in Western  Cape, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 64.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Western  Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 5722888,
+   "characteristicId": 455001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-eastern-cape-455002",
+  "category": "Children",
+  "claim": "Married men in Eastern Cape, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Eastern Cape, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.4,
+  "why": "52.4% in Eastern Cape, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 60.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Eastern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088127,
+   "characteristicId": 455002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-northern-cape-455003",
+  "category": "Children",
+  "claim": "Married men in Northern Cape, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Northern Cape, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.4,
+  "why": "40.4% in Northern Cape, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 68.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Northern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 49985,
+   "characteristicId": 455003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-free-state-455004",
+  "category": "Children",
+  "claim": "Married men in Free State, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Free State, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.8,
+  "why": "44.8% in Free State, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 59.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Free State, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3070366,
+   "characteristicId": 455004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-kwazulu-natal-455005",
+  "category": "Children",
+  "claim": "Married men in KwaZulu Natal, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in KwaZulu Natal, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.4,
+  "why": "45.4% in KwaZulu Natal, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 60.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in KwaZulu Natal, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3080103,
+   "characteristicId": 455005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-north-west-455006",
+  "category": "Children",
+  "claim": "Married men in North West, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in North West, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.2,
+  "why": "36.2% in North West, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 56.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in North West, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 394240,
+   "characteristicId": 455006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-gauteng-455007",
+  "category": "Children",
+  "claim": "Married men in Gauteng, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gauteng, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.4,
+  "why": "43.4% in Gauteng, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 54.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Gauteng, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3088279,
+   "characteristicId": 455007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-mpumalanga-455008",
+  "category": "Children",
+  "claim": "Married men in Mpumalanga, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mpumalanga, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.9,
+  "why": "45.9% in Mpumalanga, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 55.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Mpumalanga, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 4186937,
+   "characteristicId": 455008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-za2016dhs-northern-province-455009",
+  "category": "Children",
+  "claim": "Married men in Northern Province, South Africa never want to stop having kids.",
+  "question": "Out of 100 currently married men in Northern Province, South Africa, how many want no more children or are sterilised (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.7,
+  "why": "35.7% in Northern Province, South Africa, according to the 2016 DHS. South Africa overall: 45.2%. Across 9 regions in this survey it ranges from 35.7% (Northern Province) to 57.5% (Western  Cape). Currently married women, same survey: 52.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Currently married or in-union men in Northern Province, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZA2016DHS",
+   "dataId": 7409924,
+   "characteristicId": 455009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.6,
+  "why": "15.6% in South Africa, according to the 2016 DHS. The previous DHS (1998) found 16.0%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 114957,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-western-cape-455001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Western  Cape, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Western  Cape, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.1,
+  "why": "8.1% in Western  Cape, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Western  Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 6838892,
+   "characteristicId": 455001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-eastern-cape-455002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Eastern Cape, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Eastern Cape, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.9,
+  "why": "17.9% in Eastern Cape, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Eastern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 7067314,
+   "characteristicId": 455002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-northern-cape-455003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Northern Cape, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Northern Cape, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.3,
+  "why": "20.3% in Northern Cape, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Northern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 6465700,
+   "characteristicId": 455003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-free-state-455004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Free State, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Free State, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.1,
+  "why": "12.1% in Free State, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Free State, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 5121391,
+   "characteristicId": 455004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-kwazulu-natal-455005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in KwaZulu Natal, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in KwaZulu Natal, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4% in KwaZulu Natal, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in KwaZulu Natal, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2106882,
+   "characteristicId": 455005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-north-west-455006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North West, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in North West, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1% in North West, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in North West, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 1568305,
+   "characteristicId": 455006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-gauteng-455007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gauteng, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Gauteng, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.1,
+  "why": "14.1% in Gauteng, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Gauteng, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2113794,
+   "characteristicId": 455007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-mpumalanga-455008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mpumalanga, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Mpumalanga, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.2,
+  "why": "18.2% in Mpumalanga, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Mpumalanga, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 2113780,
+   "characteristicId": 455008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-za2016dhs-northern-province-455009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Northern Province, South Africa.",
+  "question": "Out of 100 teenage girls (15–19) in Northern Province, South Africa, how many have already begun childbearing (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.4,
+  "why": "12.4% in Northern Province, South Africa, according to the 2016 DHS. South Africa overall: 15.6%. Across 9 regions in this survey it ranges from 8.1% (Western  Cape) to 20.3% (Northern Cape). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–19 in Northern Province, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZA2016DHS",
+   "dataId": 959752,
+   "characteristicId": 455009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6% in South Africa, according to the 2016 DHS. The previous DHS (1998) found 7.9%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 568226,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-western-cape-455001",
+  "category": "Marriage",
+  "claim": "Girls in Western  Cape, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Western  Cape, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6% in Western  Cape, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Western  Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 4448151,
+   "characteristicId": 455001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-eastern-cape-455002",
+  "category": "Marriage",
+  "claim": "Girls in Eastern Cape, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Eastern Cape, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4% in Eastern Cape, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Eastern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 7876694,
+   "characteristicId": 455002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-northern-cape-455003",
+  "category": "Marriage",
+  "claim": "Girls in Northern Cape, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Northern Cape, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9% in Northern Cape, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Northern Cape, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 6546396,
+   "characteristicId": 455003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-free-state-455004",
+  "category": "Marriage",
+  "claim": "Girls in Free State, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Free State, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1,
+  "why": "1.0% in Free State, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Free State, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 4119773,
+   "characteristicId": 455004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-kwazulu-natal-455005",
+  "category": "Marriage",
+  "claim": "Girls in KwaZulu Natal, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in KwaZulu Natal, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.4,
+  "why": "0.4% in KwaZulu Natal, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in KwaZulu Natal, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 5215519,
+   "characteristicId": 455005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-north-west-455006",
+  "category": "Marriage",
+  "claim": "Girls in North West, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North West, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11,
+  "why": "11.0% in North West, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in North West, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 3661380,
+   "characteristicId": 455006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-gauteng-455007",
+  "category": "Marriage",
+  "claim": "Girls in Gauteng, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Gauteng, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1% in Gauteng, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Gauteng, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 415395,
+   "characteristicId": 455007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-mpumalanga-455008",
+  "category": "Marriage",
+  "claim": "Girls in Mpumalanga, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mpumalanga, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8% in Mpumalanga, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Mpumalanga, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 6864434,
+   "characteristicId": 455008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-za2016dhs-northern-province-455009",
+  "category": "Marriage",
+  "claim": "Girls in Northern Province, South Africa are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Northern Province, South Africa, how many were first married by age 18 (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3% in Northern Province, South Africa, according to the 2016 DHS. South Africa overall: 3.6%. Across 9 regions in this survey it ranges from 0.4% (KwaZulu Natal) to 11.0% (North West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZA2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 20–24 in Northern Province, South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZA2016DHS",
+   "dataId": 958874,
+   "characteristicId": 455009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-za2016dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in South Africa stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in South Africa, how many have never married (2016 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.6,
+  "why": "58.6% in South Africa, according to the 2016 DHS. The previous DHS (1998) found 48.3%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "South Africa DHS 2016 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR337/FR337.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=ZA2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Women age 15–49 interviewed in South Africa; fieldwork 2016-06 to 2016-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "ZA2016DHS",
+   "dataId": 223519,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

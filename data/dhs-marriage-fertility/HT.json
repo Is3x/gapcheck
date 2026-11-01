@@ -1,0 +1,2668 @@
+[
+ {
+  "id": "dhs-tfr-ht2016dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Haiti.",
+  "question": "How many children would the average woman in Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 3.5. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 616271,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-metropolitan-area-412001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Metropolitan area, Haiti.",
+  "question": "How many children would the average woman in Metropolitan area, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Metropolitan area, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 1.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Metropolitan area, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2085221,
+   "characteristicId": 412001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-rest-of-west-412002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Rest of West, Haiti.",
+  "question": "How many children would the average woman in Rest of West, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Rest of West, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2085232,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-south-east-412003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South-East, Haiti.",
+  "question": "How many children would the average woman in South-East, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South-East, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2071424,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-north-412004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North, Haiti.",
+  "question": "How many children would the average woman in North, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in North, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2078188,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-north-east-412005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North-East, Haiti.",
+  "question": "How many children would the average woman in North-East, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North-East, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 1087336,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-artibonite-412006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Artibonite, Haiti.",
+  "question": "How many children would the average woman in Artibonite, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Artibonite, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2091565,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-centre-412007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre, Haiti.",
+  "question": "How many children would the average woman in Centre, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Centre, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2091590,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-south-412008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South, Haiti.",
+  "question": "How many children would the average woman in South, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in South, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2091581,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-grande-anse-412010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Grande-Anse, Haiti.",
+  "question": "How many children would the average woman in Grande-Anse, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Grande-Anse, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2085267,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-nippes-412011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nippes, Haiti.",
+  "question": "How many children would the average woman in Nippes, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 1.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Nippes, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2085256,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ht2016dhs-north-west-412012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North-West, Haiti.",
+  "question": "How many children would the average woman in North-West, Haiti have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 3.0. Across 11 regions in this survey it ranges from 2.0 (Metropolitan area) to 4.2 (Centre). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North-West, Haiti; rate for the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2071433,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 2.3. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 615865,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-metropolitan-area-412001",
+  "category": "Fertility",
+  "claim": "Women in Metropolitan area, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Metropolitan area, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.4,
+  "why": "1.4 children per woman in Metropolitan area, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 2.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Metropolitan area, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2997701,
+   "characteristicId": 412001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-rest-of-west-412002",
+  "category": "Fertility",
+  "claim": "Women in Rest of West, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Rest of West, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Rest of West, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2997709,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-south-east-412003",
+  "category": "Fertility",
+  "claim": "Women in South-East, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South-East, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South-East, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 3006695,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-north-412004",
+  "category": "Fertility",
+  "claim": "Women in North, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in North, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 3013467,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-north-east-412005",
+  "category": "Fertility",
+  "claim": "Women in North-East, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North-East, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North-East, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 1087399,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-artibonite-412006",
+  "category": "Fertility",
+  "claim": "Women in Artibonite, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Artibonite, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Artibonite, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 3020978,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-centre-412007",
+  "category": "Fertility",
+  "claim": "Women in Centre, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Centre, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 3020977,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-south-412008",
+  "category": "Fertility",
+  "claim": "Women in South, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in South, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 3020980,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-grande-anse-412010",
+  "category": "Fertility",
+  "claim": "Women in Grande-Anse, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Grande-Anse, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Grande-Anse, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2997790,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-nippes-412011",
+  "category": "Fertility",
+  "claim": "Women in Nippes, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nippes, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 2.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Nippes, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2997738,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ht2016dhs-north-west-412012",
+  "category": "Fertility",
+  "claim": "Women in North-West, Haiti have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North-West, Haiti have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 1.9. Across 11 regions in this survey it ranges from 1.4 (Metropolitan area) to 2.6 (Centre). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North-West, Haiti; births in the three years before the survey; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "HT2016DHS",
+   "dataId": 3006710,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-ht2016dhs-national",
+  "category": "Children",
+  "claim": "Women in Haiti don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Haiti (2016-17 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children (ideal) in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 2.8. Men’s average ideal in the same survey: 2.8. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Haiti who gave a numeric answer; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "HT2016DHS",
+   "dataId": 657256,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-ht2016dhs-national",
+  "category": "Children",
+  "claim": "Men in Haiti all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Haiti (2016-17 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children (ideal) in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 2.8. Women’s average ideal in the same survey: 2.8. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 in Haiti who gave a numeric answer; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "HT2016DHS",
+   "dataId": 4426,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-national",
+  "category": "Children",
+  "claim": "Married women in Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.5,
+  "why": "57.5% in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 54.1%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 55.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 727808,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-metropolitan-area-412001",
+  "category": "Children",
+  "claim": "Married women in Metropolitan area, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Metropolitan area, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 53.4,
+  "why": "53.4% in Metropolitan area, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 53.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Metropolitan area, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 5251791,
+   "characteristicId": 412001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-rest-of-west-412002",
+  "category": "Children",
+  "claim": "Married women in Rest of West, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Rest of West, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.1,
+  "why": "54.1% in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 55.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Rest of West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 5686384,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-south-east-412003",
+  "category": "Children",
+  "claim": "Married women in South-East, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South-East, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.8,
+  "why": "55.8% in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 54.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 6874751,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-north-412004",
+  "category": "Children",
+  "claim": "Married women in North, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.6,
+  "why": "59.6% in North, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 57.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 7977423,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-north-east-412005",
+  "category": "Children",
+  "claim": "Married women in North-East, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North-East, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.3,
+  "why": "64.3% in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 49.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 3020727,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-artibonite-412006",
+  "category": "Children",
+  "claim": "Married women in Artibonite, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Artibonite, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.4,
+  "why": "55.4% in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 52.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Artibonite, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 1441389,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-centre-412007",
+  "category": "Children",
+  "claim": "Married women in Centre, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.6,
+  "why": "64.6% in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 63.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Centre, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 6183561,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-south-412008",
+  "category": "Children",
+  "claim": "Married women in South, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.8,
+  "why": "61.8% in South, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 59.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 7333825,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-grande-anse-412010",
+  "category": "Children",
+  "claim": "Married women in Grande-Anse, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Grande-Anse, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65,
+  "why": "65.0% in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 56.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Grande-Anse, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 2997459,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-nippes-412011",
+  "category": "Children",
+  "claim": "Married women in Nippes, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nippes, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.6,
+  "why": "58.6% in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 57.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Nippes, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 7181814,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ht2016dhs-north-west-412012",
+  "category": "Children",
+  "claim": "Married women in North-West, Haiti just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North-West, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.4,
+  "why": "63.4% in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 57.5%. Across 11 regions in this survey it ranges from 53.4% (Metropolitan area) to 65.0% (Grande-Anse). Currently married men, same survey: 62.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North-West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 97602,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-national",
+  "category": "Children",
+  "claim": "Married men in Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.9,
+  "why": "55.9% in Haiti, according to the 2016-17 DHS. The previous DHS (2000) found 47.1%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 57.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 39744,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-metropolitan-area-412001",
+  "category": "Children",
+  "claim": "Married men in Metropolitan area, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Metropolitan area, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 53.4,
+  "why": "53.4% in Metropolitan area, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 53.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Metropolitan area, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 7181828,
+   "characteristicId": 412001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-rest-of-west-412002",
+  "category": "Children",
+  "claim": "Married men in Rest of West, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Rest of West, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.9,
+  "why": "55.9% in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 54.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Rest of West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 6614404,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-south-east-412003",
+  "category": "Children",
+  "claim": "Married men in South-East, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in South-East, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.7,
+  "why": "54.7% in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 55.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in South-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 5667998,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-north-412004",
+  "category": "Children",
+  "claim": "Married men in North, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in North, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.8,
+  "why": "57.8% in North, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 59.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in North, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 1385257,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-north-east-412005",
+  "category": "Children",
+  "claim": "Married men in North-East, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in North-East, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.1,
+  "why": "49.1% in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 64.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in North-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 5729800,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-artibonite-412006",
+  "category": "Children",
+  "claim": "Married men in Artibonite, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Artibonite, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.2,
+  "why": "52.2% in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 55.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Artibonite, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 1373891,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-centre-412007",
+  "category": "Children",
+  "claim": "Married men in Centre, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.1,
+  "why": "63.1% in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 64.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Centre, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 299823,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-south-412008",
+  "category": "Children",
+  "claim": "Married men in South, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in South, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.4,
+  "why": "59.4% in South, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 61.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in South, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 3020774,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-grande-anse-412010",
+  "category": "Children",
+  "claim": "Married men in Grande-Anse, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Grande-Anse, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.5,
+  "why": "56.5% in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 65.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Grande-Anse, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 6153731,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-nippes-412011",
+  "category": "Children",
+  "claim": "Married men in Nippes, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nippes, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.7,
+  "why": "57.7% in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 58.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Nippes, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 5686382,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ht2016dhs-north-west-412012",
+  "category": "Children",
+  "claim": "Married men in North-West, Haiti never want to stop having kids.",
+  "question": "Out of 100 currently married men in North-West, Haiti, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.9,
+  "why": "62.9% in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 55.9%. Across 11 regions in this survey it ranges from 49.1% (North-East) to 63.1% (Centre). Currently married women, same survey: 63.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in North-West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "HT2016DHS",
+   "dataId": 3006476,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10,
+  "why": "10.0% in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 14.2%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 763445,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-metropolitan-area-412001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Metropolitan area, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Metropolitan area, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4% in Metropolitan area, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Metropolitan area, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 5313583,
+   "characteristicId": 412001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-rest-of-west-412002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Rest of West, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Rest of West, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.1,
+  "why": "9.1% in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Rest of West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2085379,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-south-east-412003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South-East, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in South-East, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.3,
+  "why": "10.3% in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in South-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 398376,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-north-412004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in North, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.5,
+  "why": "10.5% in North, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in North, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 5619896,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-north-east-412005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North-East, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in North-East, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.8,
+  "why": "10.8% in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in North-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 1087538,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-artibonite-412006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Artibonite, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Artibonite, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.9,
+  "why": "11.9% in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Artibonite, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 5352270,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-centre-412007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Centre, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.2,
+  "why": "14.2% in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Centre, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 6345706,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-south-412008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in South, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.6,
+  "why": "12.6% in South, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in South, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 5520366,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-grande-anse-412010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Grande-Anse, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Grande-Anse, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.9,
+  "why": "13.9% in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Grande-Anse, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 1575751,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-nippes-412011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nippes, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in Nippes, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.8,
+  "why": "7.8% in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Nippes, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 2085535,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ht2016dhs-north-west-412012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North-West, Haiti.",
+  "question": "Out of 100 teenage girls (15–19) in North-West, Haiti, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.2,
+  "why": "12.2% in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 10.0%. Across 11 regions in this survey it ranges from 5.4% (Metropolitan area) to 14.2% (Centre). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in North-West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "HT2016DHS",
+   "dataId": 7527220,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.9,
+  "why": "14.9% in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 17.5%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 409884,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-metropolitan-area-412001",
+  "category": "Marriage",
+  "claim": "Girls in Metropolitan area, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Metropolitan area, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.4,
+  "why": "10.4% in Metropolitan area, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Metropolitan area, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 4132954,
+   "characteristicId": 412001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-rest-of-west-412002",
+  "category": "Marriage",
+  "claim": "Girls in Rest of West, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Rest of West, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Rest of West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 4990816,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-south-east-412003",
+  "category": "Marriage",
+  "claim": "Girls in South-East, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South-East, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.1,
+  "why": "13.1% in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in South-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 3812084,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-north-412004",
+  "category": "Marriage",
+  "claim": "Girls in North, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.5,
+  "why": "15.5% in North, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in North, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 6341501,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-north-east-412005",
+  "category": "Marriage",
+  "claim": "Girls in North-East, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North-East, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.2,
+  "why": "19.2% in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in North-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 1087144,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-artibonite-412006",
+  "category": "Marriage",
+  "claim": "Girls in Artibonite, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Artibonite, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5% in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Artibonite, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 4241173,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-centre-412007",
+  "category": "Marriage",
+  "claim": "Girls in Centre, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.3,
+  "why": "22.3% in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Centre, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 5776971,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-south-412008",
+  "category": "Marriage",
+  "claim": "Girls in South, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.8,
+  "why": "9.8% in South, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in South, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 610095,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-grande-anse-412010",
+  "category": "Marriage",
+  "claim": "Girls in Grande-Anse, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Grande-Anse, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.3,
+  "why": "12.3% in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Grande-Anse, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 5373689,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-nippes-412011",
+  "category": "Marriage",
+  "claim": "Girls in Nippes, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nippes, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4% in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Nippes, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 244410,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ht2016dhs-north-west-412012",
+  "category": "Marriage",
+  "claim": "Girls in North-West, Haiti are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North-West, Haiti, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.5,
+  "why": "11.5% in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 14.9%. Across 11 regions in this survey it ranges from 9.8% (South) to 22.3% (Centre). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in North-West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "HT2016DHS",
+   "dataId": 4340787,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.8,
+  "why": "22.8 years in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 21.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 616056,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-rest-of-west-412002",
+  "category": "Marriage",
+  "claim": "Women in Rest of West, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Rest of West, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.2,
+  "why": "22.2 years in Rest of West, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Rest of West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1696390,
+   "characteristicId": 412002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-south-east-412003",
+  "category": "Marriage",
+  "claim": "Women in South-East, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South-East, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.8,
+  "why": "22.8 years in South-East, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in South-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1711985,
+   "characteristicId": 412003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-north-412004",
+  "category": "Marriage",
+  "claim": "Women in North, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in North, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7 years in North, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in North, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1704839,
+   "characteristicId": 412004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-north-east-412005",
+  "category": "Marriage",
+  "claim": "Women in North-East, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in North-East, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.6,
+  "why": "21.6 years in North-East, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in North-East, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1087356,
+   "characteristicId": 412005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-artibonite-412006",
+  "category": "Marriage",
+  "claim": "Women in Artibonite, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Artibonite, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.2,
+  "why": "22.2 years in Artibonite, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Artibonite, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1720264,
+   "characteristicId": 412006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-centre-412007",
+  "category": "Marriage",
+  "claim": "Women in Centre, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0 years in Centre, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Centre, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1720280,
+   "characteristicId": 412007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-south-412008",
+  "category": "Marriage",
+  "claim": "Women in South, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.4,
+  "why": "23.4 years in South, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in South, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1720256,
+   "characteristicId": 412008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-grande-anse-412010",
+  "category": "Marriage",
+  "claim": "Women in Grande-Anse, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Grande-Anse, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5 years in Grande-Anse, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Grande-Anse, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1696420,
+   "characteristicId": 412010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-nippes-412011",
+  "category": "Marriage",
+  "claim": "Women in Nippes, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nippes, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.9,
+  "why": "21.9 years in Nippes, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Nippes, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1696387,
+   "characteristicId": 412011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ht2016dhs-north-west-412012",
+  "category": "Marriage",
+  "claim": "Women in North-West, Haiti marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in North-West, Haiti (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.9,
+  "why": "21.9 years in North-West, Haiti, according to the 2016-17 DHS. Haiti overall: 22.8. Across 10 regions in this survey it ranges from 21.0 (Centre) to 23.4 (South). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=HT2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in North-West, Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "HT2016DHS",
+   "dataId": 1712001,
+   "characteristicId": 412012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-ht2016dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Haiti stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Haiti, how many have never married (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.5,
+  "why": "40.5% in Haiti, according to the 2016-17 DHS. The previous DHS (2012) found 36.9%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Haiti DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR326/FR326.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=HT2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Haiti; fieldwork 2016-11 to 2017-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "HT2016DHS",
+   "dataId": 583157,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

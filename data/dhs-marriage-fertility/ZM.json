@@ -1,0 +1,2482 @@
+[
+ {
+  "id": "dhs-tfr-zm2024dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Zambia.",
+  "question": "How many children would the average woman in Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Zambia, according to the 2024 DHS. The previous DHS (2018) found 4.7. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 612478,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-central-456001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Central, Zambia.",
+  "question": "How many children would the average woman in Central, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Central, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Central, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2745551,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-copperbelt-456002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Copperbelt, Zambia.",
+  "question": "How many children would the average woman in Copperbelt, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Copperbelt, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6647018,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-eastern-456012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Eastern, Zambia.",
+  "question": "How many children would the average woman in Eastern, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 3.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Eastern, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729333,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-luapula-456004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Luapula, Zambia.",
+  "question": "How many children would the average woman in Luapula, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Luapula, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 7849653,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-lusaka-456005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Lusaka, Zambia.",
+  "question": "How many children would the average woman in Lusaka, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Lusaka, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1036882,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-muchinga-456011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Muchinga, Zambia.",
+  "question": "How many children would the average woman in Muchinga, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Muchinga, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2745556,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-northern-456010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Northern, Zambia.",
+  "question": "How many children would the average woman in Northern, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Northern, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Northern, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2757311,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-north-western-456007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North-Western, Zambia.",
+  "question": "How many children would the average woman in North-Western, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in North-Western, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729359,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-southern-456008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Southern, Zambia.",
+  "question": "How many children would the average woman in Southern, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Southern, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Southern, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 979879,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zm2024dhs-western-456009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Western, Zambia.",
+  "question": "How many children would the average woman in Western, Zambia have over her lifetime at current birth rates (total fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Western, Zambia, according to the 2024 DHS. Zambia overall: 4.0. Across 10 regions in this survey it ranges from 3.2 (Copperbelt) to 4.8 (Northern). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Western, Zambia; rate for the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729319,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Zambia, according to the 2024 DHS. The previous DHS (2018) found 4.0. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 612470,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-central-456001",
+  "category": "Fertility",
+  "claim": "Women in Central, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Central, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Central, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Central, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2746101,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-copperbelt-456002",
+  "category": "Fertility",
+  "claim": "Women in Copperbelt, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Copperbelt, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 3.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Copperbelt, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6647078,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-eastern-456012",
+  "category": "Fertility",
+  "claim": "Women in Eastern, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Eastern, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Eastern, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2758334,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-luapula-456004",
+  "category": "Fertility",
+  "claim": "Women in Luapula, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Luapula, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Luapula, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 7849618,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-lusaka-456005",
+  "category": "Fertility",
+  "claim": "Women in Lusaka, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lusaka, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 3.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Lusaka, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1036791,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-muchinga-456011",
+  "category": "Fertility",
+  "claim": "Women in Muchinga, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Muchinga, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Muchinga, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2746087,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-northern-456010",
+  "category": "Fertility",
+  "claim": "Women in Northern, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Northern, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Northern, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Northern, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2758091,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-north-western-456007",
+  "category": "Fertility",
+  "claim": "Women in North-Western, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North-Western, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in North-Western, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2758346,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-southern-456008",
+  "category": "Fertility",
+  "claim": "Women in Southern, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Southern, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Southern, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Southern, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 980016,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zm2024dhs-western-456009",
+  "category": "Fertility",
+  "claim": "Women in Western, Zambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Western, Zambia have (wanted fertility rate, 2024 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Western, Zambia, according to the 2024 DHS. Zambia overall: 3.6. Across 10 regions in this survey it ranges from 2.7 (Lusaka) to 4.3 (Muchinga). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Western, Zambia; births in the three years before the survey; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2758333,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-zm2024dhs-national",
+  "category": "Children",
+  "claim": "Women in Zambia don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Zambia (2024 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children (ideal) in Zambia, according to the 2024 DHS. The previous DHS (2018) found 4.6. Men’s average ideal in the same survey: 5.0. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 in Zambia who gave a numeric answer; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "ZM2024DHS",
+   "dataId": 119078,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-zm2024dhs-national",
+  "category": "Children",
+  "claim": "Men in Zambia all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Zambia (2024 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0 children (ideal) in Zambia, according to the 2024 DHS. The previous DHS (2018) found 4.9. Women’s average ideal in the same survey: 4.6. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Men age 15–49 in Zambia who gave a numeric answer; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "ZM2024DHS",
+   "dataId": 343901,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-national",
+  "category": "Children",
+  "claim": "Married women in Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.4,
+  "why": "35.4% in Zambia, according to the 2024 DHS. The previous DHS (2018) found 37.5%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 26.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 587661,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-central-456001",
+  "category": "Children",
+  "claim": "Married women in Central, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Central, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36,
+  "why": "36.0% in Central, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 25.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Central, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2746029,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-copperbelt-456002",
+  "category": "Children",
+  "claim": "Married women in Copperbelt, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Copperbelt, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.2,
+  "why": "40.2% in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 31.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Copperbelt, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6069967,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-eastern-456012",
+  "category": "Children",
+  "claim": "Married women in Eastern, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Eastern, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.1,
+  "why": "36.1% in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 28.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Eastern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729891,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-luapula-456004",
+  "category": "Children",
+  "claim": "Married women in Luapula, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Luapula, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.4,
+  "why": "31.4% in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 28.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Luapula, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5644180,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-lusaka-456005",
+  "category": "Children",
+  "claim": "Married women in Lusaka, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Lusaka, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.1,
+  "why": "36.1% in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 32.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Lusaka, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 885009,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-muchinga-456011",
+  "category": "Children",
+  "claim": "Married women in Muchinga, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Muchinga, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.3,
+  "why": "32.3% in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 25.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Muchinga, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 7741434,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-northern-456010",
+  "category": "Children",
+  "claim": "Married women in Northern, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Northern, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.9,
+  "why": "35.9% in Northern, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 21.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Northern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5493315,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-north-western-456007",
+  "category": "Children",
+  "claim": "Married women in North-Western, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North-Western, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.9,
+  "why": "35.9% in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 22.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in North-Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6521864,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-southern-456008",
+  "category": "Children",
+  "claim": "Married women in Southern, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Southern, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.8,
+  "why": "30.8% in Southern, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 20.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Southern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 713058,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zm2024dhs-western-456009",
+  "category": "Children",
+  "claim": "Married women in Western, Zambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Western, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37,
+  "why": "37.0% in Western, Zambia, according to the 2024 DHS. Zambia overall: 35.4%. Across 10 regions in this survey it ranges from 30.8% (Southern) to 40.2% (Copperbelt). Currently married men, same survey: 19.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union women in Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 564858,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-national",
+  "category": "Children",
+  "claim": "Married men in Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.4,
+  "why": "26.4% in Zambia, according to the 2024 DHS. The previous DHS (2018) found 27.1%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 35.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 343858,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-central-456001",
+  "category": "Children",
+  "claim": "Married men in Central, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Central, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.2,
+  "why": "25.2% in Central, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 36.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Central, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2746047,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-copperbelt-456002",
+  "category": "Children",
+  "claim": "Married men in Copperbelt, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Copperbelt, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.2,
+  "why": "31.2% in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 40.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Copperbelt, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 7023078,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-eastern-456012",
+  "category": "Children",
+  "claim": "Married men in Eastern, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Eastern, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.7,
+  "why": "28.7% in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 36.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Eastern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5204979,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-luapula-456004",
+  "category": "Children",
+  "claim": "Married men in Luapula, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Luapula, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.3,
+  "why": "28.3% in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 31.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Luapula, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 107946,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-lusaka-456005",
+  "category": "Children",
+  "claim": "Married men in Lusaka, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Lusaka, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.8,
+  "why": "32.8% in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 36.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Lusaka, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 884927,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-muchinga-456011",
+  "category": "Children",
+  "claim": "Married men in Muchinga, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Muchinga, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.6,
+  "why": "25.6% in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 32.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Muchinga, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6077499,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-northern-456010",
+  "category": "Children",
+  "claim": "Married men in Northern, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Northern, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8% in Northern, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 35.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Northern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2758084,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-north-western-456007",
+  "category": "Children",
+  "claim": "Married men in North-Western, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in North-Western, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.2,
+  "why": "22.2% in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 35.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in North-Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1540945,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-southern-456008",
+  "category": "Children",
+  "claim": "Married men in Southern, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Southern, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0% in Southern, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 30.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Southern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 713059,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zm2024dhs-western-456009",
+  "category": "Children",
+  "claim": "Married men in Western, Zambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Western, Zambia, how many want no more children or are sterilised (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0% in Western, Zambia, according to the 2024 DHS. Zambia overall: 26.4%. Across 10 regions in this survey it ranges from 19.0% (Western) to 32.8% (Lusaka). Currently married women, same survey: 37.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Currently married or in-union men in Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6875580,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.3,
+  "why": "26.3% in Zambia, according to the 2024 DHS. The previous DHS (2018) found 29.2%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 428427,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-central-456001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Central, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Central, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.1,
+  "why": "30.1% in Central, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Central, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2745691,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-copperbelt-456002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Copperbelt, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Copperbelt, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.8,
+  "why": "16.8% in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Copperbelt, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 3859802,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-eastern-456012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Eastern, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Eastern, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.2,
+  "why": "40.2% in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Eastern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5612397,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-luapula-456004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Luapula, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Luapula, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23,
+  "why": "23.0% in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Luapula, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6041629,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-lusaka-456005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Lusaka, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Lusaka, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.9,
+  "why": "13.9% in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Lusaka, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1034898,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-muchinga-456011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Muchinga, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Muchinga, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.1,
+  "why": "33.1% in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Muchinga, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5733152,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-northern-456010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Northern, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Northern, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.1,
+  "why": "28.1% in Northern, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Northern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6956515,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-north-western-456007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North-Western, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in North-Western, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.6,
+  "why": "31.6% in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in North-Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 344613,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-southern-456008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Southern, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Southern, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.5,
+  "why": "31.5% in Southern, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Southern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 979926,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zm2024dhs-western-456009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Western, Zambia.",
+  "question": "Out of 100 teenage girls (15–19) in Western, Zambia, how many have already begun childbearing (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.6,
+  "why": "27.6% in Western, Zambia, according to the 2024 DHS. Zambia overall: 26.3%. Across 10 regions in this survey it ranges from 13.9% (Lusaka) to 40.2% (Eastern). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–19 in Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6383584,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.9,
+  "why": "23.9% in Zambia, according to the 2024 DHS. The previous DHS (2018) found 29.0%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 706926,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-central-456001",
+  "category": "Marriage",
+  "claim": "Girls in Central, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Central, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.8,
+  "why": "29.8% in Central, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Central, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 3466512,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-copperbelt-456002",
+  "category": "Marriage",
+  "claim": "Girls in Copperbelt, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Copperbelt, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.9,
+  "why": "12.9% in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Copperbelt, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2757711,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-eastern-456012",
+  "category": "Marriage",
+  "claim": "Girls in Eastern, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Eastern, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40,
+  "why": "40.0% in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Eastern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5338316,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-luapula-456004",
+  "category": "Marriage",
+  "claim": "Girls in Luapula, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Luapula, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.1,
+  "why": "19.1% in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Luapula, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5020683,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-lusaka-456005",
+  "category": "Marriage",
+  "claim": "Girls in Lusaka, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Lusaka, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.3,
+  "why": "10.3% in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Lusaka, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1037942,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-muchinga-456011",
+  "category": "Marriage",
+  "claim": "Girls in Muchinga, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Muchinga, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.5,
+  "why": "30.5% in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Muchinga, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1529780,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-northern-456010",
+  "category": "Marriage",
+  "claim": "Girls in Northern, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Northern, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.5,
+  "why": "33.5% in Northern, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Northern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 4266139,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-north-western-456007",
+  "category": "Marriage",
+  "claim": "Girls in North-Western, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in North-Western, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.3,
+  "why": "25.3% in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in North-Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5315211,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-southern-456008",
+  "category": "Marriage",
+  "claim": "Girls in Southern, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Southern, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.1,
+  "why": "31.1% in Southern, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Southern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 970895,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zm2024dhs-western-456009",
+  "category": "Marriage",
+  "claim": "Girls in Western, Zambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Western, Zambia, how many were first married by age 18 (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.9,
+  "why": "15.9% in Western, Zambia, according to the 2024 DHS. Zambia overall: 23.9%. Across 10 regions in this survey it ranges from 10.3% (Lusaka) to 40.0% (Eastern). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 20–24 in Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZM2024DHS",
+   "dataId": 5772891,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.6,
+  "why": "19.6 years in Zambia, according to the 2024 DHS. The previous DHS (2018) found 19.1. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 612391,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-central-456001",
+  "category": "Marriage",
+  "claim": "Women in Central, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Central, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.9,
+  "why": "18.9 years in Central, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Central, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2745839,
+   "characteristicId": 456001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-copperbelt-456002",
+  "category": "Marriage",
+  "claim": "Women in Copperbelt, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Copperbelt, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.1,
+  "why": "21.1 years in Copperbelt, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Copperbelt, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 6647000,
+   "characteristicId": 456002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-eastern-456012",
+  "category": "Marriage",
+  "claim": "Women in Eastern, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Eastern, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1 years in Eastern, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Eastern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729621,
+   "characteristicId": 456012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-luapula-456004",
+  "category": "Marriage",
+  "claim": "Women in Luapula, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Luapula, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.1,
+  "why": "19.1 years in Luapula, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Luapula, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 7849668,
+   "characteristicId": 456004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-lusaka-456005",
+  "category": "Marriage",
+  "claim": "Women in Lusaka, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Lusaka, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.9,
+  "why": "20.9 years in Lusaka, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Lusaka, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 1036802,
+   "characteristicId": 456005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-muchinga-456011",
+  "category": "Marriage",
+  "claim": "Women in Muchinga, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Muchinga, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5 years in Muchinga, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Muchinga, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2745837,
+   "characteristicId": 456011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-northern-456010",
+  "category": "Marriage",
+  "claim": "Women in Northern, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Northern, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.2,
+  "why": "18.2 years in Northern, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Northern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2757713,
+   "characteristicId": 456010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-north-western-456007",
+  "category": "Marriage",
+  "claim": "Women in North-Western, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in North-Western, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1 years in North-Western, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in North-Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729651,
+   "characteristicId": 456007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-southern-456008",
+  "category": "Marriage",
+  "claim": "Women in Southern, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Southern, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.9,
+  "why": "18.9 years in Southern, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Southern, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 979954,
+   "characteristicId": 456008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zm2024dhs-western-456009",
+  "category": "Marriage",
+  "claim": "Women in Western, Zambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Western, Zambia (2024 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4 years in Western, Zambia, according to the 2024 DHS. Zambia overall: 19.6. Across 10 regions in this survey it ranges from 18.1 (Eastern) to 21.4 (Western). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZM2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 25–49 in Western, Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZM2024DHS",
+   "dataId": 2729618,
+   "characteristicId": 456009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-zm2024dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Zambia stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Zambia, how many have never married (2024 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.9,
+  "why": "33.9% in Zambia, according to the 2024 DHS. The previous DHS (2018) found 31.2%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Zambia DHS 2024 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR397/FR397.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=ZM2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women age 15–49 interviewed in Zambia; fieldwork 2024-01 to 2024-07",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "ZM2024DHS",
+   "dataId": 670626,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

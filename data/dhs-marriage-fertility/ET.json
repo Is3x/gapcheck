@@ -1,0 +1,3350 @@
+[
+ {
+  "id": "dhs-tfr-et2024dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ethiopia.",
+  "question": "How many children would the average woman in Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Ethiopia, according to the 2024-25 DHS. The previous DHS (2019) found 4.1. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 349755,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-tigray-406001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Tigray, Ethiopia.",
+  "question": "How many children would the average woman in Tigray, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Tigray, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 689016,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-afar-406002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Afar, Ethiopia.",
+  "question": "How many children would the average woman in Afar, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9 children per woman in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 5.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Afar, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822969,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-amhara-406003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Amhara, Ethiopia.",
+  "question": "How many children would the average woman in Amhara, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Amhara, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2814979,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-oromia-406004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Oromia, Ethiopia.",
+  "question": "How many children would the average woman in Oromia, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Oromia, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822965,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-somali-406005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Somali, Ethiopia.",
+  "question": "How many children would the average woman in Somali, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.5,
+  "why": "6.5 children per woman in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 5.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Somali, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830530,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-benishangul-gumuz-406006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Benishangul-Gumuz, Ethiopia.",
+  "question": "How many children would the average woman in Benishangul-Gumuz, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Benishangul-Gumuz, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830539,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-sidama-406009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sidama, Ethiopia.",
+  "question": "How many children would the average woman in Sidama, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Sidama, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822924,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-central-ethiopia-406021",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Central Ethiopia, Ethiopia.",
+  "question": "How many children would the average woman in Central Ethiopia, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Central Ethiopia, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830590,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-south-west-ethiopia-406022",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South West Ethiopia, Ethiopia.",
+  "question": "How many children would the average woman in South West Ethiopia, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in South West Ethiopia, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830576,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-south-ethiopia-406023",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South Ethiopia, Ethiopia.",
+  "question": "How many children would the average woman in South Ethiopia, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in South Ethiopia, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830572,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-gambela-406012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gambela, Ethiopia.",
+  "question": "How many children would the average woman in Gambela, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Gambela, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822943,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-harari-406013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Harari, Ethiopia.",
+  "question": "How many children would the average woman in Harari, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Harari, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2814989,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-addis-ababa-406014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Addis Ababa, Ethiopia.",
+  "question": "How many children would the average woman in Addis Ababa, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Addis Ababa, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830564,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-et2024dhs-dire-dawa-406015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Dire Dawa, Ethiopia.",
+  "question": "How many children would the average woman in Dire Dawa, Ethiopia have over her lifetime at current birth rates (total fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 4.0. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 6.5 (Somali). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Dire Dawa, Ethiopia; rate for the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2803559,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 349935,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-tigray-406001",
+  "category": "Fertility",
+  "claim": "Women in Tigray, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Tigray, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Tigray, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 689030,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-afar-406002",
+  "category": "Fertility",
+  "claim": "Women in Afar, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Afar, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children per woman in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 5.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Afar, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823253,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-amhara-406003",
+  "category": "Fertility",
+  "claim": "Women in Amhara, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Amhara, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 3.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Amhara, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2815228,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-oromia-406004",
+  "category": "Fertility",
+  "claim": "Women in Oromia, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Oromia, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Oromia, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823282,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-somali-406005",
+  "category": "Fertility",
+  "claim": "Women in Somali, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Somali, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children per woman in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 6.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Somali, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2831160,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-benishangul-gumuz-406006",
+  "category": "Fertility",
+  "claim": "Women in Benishangul-Gumuz, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Benishangul-Gumuz, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Benishangul-Gumuz, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2831142,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-sidama-406009",
+  "category": "Fertility",
+  "claim": "Women in Sidama, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sidama, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Sidama, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823308,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-central-ethiopia-406021",
+  "category": "Fertility",
+  "claim": "Women in Central Ethiopia, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Central Ethiopia, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Central Ethiopia, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2831145,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-south-west-ethiopia-406022",
+  "category": "Fertility",
+  "claim": "Women in South West Ethiopia, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South West Ethiopia, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in South West Ethiopia, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2831143,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-south-ethiopia-406023",
+  "category": "Fertility",
+  "claim": "Women in South Ethiopia, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South Ethiopia, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in South Ethiopia, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2831151,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-gambela-406012",
+  "category": "Fertility",
+  "claim": "Women in Gambela, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gambela, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Gambela, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823257,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-harari-406013",
+  "category": "Fertility",
+  "claim": "Women in Harari, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Harari, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 3.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Harari, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2815221,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-addis-ababa-406014",
+  "category": "Fertility",
+  "claim": "Women in Addis Ababa, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Addis Ababa, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Addis Ababa, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2831152,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-et2024dhs-dire-dawa-406015",
+  "category": "Fertility",
+  "claim": "Women in Dire Dawa, Ethiopia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Dire Dawa, Ethiopia have (wanted fertility rate, 2024-25 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 3.6. Across 14 regions in this survey it ranges from 2.3 (Addis Ababa) to 5.4 (Afar). Actual total fertility rate in the same survey: 3.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Dire Dawa, Ethiopia; births in the three years before the survey; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2803697,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-et2024dhs-national",
+  "category": "Children",
+  "claim": "Women in Ethiopia don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Ethiopia (2024-25 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1 children (ideal) in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 4.5. Men’s average ideal in the same survey: 5.2. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 in Ethiopia who gave a numeric answer; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "ET2024DHS",
+   "dataId": 468160,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-et2024dhs-national",
+  "category": "Children",
+  "claim": "Men in Ethiopia all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Ethiopia (2024-25 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2 children (ideal) in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 4.6. Women’s average ideal in the same survey: 5.1. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Men age 15–49 in Ethiopia who gave a numeric answer; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "ET2024DHS",
+   "dataId": 349917,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-national",
+  "category": "Children",
+  "claim": "Married women in Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.3,
+  "why": "19.3% in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 36.7%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 17.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 131261,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-tigray-406001",
+  "category": "Children",
+  "claim": "Married women in Tigray, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Tigray, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5% in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 10.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Tigray, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 519096,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-afar-406002",
+  "category": "Children",
+  "claim": "Married women in Afar, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Afar, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.5,
+  "why": "11.5% in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 1.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Afar, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 1124166,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-amhara-406003",
+  "category": "Children",
+  "claim": "Married women in Amhara, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Amhara, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.4,
+  "why": "22.4% in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 13.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Amhara, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2815096,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-oromia-406004",
+  "category": "Children",
+  "claim": "Married women in Oromia, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Oromia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.8,
+  "why": "16.8% in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 21.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Oromia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823152,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-somali-406005",
+  "category": "Children",
+  "claim": "Married women in Somali, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Somali, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0% in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 6.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Somali, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6825695,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-benishangul-gumuz-406006",
+  "category": "Children",
+  "claim": "Married women in Benishangul-Gumuz, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Benishangul-Gumuz, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.7,
+  "why": "13.7% in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 7.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Benishangul-Gumuz, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 7189702,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-sidama-406009",
+  "category": "Children",
+  "claim": "Married women in Sidama, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sidama, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.9,
+  "why": "30.9% in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 25.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Sidama, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823116,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-central-ethiopia-406021",
+  "category": "Children",
+  "claim": "Married women in Central Ethiopia, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Central Ethiopia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.9,
+  "why": "16.9% in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 15.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Central Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830873,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-south-west-ethiopia-406022",
+  "category": "Children",
+  "claim": "Married women in South West Ethiopia, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South West Ethiopia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.5,
+  "why": "30.5% in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 24.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in South West Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6288832,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-south-ethiopia-406023",
+  "category": "Children",
+  "claim": "Married women in South Ethiopia, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South Ethiopia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.6,
+  "why": "18.6% in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 17.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in South Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830866,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-gambela-406012",
+  "category": "Children",
+  "claim": "Married women in Gambela, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gambela, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.3,
+  "why": "16.3% in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 8.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Gambela, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823117,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-harari-406013",
+  "category": "Children",
+  "claim": "Married women in Harari, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Harari, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.2,
+  "why": "23.2% in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 13.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Harari, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6972867,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-addis-ababa-406014",
+  "category": "Children",
+  "claim": "Married women in Addis Ababa, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Addis Ababa, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4% in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 13.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Addis Ababa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 3649376,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-et2024dhs-dire-dawa-406015",
+  "category": "Children",
+  "claim": "Married women in Dire Dawa, Ethiopia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Dire Dawa, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.8,
+  "why": "19.8% in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 19.3%. Across 14 regions in this survey it ranges from 6.0% (Somali) to 30.9% (Sidama). Currently married men, same survey: 15.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union women in Dire Dawa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6556893,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-national",
+  "category": "Children",
+  "claim": "Married men in Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 26.8%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 19.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 349888,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-tigray-406001",
+  "category": "Children",
+  "claim": "Married men in Tigray, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Tigray, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.7,
+  "why": "10.7% in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 21.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Tigray, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 1327506,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-afar-406002",
+  "category": "Children",
+  "claim": "Married men in Afar, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Afar, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3% in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 11.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Afar, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 1124462,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-amhara-406003",
+  "category": "Children",
+  "claim": "Married men in Amhara, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Amhara, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.4,
+  "why": "13.4% in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 22.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Amhara, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6972879,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-oromia-406004",
+  "category": "Children",
+  "claim": "Married men in Oromia, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Oromia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8% in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 16.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Oromia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823170,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-somali-406005",
+  "category": "Children",
+  "claim": "Married men in Somali, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Somali, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.6,
+  "why": "6.6% in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 6.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Somali, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 107802,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-benishangul-gumuz-406006",
+  "category": "Children",
+  "claim": "Married men in Benishangul-Gumuz, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Benishangul-Gumuz, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.8,
+  "why": "7.8% in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 13.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Benishangul-Gumuz, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 7123894,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-sidama-406009",
+  "category": "Children",
+  "claim": "Married men in Sidama, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sidama, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.6,
+  "why": "25.6% in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 30.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Sidama, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823166,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-central-ethiopia-406021",
+  "category": "Children",
+  "claim": "Married men in Central Ethiopia, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Central Ethiopia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.7,
+  "why": "15.7% in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 16.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Central Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830948,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-south-west-ethiopia-406022",
+  "category": "Children",
+  "claim": "Married men in South West Ethiopia, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in South West Ethiopia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.5,
+  "why": "24.5% in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 30.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in South West Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6993683,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-south-ethiopia-406023",
+  "category": "Children",
+  "claim": "Married men in South Ethiopia, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in South Ethiopia, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 18.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in South Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830953,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-gambela-406012",
+  "category": "Children",
+  "claim": "Married men in Gambela, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gambela, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8,
+  "why": "8.0% in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 16.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Gambela, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823183,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-harari-406013",
+  "category": "Children",
+  "claim": "Married men in Harari, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Harari, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 23.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Harari, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 2815124,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-addis-ababa-406014",
+  "category": "Children",
+  "claim": "Married men in Addis Ababa, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Addis Ababa, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 19.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Addis Ababa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 6825696,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-et2024dhs-dire-dawa-406015",
+  "category": "Children",
+  "claim": "Married men in Dire Dawa, Ethiopia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Dire Dawa, Ethiopia, how many want no more children or are sterilised (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.7,
+  "why": "15.7% in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 17.6%. Across 14 regions in this survey it ranges from 1.3% (Afar) to 25.6% (Sidama). Currently married women, same survey: 19.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Currently married or in-union men in Dire Dawa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ET2024DHS",
+   "dataId": 361401,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.9,
+  "why": "9.9% in Ethiopia, according to the 2024-25 DHS. The previous DHS (2019) found 13.4%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 97344,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-tigray-406001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Tigray, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Tigray, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.9,
+  "why": "10.9% in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Tigray, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 711256,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-afar-406002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Afar, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Afar, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23,
+  "why": "23.0% in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Afar, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 1345634,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-amhara-406003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Amhara, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Amhara, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.3,
+  "why": "6.3% in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Amhara, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 5452724,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-oromia-406004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Oromia, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Oromia, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Oromia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2823056,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-somali-406005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Somali, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Somali, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Somali, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 25037,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-benishangul-gumuz-406006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Benishangul-Gumuz, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Benishangul-Gumuz, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.5,
+  "why": "12.5% in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Benishangul-Gumuz, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 4890862,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-sidama-406009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sidama, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Sidama, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8% in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Sidama, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 5859026,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-central-ethiopia-406021",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Central Ethiopia, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Central Ethiopia, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.2,
+  "why": "7.2% in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Central Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830695,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-south-west-ethiopia-406022",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South West Ethiopia, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in South West Ethiopia, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9% in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in South West Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 5492695,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-south-ethiopia-406023",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South Ethiopia, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in South Ethiopia, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.7,
+  "why": "10.7% in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in South Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 2830688,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-gambela-406012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gambela, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Gambela, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.2,
+  "why": "13.2% in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Gambela, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 7502710,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-harari-406013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Harari, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Harari, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Harari, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 3753690,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-addis-ababa-406014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Addis Ababa, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Addis Ababa, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1% in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Addis Ababa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 3832598,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-et2024dhs-dire-dawa-406015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Dire Dawa, Ethiopia.",
+  "question": "Out of 100 teenage girls (15–19) in Dire Dawa, Ethiopia, how many have already begun childbearing (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.5,
+  "why": "9.5% in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 9.9%. Across 14 regions in this survey it ranges from 2.1% (Addis Ababa) to 23.0% (Afar). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–19 in Dire Dawa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ET2024DHS",
+   "dataId": 5163498,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.8,
+  "why": "31.8% in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 40.3%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 402325,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-tigray-406001",
+  "category": "Marriage",
+  "claim": "Girls in Tigray, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Tigray, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.4,
+  "why": "31.4% in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Tigray, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 690186,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-afar-406002",
+  "category": "Marriage",
+  "claim": "Girls in Afar, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Afar, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.3,
+  "why": "64.3% in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Afar, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 7912587,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-amhara-406003",
+  "category": "Marriage",
+  "claim": "Girls in Amhara, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Amhara, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.9,
+  "why": "31.9% in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Amhara, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 3324359,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-oromia-406004",
+  "category": "Marriage",
+  "claim": "Girls in Oromia, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Oromia, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.6,
+  "why": "37.6% in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Oromia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 7176859,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-somali-406005",
+  "category": "Marriage",
+  "claim": "Girls in Somali, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Somali, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.1,
+  "why": "43.1% in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Somali, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 6692486,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-benishangul-gumuz-406006",
+  "category": "Marriage",
+  "claim": "Girls in Benishangul-Gumuz, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Benishangul-Gumuz, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.2,
+  "why": "37.2% in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Benishangul-Gumuz, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 4437852,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-sidama-406009",
+  "category": "Marriage",
+  "claim": "Girls in Sidama, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sidama, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9% in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Sidama, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 507709,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-central-ethiopia-406021",
+  "category": "Marriage",
+  "claim": "Girls in Central Ethiopia, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Central Ethiopia, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.3,
+  "why": "16.3% in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Central Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 7812013,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-south-west-ethiopia-406022",
+  "category": "Marriage",
+  "claim": "Girls in South West Ethiopia, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South West Ethiopia, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.6,
+  "why": "24.6% in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in South West Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 3330718,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-south-ethiopia-406023",
+  "category": "Marriage",
+  "claim": "Girls in South Ethiopia, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South Ethiopia, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.4,
+  "why": "31.4% in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in South Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 7132609,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-gambela-406012",
+  "category": "Marriage",
+  "claim": "Girls in Gambela, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Gambela, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.4,
+  "why": "47.4% in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Gambela, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 6492894,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-harari-406013",
+  "category": "Marriage",
+  "claim": "Girls in Harari, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Harari, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.5,
+  "why": "31.5% in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Harari, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 4139843,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-addis-ababa-406014",
+  "category": "Marriage",
+  "claim": "Girls in Addis Ababa, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Addis Ababa, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.2,
+  "why": "9.2% in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Addis Ababa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829454,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-et2024dhs-dire-dawa-406015",
+  "category": "Marriage",
+  "claim": "Girls in Dire Dawa, Ethiopia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Dire Dawa, Ethiopia, how many were first married by age 18 (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.4,
+  "why": "30.4% in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 31.8%. Across 14 regions in this survey it ranges from 9.2% (Addis Ababa) to 64.3% (Afar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 20–24 in Dire Dawa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ET2024DHS",
+   "dataId": 3598606,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1 years in Ethiopia, according to the 2024-25 DHS. The previous DHS (2016) found 17.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 349594,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-tigray-406001",
+  "category": "Marriage",
+  "claim": "Women in Tigray, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Tigray, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7 years in Tigray, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Tigray, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 689054,
+   "characteristicId": 406001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-afar-406002",
+  "category": "Marriage",
+  "claim": "Women in Afar, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Afar, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.7,
+  "why": "16.7 years in Afar, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Afar, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822345,
+   "characteristicId": 406002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-amhara-406003",
+  "category": "Marriage",
+  "claim": "Women in Amhara, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Amhara, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.7,
+  "why": "16.7 years in Amhara, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Amhara, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2814499,
+   "characteristicId": 406003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-oromia-406004",
+  "category": "Marriage",
+  "claim": "Women in Oromia, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Oromia, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8 years in Oromia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Oromia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822412,
+   "characteristicId": 406004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-somali-406005",
+  "category": "Marriage",
+  "claim": "Women in Somali, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Somali, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0 years in Somali, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Somali, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829867,
+   "characteristicId": 406005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-benishangul-gumuz-406006",
+  "category": "Marriage",
+  "claim": "Women in Benishangul-Gumuz, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Benishangul-Gumuz, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.9,
+  "why": "16.9 years in Benishangul-Gumuz, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Benishangul-Gumuz, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829808,
+   "characteristicId": 406006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-sidama-406009",
+  "category": "Marriage",
+  "claim": "Women in Sidama, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sidama, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3 years in Sidama, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Sidama, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822439,
+   "characteristicId": 406009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-central-ethiopia-406021",
+  "category": "Marriage",
+  "claim": "Women in Central Ethiopia, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Central Ethiopia, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.7,
+  "why": "19.7 years in Central Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Central Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829829,
+   "characteristicId": 406021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-south-west-ethiopia-406022",
+  "category": "Marriage",
+  "claim": "Women in South West Ethiopia, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South West Ethiopia, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.6,
+  "why": "18.6 years in South West Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in South West Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829835,
+   "characteristicId": 406022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-south-ethiopia-406023",
+  "category": "Marriage",
+  "claim": "Women in South Ethiopia, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South Ethiopia, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.1,
+  "why": "19.1 years in South Ethiopia, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in South Ethiopia, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829863,
+   "characteristicId": 406023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-gambela-406012",
+  "category": "Marriage",
+  "claim": "Women in Gambela, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Gambela, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4 years in Gambela, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Gambela, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2822443,
+   "characteristicId": 406012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-harari-406013",
+  "category": "Marriage",
+  "claim": "Women in Harari, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Harari, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.6,
+  "why": "18.6 years in Harari, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Harari, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2814548,
+   "characteristicId": 406013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-addis-ababa-406014",
+  "category": "Marriage",
+  "claim": "Women in Addis Ababa, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Addis Ababa, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.4,
+  "why": "23.4 years in Addis Ababa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Addis Ababa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2829855,
+   "characteristicId": 406014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-et2024dhs-dire-dawa-406015",
+  "category": "Marriage",
+  "claim": "Women in Dire Dawa, Ethiopia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Dire Dawa, Ethiopia (2024-25 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.7,
+  "why": "19.7 years in Dire Dawa, Ethiopia, according to the 2024-25 DHS. Ethiopia overall: 18.1. Across 14 regions in this survey it ranges from 16.7 (Afar) to 23.4 (Addis Ababa). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ET2024DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 25–49 in Dire Dawa, Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ET2024DHS",
+   "dataId": 2803502,
+   "characteristicId": 406015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-et2024dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Ethiopia stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Ethiopia, how many have never married (2024-25 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.5,
+  "why": "29.5% in Ethiopia, according to the 2024-25 DHS. The previous DHS (2019) found 26.2%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Ethiopia DHS 2024-25 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR399/FR399.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=ET2024DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2024-25",
+  "population": "Women age 15–49 interviewed in Ethiopia; fieldwork 2024-08 to 2025-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "ET2024DHS",
+   "dataId": 404549,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

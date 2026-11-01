@@ -1,0 +1,2699 @@
+[
+ {
+  "id": "dhs-tfr-nm2013dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Namibia.",
+  "question": "How many children would the average woman in Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 294130,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-omusati-435002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Omusati, Namibia.",
+  "question": "How many children would the average woman in Omusati, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Omusati, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Omusati, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2181234,
+   "characteristicId": 435002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-ohangwena-435003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ohangwena, Namibia.",
+  "question": "How many children would the average woman in Ohangwena, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3 children per woman in Ohangwena, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 4.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Ohangwena, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2181265,
+   "characteristicId": 435003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-oshana-435004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Oshana, Namibia.",
+  "question": "How many children would the average woman in Oshana, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Oshana, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 2.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Oshana, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 704934,
+   "characteristicId": 435004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-oshikoto-435005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Oshikoto, Namibia.",
+  "question": "How many children would the average woman in Oshikoto, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Oshikoto, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Oshikoto, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2198424,
+   "characteristicId": 435005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-kunene-435006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kunene, Namibia.",
+  "question": "How many children would the average woman in Kunene, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Kunene, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Kunene, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 7670860,
+   "characteristicId": 435006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-zambezi-435008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Zambezi, Namibia.",
+  "question": "How many children would the average woman in Zambezi, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Zambezi, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Zambezi, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2189985,
+   "characteristicId": 435008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-kavango-435009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kavango, Namibia.",
+  "question": "How many children would the average woman in Kavango, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Kavango, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Kavango, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2198488,
+   "characteristicId": 435009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-omaheke-435012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Omaheke, Namibia.",
+  "question": "How many children would the average woman in Omaheke, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Omaheke, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Omaheke, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 5780938,
+   "characteristicId": 435012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-otjozondjupa-435013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Otjozondjupa, Namibia.",
+  "question": "How many children would the average woman in Otjozondjupa, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Otjozondjupa, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Otjozondjupa, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2181202,
+   "characteristicId": 435013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-erongo-435014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Erongo, Namibia.",
+  "question": "How many children would the average woman in Erongo, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Erongo, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 2.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Erongo, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2198468,
+   "characteristicId": 435014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-khomas-435015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Khomas, Namibia.",
+  "question": "How many children would the average woman in Khomas, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Khomas, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Khomas, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2189995,
+   "characteristicId": 435015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-hardap-435017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Hardap, Namibia.",
+  "question": "How many children would the average woman in Hardap, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Hardap, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Hardap, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2198111,
+   "characteristicId": 435017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-nm2013dhs-karas-435018",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Karas, Namibia.",
+  "question": "How many children would the average woman in Karas, Namibia have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Karas, Namibia, according to the 2013 DHS. Namibia overall: 3.6. Across 13 regions in this survey it ranges from 2.6 (Khomas) to 5.3 (Ohangwena). Wanted fertility rate in the same survey: 2.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Karas, Namibia; rate for the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2198097,
+   "characteristicId": 435018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 2.7. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 373175,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-omusati-435002",
+  "category": "Fertility",
+  "claim": "Women in Omusati, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Omusati, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Omusati, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Omusati, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053661,
+   "characteristicId": 435002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-ohangwena-435003",
+  "category": "Fertility",
+  "claim": "Women in Ohangwena, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ohangwena, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Ohangwena, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 5.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Ohangwena, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053674,
+   "characteristicId": 435003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-oshana-435004",
+  "category": "Fertility",
+  "claim": "Women in Oshana, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Oshana, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Oshana, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 2.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Oshana, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 705167,
+   "characteristicId": 435004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-oshikoto-435005",
+  "category": "Fertility",
+  "claim": "Women in Oshikoto, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Oshikoto, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Oshikoto, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Oshikoto, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045423,
+   "characteristicId": 435005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-kunene-435006",
+  "category": "Fertility",
+  "claim": "Women in Kunene, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kunene, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Kunene, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Kunene, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 7670378,
+   "characteristicId": 435006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-zambezi-435008",
+  "category": "Fertility",
+  "claim": "Women in Zambezi, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Zambezi, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Zambezi, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Zambezi, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3039510,
+   "characteristicId": 435008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-kavango-435009",
+  "category": "Fertility",
+  "claim": "Women in Kavango, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kavango, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Kavango, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Kavango, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045441,
+   "characteristicId": 435009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-omaheke-435012",
+  "category": "Fertility",
+  "claim": "Women in Omaheke, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Omaheke, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Omaheke, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Omaheke, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 5780119,
+   "characteristicId": 435012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-otjozondjupa-435013",
+  "category": "Fertility",
+  "claim": "Women in Otjozondjupa, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Otjozondjupa, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Otjozondjupa, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 4.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Otjozondjupa, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053638,
+   "characteristicId": 435013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-erongo-435014",
+  "category": "Fertility",
+  "claim": "Women in Erongo, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Erongo, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in Erongo, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 2.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Erongo, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045409,
+   "characteristicId": 435014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-khomas-435015",
+  "category": "Fertility",
+  "claim": "Women in Khomas, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Khomas, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Khomas, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Khomas, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3039491,
+   "characteristicId": 435015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-hardap-435017",
+  "category": "Fertility",
+  "claim": "Women in Hardap, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Hardap, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Hardap, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 3.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Hardap, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3060897,
+   "characteristicId": 435017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-nm2013dhs-karas-435018",
+  "category": "Fertility",
+  "claim": "Women in Karas, Namibia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Karas, Namibia have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Karas, Namibia, according to the 2013 DHS. Namibia overall: 2.9. Across 13 regions in this survey it ranges from 2.3 (Khomas) to 4.4 (Ohangwena). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Karas, Namibia; births in the three years before the survey; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3060919,
+   "characteristicId": 435018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-nm2013dhs-national",
+  "category": "Children",
+  "claim": "Women in Namibia don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Namibia (2013 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children (ideal) in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 3.1. Men’s average ideal in the same survey: 3.9. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Namibia who gave a numeric answer; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "NM2013DHS",
+   "dataId": 732285,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-nm2013dhs-national",
+  "category": "Children",
+  "claim": "Men in Namibia all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Namibia (2013 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children (ideal) in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 3.9. Women’s average ideal in the same survey: 3.2. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Men age 15–49 in Namibia who gave a numeric answer; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "NM2013DHS",
+   "dataId": 373179,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-national",
+  "category": "Children",
+  "claim": "Married women in Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52,
+  "why": "52.0% in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 59.6%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 41.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 373148,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-omusati-435002",
+  "category": "Children",
+  "claim": "Married women in Omusati, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Omusati, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.8,
+  "why": "52.8% in Omusati, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 38.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Omusati, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053563,
+   "characteristicId": 435002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-ohangwena-435003",
+  "category": "Children",
+  "claim": "Married women in Ohangwena, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ohangwena, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.8,
+  "why": "56.8% in Ohangwena, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 45.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Ohangwena, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 7618457,
+   "characteristicId": 435003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-oshana-435004",
+  "category": "Children",
+  "claim": "Married women in Oshana, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Oshana, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.7,
+  "why": "55.7% in Oshana, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 37.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Oshana, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053534,
+   "characteristicId": 435004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-oshikoto-435005",
+  "category": "Children",
+  "claim": "Married women in Oshikoto, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Oshikoto, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.6,
+  "why": "59.6% in Oshikoto, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 42.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Oshikoto, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045334,
+   "characteristicId": 435005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-kunene-435006",
+  "category": "Children",
+  "claim": "Married women in Kunene, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kunene, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.3,
+  "why": "61.3% in Kunene, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 45.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Kunene, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 942789,
+   "characteristicId": 435006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-zambezi-435008",
+  "category": "Children",
+  "claim": "Married women in Zambezi, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Zambezi, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.4,
+  "why": "34.4% in Zambezi, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 21.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Zambezi, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 206094,
+   "characteristicId": 435008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-kavango-435009",
+  "category": "Children",
+  "claim": "Married women in Kavango, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kavango, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.5,
+  "why": "42.5% in Kavango, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 37.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Kavango, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045340,
+   "characteristicId": 435009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-omaheke-435012",
+  "category": "Children",
+  "claim": "Married women in Omaheke, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Omaheke, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 66.4,
+  "why": "66.4% in Omaheke, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 58.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Omaheke, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053520,
+   "characteristicId": 435012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-otjozondjupa-435013",
+  "category": "Children",
+  "claim": "Married women in Otjozondjupa, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Otjozondjupa, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.1,
+  "why": "60.1% in Otjozondjupa, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 36.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Otjozondjupa, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 7215836,
+   "characteristicId": 435013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-erongo-435014",
+  "category": "Children",
+  "claim": "Married women in Erongo, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Erongo, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.1,
+  "why": "52.1% in Erongo, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 40.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Erongo, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045323,
+   "characteristicId": 435014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-khomas-435015",
+  "category": "Children",
+  "claim": "Married women in Khomas, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Khomas, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48,
+  "why": "48.0% in Khomas, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 45.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Khomas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 238900,
+   "characteristicId": 435015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-hardap-435017",
+  "category": "Children",
+  "claim": "Married women in Hardap, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Hardap, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.8,
+  "why": "64.8% in Hardap, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 57.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Hardap, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 813449,
+   "characteristicId": 435017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-nm2013dhs-karas-435018",
+  "category": "Children",
+  "claim": "Married women in Karas, Namibia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Karas, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61,
+  "why": "61.0% in Karas, Namibia, according to the 2013 DHS. Namibia overall: 52.0%. Across 13 regions in this survey it ranges from 34.4% (Zambezi) to 66.4% (Omaheke). Currently married men, same survey: 43.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Karas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 1441257,
+   "characteristicId": 435018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-national",
+  "category": "Children",
+  "claim": "Married men in Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.5,
+  "why": "41.5% in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 46.9%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 52.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 803801,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-omusati-435002",
+  "category": "Children",
+  "claim": "Married men in Omusati, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Omusati, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38,
+  "why": "38.0% in Omusati, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 52.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Omusati, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053526,
+   "characteristicId": 435002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-ohangwena-435003",
+  "category": "Children",
+  "claim": "Married men in Ohangwena, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ohangwena, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.2,
+  "why": "45.2% in Ohangwena, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 56.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Ohangwena, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 386589,
+   "characteristicId": 435003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-oshana-435004",
+  "category": "Children",
+  "claim": "Married men in Oshana, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Oshana, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37,
+  "why": "37.0% in Oshana, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 55.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Oshana, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053584,
+   "characteristicId": 435004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-oshikoto-435005",
+  "category": "Children",
+  "claim": "Married men in Oshikoto, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Oshikoto, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42,
+  "why": "42.0% in Oshikoto, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 59.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Oshikoto, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 6711659,
+   "characteristicId": 435005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-kunene-435006",
+  "category": "Children",
+  "claim": "Married men in Kunene, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kunene, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.9,
+  "why": "45.9% in Kunene, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 61.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Kunene, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 941477,
+   "characteristicId": 435006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-zambezi-435008",
+  "category": "Children",
+  "claim": "Married men in Zambezi, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Zambezi, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0% in Zambezi, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 34.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Zambezi, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 5390447,
+   "characteristicId": 435008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-kavango-435009",
+  "category": "Children",
+  "claim": "Married men in Kavango, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kavango, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.8,
+  "why": "37.8% in Kavango, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 42.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Kavango, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 575612,
+   "characteristicId": 435009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-omaheke-435012",
+  "category": "Children",
+  "claim": "Married men in Omaheke, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Omaheke, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.5,
+  "why": "58.5% in Omaheke, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 66.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Omaheke, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 7618476,
+   "characteristicId": 435012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-otjozondjupa-435013",
+  "category": "Children",
+  "claim": "Married men in Otjozondjupa, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Otjozondjupa, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36,
+  "why": "36.0% in Otjozondjupa, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 60.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Otjozondjupa, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3053592,
+   "characteristicId": 435013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-erongo-435014",
+  "category": "Children",
+  "claim": "Married men in Erongo, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Erongo, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.3,
+  "why": "40.3% in Erongo, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 52.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Erongo, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3045350,
+   "characteristicId": 435014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-khomas-435015",
+  "category": "Children",
+  "claim": "Married men in Khomas, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Khomas, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.4,
+  "why": "45.4% in Khomas, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 48.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Khomas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 5090951,
+   "characteristicId": 435015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-hardap-435017",
+  "category": "Children",
+  "claim": "Married men in Hardap, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Hardap, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.2,
+  "why": "57.2% in Hardap, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 64.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Hardap, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 813535,
+   "characteristicId": 435017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-nm2013dhs-karas-435018",
+  "category": "Children",
+  "claim": "Married men in Karas, Namibia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Karas, Namibia, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.4,
+  "why": "43.4% in Karas, Namibia, according to the 2013 DHS. Namibia overall: 41.5%. Across 13 regions in this survey it ranges from 21.0% (Zambezi) to 58.5% (Omaheke). Currently married women, same survey: 61.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union men in Karas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "NM2013DHS",
+   "dataId": 3060876,
+   "characteristicId": 435018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.6,
+  "why": "18.6% in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 15.4%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 294183,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-omusati-435002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Omusati, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Omusati, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.1,
+  "why": "11.1% in Omusati, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Omusati, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 4219790,
+   "characteristicId": 435002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-ohangwena-435003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ohangwena, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Ohangwena, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7% in Ohangwena, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Ohangwena, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 6695495,
+   "characteristicId": 435003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-oshana-435004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Oshana, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Oshana, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9,
+  "why": "9.0% in Oshana, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Oshana, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 706878,
+   "characteristicId": 435004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-oshikoto-435005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Oshikoto, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Oshikoto, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.2,
+  "why": "13.2% in Oshikoto, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Oshikoto, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 2198607,
+   "characteristicId": 435005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-kunene-435006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kunene, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Kunene, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.9,
+  "why": "38.9% in Kunene, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Kunene, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 3504990,
+   "characteristicId": 435006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-zambezi-435008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Zambezi, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Zambezi, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.1,
+  "why": "28.1% in Zambezi, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Zambezi, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 7195048,
+   "characteristicId": 435008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-kavango-435009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kavango, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Kavango, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.4,
+  "why": "34.4% in Kavango, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Kavango, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 4742242,
+   "characteristicId": 435009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-omaheke-435012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Omaheke, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Omaheke, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.3,
+  "why": "36.3% in Omaheke, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Omaheke, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 102777,
+   "characteristicId": 435012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-otjozondjupa-435013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Otjozondjupa, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Otjozondjupa, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.6,
+  "why": "23.6% in Otjozondjupa, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Otjozondjupa, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 5628462,
+   "characteristicId": 435013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-erongo-435014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Erongo, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Erongo, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.2,
+  "why": "15.2% in Erongo, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Erongo, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 6140766,
+   "characteristicId": 435014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-khomas-435015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Khomas, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Khomas, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.3,
+  "why": "12.3% in Khomas, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Khomas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 398425,
+   "characteristicId": 435015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-hardap-435017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Hardap, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Hardap, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.3,
+  "why": "19.3% in Hardap, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Hardap, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 6843214,
+   "characteristicId": 435017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-nm2013dhs-karas-435018",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Karas, Namibia.",
+  "question": "Out of 100 teenage girls (15–19) in Karas, Namibia, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Karas, Namibia, according to the 2013 DHS. Namibia overall: 18.6%. Across 13 regions in this survey it ranges from 9.0% (Oshana) to 38.9% (Kunene). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Karas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "NM2013DHS",
+   "dataId": 7080810,
+   "characteristicId": 435018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.9,
+  "why": "6.9% in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 8.5%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 441848,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-omusati-435002",
+  "category": "Marriage",
+  "claim": "Girls in Omusati, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Omusati, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1,
+  "why": "1.0% in Omusati, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Omusati, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 6445638,
+   "characteristicId": 435002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-ohangwena-435003",
+  "category": "Marriage",
+  "claim": "Girls in Ohangwena, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ohangwena, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3% in Ohangwena, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Ohangwena, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 7904454,
+   "characteristicId": 435003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-oshana-435004",
+  "category": "Marriage",
+  "claim": "Girls in Oshana, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Oshana, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2% in Oshana, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Oshana, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 731676,
+   "characteristicId": 435004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-oshikoto-435005",
+  "category": "Marriage",
+  "claim": "Girls in Oshikoto, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Oshikoto, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9% in Oshikoto, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Oshikoto, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 7661885,
+   "characteristicId": 435005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-kunene-435006",
+  "category": "Marriage",
+  "claim": "Girls in Kunene, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kunene, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.3,
+  "why": "14.3% in Kunene, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Kunene, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 4146405,
+   "characteristicId": 435006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-zambezi-435008",
+  "category": "Marriage",
+  "claim": "Girls in Zambezi, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Zambezi, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.2,
+  "why": "14.2% in Zambezi, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Zambezi, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 1747631,
+   "characteristicId": 435008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-kavango-435009",
+  "category": "Marriage",
+  "claim": "Girls in Kavango, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kavango, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24,
+  "why": "24.0% in Kavango, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Kavango, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 6539334,
+   "characteristicId": 435009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-omaheke-435012",
+  "category": "Marriage",
+  "claim": "Girls in Omaheke, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Omaheke, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8% in Omaheke, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Omaheke, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 7327710,
+   "characteristicId": 435012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-otjozondjupa-435013",
+  "category": "Marriage",
+  "claim": "Girls in Otjozondjupa, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Otjozondjupa, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.2,
+  "why": "15.2% in Otjozondjupa, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Otjozondjupa, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 7818819,
+   "characteristicId": 435013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-erongo-435014",
+  "category": "Marriage",
+  "claim": "Girls in Erongo, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Erongo, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8% in Erongo, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Erongo, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 5017591,
+   "characteristicId": 435014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-khomas-435015",
+  "category": "Marriage",
+  "claim": "Girls in Khomas, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Khomas, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0% in Khomas, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Khomas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 3868882,
+   "characteristicId": 435015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-hardap-435017",
+  "category": "Marriage",
+  "claim": "Girls in Hardap, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Hardap, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.4,
+  "why": "11.4% in Hardap, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Hardap, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 4410987,
+   "characteristicId": 435017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-nm2013dhs-karas-435018",
+  "category": "Marriage",
+  "claim": "Girls in Karas, Namibia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Karas, Namibia, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.4,
+  "why": "7.4% in Karas, Namibia, according to the 2013 DHS. Namibia overall: 6.9%. Across 13 regions in this survey it ranges from 1.0% (Omusati) to 24.0% (Kavango). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=NM2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Karas, Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "NM2013DHS",
+   "dataId": 7708829,
+   "characteristicId": 435018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-nm2013dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Namibia stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Namibia, how many have never married (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.5,
+  "why": "59.5% in Namibia, according to the 2013 DHS. The previous DHS (2006-07) found 57.9%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Namibia DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR298/FR298.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=NM2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 interviewed in Namibia; fieldwork 2013-05 to 2013-09",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "NM2013DHS",
+   "dataId": 607488,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

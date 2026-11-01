@@ -1,0 +1,2048 @@
+[
+ {
+  "id": "dhs-tfr-gm2019dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gambia.",
+  "question": "How many children would the average woman in Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 5.6. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 272896,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-banjul-533001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Banjul, Gambia.",
+  "question": "How many children would the average woman in Banjul, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Banjul, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2065520,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-kanifing-533002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kanifing, Gambia.",
+  "question": "How many children would the average woman in Kanifing, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Kanifing, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2065536,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-brikama-533003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Brikama, Gambia.",
+  "question": "How many children would the average woman in Brikama, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 3.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Brikama, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2065527,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-mansakonko-533004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mansakonko, Gambia.",
+  "question": "How many children would the average woman in Mansakonko, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children per woman in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 4.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Mansakonko, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2053753,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-kerewan-533005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kerewan, Gambia.",
+  "question": "How many children would the average woman in Kerewan, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children per woman in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 4.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Kerewan, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2046999,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-kuntaur-533006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kuntaur, Gambia.",
+  "question": "How many children would the average woman in Kuntaur, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4 children per woman in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 5.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Kuntaur, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2053857,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-janjanbureh-533007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Janjanbureh, Gambia.",
+  "question": "How many children would the average woman in Janjanbureh, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7 children per woman in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 5.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Janjanbureh, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 739581,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-gm2019dhs-basse-533008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Basse, Gambia.",
+  "question": "How many children would the average woman in Basse, Gambia have over her lifetime at current birth rates (total fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7 children per woman in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 4.4. Across 8 regions in this survey it ranges from 3.1 (Banjul) to 6.4 (Kuntaur). Wanted fertility rate in the same survey: 4.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Basse, Gambia; rate for the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 2059509,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 4.9. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 203312,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-banjul-533001",
+  "category": "Fertility",
+  "claim": "Women in Banjul, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Banjul, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Banjul, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 1280837,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-kanifing-533002",
+  "category": "Fertility",
+  "claim": "Women in Kanifing, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kanifing, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 3.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Kanifing, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 1280880,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-brikama-533003",
+  "category": "Fertility",
+  "claim": "Women in Brikama, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Brikama, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 4.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Brikama, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 1280851,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-mansakonko-533004",
+  "category": "Fertility",
+  "claim": "Women in Mansakonko, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mansakonko, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children per woman in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 5.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Mansakonko, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 1235684,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-kerewan-533005",
+  "category": "Fertility",
+  "claim": "Women in Kerewan, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kerewan, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 5.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Kerewan, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 3300468,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-kuntaur-533006",
+  "category": "Fertility",
+  "claim": "Women in Kuntaur, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kuntaur, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9 children per woman in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 6.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Kuntaur, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 1235673,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-janjanbureh-533007",
+  "category": "Fertility",
+  "claim": "Women in Janjanbureh, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Janjanbureh, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3 children per woman in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 5.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Janjanbureh, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 739504,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-gm2019dhs-basse-533008",
+  "category": "Fertility",
+  "claim": "Women in Basse, Gambia have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Basse, Gambia have (wanted fertility rate, 2019-20 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children per woman in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 4.0. Across 8 regions in this survey it ranges from 2.9 (Banjul) to 5.9 (Kuntaur). Actual total fertility rate in the same survey: 5.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Basse, Gambia; births in the three years before the survey; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "GM2019DHS",
+   "dataId": 3306220,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-gm2019dhs-national",
+  "category": "Children",
+  "claim": "Women in Gambia don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Gambia (2019-20 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8 children (ideal) in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 6.0. Men’s average ideal in the same survey: 7.6. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 in Gambia who gave a numeric answer; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "GM2019DHS",
+   "dataId": 425960,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-gm2019dhs-national",
+  "category": "Children",
+  "claim": "Men in Gambia all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Gambia (2019-20 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 7.6,
+  "why": "7.6 children (ideal) in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 7.7. Women’s average ideal in the same survey: 5.8. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Men age 15–49 in Gambia who gave a numeric answer; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "GM2019DHS",
+   "dataId": 461284,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-national",
+  "category": "Children",
+  "claim": "Married women in Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.5,
+  "why": "17.5% in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 15.8%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 4.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 832938,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-banjul-533001",
+  "category": "Children",
+  "claim": "Married women in Banjul, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Banjul, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5% in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 4.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Banjul, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 5096039,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-kanifing-533002",
+  "category": "Children",
+  "claim": "Married women in Kanifing, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kanifing, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 4.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Kanifing, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 1280765,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-brikama-533003",
+  "category": "Children",
+  "claim": "Married women in Brikama, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Brikama, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.9,
+  "why": "16.9% in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 6.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Brikama, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 6580624,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-mansakonko-533004",
+  "category": "Children",
+  "claim": "Married women in Mansakonko, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mansakonko, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.8,
+  "why": "16.8% in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 2.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Mansakonko, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 1475036,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-kerewan-533005",
+  "category": "Children",
+  "claim": "Married women in Kerewan, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kerewan, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6% in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 2.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Kerewan, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 3300402,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-kuntaur-533006",
+  "category": "Children",
+  "claim": "Married women in Kuntaur, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kuntaur, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.8,
+  "why": "15.8% in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 0.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Kuntaur, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 7888397,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-janjanbureh-533007",
+  "category": "Children",
+  "claim": "Married women in Janjanbureh, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Janjanbureh, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.8,
+  "why": "15.8% in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 1.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Janjanbureh, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 740546,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-gm2019dhs-basse-533008",
+  "category": "Children",
+  "claim": "Married women in Basse, Gambia just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Basse, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 17.5%. Across 8 regions in this survey it ranges from 15.8% (Kuntaur) to 22.6% (Kerewan). Currently married men, same survey: 0.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union women in Basse, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 6092365,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-national",
+  "category": "Children",
+  "claim": "Married men in Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3% in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 2.9%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 17.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 664075,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-banjul-533001",
+  "category": "Children",
+  "claim": "Married men in Banjul, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Banjul, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1% in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 22.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Banjul, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 7163877,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-kanifing-533002",
+  "category": "Children",
+  "claim": "Married men in Kanifing, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kanifing, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2% in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 17.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Kanifing, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 1280786,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-brikama-533003",
+  "category": "Children",
+  "claim": "Married men in Brikama, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Brikama, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4% in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 16.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Brikama, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 5099883,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-mansakonko-533004",
+  "category": "Children",
+  "claim": "Married men in Mansakonko, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mansakonko, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4% in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 16.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Mansakonko, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 1235568,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-kerewan-533005",
+  "category": "Children",
+  "claim": "Married men in Kerewan, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kerewan, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8% in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 22.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Kerewan, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 96835,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-kuntaur-533006",
+  "category": "Children",
+  "claim": "Married men in Kuntaur, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kuntaur, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.6,
+  "why": "0.6% in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 15.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Kuntaur, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 1329971,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-janjanbureh-533007",
+  "category": "Children",
+  "claim": "Married men in Janjanbureh, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Janjanbureh, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9% in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 15.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Janjanbureh, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 740625,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-gm2019dhs-basse-533008",
+  "category": "Children",
+  "claim": "Married men in Basse, Gambia never want to stop having kids.",
+  "question": "Out of 100 currently married men in Basse, Gambia, how many want no more children or are sterilised (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.4,
+  "why": "0.4% in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 4.3%. Across 8 regions in this survey it ranges from 0.4% (Basse) to 6.4% (Brikama). Currently married women, same survey: 17.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Currently married or in-union men in Basse, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "GM2019DHS",
+   "dataId": 1550337,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 17.5%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 581116,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-banjul-533001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Banjul, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Banjul, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.1,
+  "why": "10.1% in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Banjul, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 477641,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-kanifing-533002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kanifing, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Kanifing, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.3,
+  "why": "12.3% in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Kanifing, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 6002904,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-brikama-533003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Brikama, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Brikama, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.4,
+  "why": "9.4% in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Brikama, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 6418075,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-mansakonko-533004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mansakonko, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Mansakonko, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Mansakonko, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 4746033,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-kerewan-533005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kerewan, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Kerewan, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.7,
+  "why": "15.7% in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Kerewan, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 6576802,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-kuntaur-533006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kuntaur, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Kuntaur, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.5,
+  "why": "28.5% in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Kuntaur, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 7576181,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-janjanbureh-533007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Janjanbureh, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Janjanbureh, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.4,
+  "why": "22.4% in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Janjanbureh, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 739091,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-gm2019dhs-basse-533008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Basse, Gambia.",
+  "question": "Out of 100 teenage girls (15–19) in Basse, Gambia, how many have already begun childbearing (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4% in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 13.8%. Across 8 regions in this survey it ranges from 9.4% (Brikama) to 28.5% (Kuntaur). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–19 in Basse, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "GM2019DHS",
+   "dataId": 1517796,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.1,
+  "why": "23.1% in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 30.4%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 102124,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-banjul-533001",
+  "category": "Marriage",
+  "claim": "Girls in Banjul, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Banjul, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.7,
+  "why": "7.7% in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Banjul, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 5815415,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-kanifing-533002",
+  "category": "Marriage",
+  "claim": "Girls in Kanifing, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kanifing, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.4,
+  "why": "16.4% in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Kanifing, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 5134867,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-brikama-533003",
+  "category": "Marriage",
+  "claim": "Girls in Brikama, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Brikama, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.9,
+  "why": "15.9% in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Brikama, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 4470976,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-mansakonko-533004",
+  "category": "Marriage",
+  "claim": "Girls in Mansakonko, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mansakonko, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.2,
+  "why": "32.2% in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Mansakonko, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 3524546,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-kerewan-533005",
+  "category": "Marriage",
+  "claim": "Girls in Kerewan, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kerewan, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.1,
+  "why": "31.1% in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Kerewan, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 7585027,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-kuntaur-533006",
+  "category": "Marriage",
+  "claim": "Girls in Kuntaur, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kuntaur, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.5,
+  "why": "54.5% in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Kuntaur, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 6337193,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-janjanbureh-533007",
+  "category": "Marriage",
+  "claim": "Girls in Janjanbureh, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Janjanbureh, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.3,
+  "why": "48.3% in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Janjanbureh, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 740038,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-gm2019dhs-basse-533008",
+  "category": "Marriage",
+  "claim": "Girls in Basse, Gambia are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Basse, Gambia, how many were first married by age 18 (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.3,
+  "why": "43.3% in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 23.1%. Across 8 regions in this survey it ranges from 7.7% (Banjul) to 54.5% (Kuntaur). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 20–24 in Basse, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "GM2019DHS",
+   "dataId": 5923605,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 18.6. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 215320,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-banjul-533001",
+  "category": "Marriage",
+  "claim": "Women in Banjul, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Banjul, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.2,
+  "why": "22.2 years in Banjul, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Banjul, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1719673,
+   "characteristicId": 533001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-kanifing-533002",
+  "category": "Marriage",
+  "claim": "Women in Kanifing, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kanifing, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7 years in Kanifing, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Kanifing, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1719666,
+   "characteristicId": 533002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-brikama-533003",
+  "category": "Marriage",
+  "claim": "Women in Brikama, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Brikama, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0 years in Brikama, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Brikama, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1719681,
+   "characteristicId": 533003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-mansakonko-533004",
+  "category": "Marriage",
+  "claim": "Women in Mansakonko, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mansakonko, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0 years in Mansakonko, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Mansakonko, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1704254,
+   "characteristicId": 533004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-kerewan-533005",
+  "category": "Marriage",
+  "claim": "Women in Kerewan, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kerewan, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4 years in Kerewan, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Kerewan, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1711474,
+   "characteristicId": 533005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-kuntaur-533006",
+  "category": "Marriage",
+  "claim": "Women in Kuntaur, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kuntaur, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6 years in Kuntaur, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Kuntaur, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1704246,
+   "characteristicId": 533006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-janjanbureh-533007",
+  "category": "Marriage",
+  "claim": "Women in Janjanbureh, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Janjanbureh, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0 years in Janjanbureh, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Janjanbureh, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 739520,
+   "characteristicId": 533007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-gm2019dhs-basse-533008",
+  "category": "Marriage",
+  "claim": "Women in Basse, Gambia marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Basse, Gambia (2019-20 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7 years in Basse, Gambia, according to the 2019-20 DHS. Gambia overall: 19.4. Across 8 regions in this survey it ranges from 17.6 (Kuntaur) to 22.2 (Banjul). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=GM2019DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 25–49 in Basse, Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "GM2019DHS",
+   "dataId": 1695780,
+   "characteristicId": 533008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-gm2019dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Gambia stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Gambia, how many have never married (2019-20 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.2,
+  "why": "31.2% in Gambia, according to the 2019-20 DHS. The previous DHS (2013) found 29.0%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Gambia DHS 2019-20 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR369/FR369.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=GM2019DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2019-20",
+  "population": "Women age 15–49 interviewed in Gambia; fieldwork 2019-11 to 2020-03",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "GM2019DHS",
+   "dataId": 666455,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

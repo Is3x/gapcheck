@@ -1,0 +1,4156 @@
+[
+ {
+  "id": "dhs-tfr-ye2013dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Yemen.",
+  "question": "How many children would the average woman in Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Yemen, according to the 2013 DHS. The previous DHS (1997) found 6.5. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 285407,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-ibb-454011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ibb, Yemen.",
+  "question": "How many children would the average woman in Ibb, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Ibb, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Ibb, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2112578,
+   "characteristicId": 454011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-abyan-454012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Abyan, Yemen.",
+  "question": "How many children would the average woman in Abyan, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Abyan, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Abyan, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2112632,
+   "characteristicId": 454012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-sanaa-city-454013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sanaa City, Yemen.",
+  "question": "How many children would the average woman in Sanaa City, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Sanaa City, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Sanaa City, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 5994187,
+   "characteristicId": 454013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-al-baidha-454014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Al-Baidha, Yemen.",
+  "question": "How many children would the average woman in Al-Baidha, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Al-Baidha, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Baidha, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2099091,
+   "characteristicId": 454014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-taiz-454015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Taiz, Yemen.",
+  "question": "How many children would the average woman in Taiz, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Taiz, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Taiz, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2105937,
+   "characteristicId": 454015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-al-jawf-454016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Al-Jawf, Yemen.",
+  "question": "How many children would the average woman in Al-Jawf, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8 children per woman in Al-Jawf, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Jawf, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2099045,
+   "characteristicId": 454016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-hajjah-454017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Hajjah, Yemen.",
+  "question": "How many children would the average woman in Hajjah, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.5,
+  "why": "5.5 children per woman in Hajjah, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Hajjah, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2105922,
+   "characteristicId": 454017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-al-hodiedah-454018",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Al-Hodiedah, Yemen.",
+  "question": "How many children would the average woman in Al-Hodiedah, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Al-Hodiedah, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Hodiedah, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 69877,
+   "characteristicId": 454018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-hadramout-454019",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Hadramout, Yemen.",
+  "question": "How many children would the average woman in Hadramout, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Hadramout, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Hadramout, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 7169322,
+   "characteristicId": 454019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-dhamar-454020",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Dhamar, Yemen.",
+  "question": "How many children would the average woman in Dhamar, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2 children per woman in Dhamar, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 4.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Dhamar, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2118920,
+   "characteristicId": 454020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-shabwah-454021",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Shabwah, Yemen.",
+  "question": "How many children would the average woman in Shabwah, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Shabwah, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Shabwah, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2118963,
+   "characteristicId": 454021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-sadah-454022",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sadah, Yemen.",
+  "question": "How many children would the average woman in Sadah, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Sadah, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Sadah, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2118968,
+   "characteristicId": 454022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-sanaa-454023",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sanaa, Yemen.",
+  "question": "How many children would the average woman in Sanaa, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children per woman in Sanaa, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Sanaa, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2105996,
+   "characteristicId": 454023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-aden-454024",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Aden, Yemen.",
+  "question": "How many children would the average woman in Aden, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Aden, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 2.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Aden, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2099115,
+   "characteristicId": 454024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-lahj-454025",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Lahj, Yemen.",
+  "question": "How many children would the average woman in Lahj, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Lahj, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Lahj, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2106014,
+   "characteristicId": 454025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-mareb-454026",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mareb, Yemen.",
+  "question": "How many children would the average woman in Mareb, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Mareb, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Mareb, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2099124,
+   "characteristicId": 454026,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-al-mhweit-454027",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Al-Mhweit, Yemen.",
+  "question": "How many children would the average woman in Al-Mhweit, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.8,
+  "why": "5.8 children per woman in Al-Mhweit, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Mhweit, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2112644,
+   "characteristicId": 454027,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-al-mhrah-454028",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Al-Mhrah, Yemen.",
+  "question": "How many children would the average woman in Al-Mhrah, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Al-Mhrah, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Mhrah, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2112664,
+   "characteristicId": 454028,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-amran-454029",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Amran, Yemen.",
+  "question": "How many children would the average woman in Amran, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.1,
+  "why": "6.1 children per woman in Amran, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Amran, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2099088,
+   "characteristicId": 454029,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-aldhalae-454030",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Aldhalae, Yemen.",
+  "question": "How many children would the average woman in Aldhalae, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Aldhalae, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Aldhalae, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 806545,
+   "characteristicId": 454030,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ye2013dhs-reimah-454031",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Reimah, Yemen.",
+  "question": "How many children would the average woman in Reimah, Yemen have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9 children per woman in Reimah, Yemen, according to the 2013 DHS. Yemen overall: 4.4. Across 21 regions in this survey it ranges from 2.9 (Aden) to 6.2 (Dhamar). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Reimah, Yemen; rate for the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2106003,
+   "characteristicId": 454031,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Yemen, according to the 2013 DHS. The previous DHS (1997) found 4.6. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 377493,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-ibb-454011",
+  "category": "Fertility",
+  "claim": "Women in Ibb, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ibb, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Ibb, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Ibb, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3088186,
+   "characteristicId": 454011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-abyan-454012",
+  "category": "Fertility",
+  "claim": "Women in Abyan, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Abyan, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Abyan, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Abyan, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3088073,
+   "characteristicId": 454012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-sanaa-city-454013",
+  "category": "Fertility",
+  "claim": "Women in Sanaa City, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sanaa City, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Sanaa City, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 3.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Sanaa City, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 6023566,
+   "characteristicId": 454013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-al-baidha-454014",
+  "category": "Fertility",
+  "claim": "Women in Al-Baidha, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Al-Baidha, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Al-Baidha, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Baidha, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070334,
+   "characteristicId": 454014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-taiz-454015",
+  "category": "Fertility",
+  "claim": "Women in Taiz, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Taiz, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Taiz, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Taiz, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3080047,
+   "characteristicId": 454015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-al-jawf-454016",
+  "category": "Fertility",
+  "claim": "Women in Al-Jawf, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Al-Jawf, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Al-Jawf, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 5.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Jawf, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070319,
+   "characteristicId": 454016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-hajjah-454017",
+  "category": "Fertility",
+  "claim": "Women in Hajjah, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Hajjah, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Hajjah, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 5.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Hajjah, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3080032,
+   "characteristicId": 454017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-al-hodiedah-454018",
+  "category": "Fertility",
+  "claim": "Women in Al-Hodiedah, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Al-Hodiedah, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Al-Hodiedah, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Hodiedah, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 69691,
+   "characteristicId": 454018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-hadramout-454019",
+  "category": "Fertility",
+  "claim": "Women in Hadramout, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Hadramout, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Hadramout, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Hadramout, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 7169523,
+   "characteristicId": 454019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-dhamar-454020",
+  "category": "Fertility",
+  "claim": "Women in Dhamar, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Dhamar, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Dhamar, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 6.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Dhamar, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3094491,
+   "characteristicId": 454020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-shabwah-454021",
+  "category": "Fertility",
+  "claim": "Women in Shabwah, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Shabwah, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Shabwah, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Shabwah, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3094467,
+   "characteristicId": 454021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-sadah-454022",
+  "category": "Fertility",
+  "claim": "Women in Sadah, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sadah, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Sadah, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Sadah, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3094495,
+   "characteristicId": 454022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-sanaa-454023",
+  "category": "Fertility",
+  "claim": "Women in Sanaa, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sanaa, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Sanaa, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Sanaa, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3080035,
+   "characteristicId": 454023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-aden-454024",
+  "category": "Fertility",
+  "claim": "Women in Aden, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Aden, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Aden, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 2.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Aden, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070403,
+   "characteristicId": 454024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-lahj-454025",
+  "category": "Fertility",
+  "claim": "Women in Lahj, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lahj, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Lahj, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Lahj, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3080045,
+   "characteristicId": 454025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-mareb-454026",
+  "category": "Fertility",
+  "claim": "Women in Mareb, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mareb, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Mareb, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Mareb, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070357,
+   "characteristicId": 454026,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-al-mhweit-454027",
+  "category": "Fertility",
+  "claim": "Women in Al-Mhweit, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Al-Mhweit, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Al-Mhweit, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 5.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Mhweit, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3088141,
+   "characteristicId": 454027,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-al-mhrah-454028",
+  "category": "Fertility",
+  "claim": "Women in Al-Mhrah, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Al-Mhrah, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Al-Mhrah, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Al-Mhrah, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3088074,
+   "characteristicId": 454028,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-amran-454029",
+  "category": "Fertility",
+  "claim": "Women in Amran, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Amran, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Amran, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 6.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Amran, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070371,
+   "characteristicId": 454029,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-aldhalae-454030",
+  "category": "Fertility",
+  "claim": "Women in Aldhalae, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Aldhalae, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Aldhalae, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Aldhalae, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 806525,
+   "characteristicId": 454030,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ye2013dhs-reimah-454031",
+  "category": "Fertility",
+  "claim": "Women in Reimah, Yemen have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Reimah, Yemen have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Reimah, Yemen, according to the 2013 DHS. Yemen overall: 3.1. Across 21 regions in this survey it ranges from 2.2 (Sanaa City) to 4.3 (Al-Jawf). Actual total fertility rate in the same survey: 5.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Reimah, Yemen; births in the three years before the survey; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3080092,
+   "characteristicId": 454031,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-ye2013dhs-national",
+  "category": "Children",
+  "claim": "Women in Yemen don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Yemen (2013 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children (ideal) in Yemen, according to the 2013 DHS. The previous DHS (1997) found 4.5. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Yemen who gave a numeric answer; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "YE2013DHS",
+   "dataId": 567378,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-national",
+  "category": "Children",
+  "claim": "Married women in Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.3,
+  "why": "41.3% in Yemen, according to the 2013 DHS. The previous DHS (1997) found 49.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 619589,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-ibb-454011",
+  "category": "Children",
+  "claim": "Married women in Ibb, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ibb, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.1,
+  "why": "40.1% in Ibb, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Ibb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3087788,
+   "characteristicId": 454011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-abyan-454012",
+  "category": "Children",
+  "claim": "Married women in Abyan, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Abyan, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.6,
+  "why": "31.6% in Abyan, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Abyan, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 4131165,
+   "characteristicId": 454012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-sanaa-city-454013",
+  "category": "Children",
+  "claim": "Married women in Sanaa City, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sanaa City, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.8,
+  "why": "38.8% in Sanaa City, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Sanaa City, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3079846,
+   "characteristicId": 454013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-al-baidha-454014",
+  "category": "Children",
+  "claim": "Married women in Al-Baidha, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Al-Baidha, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42,
+  "why": "42.0% in Al-Baidha, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Al-Baidha, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 670912,
+   "characteristicId": 454014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-taiz-454015",
+  "category": "Children",
+  "claim": "Married women in Taiz, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Taiz, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.8,
+  "why": "40.8% in Taiz, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Taiz, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 4489631,
+   "characteristicId": 454015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-al-jawf-454016",
+  "category": "Children",
+  "claim": "Married women in Al-Jawf, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Al-Jawf, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34,
+  "why": "34.0% in Al-Jawf, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Al-Jawf, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 6575090,
+   "characteristicId": 454016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-hajjah-454017",
+  "category": "Children",
+  "claim": "Married women in Hajjah, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Hajjah, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.8,
+  "why": "55.8% in Hajjah, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Hajjah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 7883366,
+   "characteristicId": 454017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-al-hodiedah-454018",
+  "category": "Children",
+  "claim": "Married women in Al-Hodiedah, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Al-Hodiedah, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.2,
+  "why": "44.2% in Al-Hodiedah, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Al-Hodiedah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 6270778,
+   "characteristicId": 454018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-hadramout-454019",
+  "category": "Children",
+  "claim": "Married women in Hadramout, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Hadramout, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.8,
+  "why": "19.8% in Hadramout, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Hadramout, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3079847,
+   "characteristicId": 454019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-dhamar-454020",
+  "category": "Children",
+  "claim": "Married women in Dhamar, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Dhamar, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.4,
+  "why": "40.4% in Dhamar, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Dhamar, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 6030325,
+   "characteristicId": 454020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-shabwah-454021",
+  "category": "Children",
+  "claim": "Married women in Shabwah, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Shabwah, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.7,
+  "why": "29.7% in Shabwah, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Shabwah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 7165988,
+   "characteristicId": 454021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-sadah-454022",
+  "category": "Children",
+  "claim": "Married women in Sadah, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sadah, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.1,
+  "why": "41.1% in Sadah, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Sadah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3094371,
+   "characteristicId": 454022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-sanaa-454023",
+  "category": "Children",
+  "claim": "Married women in Sanaa, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sanaa, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.4,
+  "why": "48.4% in Sanaa, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Sanaa, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3079855,
+   "characteristicId": 454023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-aden-454024",
+  "category": "Children",
+  "claim": "Married women in Aden, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Aden, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.8,
+  "why": "42.8% in Aden, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Aden, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070183,
+   "characteristicId": 454024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-lahj-454025",
+  "category": "Children",
+  "claim": "Married women in Lahj, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Lahj, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.4,
+  "why": "47.4% in Lahj, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Lahj, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 90190,
+   "characteristicId": 454025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-mareb-454026",
+  "category": "Children",
+  "claim": "Married women in Mareb, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mareb, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.8,
+  "why": "31.8% in Mareb, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Mareb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 7911310,
+   "characteristicId": 454026,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-al-mhweit-454027",
+  "category": "Children",
+  "claim": "Married women in Al-Mhweit, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Al-Mhweit, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.8,
+  "why": "49.8% in Al-Mhweit, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Al-Mhweit, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 5952883,
+   "characteristicId": 454027,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-al-mhrah-454028",
+  "category": "Children",
+  "claim": "Married women in Al-Mhrah, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Al-Mhrah, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.9,
+  "why": "24.9% in Al-Mhrah, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Al-Mhrah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 474073,
+   "characteristicId": 454028,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-amran-454029",
+  "category": "Children",
+  "claim": "Married women in Amran, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Amran, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.8,
+  "why": "45.8% in Amran, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Amran, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3070090,
+   "characteristicId": 454029,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-aldhalae-454030",
+  "category": "Children",
+  "claim": "Married women in Aldhalae, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Aldhalae, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.3,
+  "why": "47.3% in Aldhalae, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Aldhalae, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 7071769,
+   "characteristicId": 454030,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ye2013dhs-reimah-454031",
+  "category": "Children",
+  "claim": "Married women in Reimah, Yemen just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Reimah, Yemen, how many want no more children or are sterilised (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.6,
+  "why": "42.6% in Reimah, Yemen, according to the 2013 DHS. Yemen overall: 41.3%. Across 21 regions in this survey it ranges from 19.8% (Hadramout) to 55.8% (Hajjah). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Reimah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "YE2013DHS",
+   "dataId": 3079904,
+   "characteristicId": 454031,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.7,
+  "why": "10.7% in Yemen, according to the 2013 DHS. The previous DHS (1997) found 15.5%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 117370,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-ibb-454011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ibb, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Ibb, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.7,
+  "why": "14.7% in Ibb, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Ibb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 5630272,
+   "characteristicId": 454011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-abyan-454012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Abyan, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Abyan, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.5,
+  "why": "10.5% in Abyan, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Abyan, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2112808,
+   "characteristicId": 454012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-sanaa-city-454013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sanaa City, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Sanaa City, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.2,
+  "why": "8.2% in Sanaa City, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Sanaa City, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 1587765,
+   "characteristicId": 454013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-al-baidha-454014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Al-Baidha, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Al-Baidha, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.3,
+  "why": "15.3% in Al-Baidha, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Al-Baidha, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3421264,
+   "characteristicId": 454014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-taiz-454015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Taiz, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Taiz, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.4,
+  "why": "9.4% in Taiz, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Taiz, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 7657776,
+   "characteristicId": 454015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-al-jawf-454016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Al-Jawf, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Al-Jawf, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.2,
+  "why": "12.2% in Al-Jawf, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Al-Jawf, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 484526,
+   "characteristicId": 454016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-hajjah-454017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Hajjah, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Hajjah, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.6,
+  "why": "6.6% in Hajjah, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Hajjah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 4746043,
+   "characteristicId": 454017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-al-hodiedah-454018",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Al-Hodiedah, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Al-Hodiedah, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9,
+  "why": "9.0% in Al-Hodiedah, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Al-Hodiedah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 6491294,
+   "characteristicId": 454018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-hadramout-454019",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Hadramout, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Hadramout, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in Hadramout, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Hadramout, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2106249,
+   "characteristicId": 454019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-dhamar-454020",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Dhamar, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Dhamar, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.4,
+  "why": "13.4% in Dhamar, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Dhamar, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 6220612,
+   "characteristicId": 454020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-shabwah-454021",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Shabwah, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Shabwah, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.1,
+  "why": "7.1% in Shabwah, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Shabwah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 5520452,
+   "characteristicId": 454021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-sadah-454022",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sadah, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Sadah, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.7,
+  "why": "14.7% in Sadah, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Sadah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 4918123,
+   "characteristicId": 454022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-sanaa-454023",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sanaa, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Sanaa, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.1,
+  "why": "13.1% in Sanaa, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Sanaa, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 7235069,
+   "characteristicId": 454023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-aden-454024",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Aden, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Aden, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.8,
+  "why": "10.8% in Aden, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Aden, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 3450125,
+   "characteristicId": 454024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-lahj-454025",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Lahj, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Lahj, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in Lahj, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Lahj, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 6854783,
+   "characteristicId": 454025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-mareb-454026",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mareb, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Mareb, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.1,
+  "why": "8.1% in Mareb, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Mareb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 7251341,
+   "characteristicId": 454026,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-al-mhweit-454027",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Al-Mhweit, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Al-Mhweit, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.2,
+  "why": "11.2% in Al-Mhweit, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Al-Mhweit, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 4684674,
+   "characteristicId": 454027,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-al-mhrah-454028",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Al-Mhrah, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Al-Mhrah, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10,
+  "why": "10.0% in Al-Mhrah, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Al-Mhrah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 5111106,
+   "characteristicId": 454028,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-amran-454029",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Amran, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Amran, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.5,
+  "why": "9.5% in Amran, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Amran, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 4645280,
+   "characteristicId": 454029,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-aldhalae-454030",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Aldhalae, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Aldhalae, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9,
+  "why": "9.0% in Aldhalae, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Aldhalae, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 805101,
+   "characteristicId": 454030,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ye2013dhs-reimah-454031",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Reimah, Yemen.",
+  "question": "Out of 100 teenage girls (15–19) in Reimah, Yemen, how many have already begun childbearing (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.1,
+  "why": "13.1% in Reimah, Yemen, according to the 2013 DHS. Yemen overall: 10.7%. Across 21 regions in this survey it ranges from 6.6% (Hajjah) to 15.3% (Al-Baidha). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–19 in Reimah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "YE2013DHS",
+   "dataId": 2106149,
+   "characteristicId": 454031,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.9,
+  "why": "31.9% in Yemen, according to the 2013 DHS. The previous DHS (1997) found 48.4%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 620819,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-ibb-454011",
+  "category": "Marriage",
+  "claim": "Girls in Ibb, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ibb, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.5,
+  "why": "31.5% in Ibb, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Ibb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 1790266,
+   "characteristicId": 454011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-abyan-454012",
+  "category": "Marriage",
+  "claim": "Girls in Abyan, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Abyan, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.4,
+  "why": "27.4% in Abyan, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Abyan, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 6808040,
+   "characteristicId": 454012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-sanaa-city-454013",
+  "category": "Marriage",
+  "claim": "Girls in Sanaa City, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sanaa City, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.3,
+  "why": "27.3% in Sanaa City, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Sanaa City, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 7291641,
+   "characteristicId": 454013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-al-baidha-454014",
+  "category": "Marriage",
+  "claim": "Girls in Al-Baidha, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Al-Baidha, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.7,
+  "why": "36.7% in Al-Baidha, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Al-Baidha, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 3775656,
+   "characteristicId": 454014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-taiz-454015",
+  "category": "Marriage",
+  "claim": "Girls in Taiz, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Taiz, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.4,
+  "why": "26.4% in Taiz, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Taiz, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 5102317,
+   "characteristicId": 454015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-al-jawf-454016",
+  "category": "Marriage",
+  "claim": "Girls in Al-Jawf, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Al-Jawf, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.5,
+  "why": "43.5% in Al-Jawf, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Al-Jawf, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 7420459,
+   "characteristicId": 454016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-hajjah-454017",
+  "category": "Marriage",
+  "claim": "Girls in Hajjah, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Hajjah, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.2,
+  "why": "31.2% in Hajjah, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Hajjah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 118288,
+   "characteristicId": 454017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-al-hodiedah-454018",
+  "category": "Marriage",
+  "claim": "Girls in Al-Hodiedah, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Al-Hodiedah, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.7,
+  "why": "30.7% in Al-Hodiedah, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Al-Hodiedah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 4756290,
+   "characteristicId": 454018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-hadramout-454019",
+  "category": "Marriage",
+  "claim": "Girls in Hadramout, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Hadramout, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.8,
+  "why": "27.8% in Hadramout, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Hadramout, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 1797159,
+   "characteristicId": 454019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-dhamar-454020",
+  "category": "Marriage",
+  "claim": "Girls in Dhamar, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Dhamar, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.5,
+  "why": "50.5% in Dhamar, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Dhamar, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 7022057,
+   "characteristicId": 454020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-shabwah-454021",
+  "category": "Marriage",
+  "claim": "Girls in Shabwah, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Shabwah, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29,
+  "why": "29.0% in Shabwah, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Shabwah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 7710925,
+   "characteristicId": 454021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-sadah-454022",
+  "category": "Marriage",
+  "claim": "Girls in Sadah, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sadah, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.4,
+  "why": "32.4% in Sadah, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Sadah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 4975141,
+   "characteristicId": 454022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-sanaa-454023",
+  "category": "Marriage",
+  "claim": "Girls in Sanaa, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sanaa, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.6,
+  "why": "37.6% in Sanaa, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Sanaa, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 3999189,
+   "characteristicId": 454023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-aden-454024",
+  "category": "Marriage",
+  "claim": "Girls in Aden, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Aden, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10,
+  "why": "10.0% in Aden, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Aden, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 152496,
+   "characteristicId": 454024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-lahj-454025",
+  "category": "Marriage",
+  "claim": "Girls in Lahj, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Lahj, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30,
+  "why": "30.0% in Lahj, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Lahj, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 4857159,
+   "characteristicId": 454025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-mareb-454026",
+  "category": "Marriage",
+  "claim": "Girls in Mareb, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mareb, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34,
+  "why": "34.0% in Mareb, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Mareb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 5387396,
+   "characteristicId": 454026,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-al-mhweit-454027",
+  "category": "Marriage",
+  "claim": "Girls in Al-Mhweit, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Al-Mhweit, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.6,
+  "why": "42.6% in Al-Mhweit, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Al-Mhweit, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 1521503,
+   "characteristicId": 454027,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-al-mhrah-454028",
+  "category": "Marriage",
+  "claim": "Girls in Al-Mhrah, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Al-Mhrah, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.8,
+  "why": "36.8% in Al-Mhrah, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Al-Mhrah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 3431893,
+   "characteristicId": 454028,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-amran-454029",
+  "category": "Marriage",
+  "claim": "Girls in Amran, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Amran, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.4,
+  "why": "37.4% in Amran, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Amran, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 6245447,
+   "characteristicId": 454029,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-aldhalae-454030",
+  "category": "Marriage",
+  "claim": "Girls in Aldhalae, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Aldhalae, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.6,
+  "why": "32.6% in Aldhalae, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Aldhalae, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 806433,
+   "characteristicId": 454030,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ye2013dhs-reimah-454031",
+  "category": "Marriage",
+  "claim": "Girls in Reimah, Yemen are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Reimah, Yemen, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42,
+  "why": "42.0% in Reimah, Yemen, according to the 2013 DHS. Yemen overall: 31.9%. Across 21 regions in this survey it ranges from 10.0% (Aden) to 50.5% (Dhamar). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 20–24 in Reimah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "YE2013DHS",
+   "dataId": 6800772,
+   "characteristicId": 454031,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.2,
+  "why": "18.2 years in Yemen, according to the 2013 DHS. The previous DHS (1997) found 16.0. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 223490,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-ibb-454011",
+  "category": "Marriage",
+  "claim": "Women in Ibb, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ibb, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17,
+  "why": "17.0 years in Ibb, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Ibb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1790261,
+   "characteristicId": 454011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-abyan-454012",
+  "category": "Marriage",
+  "claim": "Women in Abyan, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Abyan, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.1,
+  "why": "21.1 years in Abyan, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Abyan, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1790259,
+   "characteristicId": 454012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-sanaa-city-454013",
+  "category": "Marriage",
+  "claim": "Women in Sanaa City, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sanaa City, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.7,
+  "why": "18.7 years in Sanaa City, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Sanaa City, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 5997884,
+   "characteristicId": 454013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-al-baidha-454014",
+  "category": "Marriage",
+  "claim": "Women in Al-Baidha, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Al-Baidha, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.8,
+  "why": "16.8 years in Al-Baidha, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Al-Baidha, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1781706,
+   "characteristicId": 454014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-taiz-454015",
+  "category": "Marriage",
+  "claim": "Women in Taiz, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Taiz, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.6,
+  "why": "18.6 years in Taiz, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Taiz, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1797087,
+   "characteristicId": 454015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-al-jawf-454016",
+  "category": "Marriage",
+  "claim": "Women in Al-Jawf, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Al-Jawf, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.6,
+  "why": "16.6 years in Al-Jawf, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Al-Jawf, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1781725,
+   "characteristicId": 454016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-hajjah-454017",
+  "category": "Marriage",
+  "claim": "Women in Hajjah, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Hajjah, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0 years in Hajjah, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Hajjah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1797103,
+   "characteristicId": 454017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-al-hodiedah-454018",
+  "category": "Marriage",
+  "claim": "Women in Al-Hodiedah, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Al-Hodiedah, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5 years in Al-Hodiedah, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Al-Hodiedah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 69740,
+   "characteristicId": 454018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-hadramout-454019",
+  "category": "Marriage",
+  "claim": "Women in Hadramout, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Hadramout, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5 years in Hadramout, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Hadramout, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 7169450,
+   "characteristicId": 454019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-dhamar-454020",
+  "category": "Marriage",
+  "claim": "Women in Dhamar, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Dhamar, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4 years in Dhamar, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Dhamar, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1804498,
+   "characteristicId": 454020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-shabwah-454021",
+  "category": "Marriage",
+  "claim": "Women in Shabwah, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Shabwah, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.9,
+  "why": "17.9 years in Shabwah, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Shabwah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1804512,
+   "characteristicId": 454021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-sadah-454022",
+  "category": "Marriage",
+  "claim": "Women in Sadah, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sadah, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6 years in Sadah, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Sadah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1804525,
+   "characteristicId": 454022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-sanaa-454023",
+  "category": "Marriage",
+  "claim": "Women in Sanaa, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sanaa, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.9,
+  "why": "17.9 years in Sanaa, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Sanaa, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1797107,
+   "characteristicId": 454023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-aden-454024",
+  "category": "Marriage",
+  "claim": "Women in Aden, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Aden, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7 years in Aden, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Aden, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1781700,
+   "characteristicId": 454024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-lahj-454025",
+  "category": "Marriage",
+  "claim": "Women in Lahj, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Lahj, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.4,
+  "why": "20.4 years in Lahj, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Lahj, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1797095,
+   "characteristicId": 454025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-mareb-454026",
+  "category": "Marriage",
+  "claim": "Women in Mareb, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mareb, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4 years in Mareb, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Mareb, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1781721,
+   "characteristicId": 454026,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-al-mhweit-454027",
+  "category": "Marriage",
+  "claim": "Women in Al-Mhweit, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Al-Mhweit, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17,
+  "why": "17.0 years in Al-Mhweit, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Al-Mhweit, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1790270,
+   "characteristicId": 454027,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-al-mhrah-454028",
+  "category": "Marriage",
+  "claim": "Women in Al-Mhrah, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Al-Mhrah, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.9,
+  "why": "17.9 years in Al-Mhrah, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Al-Mhrah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1790274,
+   "characteristicId": 454028,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-amran-454029",
+  "category": "Marriage",
+  "claim": "Women in Amran, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Amran, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3 years in Amran, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Amran, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1781762,
+   "characteristicId": 454029,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-aldhalae-454030",
+  "category": "Marriage",
+  "claim": "Women in Aldhalae, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Aldhalae, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.5,
+  "why": "17.5 years in Aldhalae, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Aldhalae, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 804907,
+   "characteristicId": 454030,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ye2013dhs-reimah-454031",
+  "category": "Marriage",
+  "claim": "Women in Reimah, Yemen marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Reimah, Yemen (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1 years in Reimah, Yemen, according to the 2013 DHS. Yemen overall: 18.2. Across 21 regions in this survey it ranges from 16.6 (Al-Jawf) to 21.7 (Aden). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=YE2013DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Reimah, Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "YE2013DHS",
+   "dataId": 1797139,
+   "characteristicId": 454031,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-ye2013dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Yemen stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Yemen, how many have never married (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.9,
+  "why": "34.9% in Yemen, according to the 2013 DHS. The previous DHS (1997) found 28.3%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Yemen DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR296/FR296.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=YE2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 interviewed in Yemen; fieldwork 2013-09 to 2013-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "YE2013DHS",
+   "dataId": 650100,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

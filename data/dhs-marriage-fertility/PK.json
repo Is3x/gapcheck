@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "dhs-tfr-pk2017dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Pakistan.",
+  "question": "How many children would the average woman in Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 3.8. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 2.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 264183,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Punjab excluding Islamabad (ICT), Pakistan.",
+  "question": "How many children would the average woman in Punjab excluding Islamabad (ICT), Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Punjab excluding Islamabad (ICT), Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 2020376,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-sindh-440003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sindh, Pakistan.",
+  "question": "How many children would the average woman in Sindh, Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Sindh, Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 2026204,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Khyber Pakhtunkhwa, Pakistan.",
+  "question": "How many children would the average woman in Khyber Pakhtunkhwa, Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 3.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Khyber Pakhtunkhwa, Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 2020370,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-balochistan-440005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Balochistan, Pakistan.",
+  "question": "How many children would the average woman in Balochistan, Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Balochistan, Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 2032601,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-gilgit-baltistan-440006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Gilgit Baltistan, Pakistan.",
+  "question": "How many children would the average woman in Gilgit Baltistan, Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Gilgit Baltistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Gilgit Baltistan, Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 1197900,
+   "characteristicId": 440006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-islamabad-ict-440007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Islamabad (ICT), Pakistan.",
+  "question": "How many children would the average woman in Islamabad (ICT), Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Islamabad (ICT), Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 5053465,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-azad-jammu-and-kashmir-440008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Azad, Jammu and Kashmir, Pakistan.",
+  "question": "How many children would the average woman in Azad, Jammu and Kashmir, Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Azad, Jammu and Kashmir, Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Azad, Jammu and Kashmir, Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 2032588,
+   "characteristicId": 440008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Federally Administered Tribal Areas, Pakistan.",
+  "question": "How many children would the average woman in Federally Administered Tribal Areas, Pakistan have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 3.6. Across 8 regions in this survey it ranges from 3.0 (Islamabad (ICT)) to 4.8 (Federally Administered Tribal Areas). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Federally Administered Tribal Areas, Pakistan; rate for the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 2020356,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 3.0. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 374432,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Fertility",
+  "claim": "Women in Punjab excluding Islamabad (ICT), Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Punjab excluding Islamabad (ICT), Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Punjab excluding Islamabad (ICT), Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 3063797,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-sindh-440003",
+  "category": "Fertility",
+  "claim": "Women in Sindh, Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sindh, Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Sindh, Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 3048621,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Fertility",
+  "claim": "Women in Khyber Pakhtunkhwa, Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Khyber Pakhtunkhwa, Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Khyber Pakhtunkhwa, Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 3063821,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-balochistan-440005",
+  "category": "Fertility",
+  "claim": "Women in Balochistan, Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Balochistan, Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Balochistan, Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 3056120,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-gilgit-baltistan-440006",
+  "category": "Fertility",
+  "claim": "Women in Gilgit Baltistan, Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gilgit Baltistan, Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Gilgit Baltistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 4.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Gilgit Baltistan, Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 1199286,
+   "characteristicId": 440006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-islamabad-ict-440007",
+  "category": "Fertility",
+  "claim": "Women in Islamabad (ICT), Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Islamabad (ICT), Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 3.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Islamabad (ICT), Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 5053252,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-azad-jammu-and-kashmir-440008",
+  "category": "Fertility",
+  "claim": "Women in Azad, Jammu and Kashmir, Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Azad, Jammu and Kashmir, Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Azad, Jammu and Kashmir, Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Azad, Jammu and Kashmir, Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 3056121,
+   "characteristicId": 440008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Fertility",
+  "claim": "Women in Federally Administered Tribal Areas, Pakistan have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Federally Administered Tribal Areas, Pakistan have (wanted fertility rate, 2017-18 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 2.9. Across 8 regions in this survey it ranges from 2.2 (Islamabad (ICT)) to 4.2 (Federally Administered Tribal Areas). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Federally Administered Tribal Areas, Pakistan; births in the three years before the survey; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "PK2017DHS",
+   "dataId": 3063807,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-pk2017dhs-national",
+  "category": "Children",
+  "claim": "Women in Pakistan don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Pakistan (2017-18 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children (ideal) in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 4.1. Men’s average ideal in the same survey: 4.3. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 in Pakistan who gave a numeric answer; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "PK2017DHS",
+   "dataId": 374165,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-pk2017dhs-national",
+  "category": "Children",
+  "claim": "Men in Pakistan all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Pakistan (2017-18 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children (ideal) in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 4.3. Women’s average ideal in the same survey: 3.9. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Men age 15–49 in Pakistan who gave a numeric answer; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "PK2017DHS",
+   "dataId": 461971,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-national",
+  "category": "Children",
+  "claim": "Married women in Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.9,
+  "why": "43.9% in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 51.2%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 36.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 620264,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Children",
+  "claim": "Married women in Punjab excluding Islamabad (ICT), Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Punjab excluding Islamabad (ICT), Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.8,
+  "why": "47.8% in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 42.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Punjab excluding Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 8510,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-sindh-440003",
+  "category": "Children",
+  "claim": "Married women in Sindh, Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sindh, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.5,
+  "why": "39.5% in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 31.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Sindh, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 5369086,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Children",
+  "claim": "Married women in Khyber Pakhtunkhwa, Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Khyber Pakhtunkhwa, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.9,
+  "why": "42.9% in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 34.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Khyber Pakhtunkhwa, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 3042206,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-balochistan-440005",
+  "category": "Children",
+  "claim": "Married women in Balochistan, Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Balochistan, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.1,
+  "why": "31.1% in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 19.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Balochistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 3055649,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-gilgit-baltistan-440006",
+  "category": "Children",
+  "claim": "Married women in Gilgit Baltistan, Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Gilgit Baltistan, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.8,
+  "why": "47.8% in Gilgit Baltistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 36.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Gilgit Baltistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 4532195,
+   "characteristicId": 440006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-islamabad-ict-440007",
+  "category": "Children",
+  "claim": "Married women in Islamabad (ICT), Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Islamabad (ICT), Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.1,
+  "why": "57.1% in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 40.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 5548831,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-azad-jammu-and-kashmir-440008",
+  "category": "Children",
+  "claim": "Married women in Azad, Jammu and Kashmir, Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Azad, Jammu and Kashmir, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.8,
+  "why": "48.8% in Azad, Jammu and Kashmir, Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 43.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Azad, Jammu and Kashmir, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 5953015,
+   "characteristicId": 440008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Children",
+  "claim": "Married women in Federally Administered Tribal Areas, Pakistan just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Federally Administered Tribal Areas, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.2,
+  "why": "25.2% in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 43.9%. Across 8 regions in this survey it ranges from 25.2% (Federally Administered Tribal Areas) to 57.1% (Islamabad (ICT)). Currently married men, same survey: 24.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union women in Federally Administered Tribal Areas, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 50009,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-national",
+  "category": "Children",
+  "claim": "Married men in Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.9,
+  "why": "36.9% in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 41.7%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 43.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 832209,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Children",
+  "claim": "Married men in Punjab excluding Islamabad (ICT), Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Punjab excluding Islamabad (ICT), Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.3,
+  "why": "42.3% in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 47.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Punjab excluding Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 7581651,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-sindh-440003",
+  "category": "Children",
+  "claim": "Married men in Sindh, Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sindh, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.8,
+  "why": "31.8% in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 39.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Sindh, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 3048114,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Children",
+  "claim": "Married men in Khyber Pakhtunkhwa, Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Khyber Pakhtunkhwa, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.5,
+  "why": "34.5% in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 42.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Khyber Pakhtunkhwa, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 5090228,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-balochistan-440005",
+  "category": "Children",
+  "claim": "Married men in Balochistan, Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Balochistan, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.2,
+  "why": "19.2% in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 31.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Balochistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 7530546,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-gilgit-baltistan-440006",
+  "category": "Children",
+  "claim": "Married men in Gilgit Baltistan, Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Gilgit Baltistan, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.1,
+  "why": "36.1% in Gilgit Baltistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 47.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Gilgit Baltistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 6440396,
+   "characteristicId": 440006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-islamabad-ict-440007",
+  "category": "Children",
+  "claim": "Married men in Islamabad (ICT), Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Islamabad (ICT), Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.1,
+  "why": "40.1% in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 57.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 3055623,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-azad-jammu-and-kashmir-440008",
+  "category": "Children",
+  "claim": "Married men in Azad, Jammu and Kashmir, Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Azad, Jammu and Kashmir, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.5,
+  "why": "43.5% in Azad, Jammu and Kashmir, Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 48.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Azad, Jammu and Kashmir, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 3055615,
+   "characteristicId": 440008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Children",
+  "claim": "Married men in Federally Administered Tribal Areas, Pakistan never want to stop having kids.",
+  "question": "Out of 100 currently married men in Federally Administered Tribal Areas, Pakistan, how many want no more children or are sterilised (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.9,
+  "why": "24.9% in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 36.9%. Across 8 regions in this survey it ranges from 19.2% (Balochistan) to 43.5% (Azad, Jammu and Kashmir). Currently married women, same survey: 25.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Currently married or in-union men in Federally Administered Tribal Areas, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "PK2017DHS",
+   "dataId": 5830529,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.1,
+  "why": "8.1% in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 7.9%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 810852,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Punjab excluding Islamabad (ICT), Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Punjab excluding Islamabad (ICT), Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2% in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Punjab excluding Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 7423455,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-sindh-440003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sindh, Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Sindh, Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.9,
+  "why": "9.9% in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Sindh, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 574220,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Khyber Pakhtunkhwa, Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Khyber Pakhtunkhwa, Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.8,
+  "why": "14.8% in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Khyber Pakhtunkhwa, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 6187896,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-balochistan-440005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Balochistan, Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Balochistan, Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.6,
+  "why": "11.6% in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Balochistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 5283607,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-gilgit-baltistan-440006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Gilgit Baltistan, Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Gilgit Baltistan, Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.6,
+  "why": "6.6% in Gilgit Baltistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Gilgit Baltistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 1165014,
+   "characteristicId": 440006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-islamabad-ict-440007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Islamabad (ICT), Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Islamabad (ICT), Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0% in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 7238475,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-azad-jammu-and-kashmir-440008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Azad, Jammu and Kashmir, Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Azad, Jammu and Kashmir, Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3% in Azad, Jammu and Kashmir, Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Azad, Jammu and Kashmir, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 7787327,
+   "characteristicId": 440008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Federally Administered Tribal Areas, Pakistan.",
+  "question": "Out of 100 teenage girls (15–19) in Federally Administered Tribal Areas, Pakistan, how many have already begun childbearing (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.2,
+  "why": "13.2% in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 8.1%. Across 8 regions in this survey it ranges from 3.3% (Azad, Jammu and Kashmir) to 14.8% (Khyber Pakhtunkhwa). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–19 in Federally Administered Tribal Areas, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "PK2017DHS",
+   "dataId": 1509424,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3% in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 21.0%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 125002,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Marriage",
+  "claim": "Girls in Punjab excluding Islamabad (ICT), Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Punjab excluding Islamabad (ICT), Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.1,
+  "why": "15.1% in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 18.3%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Punjab excluding Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 4843300,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-sindh-440003",
+  "category": "Marriage",
+  "claim": "Girls in Sindh, Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sindh, Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.7,
+  "why": "20.7% in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 18.3%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Sindh, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 7634987,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Marriage",
+  "claim": "Girls in Khyber Pakhtunkhwa, Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Khyber Pakhtunkhwa, Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.2,
+  "why": "23.2% in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 18.3%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Khyber Pakhtunkhwa, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 4205917,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-balochistan-440005",
+  "category": "Marriage",
+  "claim": "Girls in Balochistan, Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Balochistan, Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.7,
+  "why": "21.7% in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 18.3%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Balochistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 5948032,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-islamabad-ict-440007",
+  "category": "Marriage",
+  "claim": "Girls in Islamabad (ICT), Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Islamabad (ICT), Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.5,
+  "why": "16.5% in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 18.3%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 4274954,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Marriage",
+  "claim": "Girls in Federally Administered Tribal Areas, Pakistan are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Federally Administered Tribal Areas, Pakistan, how many were first married by age 18 (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.7,
+  "why": "27.7% in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 18.3%. Across 6 regions in this survey it ranges from 15.1% (Punjab excluding Islamabad (ICT)) to 27.7% (Federally Administered Tribal Areas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 20–24 in Federally Administered Tribal Areas, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "PK2017DHS",
+   "dataId": 4059813,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.4,
+  "why": "20.4 years in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 19.5. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 219459,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-punjab-excluding-islamabad-ict-440002",
+  "category": "Marriage",
+  "claim": "Women in Punjab excluding Islamabad (ICT), Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Punjab excluding Islamabad (ICT), Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.1,
+  "why": "21.1 years in Punjab excluding Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Punjab excluding Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1748258,
+   "characteristicId": 440002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-sindh-440003",
+  "category": "Marriage",
+  "claim": "Women in Sindh, Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sindh, Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0 years in Sindh, Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Sindh, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1740994,
+   "characteristicId": 440003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-khyber-pakhtunkhwa-440004",
+  "category": "Marriage",
+  "claim": "Women in Khyber Pakhtunkhwa, Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Khyber Pakhtunkhwa, Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.1,
+  "why": "19.1 years in Khyber Pakhtunkhwa, Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Khyber Pakhtunkhwa, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1748279,
+   "characteristicId": 440004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-balochistan-440005",
+  "category": "Marriage",
+  "claim": "Women in Balochistan, Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Balochistan, Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Balochistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Balochistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1732200,
+   "characteristicId": 440005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-gilgit-baltistan-440006",
+  "category": "Marriage",
+  "claim": "Women in Gilgit Baltistan, Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Gilgit Baltistan, Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8 years in Gilgit Baltistan, Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Gilgit Baltistan, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1198549,
+   "characteristicId": 440006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-islamabad-ict-440007",
+  "category": "Marriage",
+  "claim": "Women in Islamabad (ICT), Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Islamabad (ICT), Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7 years in Islamabad (ICT), Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Islamabad (ICT), Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 5053255,
+   "characteristicId": 440007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-azad-jammu-and-kashmir-440008",
+  "category": "Marriage",
+  "claim": "Women in Azad, Jammu and Kashmir, Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Azad, Jammu and Kashmir, Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0 years in Azad, Jammu and Kashmir, Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Azad, Jammu and Kashmir, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1732202,
+   "characteristicId": 440008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-pk2017dhs-federally-administered-tribal-areas-440009",
+  "category": "Marriage",
+  "claim": "Women in Federally Administered Tribal Areas, Pakistan marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Federally Administered Tribal Areas, Pakistan (2017-18 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.2,
+  "why": "18.2 years in Federally Administered Tribal Areas, Pakistan, according to the 2017-18 DHS. Pakistan overall: 20.4. Across 8 regions in this survey it ranges from 18.2 (Federally Administered Tribal Areas) to 22.7 (Islamabad (ICT)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=PK2017DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 25–49 in Federally Administered Tribal Areas, Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "PK2017DHS",
+   "dataId": 1748269,
+   "characteristicId": 440009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-pk2017dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Pakistan stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Pakistan, how many have never married (2017-18 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.4,
+  "why": "35.4% in Pakistan, according to the 2017-18 DHS. The previous DHS (2012-13) found 33.3%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Pakistan DHS 2017-18 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR354/FR354.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=PK2017DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2017-18",
+  "population": "Women age 15–49 interviewed in Pakistan; fieldwork 2017-11 to 2018-04",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "PK2017DHS",
+   "dataId": 698867,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

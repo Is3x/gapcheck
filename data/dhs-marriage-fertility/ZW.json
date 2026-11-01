@@ -1,0 +1,2482 @@
+[
+ {
+  "id": "dhs-tfr-zw2015dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Zimbabwe.",
+  "question": "How many children would the average woman in Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 4.1. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 288374,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-manicaland-457001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Manicaland, Zimbabwe.",
+  "question": "How many children would the average woman in Manicaland, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0 children per woman in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 4.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Manicaland, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2130814,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-mashonaland-central-457002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mashonaland Central, Zimbabwe.",
+  "question": "How many children would the average woman in Mashonaland Central, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 4.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Mashonaland Central, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2130827,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-mashonaland-east-457003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mashonaland East, Zimbabwe.",
+  "question": "How many children would the average woman in Mashonaland East, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Mashonaland East, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2132322,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-mashonaland-west-457004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mashonaland West, Zimbabwe.",
+  "question": "How many children would the average woman in Mashonaland West, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Mashonaland West, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7901518,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-matabeleland-north-457005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Matabeleland North, Zimbabwe.",
+  "question": "How many children would the average woman in Matabeleland North, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Matabeleland North, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1543785,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-matabeleland-south-457006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Matabeleland South, Zimbabwe.",
+  "question": "How many children would the average woman in Matabeleland South, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Matabeleland South, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2140205,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-midlands-457007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Midlands, Zimbabwe.",
+  "question": "How many children would the average woman in Midlands, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Midlands, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6777561,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-masvingo-457008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Masvingo, Zimbabwe.",
+  "question": "How many children would the average woman in Masvingo, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 3.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Masvingo, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2123910,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Harare Chitungwiza, Zimbabwe.",
+  "question": "How many children would the average woman in Harare Chitungwiza, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Harare Chitungwiza, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2132330,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-zw2015dhs-bulawayo-457010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Bulawayo, Zimbabwe.",
+  "question": "How many children would the average woman in Bulawayo, Zimbabwe have over her lifetime at current birth rates (total fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 4.0. Across 10 regions in this survey it ranges from 2.7 (Bulawayo) to 5.0 (Manicaland). Wanted fertility rate in the same survey: 2.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Bulawayo, Zimbabwe; rate for the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2132341,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 3.5. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 378629,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-manicaland-457001",
+  "category": "Fertility",
+  "claim": "Women in Manicaland, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Manicaland, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 5.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Manicaland, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3104035,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-mashonaland-central-457002",
+  "category": "Fertility",
+  "claim": "Women in Mashonaland Central, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mashonaland Central, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Mashonaland Central, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3104057,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-mashonaland-east-457003",
+  "category": "Fertility",
+  "claim": "Women in Mashonaland East, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mashonaland East, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Mashonaland East, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3089888,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-mashonaland-west-457004",
+  "category": "Fertility",
+  "claim": "Women in Mashonaland West, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mashonaland West, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Mashonaland West, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7901954,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-matabeleland-north-457005",
+  "category": "Fertility",
+  "claim": "Women in Matabeleland North, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Matabeleland North, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Matabeleland North, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1543781,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-matabeleland-south-457006",
+  "category": "Fertility",
+  "claim": "Women in Matabeleland South, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Matabeleland South, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Matabeleland South, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3081631,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-midlands-457007",
+  "category": "Fertility",
+  "claim": "Women in Midlands, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Midlands, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Midlands, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6777063,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-masvingo-457008",
+  "category": "Fertility",
+  "claim": "Women in Masvingo, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Masvingo, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Masvingo, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3096618,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Fertility",
+  "claim": "Women in Harare Chitungwiza, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Harare Chitungwiza, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 2.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Harare Chitungwiza, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3089889,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-zw2015dhs-bulawayo-457010",
+  "category": "Fertility",
+  "claim": "Women in Bulawayo, Zimbabwe have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Bulawayo, Zimbabwe have (wanted fertility rate, 2015 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 children per woman in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 3.6. Across 10 regions in this survey it ranges from 2.2 (Bulawayo) to 4.5 (Manicaland). Actual total fertility rate in the same survey: 2.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Bulawayo, Zimbabwe; births in the three years before the survey; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3089892,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-zw2015dhs-national",
+  "category": "Children",
+  "claim": "Women in Zimbabwe don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Zimbabwe (2015 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children (ideal) in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 3.8. Men’s average ideal in the same survey: 4.5. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 in Zimbabwe who gave a numeric answer; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "ZW2015DHS",
+   "dataId": 534546,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-zw2015dhs-national",
+  "category": "Children",
+  "claim": "Men in Zimbabwe all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Zimbabwe (2015 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children (ideal) in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 4.3. Women’s average ideal in the same survey: 3.9. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Men age 15–49 in Zimbabwe who gave a numeric answer; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "ZW2015DHS",
+   "dataId": 517097,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-national",
+  "category": "Children",
+  "claim": "Married women in Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.9,
+  "why": "40.9% in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 40.5%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 30.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 813872,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-manicaland-457001",
+  "category": "Children",
+  "claim": "Married women in Manicaland, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Manicaland, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.4,
+  "why": "32.4% in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 24.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Manicaland, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3103940,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-mashonaland-central-457002",
+  "category": "Children",
+  "claim": "Married women in Mashonaland Central, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mashonaland Central, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.4,
+  "why": "36.4% in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 24.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Mashonaland Central, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 158210,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-mashonaland-east-457003",
+  "category": "Children",
+  "claim": "Married women in Mashonaland East, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mashonaland East, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.4,
+  "why": "45.4% in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 33.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Mashonaland East, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 815878,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-mashonaland-west-457004",
+  "category": "Children",
+  "claim": "Married women in Mashonaland West, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mashonaland West, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.9,
+  "why": "40.9% in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 29.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Mashonaland West, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3089772,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-matabeleland-north-457005",
+  "category": "Children",
+  "claim": "Married women in Matabeleland North, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Matabeleland North, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.5,
+  "why": "43.5% in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 30.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Matabeleland North, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6715444,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-matabeleland-south-457006",
+  "category": "Children",
+  "claim": "Married women in Matabeleland South, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Matabeleland South, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.1,
+  "why": "52.1% in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 31.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Matabeleland South, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1384976,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-midlands-457007",
+  "category": "Children",
+  "claim": "Married women in Midlands, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Midlands, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.2,
+  "why": "42.2% in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 30.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Midlands, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6771418,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-masvingo-457008",
+  "category": "Children",
+  "claim": "Married women in Masvingo, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Masvingo, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.6,
+  "why": "38.6% in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 30.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Masvingo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3096537,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Children",
+  "claim": "Married women in Harare Chitungwiza, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Harare Chitungwiza, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.6,
+  "why": "42.6% in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 35.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Harare Chitungwiza, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 42496,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-zw2015dhs-bulawayo-457010",
+  "category": "Children",
+  "claim": "Married women in Bulawayo, Zimbabwe just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Bulawayo, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.2,
+  "why": "52.2% in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 40.9%. Across 10 regions in this survey it ranges from 32.4% (Manicaland) to 52.2% (Bulawayo). Currently married men, same survey: 43.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union women in Bulawayo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 5108223,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-national",
+  "category": "Children",
+  "claim": "Married men in Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.7,
+  "why": "30.7% in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 28.1%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 40.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 440189,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-manicaland-457001",
+  "category": "Children",
+  "claim": "Married men in Manicaland, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Manicaland, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24,
+  "why": "24.0% in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 32.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Manicaland, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3103970,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-mashonaland-central-457002",
+  "category": "Children",
+  "claim": "Married men in Mashonaland Central, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mashonaland Central, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.5,
+  "why": "24.5% in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 36.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Mashonaland Central, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7222353,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-mashonaland-east-457003",
+  "category": "Children",
+  "claim": "Married men in Mashonaland East, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mashonaland East, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.6,
+  "why": "33.6% in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 45.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Mashonaland East, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 815719,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-mashonaland-west-457004",
+  "category": "Children",
+  "claim": "Married men in Mashonaland West, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mashonaland West, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.2,
+  "why": "29.2% in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 40.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Mashonaland West, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6866533,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-matabeleland-north-457005",
+  "category": "Children",
+  "claim": "Married men in Matabeleland North, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Matabeleland North, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.7,
+  "why": "30.7% in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 43.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Matabeleland North, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7523493,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-matabeleland-south-457006",
+  "category": "Children",
+  "claim": "Married men in Matabeleland South, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Matabeleland South, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.7,
+  "why": "31.7% in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 52.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Matabeleland South, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3081582,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-midlands-457007",
+  "category": "Children",
+  "claim": "Married men in Midlands, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Midlands, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.9,
+  "why": "30.9% in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 42.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Midlands, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 5216126,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-masvingo-457008",
+  "category": "Children",
+  "claim": "Married men in Masvingo, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Masvingo, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.1,
+  "why": "30.1% in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 38.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Masvingo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3096545,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Children",
+  "claim": "Married men in Harare Chitungwiza, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Harare Chitungwiza, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.6,
+  "why": "35.6% in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 42.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Harare Chitungwiza, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6754728,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-zw2015dhs-bulawayo-457010",
+  "category": "Children",
+  "claim": "Married men in Bulawayo, Zimbabwe never want to stop having kids.",
+  "question": "Out of 100 currently married men in Bulawayo, Zimbabwe, how many want no more children or are sterilised (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.3,
+  "why": "43.3% in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 30.7%. Across 10 regions in this survey it ranges from 24.0% (Manicaland) to 43.3% (Bulawayo). Currently married women, same survey: 52.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Currently married or in-union men in Bulawayo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "ZW2015DHS",
+   "dataId": 677179,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.6,
+  "why": "21.6% in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 23.5%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 580392,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-manicaland-457001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Manicaland, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Manicaland, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.7,
+  "why": "27.7% in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Manicaland, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2147541,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-mashonaland-central-457002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mashonaland Central, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Mashonaland Central, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.9,
+  "why": "30.9% in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Mashonaland Central, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7511846,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-mashonaland-east-457003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mashonaland East, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Mashonaland East, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.3,
+  "why": "25.3% in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Mashonaland East, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 4564491,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-mashonaland-west-457004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mashonaland West, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Mashonaland West, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.4,
+  "why": "20.4% in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Mashonaland West, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6036440,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-matabeleland-north-457005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Matabeleland North, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Matabeleland North, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.1,
+  "why": "26.1% in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Matabeleland North, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 5200590,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-matabeleland-south-457006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Matabeleland South, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Matabeleland South, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.3,
+  "why": "30.3% in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Matabeleland South, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 601826,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-midlands-457007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Midlands, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Midlands, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.9,
+  "why": "23.9% in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Midlands, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6592282,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-masvingo-457008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Masvingo, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Masvingo, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Masvingo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7861197,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Harare Chitungwiza, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Harare Chitungwiza, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.9,
+  "why": "9.9% in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Harare Chitungwiza, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 162357,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-zw2015dhs-bulawayo-457010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Bulawayo, Zimbabwe.",
+  "question": "Out of 100 teenage girls (15–19) in Bulawayo, Zimbabwe, how many have already begun childbearing (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.2,
+  "why": "12.2% in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 21.6%. Across 10 regions in this survey it ranges from 9.9% (Harare Chitungwiza) to 30.9% (Mashonaland Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–19 in Bulawayo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "ZW2015DHS",
+   "dataId": 2132490,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.4,
+  "why": "32.4% in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 30.5%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 58784,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-manicaland-457001",
+  "category": "Marriage",
+  "claim": "Girls in Manicaland, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Manicaland, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.5,
+  "why": "42.5% in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Manicaland, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3622665,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-mashonaland-central-457002",
+  "category": "Marriage",
+  "claim": "Girls in Mashonaland Central, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mashonaland Central, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.8,
+  "why": "48.8% in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Mashonaland Central, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6362045,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-mashonaland-east-457003",
+  "category": "Marriage",
+  "claim": "Girls in Mashonaland East, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mashonaland East, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.5,
+  "why": "38.5% in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Mashonaland East, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 3818840,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-mashonaland-west-457004",
+  "category": "Marriage",
+  "claim": "Girls in Mashonaland West, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mashonaland West, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.6,
+  "why": "49.6% in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Mashonaland West, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 160391,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-matabeleland-north-457005",
+  "category": "Marriage",
+  "claim": "Girls in Matabeleland North, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Matabeleland North, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.1,
+  "why": "32.1% in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Matabeleland North, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7451659,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-matabeleland-south-457006",
+  "category": "Marriage",
+  "claim": "Girls in Matabeleland South, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Matabeleland South, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3% in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Matabeleland South, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 4290302,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-midlands-457007",
+  "category": "Marriage",
+  "claim": "Girls in Midlands, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Midlands, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.9,
+  "why": "35.9% in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Midlands, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 515441,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-masvingo-457008",
+  "category": "Marriage",
+  "claim": "Girls in Masvingo, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Masvingo, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.7,
+  "why": "29.7% in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Masvingo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 5358841,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Marriage",
+  "claim": "Girls in Harare Chitungwiza, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Harare Chitungwiza, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.2,
+  "why": "17.2% in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Harare Chitungwiza, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6263259,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-zw2015dhs-bulawayo-457010",
+  "category": "Marriage",
+  "claim": "Girls in Bulawayo, Zimbabwe are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Bulawayo, Zimbabwe, how many were first married by age 18 (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.8,
+  "why": "14.8% in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 32.4%. Across 10 regions in this survey it ranges from 14.8% (Bulawayo) to 49.6% (Mashonaland West). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 20–24 in Bulawayo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "ZW2015DHS",
+   "dataId": 4332193,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.8,
+  "why": "19.8 years in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 19.7. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 222947,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-manicaland-457001",
+  "category": "Marriage",
+  "claim": "Women in Manicaland, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Manicaland, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Manicaland, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Manicaland, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1796415,
+   "characteristicId": 457001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-mashonaland-central-457002",
+  "category": "Marriage",
+  "claim": "Women in Mashonaland Central, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mashonaland Central, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4 years in Mashonaland Central, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Mashonaland Central, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1796407,
+   "characteristicId": 457002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-mashonaland-east-457003",
+  "category": "Marriage",
+  "claim": "Women in Mashonaland East, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mashonaland East, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Mashonaland East, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Mashonaland East, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1789524,
+   "characteristicId": 457003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-mashonaland-west-457004",
+  "category": "Marriage",
+  "claim": "Women in Mashonaland West, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mashonaland West, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.7,
+  "why": "18.7 years in Mashonaland West, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Mashonaland West, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 7901700,
+   "characteristicId": 457004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-matabeleland-north-457005",
+  "category": "Marriage",
+  "claim": "Women in Matabeleland North, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Matabeleland North, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9 years in Matabeleland North, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Matabeleland North, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1543750,
+   "characteristicId": 457005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-matabeleland-south-457006",
+  "category": "Marriage",
+  "claim": "Women in Matabeleland South, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Matabeleland South, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.2,
+  "why": "21.2 years in Matabeleland South, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Matabeleland South, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1773573,
+   "characteristicId": 457006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-midlands-457007",
+  "category": "Marriage",
+  "claim": "Women in Midlands, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Midlands, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.7,
+  "why": "19.7 years in Midlands, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Midlands, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 6777226,
+   "characteristicId": 457007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-masvingo-457008",
+  "category": "Marriage",
+  "claim": "Women in Masvingo, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Masvingo, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9 years in Masvingo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Masvingo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1781181,
+   "characteristicId": 457008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-harare-chitungwiza-457009",
+  "category": "Marriage",
+  "claim": "Women in Harare Chitungwiza, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Harare Chitungwiza, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.2,
+  "why": "21.2 years in Harare Chitungwiza, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Harare Chitungwiza, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1789522,
+   "characteristicId": 457009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-zw2015dhs-bulawayo-457010",
+  "category": "Marriage",
+  "claim": "Women in Bulawayo, Zimbabwe marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Bulawayo, Zimbabwe (2015 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.4,
+  "why": "22.4 years in Bulawayo, Zimbabwe, according to the 2015 DHS. Zimbabwe overall: 19.8. Across 10 regions in this survey it ranges from 18.4 (Mashonaland Central) to 22.4 (Bulawayo). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=ZW2015DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 25–49 in Bulawayo, Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "ZW2015DHS",
+   "dataId": 1789534,
+   "characteristicId": 457010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-zw2015dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Zimbabwe stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Zimbabwe, how many have never married (2015 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.2,
+  "why": "25.2% in Zimbabwe, according to the 2015 DHS. The previous DHS (2010-11) found 24.0%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Zimbabwe DHS 2015 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR322/FR322.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=ZW2015DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Women age 15–49 interviewed in Zimbabwe; fieldwork 2015-07 to 2015-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "ZW2015DHS",
+   "dataId": 548818,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

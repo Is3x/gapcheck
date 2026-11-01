@@ -1,0 +1,2885 @@
+[
+ {
+  "id": "dhs-tfr-cm2018dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Cameroon.",
+  "question": "How many children would the average woman in Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 5.1. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 291023,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-yaounde-396002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Yaoundé, Cameroon.",
+  "question": "How many children would the average woman in Yaoundé, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 3.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Yaoundé, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2137880,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-douala-396003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Douala, Cameroon.",
+  "question": "How many children would the average woman in Douala, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 2.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Douala, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 934583,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-adamaoua-396005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Adamaoua, Cameroon.",
+  "question": "How many children would the average woman in Adamaoua, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Adamaoua, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2137893,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-nord-396006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nord, Cameroon.",
+  "question": "How many children would the average woman in Nord, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2 children per woman in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 5.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Nord, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2155493,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-extre-me-nord-396007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Extrême-Nord, Cameroon.",
+  "question": "How many children would the average woman in Extrême-Nord, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9 children per woman in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 5.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Extrême-Nord, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2147340,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-centre-396009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre, Cameroon.",
+  "question": "How many children would the average woman in Centre, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2 children per woman in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 4.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Centre, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2147350,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-sud-396010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sud, Cameroon.",
+  "question": "How many children would the average woman in Sud, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Sud, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2162887,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-est-396011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Est, Cameroon.",
+  "question": "How many children would the average woman in Est, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1 children per woman in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 4.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Est, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2162863,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-ouest-396013",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ouest, Cameroon.",
+  "question": "How many children would the average woman in Ouest, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.5,
+  "why": "5.5 children per woman in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 4.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Ouest, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2162865,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-littoral-396014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Littoral, Cameroon.",
+  "question": "How many children would the average woman in Littoral, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 3.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Littoral, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2155500,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-nord-ouest-396016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nord Ouest, Cameroon.",
+  "question": "How many children would the average woman in Nord Ouest, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children per woman in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 4.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Nord Ouest, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2155532,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-cm2018dhs-sud-ouest-396017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sud Ouest, Cameroon.",
+  "question": "How many children would the average woman in Sud Ouest, Cameroon have over her lifetime at current birth rates (total fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Sud Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 4.8. Across 12 regions in this survey it ranges from 2.6 (Sud Ouest) to 6.2 (Nord). Wanted fertility rate in the same survey: 2.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Sud Ouest, Cameroon; rate for the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2147406,
+   "characteristicId": 396017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 4.5. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 365393,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-yaounde-396002",
+  "category": "Fertility",
+  "claim": "Women in Yaoundé, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Yaoundé, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Yaoundé, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2957278,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-douala-396003",
+  "category": "Fertility",
+  "claim": "Women in Douala, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Douala, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 2.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Douala, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 934459,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-adamaoua-396005",
+  "category": "Fertility",
+  "claim": "Women in Adamaoua, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Adamaoua, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Adamaoua, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2957292,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-nord-396006",
+  "category": "Fertility",
+  "claim": "Women in Nord, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nord, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9 children per woman in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 6.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Nord, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973525,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-extre-me-nord-396007",
+  "category": "Fertility",
+  "claim": "Women in Extrême-Nord, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Extrême-Nord, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children per woman in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 5.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Extrême-Nord, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2965603,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-centre-396009",
+  "category": "Fertility",
+  "claim": "Women in Centre, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 5.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Centre, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2965612,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-sud-396010",
+  "category": "Fertility",
+  "claim": "Women in Sud, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sud, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 4.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Sud, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972246,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-est-396011",
+  "category": "Fertility",
+  "claim": "Women in Est, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Est, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 5.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Est, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972260,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-ouest-396013",
+  "category": "Fertility",
+  "claim": "Women in Ouest, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ouest, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9 children per woman in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 5.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Ouest, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972247,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-littoral-396014",
+  "category": "Fertility",
+  "claim": "Women in Littoral, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Littoral, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Littoral, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973536,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-nord-ouest-396016",
+  "category": "Fertility",
+  "claim": "Women in Nord Ouest, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nord Ouest, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 4.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Nord Ouest, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973530,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-cm2018dhs-sud-ouest-396017",
+  "category": "Fertility",
+  "claim": "Women in Sud Ouest, Cameroon have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sud Ouest, Cameroon have (wanted fertility rate, 2018 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Sud Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 4.3. Across 12 regions in this survey it ranges from 2.5 (Douala) to 5.9 (Nord). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Sud Ouest, Cameroon; births in the three years before the survey; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2965618,
+   "characteristicId": 396017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-cm2018dhs-national",
+  "category": "Children",
+  "claim": "Women in Cameroon don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Cameroon (2018 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4 children (ideal) in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 5.5. Men’s average ideal in the same survey: 6.1. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 in Cameroon who gave a numeric answer; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "CM2018DHS",
+   "dataId": 696849,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-cm2018dhs-national",
+  "category": "Children",
+  "claim": "Men in Cameroon all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Cameroon (2018 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 6.1,
+  "why": "6.1 children (ideal) in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 6.4. Women’s average ideal in the same survey: 5.4. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Men age 15–49 in Cameroon who gave a numeric answer; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "CM2018DHS",
+   "dataId": 792617,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-national",
+  "category": "Children",
+  "claim": "Married women in Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.4,
+  "why": "24.4% in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 26.7%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 20.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 365353,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-yaounde-396002",
+  "category": "Children",
+  "claim": "Married women in Yaoundé, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Yaoundé, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.2,
+  "why": "30.2% in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 27.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Yaoundé, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2957034,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-douala-396003",
+  "category": "Children",
+  "claim": "Married women in Douala, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Douala, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.7,
+  "why": "34.7% in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 34.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Douala, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 6263194,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-adamaoua-396005",
+  "category": "Children",
+  "claim": "Married women in Adamaoua, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Adamaoua, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17,
+  "why": "17.0% in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 5.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Adamaoua, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 5519984,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-nord-396006",
+  "category": "Children",
+  "claim": "Married women in Nord, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nord, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17,
+  "why": "17.0% in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 5.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973190,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-extre-me-nord-396007",
+  "category": "Children",
+  "claim": "Married women in Extrême-Nord, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Extrême-Nord, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.2,
+  "why": "11.2% in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 12.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Extrême-Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2965380,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-centre-396009",
+  "category": "Children",
+  "claim": "Married women in Centre, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.6,
+  "why": "27.6% in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 23.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Centre, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 4224148,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-sud-396010",
+  "category": "Children",
+  "claim": "Married women in Sud, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sud, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.7,
+  "why": "29.7% in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 23.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Sud, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 7465962,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-est-396011",
+  "category": "Children",
+  "claim": "Married women in Est, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Est, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.7,
+  "why": "25.7% in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 16.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Est, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972275,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-ouest-396013",
+  "category": "Children",
+  "claim": "Married women in Ouest, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ouest, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.3,
+  "why": "32.3% in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 20.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972045,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-littoral-396014",
+  "category": "Children",
+  "claim": "Married women in Littoral, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Littoral, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.3,
+  "why": "43.3% in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 36.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Littoral, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973226,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-nord-ouest-396016",
+  "category": "Children",
+  "claim": "Married women in Nord Ouest, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nord Ouest, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.6,
+  "why": "29.6% in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 32.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Nord Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973258,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-cm2018dhs-sud-ouest-396017",
+  "category": "Children",
+  "claim": "Married women in Sud Ouest, Cameroon just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sud Ouest, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.1,
+  "why": "30.1% in Sud Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 24.4%. Across 12 regions in this survey it ranges from 11.2% (Extrême-Nord) to 43.3% (Littoral). Currently married men, same survey: 40.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union women in Sud Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 5397858,
+   "characteristicId": 396017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-national",
+  "category": "Children",
+  "claim": "Married men in Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.6,
+  "why": "20.6% in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 15.5%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 24.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 478754,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-yaounde-396002",
+  "category": "Children",
+  "claim": "Married men in Yaoundé, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Yaoundé, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.5,
+  "why": "27.5% in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 30.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Yaoundé, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 7381656,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-douala-396003",
+  "category": "Children",
+  "claim": "Married men in Douala, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Douala, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.1,
+  "why": "34.1% in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 34.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Douala, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2957068,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-adamaoua-396005",
+  "category": "Children",
+  "claim": "Married men in Adamaoua, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Adamaoua, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3% in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 17.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Adamaoua, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 6614582,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-nord-396006",
+  "category": "Children",
+  "claim": "Married men in Nord, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nord, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7% in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 17.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 3808532,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-extre-me-nord-396007",
+  "category": "Children",
+  "claim": "Married men in Extrême-Nord, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Extrême-Nord, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.9,
+  "why": "12.9% in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 11.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Extrême-Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 1442235,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-centre-396009",
+  "category": "Children",
+  "claim": "Married men in Centre, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.5,
+  "why": "23.5% in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 27.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Centre, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 7167063,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-sud-396010",
+  "category": "Children",
+  "claim": "Married men in Sud, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sud, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.2,
+  "why": "23.2% in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 29.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Sud, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 299859,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-est-396011",
+  "category": "Children",
+  "claim": "Married men in Est, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Est, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.1,
+  "why": "16.1% in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 25.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Est, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972276,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-ouest-396013",
+  "category": "Children",
+  "claim": "Married men in Ouest, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ouest, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.6,
+  "why": "20.6% in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 32.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2972125,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-littoral-396014",
+  "category": "Children",
+  "claim": "Married men in Littoral, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Littoral, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.7,
+  "why": "36.7% in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 43.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Littoral, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 5527970,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-nord-ouest-396016",
+  "category": "Children",
+  "claim": "Married men in Nord Ouest, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nord Ouest, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.8,
+  "why": "32.8% in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 29.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Nord Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 2973300,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-cm2018dhs-sud-ouest-396017",
+  "category": "Children",
+  "claim": "Married men in Sud Ouest, Cameroon never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sud Ouest, Cameroon, how many want no more children or are sterilised (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40,
+  "why": "40.0% in Sud Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 20.6%. Across 12 regions in this survey it ranges from 5.3% (Adamaoua) to 40.0% (Sud Ouest). Currently married women, same survey: 30.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Currently married or in-union men in Sud Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "CM2018DHS",
+   "dataId": 6568347,
+   "characteristicId": 396017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24,
+  "why": "24.0% in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 25.2%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 16081,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-yaounde-396002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Yaoundé, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Yaoundé, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.9,
+  "why": "18.9% in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Yaoundé, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2138139,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-douala-396003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Douala, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Douala, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0% in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Douala, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 934981,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-adamaoua-396005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Adamaoua, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Adamaoua, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.4,
+  "why": "30.4% in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Adamaoua, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 6266019,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-nord-396006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nord, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Nord, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.5,
+  "why": "30.5% in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 621135,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-extre-me-nord-396007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Extrême-Nord, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Extrême-Nord, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.1,
+  "why": "26.1% in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Extrême-Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 5736955,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-centre-396009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Centre, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.2,
+  "why": "30.2% in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Centre, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 5331521,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-sud-396010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sud, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Sud, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.1,
+  "why": "32.1% in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Sud, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 127904,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-est-396011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Est, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Est, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.9,
+  "why": "43.9% in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Est, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 2171809,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-ouest-396013",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ouest, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Ouest, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4% in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 3701705,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-littoral-396014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Littoral, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Littoral, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.4,
+  "why": "10.4% in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Littoral, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 7013116,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-nord-ouest-396016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nord Ouest, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Nord Ouest, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5% in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Nord Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 651802,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-cm2018dhs-sud-ouest-396017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sud Ouest, Cameroon.",
+  "question": "Out of 100 teenage girls (15–19) in Sud Ouest, Cameroon, how many have already begun childbearing (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.2,
+  "why": "7.2% in Sud Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 24.0%. Across 12 regions in this survey it ranges from 6.0% (Douala) to 43.9% (Est). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–19 in Sud Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "CM2018DHS",
+   "dataId": 6222465,
+   "characteristicId": 396017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.8,
+  "why": "29.8% in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 38.4%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 792192,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-yaounde-396002",
+  "category": "Marriage",
+  "claim": "Girls in Yaoundé, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Yaoundé, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.7,
+  "why": "12.7% in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Yaoundé, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 7008702,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-douala-396003",
+  "category": "Marriage",
+  "claim": "Girls in Douala, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Douala, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9,
+  "why": "9.0% in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Douala, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 933727,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-adamaoua-396005",
+  "category": "Marriage",
+  "claim": "Girls in Adamaoua, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Adamaoua, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.8,
+  "why": "50.8% in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Adamaoua, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 4212997,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-nord-396006",
+  "category": "Marriage",
+  "claim": "Girls in Nord, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nord, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.8,
+  "why": "49.8% in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 6271331,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-extre-me-nord-396007",
+  "category": "Marriage",
+  "claim": "Girls in Extrême-Nord, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Extrême-Nord, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.2,
+  "why": "54.2% in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Extrême-Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 4996129,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-centre-396009",
+  "category": "Marriage",
+  "claim": "Girls in Centre, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.9,
+  "why": "28.9% in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Centre, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 7205907,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-sud-396010",
+  "category": "Marriage",
+  "claim": "Girls in Sud, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sud, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8% in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Sud, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 4804924,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-est-396011",
+  "category": "Marriage",
+  "claim": "Girls in Est, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Est, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.5,
+  "why": "41.5% in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Est, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 251237,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-ouest-396013",
+  "category": "Marriage",
+  "claim": "Girls in Ouest, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ouest, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.9,
+  "why": "25.9% in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 2870038,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-littoral-396014",
+  "category": "Marriage",
+  "claim": "Girls in Littoral, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Littoral, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.5,
+  "why": "11.5% in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Littoral, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 1434112,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-nord-ouest-396016",
+  "category": "Marriage",
+  "claim": "Girls in Nord Ouest, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nord Ouest, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.4,
+  "why": "15.4% in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Nord Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 6904981,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-cm2018dhs-sud-ouest-396017",
+  "category": "Marriage",
+  "claim": "Girls in Sud Ouest, Cameroon are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sud Ouest, Cameroon, how many were first married by age 18 (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.5,
+  "why": "5.5% in Sud Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 29.8%. Across 12 regions in this survey it ranges from 5.5% (Sud Ouest) to 54.2% (Extrême-Nord). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 20–24 in Sud Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "CM2018DHS",
+   "dataId": 632463,
+   "characteristicId": 396017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0 years in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 18.5. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 213488,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-yaounde-396002",
+  "category": "Marriage",
+  "claim": "Women in Yaoundé, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Yaoundé, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.7,
+  "why": "23.7 years in Yaoundé, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Yaoundé, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1665307,
+   "characteristicId": 396002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-douala-396003",
+  "category": "Marriage",
+  "claim": "Women in Douala, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Douala, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23.7,
+  "why": "23.7 years in Douala, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Douala, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 934683,
+   "characteristicId": 396003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-adamaoua-396005",
+  "category": "Marriage",
+  "claim": "Women in Adamaoua, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Adamaoua, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6 years in Adamaoua, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Adamaoua, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1665289,
+   "characteristicId": 396005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-nord-396006",
+  "category": "Marriage",
+  "claim": "Women in Nord, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nord, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.2,
+  "why": "17.2 years in Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1681805,
+   "characteristicId": 396006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-extre-me-nord-396007",
+  "category": "Marriage",
+  "claim": "Women in Extrême-Nord, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Extrême-Nord, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.7,
+  "why": "16.7 years in Extrême-Nord, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Extrême-Nord, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1674730,
+   "characteristicId": 396007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-centre-396009",
+  "category": "Marriage",
+  "claim": "Women in Centre, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.7,
+  "why": "20.7 years in Centre, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Centre, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1674726,
+   "characteristicId": 396009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-sud-396010",
+  "category": "Marriage",
+  "claim": "Women in Sud, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sud, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7 years in Sud, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Sud, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1689764,
+   "characteristicId": 396010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-est-396011",
+  "category": "Marriage",
+  "claim": "Women in Est, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Est, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.2,
+  "why": "19.2 years in Est, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Est, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1689758,
+   "characteristicId": 396011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-ouest-396013",
+  "category": "Marriage",
+  "claim": "Women in Ouest, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ouest, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1 years in Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1689770,
+   "characteristicId": 396013,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-littoral-396014",
+  "category": "Marriage",
+  "claim": "Women in Littoral, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Littoral, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.4,
+  "why": "22.4 years in Littoral, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Littoral, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1681871,
+   "characteristicId": 396014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-cm2018dhs-nord-ouest-396016",
+  "category": "Marriage",
+  "claim": "Women in Nord Ouest, Cameroon marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nord Ouest, Cameroon (2018 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4 years in Nord Ouest, Cameroon, according to the 2018 DHS. Cameroon overall: 20.0. Across 11 regions in this survey it ranges from 16.7 (Extrême-Nord) to 23.7 (Yaoundé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=CM2018DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 25–49 in Nord Ouest, Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "CM2018DHS",
+   "dataId": 1681884,
+   "characteristicId": 396016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-cm2018dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Cameroon stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Cameroon, how many have never married (2018 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.5,
+  "why": "34.5% in Cameroon, according to the 2018 DHS. The previous DHS (2011) found 27.9%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Cameroon DHS 2018 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR360/FR360.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=CM2018DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Women age 15–49 interviewed in Cameroon; fieldwork 2018-06 to 2018-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "CM2018DHS",
+   "dataId": 213339,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

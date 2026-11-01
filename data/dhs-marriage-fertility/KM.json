@@ -1,0 +1,963 @@
+[
+ {
+  "id": "dhs-tfr-km2012dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Comoros.",
+  "question": "How many children would the average woman in Comoros have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Comoros, according to the 2012 DHS. The previous DHS (1996) found 4.6. Across 3 regions in this survey it ranges from 3.5 (Ngazidja) to 5.2 (Ndzuwani). Wanted fertility rate in the same survey: 3.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Comoros; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 289902,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-km2012dhs-ngazidja-419001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ngazidja, Comoros.",
+  "question": "How many children would the average woman in Ngazidja, Comoros have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 4.3. Across 3 regions in this survey it ranges from 3.5 (Ngazidja) to 5.2 (Ndzuwani). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Ngazidja, Comoros; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 2152074,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-km2012dhs-mwali-419002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Mwali, Comoros.",
+  "question": "How many children would the average woman in Mwali, Comoros have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0 children per woman in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 4.3. Across 3 regions in this survey it ranges from 3.5 (Ngazidja) to 5.2 (Ndzuwani). Wanted fertility rate in the same survey: 3.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Mwali, Comoros; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 2128606,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-km2012dhs-ndzuwani-419003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Ndzuwani, Comoros.",
+  "question": "How many children would the average woman in Ndzuwani, Comoros have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2 children per woman in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 4.3. Across 3 regions in this survey it ranges from 3.5 (Ngazidja) to 5.2 (Ndzuwani). Wanted fertility rate in the same survey: 4.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Ndzuwani, Comoros; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 2135956,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-km2012dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Comoros have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Comoros have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Comoros, according to the 2012 DHS. The previous DHS (1996) found 3.7. Across 3 regions in this survey it ranges from 3.0 (Ngazidja) to 4.7 (Ndzuwani). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Comoros; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 370578,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-km2012dhs-ngazidja-419001",
+  "category": "Fertility",
+  "claim": "Women in Ngazidja, Comoros have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ngazidja, Comoros have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 3.8. Across 3 regions in this survey it ranges from 3.0 (Ngazidja) to 4.7 (Ndzuwani). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Ngazidja, Comoros; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 3032281,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-km2012dhs-mwali-419002",
+  "category": "Fertility",
+  "claim": "Women in Mwali, Comoros have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mwali, Comoros have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 3.8. Across 3 regions in this survey it ranges from 3.0 (Ngazidja) to 4.7 (Ndzuwani). Actual total fertility rate in the same survey: 5.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Mwali, Comoros; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 3010061,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-km2012dhs-ndzuwani-419003",
+  "category": "Fertility",
+  "claim": "Women in Ndzuwani, Comoros have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ndzuwani, Comoros have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 3.8. Across 3 regions in this survey it ranges from 3.0 (Ngazidja) to 4.7 (Ndzuwani). Actual total fertility rate in the same survey: 5.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Ndzuwani, Comoros; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KM2012DHS",
+   "dataId": 3025102,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-km2012dhs-national",
+  "category": "Children",
+  "claim": "Women in Comoros don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Comoros (2012 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3 children (ideal) in Comoros, according to the 2012 DHS. The previous DHS (1996) found 5.3. Men’s average ideal in the same survey: 5.7. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Comoros who gave a numeric answer; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "KM2012DHS",
+   "dataId": 113244,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-km2012dhs-national",
+  "category": "Children",
+  "claim": "Men in Comoros all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Comoros (2012 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7 children (ideal) in Comoros, according to the 2012 DHS. The previous DHS (1996) found 5.4. Women’s average ideal in the same survey: 5.3. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Men age 15–49 in Comoros who gave a numeric answer; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "KM2012DHS",
+   "dataId": 20828,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-km2012dhs-national",
+  "category": "Children",
+  "claim": "Married women in Comoros just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.8,
+  "why": "19.8% in Comoros, according to the 2012 DHS. The previous DHS (1996) found 32.5%. Across 3 regions in this survey it ranges from 15.6% (Ngazidja) to 31.3% (Mwali). Currently married men, same survey: 17.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 768700,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-km2012dhs-ngazidja-419001",
+  "category": "Children",
+  "claim": "Married women in Ngazidja, Comoros just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ngazidja, Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.6,
+  "why": "15.6% in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 19.8%. Across 3 regions in this survey it ranges from 15.6% (Ngazidja) to 31.3% (Mwali). Currently married men, same survey: 12.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Ngazidja, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 3032221,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-km2012dhs-mwali-419002",
+  "category": "Children",
+  "claim": "Married women in Mwali, Comoros just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Mwali, Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.3,
+  "why": "31.3% in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 19.8%. Across 3 regions in this survey it ranges from 15.6% (Ngazidja) to 31.3% (Mwali). Currently married men, same survey: 17.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Mwali, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 8657,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-km2012dhs-ndzuwani-419003",
+  "category": "Children",
+  "claim": "Married women in Ndzuwani, Comoros just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Ndzuwani, Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.7,
+  "why": "22.7% in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 19.8%. Across 3 regions in this survey it ranges from 15.6% (Ngazidja) to 31.3% (Mwali). Currently married men, same survey: 22.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Ndzuwani, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 3024971,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-km2012dhs-national",
+  "category": "Children",
+  "claim": "Married men in Comoros never want to stop having kids.",
+  "question": "Out of 100 currently married men in Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.3,
+  "why": "17.3% in Comoros, according to the 2012 DHS. The previous DHS (1996) found 27.6%. Across 3 regions in this survey it ranges from 12.4% (Ngazidja) to 22.6% (Ndzuwani). Currently married women, same survey: 19.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 370565,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-km2012dhs-ngazidja-419001",
+  "category": "Children",
+  "claim": "Married men in Ngazidja, Comoros never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ngazidja, Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.4,
+  "why": "12.4% in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 17.3%. Across 3 regions in this survey it ranges from 12.4% (Ngazidja) to 22.6% (Ndzuwani). Currently married women, same survey: 15.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Ngazidja, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 5241661,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-km2012dhs-mwali-419002",
+  "category": "Children",
+  "claim": "Married men in Mwali, Comoros never want to stop having kids.",
+  "question": "Out of 100 currently married men in Mwali, Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4% in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 17.3%. Across 3 regions in this survey it ranges from 12.4% (Ngazidja) to 22.6% (Ndzuwani). Currently married women, same survey: 31.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Mwali, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 3010073,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-km2012dhs-ndzuwani-419003",
+  "category": "Children",
+  "claim": "Married men in Ndzuwani, Comoros never want to stop having kids.",
+  "question": "Out of 100 currently married men in Ndzuwani, Comoros, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.6,
+  "why": "22.6% in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 17.3%. Across 3 regions in this survey it ranges from 12.4% (Ngazidja) to 22.6% (Ndzuwani). Currently married women, same survey: 22.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Ndzuwani, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KM2012DHS",
+   "dataId": 3025071,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-km2012dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Comoros.",
+  "question": "Out of 100 teenage girls (15–19) in Comoros, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.3,
+  "why": "11.3% in Comoros, according to the 2012 DHS. The previous DHS (1996) found 9.1%. Across 3 regions in this survey it ranges from 7.4% (Ngazidja) to 19.5% (Mwali). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KM2012DHS",
+   "dataId": 597178,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-km2012dhs-ngazidja-419001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ngazidja, Comoros.",
+  "question": "Out of 100 teenage girls (15–19) in Ngazidja, Comoros, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.4,
+  "why": "7.4% in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 11.3%. Across 3 regions in this survey it ranges from 7.4% (Ngazidja) to 19.5% (Mwali). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Ngazidja, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KM2012DHS",
+   "dataId": 5710806,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-km2012dhs-mwali-419002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Mwali, Comoros.",
+  "question": "Out of 100 teenage girls (15–19) in Mwali, Comoros, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.5,
+  "why": "19.5% in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 11.3%. Across 3 regions in this survey it ranges from 7.4% (Ngazidja) to 19.5% (Mwali). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Mwali, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KM2012DHS",
+   "dataId": 7638684,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-km2012dhs-ndzuwani-419003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Ndzuwani, Comoros.",
+  "question": "Out of 100 teenage girls (15–19) in Ndzuwani, Comoros, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.5,
+  "why": "13.5% in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 11.3%. Across 3 regions in this survey it ranges from 7.4% (Ngazidja) to 19.5% (Mwali). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Ndzuwani, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KM2012DHS",
+   "dataId": 1452506,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-km2012dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Comoros are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Comoros, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.6,
+  "why": "31.6% in Comoros, according to the 2012 DHS. The previous DHS (1996) found 29.7%. Across 3 regions in this survey it ranges from 25.6% (Ndzuwani) to 43.5% (Mwali). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KM2012DHS",
+   "dataId": 829692,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-km2012dhs-ngazidja-419001",
+  "category": "Marriage",
+  "claim": "Girls in Ngazidja, Comoros are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ngazidja, Comoros, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.9,
+  "why": "35.9% in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 31.6%. Across 3 regions in this survey it ranges from 25.6% (Ndzuwani) to 43.5% (Mwali). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Ngazidja, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KM2012DHS",
+   "dataId": 514637,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-km2012dhs-mwali-419002",
+  "category": "Marriage",
+  "claim": "Girls in Mwali, Comoros are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Mwali, Comoros, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.5,
+  "why": "43.5% in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 31.6%. Across 3 regions in this survey it ranges from 25.6% (Ndzuwani) to 43.5% (Mwali). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Mwali, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KM2012DHS",
+   "dataId": 5387361,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-km2012dhs-ndzuwani-419003",
+  "category": "Marriage",
+  "claim": "Girls in Ndzuwani, Comoros are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Ndzuwani, Comoros, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.6,
+  "why": "25.6% in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 31.6%. Across 3 regions in this survey it ranges from 25.6% (Ndzuwani) to 43.5% (Mwali). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Ndzuwani, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KM2012DHS",
+   "dataId": 6494490,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-km2012dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Comoros marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Comoros (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.7,
+  "why": "20.7 years in Comoros, according to the 2012 DHS. The previous DHS (1996) found 18.5. Across 3 regions in this survey it ranges from 18.8 (Mwali) to 20.8 (Ndzuwani). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KM2012DHS",
+   "dataId": 217904,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-km2012dhs-ngazidja-419001",
+  "category": "Marriage",
+  "claim": "Women in Ngazidja, Comoros marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ngazidja, Comoros (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.7,
+  "why": "20.7 years in Ngazidja, Comoros, according to the 2012 DHS. Comoros overall: 20.7. Across 3 regions in this survey it ranges from 18.8 (Mwali) to 20.8 (Ndzuwani). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Ngazidja, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KM2012DHS",
+   "dataId": 1743173,
+   "characteristicId": 419001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-km2012dhs-mwali-419002",
+  "category": "Marriage",
+  "claim": "Women in Mwali, Comoros marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Mwali, Comoros (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8 years in Mwali, Comoros, according to the 2012 DHS. Comoros overall: 20.7. Across 3 regions in this survey it ranges from 18.8 (Mwali) to 20.8 (Ndzuwani). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Mwali, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KM2012DHS",
+   "dataId": 1719097,
+   "characteristicId": 419002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-km2012dhs-ndzuwani-419003",
+  "category": "Marriage",
+  "claim": "Women in Ndzuwani, Comoros marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Ndzuwani, Comoros (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.8,
+  "why": "20.8 years in Ndzuwani, Comoros, according to the 2012 DHS. Comoros overall: 20.7. Across 3 regions in this survey it ranges from 18.8 (Mwali) to 20.8 (Ndzuwani). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KM2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Ndzuwani, Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KM2012DHS",
+   "dataId": 1727613,
+   "characteristicId": 419003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-km2012dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Comoros stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Comoros, how many have never married (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.3,
+  "why": "32.3% in Comoros, according to the 2012 DHS. The previous DHS (1996) found 39.0%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Comoros DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR278/FR278.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=KM2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 interviewed in Comoros; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "KM2012DHS",
+   "dataId": 470089,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

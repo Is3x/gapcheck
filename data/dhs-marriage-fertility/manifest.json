@@ -1,0 +1,379 @@
+{
+  "pack": "dhs-marriage-fertility",
+  "title": "Marriage & fertility",
+  "subtitle": "DHS surveys · national and regional",
+  "dataKind": "survey",
+  "generated": "2026-11-01",
+  "minSurveyYear": 2010,
+  "count": 7589,
+  "citation": "The DHS Program Indicator Data API, The Demographic and Health Surveys (DHS) Program. ICF. Originally funded by the United States Agency for International Development (USAID). Available from api.dhsprogram.com. [Accessed 11-01-2026]",
+  "source": "https://api.dhsprogram.com/",
+  "files": [
+    {
+      "code": "AF",
+      "country": "Afghanistan",
+      "file": "AF.json",
+      "count": 248
+    },
+    {
+      "code": "AL",
+      "country": "Albania",
+      "file": "AL.json",
+      "count": 94
+    },
+    {
+      "code": "AM",
+      "country": "Armenia",
+      "file": "AM.json",
+      "count": 87
+    },
+    {
+      "code": "AO",
+      "country": "Angola",
+      "file": "AO.json",
+      "count": 136
+    },
+    {
+      "code": "BD",
+      "country": "Bangladesh",
+      "file": "BD.json",
+      "count": 56
+    },
+    {
+      "code": "BF",
+      "country": "Burkina Faso",
+      "file": "BF.json",
+      "count": 101
+    },
+    {
+      "code": "BJ",
+      "country": "Benin",
+      "file": "BJ.json",
+      "count": 94
+    },
+    {
+      "code": "BU",
+      "country": "Burundi",
+      "file": "BU.json",
+      "count": 136
+    },
+    {
+      "code": "CD",
+      "country": "Congo Democratic Republic",
+      "file": "CD.json",
+      "count": 191
+    },
+    {
+      "code": "CG",
+      "country": "Congo",
+      "file": "CG.json",
+      "count": 94
+    },
+    {
+      "code": "CI",
+      "country": "Cote d'Ivoire",
+      "file": "CI.json",
+      "count": 108
+    },
+    {
+      "code": "CM",
+      "country": "Cameroon",
+      "file": "CM.json",
+      "count": 93
+    },
+    {
+      "code": "CO",
+      "country": "Colombia",
+      "file": "CO.json",
+      "count": 283
+    },
+    {
+      "code": "DR",
+      "country": "Dominican Republic",
+      "file": "DR.json",
+      "count": 62
+    },
+    {
+      "code": "EG",
+      "country": "Egypt",
+      "file": "EG.json",
+      "count": 32
+    },
+    {
+      "code": "ET",
+      "country": "Ethiopia",
+      "file": "ET.json",
+      "count": 108
+    },
+    {
+      "code": "GA",
+      "country": "Gabon",
+      "file": "GA.json",
+      "count": 86
+    },
+    {
+      "code": "GH",
+      "country": "Ghana",
+      "file": "GH.json",
+      "count": 122
+    },
+    {
+      "code": "GM",
+      "country": "Gambia",
+      "file": "GM.json",
+      "count": 66
+    },
+    {
+      "code": "GN",
+      "country": "Guinea",
+      "file": "GN.json",
+      "count": 66
+    },
+    {
+      "code": "GU",
+      "country": "Guatemala",
+      "file": "GU.json",
+      "count": 220
+    },
+    {
+      "code": "HN",
+      "country": "Honduras",
+      "file": "HN.json",
+      "count": 150
+    },
+    {
+      "code": "HT",
+      "country": "Haiti",
+      "file": "HT.json",
+      "count": 86
+    },
+    {
+      "code": "IA",
+      "country": "India",
+      "file": "IA.json",
+      "count": 268
+    },
+    {
+      "code": "ID",
+      "country": "Indonesia",
+      "file": "ID.json",
+      "count": 247
+    },
+    {
+      "code": "JO",
+      "country": "Jordan",
+      "file": "JO.json",
+      "count": 115
+    },
+    {
+      "code": "KE",
+      "country": "Kenya",
+      "file": "KE.json",
+      "count": 338
+    },
+    {
+      "code": "KH",
+      "country": "Cambodia",
+      "file": "KH.json",
+      "count": 185
+    },
+    {
+      "code": "KM",
+      "country": "Comoros",
+      "file": "KM.json",
+      "count": 31
+    },
+    {
+      "code": "KY",
+      "country": "Kyrgyz Republic",
+      "file": "KY.json",
+      "count": 73
+    },
+    {
+      "code": "LB",
+      "country": "Liberia",
+      "file": "LB.json",
+      "count": 149
+    },
+    {
+      "code": "LS",
+      "country": "Lesotho",
+      "file": "LS.json",
+      "count": 80
+    },
+    {
+      "code": "MD",
+      "country": "Madagascar",
+      "file": "MD.json",
+      "count": 171
+    },
+    {
+      "code": "ML",
+      "country": "Mali",
+      "file": "ML.json",
+      "count": 66
+    },
+    {
+      "code": "MM",
+      "country": "Myanmar",
+      "file": "MM.json",
+      "count": 115
+    },
+    {
+      "code": "MR",
+      "country": "Mauritania",
+      "file": "MR.json",
+      "count": 108
+    },
+    {
+      "code": "MV",
+      "country": "Maldives",
+      "file": "MV.json",
+      "count": 52
+    },
+    {
+      "code": "MW",
+      "country": "Malawi",
+      "file": "MW.json",
+      "count": 255
+    },
+    {
+      "code": "MZ",
+      "country": "Mozambique",
+      "file": "MZ.json",
+      "count": 87
+    },
+    {
+      "code": "NG",
+      "country": "Nigeria",
+      "file": "NG.json",
+      "count": 307
+    },
+    {
+      "code": "NI",
+      "country": "Niger",
+      "file": "NI.json",
+      "count": 65
+    },
+    {
+      "code": "NM",
+      "country": "Namibia",
+      "file": "NM.json",
+      "count": 87
+    },
+    {
+      "code": "NP",
+      "country": "Nepal",
+      "file": "NP.json",
+      "count": 80
+    },
+    {
+      "code": "PE",
+      "country": "Peru",
+      "file": "PE.json",
+      "count": 176
+    },
+    {
+      "code": "PG",
+      "country": "Papua New Guinea",
+      "file": "PG.json",
+      "count": 192
+    },
+    {
+      "code": "PH",
+      "country": "Philippines",
+      "file": "PH.json",
+      "count": 109
+    },
+    {
+      "code": "PK",
+      "country": "Pakistan",
+      "file": "PK.json",
+      "count": 64
+    },
+    {
+      "code": "RW",
+      "country": "Rwanda",
+      "file": "RW.json",
+      "count": 44
+    },
+    {
+      "code": "SL",
+      "country": "Sierra Leone",
+      "file": "SL.json",
+      "count": 157
+    },
+    {
+      "code": "SN",
+      "country": "Senegal",
+      "file": "SN.json",
+      "count": 108
+    },
+    {
+      "code": "TD",
+      "country": "Chad",
+      "file": "TD.json",
+      "count": 145
+    },
+    {
+      "code": "TG",
+      "country": "Togo",
+      "file": "TG.json",
+      "count": 52
+    },
+    {
+      "code": "TJ",
+      "country": "Tajikistan",
+      "file": "TJ.json",
+      "count": 38
+    },
+    {
+      "code": "TL",
+      "country": "Timor-Leste",
+      "file": "TL.json",
+      "count": 101
+    },
+    {
+      "code": "TR",
+      "country": "Turkey",
+      "file": "TR.json",
+      "count": 8
+    },
+    {
+      "code": "TZ",
+      "country": "Tanzania",
+      "file": "TZ.json",
+      "count": 290
+    },
+    {
+      "code": "UG",
+      "country": "Uganda",
+      "file": "UG.json",
+      "count": 150
+    },
+    {
+      "code": "YE",
+      "country": "Yemen",
+      "file": "YE.json",
+      "count": 134
+    },
+    {
+      "code": "ZA",
+      "country": "South Africa",
+      "file": "ZA.json",
+      "count": 63
+    },
+    {
+      "code": "ZM",
+      "country": "Zambia",
+      "file": "ZM.json",
+      "count": 80
+    },
+    {
+      "code": "ZW",
+      "country": "Zimbabwe",
+      "file": "ZW.json",
+      "count": 80
+    }
+  ]
+}

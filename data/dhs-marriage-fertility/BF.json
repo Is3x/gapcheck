@@ -1,0 +1,3133 @@
+[
+ {
+  "id": "dhs-tfr-bf2021dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Burkina Faso.",
+  "question": "How many children would the average woman in Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 6.0. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 300004,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre (including Ouagadougou), Burkina Faso.",
+  "question": "How many children would the average woman in Centre (including Ouagadougou), Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 3.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre (including Ouagadougou), Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2264315,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Boucle de Mouhoun, Burkina Faso.",
+  "question": "How many children would the average woman in Boucle de Mouhoun, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Boucle de Mouhoun, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2279045,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-centre-sud-374014",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre-Sud, Burkina Faso.",
+  "question": "How many children would the average woman in Centre-Sud, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Sud, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2286013,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-plateau-central-374015",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Plateau Central, Burkina Faso.",
+  "question": "How many children would the average woman in Plateau Central, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0 children per woman in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Plateau Central, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2286000,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-centre-est-374016",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre-Est, Burkina Faso.",
+  "question": "How many children would the average woman in Centre-Est, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Est, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2279062,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-centre-nord-374017",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre-Nord, Burkina Faso.",
+  "question": "How many children would the average woman in Centre-Nord, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1 children per woman in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Nord, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2264334,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-centre-ouest-374018",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Centre-Ouest, Burkina Faso.",
+  "question": "How many children would the average woman in Centre-Ouest, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Ouest, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2279075,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-est-374019",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Est, Burkina Faso.",
+  "question": "How many children would the average woman in Est, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.5,
+  "why": "5.5 children per woman in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 5.3. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Est, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2286039,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-nord-374020",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Nord, Burkina Faso.",
+  "question": "How many children would the average woman in Nord, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Nord, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2286046,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-cascades-374021",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Cascades, Burkina Faso.",
+  "question": "How many children would the average woman in Cascades, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Cascades, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2286060,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-hauts-bassins-374022",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Hauts Bassins, Burkina Faso.",
+  "question": "How many children would the average woman in Hauts Bassins, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Hauts Bassins, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2272943,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-sahel-374023",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sahel, Burkina Faso.",
+  "question": "How many children would the average woman in Sahel, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9 children per woman in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 5.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Sahel, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2272956,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-bf2021dhs-sud-ouest-374024",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Sud-Ouest, Burkina Faso.",
+  "question": "How many children would the average woman in Sud-Ouest, Burkina Faso have over her lifetime at current birth rates (total fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7 children per woman in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.9 (Sahel). Wanted fertility rate in the same survey: 4.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Sud-Ouest, Burkina Faso; rate for the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 5773597,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 5.4. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 301389,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Fertility",
+  "claim": "Women in Centre (including Ouagadougou), Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre (including Ouagadougou), Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 3.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre (including Ouagadougou), Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2291621,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Fertility",
+  "claim": "Women in Boucle de Mouhoun, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Boucle de Mouhoun, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Boucle de Mouhoun, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2304569,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-centre-sud-374014",
+  "category": "Fertility",
+  "claim": "Women in Centre-Sud, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre-Sud, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Sud, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2303928,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-plateau-central-374015",
+  "category": "Fertility",
+  "claim": "Women in Plateau Central, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Plateau Central, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 5.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Plateau Central, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2303916,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-centre-est-374016",
+  "category": "Fertility",
+  "claim": "Women in Centre-Est, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre-Est, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Est, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2304627,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-centre-nord-374017",
+  "category": "Fertility",
+  "claim": "Women in Centre-Nord, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre-Nord, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 5.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Nord, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2291703,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-centre-ouest-374018",
+  "category": "Fertility",
+  "claim": "Women in Centre-Ouest, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Centre-Ouest, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Centre-Ouest, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2304633,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-est-374019",
+  "category": "Fertility",
+  "claim": "Women in Est, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Est, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.3,
+  "why": "5.3 children per woman in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 5.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Est, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2303924,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-nord-374020",
+  "category": "Fertility",
+  "claim": "Women in Nord, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nord, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Nord, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2310734,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-cascades-374021",
+  "category": "Fertility",
+  "claim": "Women in Cascades, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Cascades, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Cascades, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2310740,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-hauts-bassins-374022",
+  "category": "Fertility",
+  "claim": "Women in Hauts Bassins, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Hauts Bassins, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Hauts Bassins, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2297979,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-sahel-374023",
+  "category": "Fertility",
+  "claim": "Women in Sahel, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sahel, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7 children per woman in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 5.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Sahel, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2298000,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-bf2021dhs-sud-ouest-374024",
+  "category": "Fertility",
+  "claim": "Women in Sud-Ouest, Burkina Faso have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Sud-Ouest, Burkina Faso have (wanted fertility rate, 2021 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 4.2. Across 13 regions in this survey it ranges from 3.3 (Centre (including Ouagadougou)) to 5.7 (Sahel). Actual total fertility rate in the same survey: 4.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Sud-Ouest, Burkina Faso; births in the three years before the survey; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "BF2021DHS",
+   "dataId": 5773951,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-bf2021dhs-national",
+  "category": "Children",
+  "claim": "Women in Burkina Faso don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Burkina Faso (2021 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 5.6,
+  "why": "5.6 children (ideal) in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 5.5. Men’s average ideal in the same survey: 6.4. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 in Burkina Faso who gave a numeric answer; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "BF2021DHS",
+   "dataId": 60558,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-bf2021dhs-national",
+  "category": "Children",
+  "claim": "Men in Burkina Faso all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Burkina Faso (2021 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4 children (ideal) in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 6.3. Women’s average ideal in the same survey: 5.6. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Men age 15–49 in Burkina Faso who gave a numeric answer; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "BF2021DHS",
+   "dataId": 416765,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-national",
+  "category": "Children",
+  "claim": "Married women in Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0% in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 23.7%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 9.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 603173,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Children",
+  "claim": "Married women in Centre (including Ouagadougou), Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre (including Ouagadougou), Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1% in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 13.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Centre (including Ouagadougou), Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2291348,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Children",
+  "claim": "Married women in Boucle de Mouhoun, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Boucle de Mouhoun, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.1,
+  "why": "22.1% in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 5.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Boucle de Mouhoun, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 7290992,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-centre-sud-374014",
+  "category": "Children",
+  "claim": "Married women in Centre-Sud, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre-Sud, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.6,
+  "why": "26.6% in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 4.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Centre-Sud, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 1439553,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-plateau-central-374015",
+  "category": "Children",
+  "claim": "Married women in Plateau Central, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Plateau Central, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3% in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 5.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Plateau Central, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 4515102,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-centre-est-374016",
+  "category": "Children",
+  "claim": "Married women in Centre-Est, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre-Est, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.7,
+  "why": "14.7% in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 12.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Centre-Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 6857861,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-centre-nord-374017",
+  "category": "Children",
+  "claim": "Married women in Centre-Nord, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre-Nord, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.5,
+  "why": "21.5% in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 10.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Centre-Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 778377,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-centre-ouest-374018",
+  "category": "Children",
+  "claim": "Married women in Centre-Ouest, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Centre-Ouest, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.2,
+  "why": "23.2% in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 5.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Centre-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2304244,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-est-374019",
+  "category": "Children",
+  "claim": "Married women in Est, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Est, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.9,
+  "why": "12.9% in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 6.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 5237704,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-nord-374020",
+  "category": "Children",
+  "claim": "Married women in Nord, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Nord, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.3,
+  "why": "23.3% in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 18.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2303474,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-cascades-374021",
+  "category": "Children",
+  "claim": "Married women in Cascades, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Cascades, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.4,
+  "why": "16.4% in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 8.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Cascades, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 155359,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-hauts-bassins-374022",
+  "category": "Children",
+  "claim": "Married women in Hauts Bassins, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Hauts Bassins, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.9,
+  "why": "15.9% in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 8.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Hauts Bassins, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 7123503,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-sahel-374023",
+  "category": "Children",
+  "claim": "Married women in Sahel, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sahel, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.2,
+  "why": "12.2% in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 0.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Sahel, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 7730053,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-bf2021dhs-sud-ouest-374024",
+  "category": "Children",
+  "claim": "Married women in Sud-Ouest, Burkina Faso just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Sud-Ouest, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12,
+  "why": "12.0% in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.0%. Across 13 regions in this survey it ranges from 12.0% (Sud-Ouest) to 26.6% (Centre-Sud). Currently married men, same survey: 14.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union women in Sud-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 480467,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-national",
+  "category": "Children",
+  "claim": "Married men in Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.4,
+  "why": "9.4% in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 10.1%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 19.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 36286,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Children",
+  "claim": "Married men in Centre (including Ouagadougou), Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre (including Ouagadougou), Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 20.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Centre (including Ouagadougou), Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 3337910,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Children",
+  "claim": "Married men in Boucle de Mouhoun, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Boucle de Mouhoun, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4% in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 22.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Boucle de Mouhoun, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2304483,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-centre-sud-374014",
+  "category": "Children",
+  "claim": "Married men in Centre-Sud, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre-Sud, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9% in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 26.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Centre-Sud, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 7361358,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-plateau-central-374015",
+  "category": "Children",
+  "claim": "Married men in Plateau Central, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Plateau Central, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.7,
+  "why": "5.7% in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 18.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Plateau Central, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 1364422,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-centre-est-374016",
+  "category": "Children",
+  "claim": "Married men in Centre-Est, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre-Est, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.3,
+  "why": "12.3% in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 14.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Centre-Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 7432565,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-centre-nord-374017",
+  "category": "Children",
+  "claim": "Married men in Centre-Nord, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre-Nord, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10,
+  "why": "10.0% in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 21.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Centre-Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 765578,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-centre-ouest-374018",
+  "category": "Children",
+  "claim": "Married men in Centre-Ouest, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Centre-Ouest, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4% in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 23.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Centre-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2304301,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-est-374019",
+  "category": "Children",
+  "claim": "Married men in Est, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Est, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.4,
+  "why": "6.4% in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 12.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2303535,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-nord-374020",
+  "category": "Children",
+  "claim": "Married men in Nord, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Nord, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5% in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 23.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2303524,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-cascades-374021",
+  "category": "Children",
+  "claim": "Married men in Cascades, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Cascades, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.8,
+  "why": "8.8% in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 16.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Cascades, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 7304600,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-hauts-bassins-374022",
+  "category": "Children",
+  "claim": "Married men in Hauts Bassins, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Hauts Bassins, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.4,
+  "why": "8.4% in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 15.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Hauts Bassins, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2297559,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-sahel-374023",
+  "category": "Children",
+  "claim": "Married men in Sahel, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sahel, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.9,
+  "why": "0.9% in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 12.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Sahel, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 5220371,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-bf2021dhs-sud-ouest-374024",
+  "category": "Children",
+  "claim": "Married men in Sud-Ouest, Burkina Faso never want to stop having kids.",
+  "question": "Out of 100 currently married men in Sud-Ouest, Burkina Faso, how many want no more children or are sterilised (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.1,
+  "why": "14.1% in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 9.4%. Across 13 regions in this survey it ranges from 0.9% (Sahel) to 18.5% (Nord). Currently married women, same survey: 12.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Currently married or in-union men in Sud-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "BF2021DHS",
+   "dataId": 2291454,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.3,
+  "why": "19.3% in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 23.6%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 398014,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre (including Ouagadougou), Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Centre (including Ouagadougou), Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12,
+  "why": "12.0% in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Centre (including Ouagadougou), Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2264393,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Boucle de Mouhoun, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Boucle de Mouhoun, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Boucle de Mouhoun, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 633549,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-centre-sud-374014",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre-Sud, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Centre-Sud, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.4,
+  "why": "14.4% in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Centre-Sud, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 6929476,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-plateau-central-374015",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Plateau Central, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Plateau Central, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8% in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Plateau Central, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 560043,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-centre-est-374016",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre-Est, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Centre-Est, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.1,
+  "why": "24.1% in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Centre-Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 6314512,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-centre-nord-374017",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre-Nord, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Centre-Nord, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.8,
+  "why": "21.8% in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Centre-Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 7425116,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-centre-ouest-374018",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Centre-Ouest, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Centre-Ouest, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.3,
+  "why": "16.3% in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Centre-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 346734,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-est-374019",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Est, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Est, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.9,
+  "why": "32.9% in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 4409061,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-nord-374020",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Nord, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Nord, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.2,
+  "why": "20.2% in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 2286140,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-cascades-374021",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Cascades, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Cascades, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.6,
+  "why": "26.6% in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Cascades, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 5249927,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-hauts-bassins-374022",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Hauts Bassins, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Hauts Bassins, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Hauts Bassins, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 7870778,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-sahel-374023",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sahel, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Sahel, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.2,
+  "why": "28.2% in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Sahel, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 4099393,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-bf2021dhs-sud-ouest-374024",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Sud-Ouest, Burkina Faso.",
+  "question": "Out of 100 teenage girls (15–19) in Sud-Ouest, Burkina Faso, how many have already begun childbearing (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34,
+  "why": "34.0% in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 19.3%. Across 13 regions in this survey it ranges from 12.0% (Centre (including Ouagadougou)) to 34.0% (Sud-Ouest). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–19 in Sud-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "BF2021DHS",
+   "dataId": 3869581,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.2,
+  "why": "38.2% in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 51.6%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 730280,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Marriage",
+  "claim": "Girls in Centre (including Ouagadougou), Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre (including Ouagadougou), Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4% in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Centre (including Ouagadougou), Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 563211,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Marriage",
+  "claim": "Girls in Boucle de Mouhoun, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Boucle de Mouhoun, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.9,
+  "why": "44.9% in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Boucle de Mouhoun, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 3700750,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-centre-sud-374014",
+  "category": "Marriage",
+  "claim": "Girls in Centre-Sud, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre-Sud, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.7,
+  "why": "43.7% in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Centre-Sud, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 6675439,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-plateau-central-374015",
+  "category": "Marriage",
+  "claim": "Girls in Plateau Central, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Plateau Central, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 37.6,
+  "why": "37.6% in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Plateau Central, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 3928571,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-centre-est-374016",
+  "category": "Marriage",
+  "claim": "Girls in Centre-Est, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre-Est, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.8,
+  "why": "42.8% in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Centre-Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 5994886,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-centre-nord-374017",
+  "category": "Marriage",
+  "claim": "Girls in Centre-Nord, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre-Nord, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 59.6,
+  "why": "59.6% in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Centre-Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 3531590,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-centre-ouest-374018",
+  "category": "Marriage",
+  "claim": "Girls in Centre-Ouest, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Centre-Ouest, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.8,
+  "why": "34.8% in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Centre-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 5649555,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-est-374019",
+  "category": "Marriage",
+  "claim": "Girls in Est, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Est, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.2,
+  "why": "44.2% in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 5409185,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-nord-374020",
+  "category": "Marriage",
+  "claim": "Girls in Nord, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Nord, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.3,
+  "why": "45.3% in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 4266546,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-cascades-374021",
+  "category": "Marriage",
+  "claim": "Girls in Cascades, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Cascades, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.8,
+  "why": "36.8% in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Cascades, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 6598908,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-hauts-bassins-374022",
+  "category": "Marriage",
+  "claim": "Girls in Hauts Bassins, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Hauts Bassins, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.8,
+  "why": "34.8% in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Hauts Bassins, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 2269844,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-sahel-374023",
+  "category": "Marriage",
+  "claim": "Girls in Sahel, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sahel, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 68.6,
+  "why": "68.6% in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Sahel, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 501395,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-bf2021dhs-sud-ouest-374024",
+  "category": "Marriage",
+  "claim": "Girls in Sud-Ouest, Burkina Faso are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Sud-Ouest, Burkina Faso, how many were first married by age 18 (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.6,
+  "why": "50.6% in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 38.2%. Across 13 regions in this survey it ranges from 18.4% (Centre (including Ouagadougou)) to 68.6% (Sahel). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 20–24 in Sud-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "BF2021DHS",
+   "dataId": 7833264,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8 years in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 17.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 299440,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-centre-including-ouagadougou-374010",
+  "category": "Marriage",
+  "claim": "Women in Centre (including Ouagadougou), Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre (including Ouagadougou), Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.9,
+  "why": "20.9 years in Centre (including Ouagadougou), Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Centre (including Ouagadougou), Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2261753,
+   "characteristicId": 374010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-boucle-de-mouhoun-374012",
+  "category": "Marriage",
+  "claim": "Women in Boucle de Mouhoun, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Boucle de Mouhoun, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.5,
+  "why": "18.5 years in Boucle de Mouhoun, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Boucle de Mouhoun, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2276929,
+   "characteristicId": 374012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-centre-sud-374014",
+  "category": "Marriage",
+  "claim": "Women in Centre-Sud, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre-Sud, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4 years in Centre-Sud, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Centre-Sud, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2283815,
+   "characteristicId": 374014,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-plateau-central-374015",
+  "category": "Marriage",
+  "claim": "Women in Plateau Central, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Plateau Central, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3 years in Plateau Central, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Plateau Central, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2283808,
+   "characteristicId": 374015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-centre-est-374016",
+  "category": "Marriage",
+  "claim": "Women in Centre-Est, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre-Est, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.4,
+  "why": "18.4 years in Centre-Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Centre-Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2276946,
+   "characteristicId": 374016,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-centre-nord-374017",
+  "category": "Marriage",
+  "claim": "Women in Centre-Nord, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre-Nord, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 17.8,
+  "why": "17.8 years in Centre-Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Centre-Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2261751,
+   "characteristicId": 374017,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-centre-ouest-374018",
+  "category": "Marriage",
+  "claim": "Women in Centre-Ouest, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Centre-Ouest, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8 years in Centre-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Centre-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2276926,
+   "characteristicId": 374018,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-est-374019",
+  "category": "Marriage",
+  "claim": "Women in Est, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Est, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.3,
+  "why": "18.3 years in Est, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Est, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2283811,
+   "characteristicId": 374019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-nord-374020",
+  "category": "Marriage",
+  "claim": "Women in Nord, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Nord, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8 years in Nord, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Nord, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2283818,
+   "characteristicId": 374020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-cascades-374021",
+  "category": "Marriage",
+  "claim": "Women in Cascades, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Cascades, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.4,
+  "why": "19.4 years in Cascades, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Cascades, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2283859,
+   "characteristicId": 374021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-hauts-bassins-374022",
+  "category": "Marriage",
+  "claim": "Women in Hauts Bassins, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Hauts Bassins, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.1,
+  "why": "19.1 years in Hauts Bassins, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Hauts Bassins, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2269896,
+   "characteristicId": 374022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-sahel-374023",
+  "category": "Marriage",
+  "claim": "Women in Sahel, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sahel, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 16.1,
+  "why": "16.1 years in Sahel, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Sahel, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 2269894,
+   "characteristicId": 374023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-bf2021dhs-sud-ouest-374024",
+  "category": "Marriage",
+  "claim": "Women in Sud-Ouest, Burkina Faso marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Sud-Ouest, Burkina Faso (2021 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0 years in Sud-Ouest, Burkina Faso, according to the 2021 DHS. Burkina Faso overall: 18.8. Across 13 regions in this survey it ranges from 16.1 (Sahel) to 20.9 (Centre (including Ouagadougou)). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=BF2021DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 25–49 in Sud-Ouest, Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "BF2021DHS",
+   "dataId": 5773762,
+   "characteristicId": 374024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-bf2021dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Burkina Faso stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Burkina Faso, how many have never married (2021 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.8,
+  "why": "23.8% in Burkina Faso, according to the 2021 DHS. The previous DHS (2010) found 17.5%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Burkina Faso DHS 2021 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR378/FR378.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=BF2021DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Women age 15–49 interviewed in Burkina Faso; fieldwork 2021-07 to 2021-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "BF2021DHS",
+   "dataId": 299332,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]

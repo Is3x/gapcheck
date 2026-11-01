@@ -1,0 +1,2265 @@
+[
+ {
+  "id": "dhs-tfr-ky2012dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Kyrgyz Republic.",
+  "question": "How many children would the average woman in Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 3.4. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 143801,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-bishkek-420001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Bishkek, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Bishkek, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9 children per woman in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Bishkek, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2152311,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-issyk-kul-420005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Issyk-Kul, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Issyk-Kul, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 4.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Issyk-Kul, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2128984,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-djalal-abad-420006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Djalal-Abad, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Djalal-Abad, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 3.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Djalal-Abad, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2136138,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-naryn-420007",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Naryn, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Naryn, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 children per woman in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 4.2. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Naryn, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2136149,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-batken-420008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Batken, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Batken, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4 children per woman in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 4.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Batken, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2136137,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-osh-oblast-420009",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Osh Oblast, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Osh Oblast, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Osh Oblast, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2136144,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-talas-420010",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Talas, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Talas, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.8,
+  "why": "4.8 children per woman in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 4.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Talas, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 21525,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-chui-420011",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Chui, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Chui, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 3.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Chui, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2136170,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-ky2012dhs-osh-city-420012",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Osh City, Kyrgyz Republic.",
+  "question": "How many children would the average woman in Osh City, Kyrgyz Republic have over her lifetime at current birth rates (total fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.6. Across 9 regions in this survey it ranges from 2.7 (Osh City) to 4.8 (Talas). Wanted fertility rate in the same survey: 2.6. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Osh City, Kyrgyz Republic; rate for the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2152299,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 3.1. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 3.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 143711,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-bishkek-420001",
+  "category": "Fertility",
+  "claim": "Women in Bishkek, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Bishkek, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 2.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Bishkek, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3032825,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-issyk-kul-420005",
+  "category": "Fertility",
+  "claim": "Women in Issyk-Kul, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Issyk-Kul, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4,
+  "why": "4.0 children per woman in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 4.2. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Issyk-Kul, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3010587,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-djalal-abad-420006",
+  "category": "Fertility",
+  "claim": "Women in Djalal-Abad, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Djalal-Abad, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.7,
+  "why": "3.7 children per woman in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 4.0. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Djalal-Abad, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025519,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-naryn-420007",
+  "category": "Fertility",
+  "claim": "Women in Naryn, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Naryn, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.2,
+  "why": "4.2 children per woman in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 4.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Naryn, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025535,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-batken-420008",
+  "category": "Fertility",
+  "claim": "Women in Batken, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Batken, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 4.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Batken, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025528,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-osh-oblast-420009",
+  "category": "Fertility",
+  "claim": "Women in Osh Oblast, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Osh Oblast, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 3.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Osh Oblast, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025520,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-talas-420010",
+  "category": "Fertility",
+  "claim": "Women in Talas, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Talas, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6 children per woman in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 4.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Talas, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 21282,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-chui-420011",
+  "category": "Fertility",
+  "claim": "Women in Chui, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Chui, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3,
+  "why": "3.0 children per woman in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 3.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Chui, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025544,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-ky2012dhs-osh-city-420012",
+  "category": "Fertility",
+  "claim": "Women in Osh City, Kyrgyz Republic have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Osh City, Kyrgyz Republic have (wanted fertility rate, 2012 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 3.4. Across 9 regions in this survey it ranges from 2.6 (Osh City) to 4.6 (Talas). Actual total fertility rate in the same survey: 2.7. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Osh City, Kyrgyz Republic; births in the three years before the survey; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3032738,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-ky2012dhs-national",
+  "category": "Children",
+  "claim": "Women in Kyrgyz Republic don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Kyrgyz Republic (2012 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children (ideal) in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 3.7. Men’s average ideal in the same survey: 4.1. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 in Kyrgyz Republic who gave a numeric answer; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "KY2012DHS",
+   "dataId": 142762,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-men-ky2012dhs-national",
+  "category": "Children",
+  "claim": "Men in Kyrgyz Republic all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Kyrgyz Republic (2012 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children (ideal) in Kyrgyz Republic, according to the 2012 DHS. Women’s average ideal in the same survey: 3.9. DHS definition: “Mean ideal number of children for all men.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Men age 15–49 in Kyrgyz Republic who gave a numeric answer; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_M_MNA",
+   "surveyId": "KY2012DHS",
+   "dataId": 142767,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-national",
+  "category": "Children",
+  "claim": "Married women in Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.1,
+  "why": "26.1% in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 46.9%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 24.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 130970,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-bishkek-420001",
+  "category": "Children",
+  "claim": "Married women in Bishkek, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Bishkek, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25,
+  "why": "25.0% in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 1.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Bishkek, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 5238854,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-issyk-kul-420005",
+  "category": "Children",
+  "claim": "Married women in Issyk-Kul, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Issyk-Kul, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.9,
+  "why": "29.9% in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 20.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Issyk-Kul, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 4151512,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-djalal-abad-420006",
+  "category": "Children",
+  "claim": "Married women in Djalal-Abad, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Djalal-Abad, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.5,
+  "why": "26.5% in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 34.7%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Djalal-Abad, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 7011265,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-naryn-420007",
+  "category": "Children",
+  "claim": "Married women in Naryn, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Naryn, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.6,
+  "why": "30.6% in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 31.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Naryn, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025128,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-batken-420008",
+  "category": "Children",
+  "claim": "Married women in Batken, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Batken, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.7,
+  "why": "36.7% in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 44.2%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Batken, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 5660256,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-osh-oblast-420009",
+  "category": "Children",
+  "claim": "Married women in Osh Oblast, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Osh Oblast, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.8,
+  "why": "12.8% in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 34.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Osh Oblast, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 7063758,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-talas-420010",
+  "category": "Children",
+  "claim": "Married women in Talas, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Talas, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.1,
+  "why": "34.1% in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 23.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Talas, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 332592,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-chui-420011",
+  "category": "Children",
+  "claim": "Married women in Chui, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Chui, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.3,
+  "why": "30.3% in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 8.9%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Chui, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 1367256,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-ky2012dhs-osh-city-420012",
+  "category": "Children",
+  "claim": "Married women in Osh City, Kyrgyz Republic just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Osh City, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.3,
+  "why": "31.3% in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 26.1%. Across 9 regions in this survey it ranges from 12.8% (Osh Oblast) to 36.7% (Batken). Currently married men, same survey: 38.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union women in Osh City, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 7824139,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-national",
+  "category": "Children",
+  "claim": "Married men in Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24,
+  "why": "24.0% in Kyrgyz Republic, according to the 2012 DHS. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 26.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 370603,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-bishkek-420001",
+  "category": "Children",
+  "claim": "Married men in Bishkek, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Bishkek, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6% in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 25.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Bishkek, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 1373846,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-issyk-kul-420005",
+  "category": "Children",
+  "claim": "Married men in Issyk-Kul, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Issyk-Kul, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20.8,
+  "why": "20.8% in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 29.9%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Issyk-Kul, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 97630,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-djalal-abad-420006",
+  "category": "Children",
+  "claim": "Married men in Djalal-Abad, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Djalal-Abad, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.7,
+  "why": "34.7% in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 26.5%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Djalal-Abad, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 7530822,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-naryn-420007",
+  "category": "Children",
+  "claim": "Married men in Naryn, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Naryn, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.8,
+  "why": "31.8% in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 30.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Naryn, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 6867106,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-batken-420008",
+  "category": "Children",
+  "claim": "Married men in Batken, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Batken, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.2,
+  "why": "44.2% in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 36.7%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Batken, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 1577603,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-osh-oblast-420009",
+  "category": "Children",
+  "claim": "Married men in Osh Oblast, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Osh Oblast, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 34.4,
+  "why": "34.4% in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 12.8%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Osh Oblast, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025151,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-talas-420010",
+  "category": "Children",
+  "claim": "Married men in Talas, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Talas, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23,
+  "why": "23.0% in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 34.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Talas, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 4987452,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-chui-420011",
+  "category": "Children",
+  "claim": "Married men in Chui, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Chui, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.9,
+  "why": "8.9% in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 30.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Chui, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 3025201,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-ky2012dhs-osh-city-420012",
+  "category": "Children",
+  "claim": "Married men in Osh City, Kyrgyz Republic never want to stop having kids.",
+  "question": "Out of 100 currently married men in Osh City, Kyrgyz Republic, how many want no more children or are sterilised (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.5,
+  "why": "38.5% in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 24.0%. Across 9 regions in this survey it ranges from 1.6% (Bishkek) to 44.2% (Batken). Currently married women, same survey: 31.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Currently married or in-union men in Osh City, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "KY2012DHS",
+   "dataId": 4806304,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.3,
+  "why": "6.3% in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 9.4%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 144042,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-bishkek-420001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Bishkek, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Bishkek, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3% in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Bishkek, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 485609,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-issyk-kul-420005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Issyk-Kul, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Issyk-Kul, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.5,
+  "why": "8.5% in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Issyk-Kul, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2129221,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-djalal-abad-420006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Djalal-Abad, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Djalal-Abad, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.4,
+  "why": "8.4% in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Djalal-Abad, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 3709437,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-naryn-420007",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Naryn, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Naryn, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5% in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Naryn, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 2136251,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-batken-420008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Batken, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Batken, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 9.1,
+  "why": "9.1% in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Batken, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 361860,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-osh-oblast-420009",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Osh Oblast, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Osh Oblast, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.4,
+  "why": "5.4% in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Osh Oblast, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 5780006,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-talas-420010",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Talas, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Talas, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.7,
+  "why": "13.7% in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Talas, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 6528939,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-chui-420011",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Chui, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Chui, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.4,
+  "why": "8.4% in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Chui, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 6236594,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-ky2012dhs-osh-city-420012",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Osh City, Kyrgyz Republic.",
+  "question": "Out of 100 teenage girls (15–19) in Osh City, Kyrgyz Republic, how many have already begun childbearing (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.2,
+  "why": "5.2% in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 6.3%. Across 9 regions in this survey it ranges from 1.3% (Bishkek) to 13.7% (Talas). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–19 in Osh City, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "KY2012DHS",
+   "dataId": 6769891,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.8,
+  "why": "7.8% in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 21.2%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 143586,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-bishkek-420001",
+  "category": "Marriage",
+  "claim": "Girls in Bishkek, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Bishkek, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4% in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Bishkek, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 6871984,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-issyk-kul-420005",
+  "category": "Marriage",
+  "claim": "Girls in Issyk-Kul, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Issyk-Kul, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1% in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Issyk-Kul, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 5500756,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-djalal-abad-420006",
+  "category": "Marriage",
+  "claim": "Girls in Djalal-Abad, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Djalal-Abad, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5% in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Djalal-Abad, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 4622893,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-naryn-420007",
+  "category": "Marriage",
+  "claim": "Girls in Naryn, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Naryn, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.8,
+  "why": "8.8% in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Naryn, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 7871978,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-batken-420008",
+  "category": "Marriage",
+  "claim": "Girls in Batken, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Batken, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.7,
+  "why": "7.7% in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Batken, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 6501272,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-osh-oblast-420009",
+  "category": "Marriage",
+  "claim": "Girls in Osh Oblast, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Osh Oblast, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0% in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Osh Oblast, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 4192103,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-talas-420010",
+  "category": "Marriage",
+  "claim": "Girls in Talas, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Talas, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.6,
+  "why": "19.6% in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Talas, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 7357301,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-chui-420011",
+  "category": "Marriage",
+  "claim": "Girls in Chui, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Chui, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Chui, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 3405315,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-ky2012dhs-osh-city-420012",
+  "category": "Marriage",
+  "claim": "Girls in Osh City, Kyrgyz Republic are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Osh City, Kyrgyz Republic, how many were first married by age 18 (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.4,
+  "why": "4.4% in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 7.8%. Across 9 regions in this survey it ranges from 3.5% (Djalal-Abad) to 19.6% (Talas). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 20–24 in Osh City, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "KY2012DHS",
+   "dataId": 456908,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.6,
+  "why": "20.6 years in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 20.4. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 143726,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-bishkek-420001",
+  "category": "Marriage",
+  "claim": "Women in Bishkek, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Bishkek, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 22.1,
+  "why": "22.1 years in Bishkek, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Bishkek, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1724337,
+   "characteristicId": 420001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-issyk-kul-420005",
+  "category": "Marriage",
+  "claim": "Women in Issyk-Kul, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Issyk-Kul, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.7,
+  "why": "20.7 years in Issyk-Kul, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Issyk-Kul, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1716121,
+   "characteristicId": 420005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-djalal-abad-420006",
+  "category": "Marriage",
+  "claim": "Women in Djalal-Abad, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Djalal-Abad, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.4,
+  "why": "20.4 years in Djalal-Abad, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Djalal-Abad, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1725020,
+   "characteristicId": 420006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-naryn-420007",
+  "category": "Marriage",
+  "claim": "Women in Naryn, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Naryn, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.5,
+  "why": "20.5 years in Naryn, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Naryn, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1725014,
+   "characteristicId": 420007,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-batken-420008",
+  "category": "Marriage",
+  "claim": "Women in Batken, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Batken, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1 years in Batken, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Batken, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1725032,
+   "characteristicId": 420008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-osh-oblast-420009",
+  "category": "Marriage",
+  "claim": "Women in Osh Oblast, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Osh Oblast, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1 years in Osh Oblast, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Osh Oblast, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1725022,
+   "characteristicId": 420009,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-talas-420010",
+  "category": "Marriage",
+  "claim": "Women in Talas, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Talas, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9 years in Talas, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Talas, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 21409,
+   "characteristicId": 420010,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-chui-420011",
+  "category": "Marriage",
+  "claim": "Women in Chui, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Chui, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.6,
+  "why": "20.6 years in Chui, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Chui, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1725077,
+   "characteristicId": 420011,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-ky2012dhs-osh-city-420012",
+  "category": "Marriage",
+  "claim": "Women in Osh City, Kyrgyz Republic marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Osh City, Kyrgyz Republic (2012 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.8,
+  "why": "20.8 years in Osh City, Kyrgyz Republic, according to the 2012 DHS. Kyrgyz Republic overall: 20.6. Across 9 regions in this survey it ranges from 19.9 (Talas) to 22.1 (Bishkek). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=KY2012DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 25–49 in Osh City, Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "KY2012DHS",
+   "dataId": 1724292,
+   "characteristicId": 420012,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-ky2012dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Kyrgyz Republic stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Kyrgyz Republic, how many have never married (2012 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.4,
+  "why": "27.4% in Kyrgyz Republic, according to the 2012 DHS. The previous DHS (1997) found 21.5%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Kyrgyz Republic DHS 2012 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR283/FR283.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=KY2012DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2012",
+  "population": "Women age 15–49 interviewed in Kyrgyz Republic; fieldwork 2012-08 to 2012-12",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "KY2012DHS",
+   "dataId": 216710,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ }
+]
