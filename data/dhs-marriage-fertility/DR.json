@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 543689,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 3669467,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 6125922,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 992870,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 1685403,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 4804915,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 5971092,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 5278711,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 3331163,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "DR2013DHS",
    "dataId": 385584,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "DR2013DHS",
    "dataId": 427290,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 715112,
    "characteristicId": 10000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 3498122,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 5029990,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 993870,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 454261,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 1271903,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 3801333,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 137516,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 3539476,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "DR2013DHS",
    "dataId": 5223512,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 408356,
    "characteristicId": 10000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 254402,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 1353617,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 993406,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 5962757,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 5549941,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 7714277,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 2183632,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 224136,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "DR2013DHS",
    "dataId": 2175350,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 214699,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1702618,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 6228797,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 994284,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1685681,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1701831,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1702729,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1701837,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1701858,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "DR2013DHS",
    "dataId": 1694259,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 416216,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 403195,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 4657080,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 993080,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 10019,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 3675958,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 5504912,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 7985181,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 6704538,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "DR2013DHS",
    "dataId": 6669987,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "DR2013DHS",
    "dataId": 635365,
    "characteristicId": 10000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 834076,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 2983814,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 5266229,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 3612541,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 6716044,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 4300422,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 4686569,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 111276,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 2982542,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "DR2013DHS",
    "dataId": 5083528,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 478311,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 2012584,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 6713183,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 993785,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 5775452,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 7683676,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 5651492,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 7484934,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 2025233,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "DR2013DHS",
    "dataId": 3815826,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 262128,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 2012393,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 6229323,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 994316,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 2019083,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 2018945,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 2012405,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 2018959,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 2018985,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "DR2013DHS",
    "dataId": 1999041,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 166865,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 1044143,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 1204628,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 691225,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 889015,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 1038255,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 908562,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 1136915,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 2015998,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "DR2013DHS",
    "dataId": 1106137,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 365936,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2983884,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 6228400,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 994603,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2975601,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2982578,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2983923,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2982585,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2982538,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "DR2013DHS",
    "dataId": 2990799,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 701149,
    "characteristicId": 10000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 572507,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 5578273,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 994113,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 287092,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 3331194,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 6538253,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 4983594,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 7814555,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "DR2013DHS",
    "dataId": 7296522,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 809556,
    "characteristicId": 1000,
+   "country": "Dominican Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 7289070,
    "characteristicId": 401001,
+   "country": "Dominican Republic",
+   "region": "Region 0",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 2701018,
    "characteristicId": 401002,
+   "country": "Dominican Republic",
+   "region": "Region I",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 994168,
    "characteristicId": 401003,
+   "country": "Dominican Republic",
+   "region": "Region II",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 4787456,
    "characteristicId": 401004,
+   "country": "Dominican Republic",
+   "region": "Region III",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 6084813,
    "characteristicId": 401005,
+   "country": "Dominican Republic",
+   "region": "Region IV",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 1387168,
    "characteristicId": 401006,
+   "country": "Dominican Republic",
+   "region": "Region V",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 5569099,
    "characteristicId": 401007,
+   "country": "Dominican Republic",
+   "region": "Region VI",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 7135843,
    "characteristicId": 401008,
+   "country": "Dominican Republic",
+   "region": "Region VII",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "DR2013DHS",
    "dataId": 1429526,
    "characteristicId": 401009,
+   "country": "Dominican Republic",
+   "region": "Region VIII",
    "fetched": "2026-11-01"
   }
  }

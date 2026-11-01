@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 4962002,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 3452929,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 7299267,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 4169726,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 6572133,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 4212449,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 6117911,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 7785052,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GN2018DHS",
    "dataId": 199115,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "GN2018DHS",
    "dataId": 37732,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "GN2018DHS",
    "dataId": 1935,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 3512171,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 6965944,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 7789228,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 521662,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 5260876,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 6665662,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 3658085,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 1344599,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GN2018DHS",
    "dataId": 181069,
    "characteristicId": 10000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 4013098,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 168933,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 7591112,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 5564144,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 5386250,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 7455533,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 6318560,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 4466390,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GN2018DHS",
    "dataId": 183920,
    "characteristicId": 10000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1697699,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1721563,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1697686,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1706139,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 3786332,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1721567,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1721592,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 1721622,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GN2018DHS",
    "dataId": 216008,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 16763,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 552757,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 5605496,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 4798045,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 5354681,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 3832618,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 7162625,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 5644943,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GN2018DHS",
    "dataId": 698348,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "GN2018DHS",
    "dataId": 181467,
    "characteristicId": 10000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 6263080,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 3011697,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 6922509,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 7207809,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 1185695,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 5266072,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 3011773,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 158381,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GN2018DHS",
    "dataId": 591739,
    "characteristicId": 10000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 2995495,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 7322542,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 7760146,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 521586,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 1185854,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 6741790,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 3011676,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 3011686,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GN2018DHS",
    "dataId": 368058,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 5403226,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 7655768,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 3516696,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 6084062,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 3869035,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 251080,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 7053474,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 7708406,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GN2018DHS",
    "dataId": 554930,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 163854,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 682050,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 3572632,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 1557914,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 4810040,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 6231595,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 2066938,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 6713163,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GN2018DHS",
    "dataId": 683459,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2060821,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2066819,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2060831,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2055127,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 1251447,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2066799,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2066836,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 2066851,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GN2018DHS",
    "dataId": 274555,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 1201688,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 2040081,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 1004362,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 928674,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 986480,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 1160849,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 2039973,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 813129,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GN2018DHS",
    "dataId": 189739,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 2995819,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 3011979,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 2995813,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 2989818,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 3811876,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 3011986,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 3011983,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 3011978,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GN2018DHS",
    "dataId": 368293,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 246039,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 638758,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 6237050,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 7661272,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 7453034,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 3507256,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 7417983,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 324868,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GN2018DHS",
    "dataId": 183003,
    "characteristicId": 10000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 7415407,
    "characteristicId": 409011,
+   "country": "Guinea",
+   "region": "Boké",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 6269345,
    "characteristicId": 409005,
+   "country": "Guinea",
+   "region": "Conakry",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 555979,
    "characteristicId": 409013,
+   "country": "Guinea",
+   "region": "Faranah",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 6943812,
    "characteristicId": 409014,
+   "country": "Guinea",
+   "region": "Kankan",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 3954571,
    "characteristicId": 409015,
+   "country": "Guinea",
+   "region": "Kindia",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 638742,
    "characteristicId": 409016,
+   "country": "Guinea",
+   "region": "Labé",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 6058069,
    "characteristicId": 409017,
+   "country": "Guinea",
+   "region": "Mamou",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 4468843,
    "characteristicId": 409018,
+   "country": "Guinea",
+   "region": "N'Zérékoré",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GN2018DHS",
    "dataId": 774074,
    "characteristicId": 1000,
+   "country": "Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  }

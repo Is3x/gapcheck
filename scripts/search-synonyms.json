@@ -1,0 +1,625 @@
+{
+  "notes": "Search aids for Ask Gapcheck only: these words decide which verified question to show, never what any figure is. Topic keys are DHS template keys or featured:<question id>. Words are matched as whole words/phrases, case- and accent-insensitive; rarer words weigh more (computed by build-index). Place aliases add demonyms and common names to the country names in the data.",
+  "topics": {
+    "tfr": [
+      "kids",
+      "children",
+      "babies",
+      "fertility",
+      "fertility rate",
+      "birth rate",
+      "big families",
+      "large families",
+      "big family",
+      "family size",
+      "seven kids",
+      "lots of kids",
+      "many kids",
+      "have children",
+      "giving birth",
+      "births"
+    ],
+    "wfr": [
+      "wanted",
+      "want kids",
+      "unwanted",
+      "as many kids as they want",
+      "wanted fertility",
+      "choose",
+      "choice",
+      "unplanned"
+    ],
+    "ideal-women": [
+      "ideal",
+      "ideal family",
+      "how many kids",
+      "want kids",
+      "big family",
+      "small family",
+      "family size",
+      "women",
+      "female",
+      "dont want big families"
+    ],
+    "ideal-men": [
+      "ideal",
+      "ideal family",
+      "how many kids",
+      "men",
+      "male",
+      "huge families",
+      "big family",
+      "family size",
+      "want kids"
+    ],
+    "nomore-women": [
+      "no more kids",
+      "no more children",
+      "stop having kids",
+      "done having kids",
+      "enough kids",
+      "sterilised",
+      "sterilized",
+      "want more kids",
+      "women",
+      "wives"
+    ],
+    "nomore-men": [
+      "no more kids",
+      "no more children",
+      "stop having kids",
+      "done having kids",
+      "enough kids",
+      "want more kids",
+      "men",
+      "husbands"
+    ],
+    "teen-births": [
+      "teen",
+      "teens",
+      "teenage",
+      "teenager",
+      "teenagers",
+      "teen pregnancy",
+      "teen mom",
+      "teen moms",
+      "teen mothers",
+      "young mothers",
+      "pregnant",
+      "schoolgirls",
+      "motherhood"
+    ],
+    "child-marriage": [
+      "child marriage",
+      "child brides",
+      "child bride",
+      "married off",
+      "underage",
+      "marry young",
+      "under eighteen",
+      "before eighteen",
+      "forced marriage",
+      "early marriage",
+      "girls"
+    ],
+    "marriage-age": [
+      "marry young",
+      "marriage age",
+      "age at marriage",
+      "married early",
+      "marry early",
+      "marry late",
+      "wait to marry",
+      "median age",
+      "how old"
+    ],
+    "never-married": [
+      "single",
+      "unmarried",
+      "never married",
+      "stay single",
+      "stays single",
+      "spinster",
+      "nobody gets married",
+      "everyone gets married"
+    ],
+    "polygyny": [
+      "polygamy",
+      "polygamous",
+      "polygyny",
+      "many wives",
+      "multiple wives",
+      "second wife",
+      "co wife",
+      "co wives",
+      "cowife",
+      "cowives",
+      "more than one wife",
+      "wives"
+    ],
+    "wife-beating-women": [
+      "beat",
+      "beating",
+      "beats",
+      "hit",
+      "hitting",
+      "hits",
+      "domestic violence",
+      "wife beating",
+      "abuse",
+      "slap",
+      "justified",
+      "women",
+      "female"
+    ],
+    "wife-beating-men": [
+      "beat",
+      "beating",
+      "beats",
+      "hit",
+      "hitting",
+      "hits",
+      "domestic violence",
+      "wife beating",
+      "abuse",
+      "slap",
+      "justified",
+      "men",
+      "male",
+      "husbands"
+    ],
+    "modern-contraception": [
+      "contraception",
+      "contraceptive",
+      "contraceptives",
+      "birth control",
+      "condom",
+      "condoms",
+      "the pill",
+      "family planning",
+      "implant",
+      "iud"
+    ],
+    "under5-mortality": [
+      "child deaths",
+      "children die",
+      "babies die",
+      "child mortality",
+      "infant mortality",
+      "under five",
+      "mortality",
+      "die young",
+      "dying",
+      "deaths"
+    ],
+    "literacy-women": [
+      "read",
+      "reading",
+      "literate",
+      "literacy",
+      "illiterate",
+      "cant read",
+      "education",
+      "educated",
+      "school",
+      "write",
+      "women",
+      "female",
+      "girls"
+    ],
+    "literacy-men": [
+      "read",
+      "reading",
+      "literate",
+      "literacy",
+      "illiterate",
+      "cant read",
+      "education",
+      "educated",
+      "school",
+      "write",
+      "men",
+      "male",
+      "boys"
+    ],
+    "featured:us-young-adults-want-marriage": [
+      "marriage",
+      "married",
+      "get married",
+      "marry",
+      "wedding",
+      "nobody wants to get married",
+      "young people"
+    ],
+    "featured:us-young-adults-dont-want-marriage": [
+      "never marry",
+      "never getting married",
+      "dont want to marry",
+      "dont want to get married",
+      "marriage"
+    ],
+    "featured:us-young-adults-want-children": [
+      "kids",
+      "children",
+      "want kids",
+      "childfree",
+      "child free",
+      "young people",
+      "done with having kids"
+    ],
+    "featured:us-young-women-want-children": [
+      "women",
+      "mothers",
+      "moms",
+      "motherhood",
+      "childfree",
+      "want to be mothers",
+      "kids"
+    ],
+    "featured:ng-total-fertility-rate": [
+      "kids",
+      "children",
+      "seven kids",
+      "fertility",
+      "big families"
+    ],
+    "featured:ng-yobe-total-fertility-rate": [
+      "kids",
+      "children",
+      "fertility",
+      "big families",
+      "yobe"
+    ],
+    "featured:intl-immigrant-population-share": [
+      "immigrants",
+      "immigrant",
+      "migrants",
+      "migrant",
+      "migration",
+      "immigration",
+      "foreigners",
+      "born abroad",
+      "foreign born",
+      "born somewhere else"
+    ],
+    "featured:us-12th-grade-girls-want-marriage": [
+      "teen girls",
+      "teenage girls",
+      "high school",
+      "girls",
+      "marriage",
+      "married"
+    ],
+    "featured:us-young-adults-no-parental-marriage-pressure": [
+      "pressure",
+      "parents",
+      "pressuring",
+      "forced",
+      "family pressure",
+      "marriage"
+    ]
+  },
+  "featuredPlaces": {
+    "us-young-adults-want-marriage": "United States",
+    "us-young-adults-dont-want-marriage": "United States",
+    "us-young-adults-want-children": "United States",
+    "us-young-women-want-children": "United States",
+    "ng-total-fertility-rate": "Nigeria",
+    "ng-yobe-total-fertility-rate": "Nigeria",
+    "us-12th-grade-girls-want-marriage": "United States",
+    "us-young-adults-no-parental-marriage-pressure": "United States"
+  },
+  "featuredRegions": {
+    "ng-yobe-total-fertility-rate": "Yobe"
+  },
+  "featuredSameAs": {
+    "ng-total-fertility-rate": "tfr",
+    "ng-yobe-total-fertility-rate": "tfr"
+  },
+  "placeAliases": {
+    "United States": [
+      "america",
+      "american",
+      "americans",
+      "usa",
+      "united states",
+      "the states"
+    ],
+    "Afghanistan": [
+      "afghan",
+      "afghans"
+    ],
+    "Albania": [
+      "albanian",
+      "albanians"
+    ],
+    "Armenia": [
+      "armenian",
+      "armenians"
+    ],
+    "Angola": [
+      "angolan",
+      "angolans"
+    ],
+    "Bangladesh": [
+      "bangladeshi",
+      "bangladeshis"
+    ],
+    "Burkina Faso": [
+      "burkinabe",
+      "burkina"
+    ],
+    "Benin": [
+      "beninese"
+    ],
+    "Burundi": [
+      "burundian",
+      "burundians"
+    ],
+    "Congo Democratic Republic": [
+      "drc",
+      "dr congo",
+      "democratic republic of congo",
+      "democratic republic of the congo",
+      "congo kinshasa",
+      "kinshasa"
+    ],
+    "Congo": [
+      "congo brazzaville",
+      "republic of congo",
+      "brazzaville"
+    ],
+    "Cote d'Ivoire": [
+      "ivory coast",
+      "ivorian",
+      "ivorians",
+      "cote divoire"
+    ],
+    "Cameroon": [
+      "cameroonian",
+      "cameroonians"
+    ],
+    "Colombia": [
+      "colombian",
+      "colombians"
+    ],
+    "Dominican Republic": [
+      "dominican",
+      "dominicans"
+    ],
+    "Egypt": [
+      "egyptian",
+      "egyptians"
+    ],
+    "Ethiopia": [
+      "ethiopian",
+      "ethiopians"
+    ],
+    "Gabon": [
+      "gabonese"
+    ],
+    "Ghana": [
+      "ghanaian",
+      "ghanaians"
+    ],
+    "Gambia": [
+      "gambian",
+      "gambians",
+      "the gambia"
+    ],
+    "Guinea": [
+      "guinean",
+      "guineans"
+    ],
+    "Guatemala": [
+      "guatemalan",
+      "guatemalans"
+    ],
+    "Honduras": [
+      "honduran",
+      "hondurans"
+    ],
+    "Haiti": [
+      "haitian",
+      "haitians"
+    ],
+    "India": [
+      "indian",
+      "indians"
+    ],
+    "Indonesia": [
+      "indonesian",
+      "indonesians"
+    ],
+    "Jordan": [
+      "jordanian",
+      "jordanians"
+    ],
+    "Kenya": [
+      "kenyan",
+      "kenyans"
+    ],
+    "Cambodia": [
+      "cambodian",
+      "cambodians",
+      "khmer"
+    ],
+    "Comoros": [
+      "comorian",
+      "comorians"
+    ],
+    "Kyrgyz Republic": [
+      "kyrgyzstan",
+      "kyrgyz"
+    ],
+    "Liberia": [
+      "liberian",
+      "liberians"
+    ],
+    "Lesotho": [
+      "basotho",
+      "mosotho"
+    ],
+    "Madagascar": [
+      "malagasy"
+    ],
+    "Mali": [
+      "malian",
+      "malians"
+    ],
+    "Myanmar": [
+      "burma",
+      "burmese"
+    ],
+    "Mauritania": [
+      "mauritanian",
+      "mauritanians"
+    ],
+    "Maldives": [
+      "maldivian",
+      "maldivians"
+    ],
+    "Malawi": [
+      "malawian",
+      "malawians"
+    ],
+    "Mozambique": [
+      "mozambican",
+      "mozambicans"
+    ],
+    "Nigeria": [
+      "nigerian",
+      "nigerians",
+      "naija"
+    ],
+    "Niger": [
+      "nigerien",
+      "nigeriens"
+    ],
+    "Namibia": [
+      "namibian",
+      "namibians"
+    ],
+    "Nepal": [
+      "nepali",
+      "nepalese"
+    ],
+    "Peru": [
+      "peruvian",
+      "peruvians"
+    ],
+    "Papua New Guinea": [
+      "png",
+      "papua new guinean",
+      "papua new guineans"
+    ],
+    "Philippines": [
+      "filipino",
+      "filipinos",
+      "filipina",
+      "filipinas",
+      "philippine"
+    ],
+    "Pakistan": [
+      "pakistani",
+      "pakistanis"
+    ],
+    "Rwanda": [
+      "rwandan",
+      "rwandans"
+    ],
+    "Sierra Leone": [
+      "sierra leonean",
+      "sierra leoneans"
+    ],
+    "Senegal": [
+      "senegalese"
+    ],
+    "Chad": [
+      "chadian",
+      "chadians"
+    ],
+    "Togo": [
+      "togolese"
+    ],
+    "Tajikistan": [
+      "tajik",
+      "tajiks"
+    ],
+    "Timor-Leste": [
+      "east timor",
+      "timorese",
+      "timor leste"
+    ],
+    "Turkey": [
+      "turkiye",
+      "turkish",
+      "turks"
+    ],
+    "Tanzania": [
+      "tanzanian",
+      "tanzanians"
+    ],
+    "Uganda": [
+      "ugandan",
+      "ugandans"
+    ],
+    "Yemen": [
+      "yemeni",
+      "yemenis"
+    ],
+    "South Africa": [
+      "south african",
+      "south africans",
+      "mzansi"
+    ],
+    "Zambia": [
+      "zambian",
+      "zambians"
+    ],
+    "Zimbabwe": [
+      "zimbabwean",
+      "zimbabweans",
+      "zim"
+    ]
+  },
+  "regionStopwords": [
+    "north",
+    "south",
+    "east",
+    "west",
+    "central",
+    "centre",
+    "center",
+    "capital",
+    "coast",
+    "coastal",
+    "eastern",
+    "western",
+    "northern",
+    "southern",
+    "other",
+    "urban",
+    "rural",
+    "region",
+    "province",
+    "state",
+    "city",
+    "rest",
+    "highlands",
+    "lowlands",
+    "islands",
+    "island",
+    "river",
+    "lake",
+    "plateau",
+    "upper",
+    "lower",
+    "middle",
+    "mid",
+    "far",
+    "great",
+    "national",
+    "metropolitan"
+  ]
+}

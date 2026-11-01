@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 3609340,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 7000458,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 634504,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 7832961,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 5255920,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 4219467,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 6254953,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 135194,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 641655,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 3819212,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 4219528,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 5762945,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 4875871,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 474478,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 7040584,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 6079796,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 5176995,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 3623385,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 5005398,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 686665,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 3504961,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 6057420,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 1555259,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 6157225,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 1686706,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 6871187,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 1440498,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 7061322,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 6190375,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 7133040,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GU2015DHS",
    "dataId": 137431,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "GU2015DHS",
    "dataId": 789728,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "GU2015DHS",
    "dataId": 63914,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5231282,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 4459925,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 6421252,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 7154094,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5980155,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 1425979,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 4108480,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 7986868,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 6867040,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 192331,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 1395482,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5901340,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5432253,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 730940,
    "characteristicId": 10000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 4836992,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 435486,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5419394,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5238488,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 4336824,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 687489,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 1250346,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 6665518,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 5901325,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 2185397,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 7530214,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 2185380,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 3999938,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 1271753,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 4503939,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 71877,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GU2015DHS",
    "dataId": 2185402,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 6356556,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 3435994,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 7772271,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 2160016,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 1369912,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 17680,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 5104266,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 6723505,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 2176750,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 7986954,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 6782309,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 3498037,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 6034176,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 786287,
    "characteristicId": 10000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 3442934,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 5969511,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 5291569,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 6363146,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 5443050,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 689359,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 7528881,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 5982649,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 3413900,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 356345,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 2160009,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 4164413,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 5270077,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 7595377,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 342741,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 4816544,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GU2015DHS",
    "dataId": 6730126,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686790,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1703743,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1703704,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686763,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 6470228,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1695334,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1703694,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1695281,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1695347,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1695338,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1695468,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1703765,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1695288,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 215125,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1710975,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 7084271,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686747,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1711002,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686766,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 686280,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686768,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1710979,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1703728,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1711039,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686913,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1710990,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1710988,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1710977,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1686740,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1711003,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GU2015DHS",
    "dataId": 1711024,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 1812886,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 170323,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 4994911,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7505158,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7590296,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 4706152,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 144562,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 5805545,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7327947,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 1495171,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 5659731,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7515459,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 1820231,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 229672,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 183840,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 5326581,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 6986457,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 1835127,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 6387625,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 687186,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 4539525,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 5326412,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7518708,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 3991540,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 5143901,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 3537889,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 6976229,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 3926323,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7782179,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 7379390,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GU2015DHS",
    "dataId": 5812261,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "GU2015DHS",
    "dataId": 835293,
    "characteristicId": 10000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 7175224,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 346543,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 7230166,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 3005129,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 5631687,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 677266,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 2990056,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 1370879,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 7327447,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 5660367,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 1367302,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 292608,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 2995936,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 368298,
    "characteristicId": 10000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 353417,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 5216605,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 6327850,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 7188416,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 6606883,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 1475613,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 7802376,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 5238944,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 6138899,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 589004,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 5234487,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 3012137,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 6334483,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 3012118,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 589982,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 6882156,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GU2015DHS",
    "dataId": 1391880,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 5259466,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 2989909,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 6138924,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 7312826,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 2995860,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 5225113,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 2989911,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 7963562,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 6125128,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 6867196,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 1427373,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 6169626,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 5108519,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 368285,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 3778047,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 489439,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 1377945,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 5249139,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 3005070,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 5101810,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 3005062,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 495550,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 6169582,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 1373920,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -6627,9 +7266,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 7072307,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -6658,9 +7300,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 3012051,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -6689,9 +7334,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 7965452,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -6720,9 +7368,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 3012021,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -6751,9 +7402,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 7974092,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -6782,9 +7436,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 111265,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -6813,9 +7470,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GU2015DHS",
    "dataId": 7984377,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -6844,9 +7504,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 5321044,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -6875,9 +7538,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 27327,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -6906,9 +7572,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 7290186,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6937,9 +7606,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 5498441,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -6968,9 +7640,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 6671284,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -6999,9 +7674,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2062139,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -7030,9 +7708,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2056037,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -7061,9 +7742,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 3900581,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -7092,9 +7776,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 7382817,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -7123,9 +7810,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 414133,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -7154,9 +7844,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2062173,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -7185,9 +7878,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 6308306,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -7216,9 +7912,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 4909203,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -7247,9 +7946,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 680555,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -7278,9 +7980,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 6068325,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -7309,9 +8014,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 492838,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -7340,9 +8048,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 5742618,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -7371,9 +8082,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 3657834,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -7402,9 +8116,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2049526,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -7433,9 +8150,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 686882,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -7464,9 +8184,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2049540,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -7495,9 +8218,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 7350978,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -7526,9 +8252,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 6308297,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -7557,9 +8286,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 4666693,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -7588,9 +8320,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 5716564,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -7619,9 +8354,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2068139,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -7650,9 +8388,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 5755893,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -7681,9 +8422,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2068111,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -7712,9 +8456,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 2049535,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -7743,9 +8490,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 7540472,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -7774,9 +8524,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GU2015DHS",
    "dataId": 5625988,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -7805,9 +8558,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049201,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -7836,9 +8592,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2055786,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -7867,9 +8626,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2055736,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7898,9 +8660,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049222,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -7929,9 +8694,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 6470590,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -7960,9 +8728,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2061813,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -7991,9 +8762,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2055780,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -8022,9 +8796,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2061748,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -8053,9 +8830,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2061791,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -8084,9 +8864,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2061819,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -8115,9 +8898,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2061831,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -8146,9 +8932,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2055828,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -8177,9 +8966,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2061843,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -8208,9 +9000,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 275364,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -8239,9 +9034,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067832,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -8270,9 +9068,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 7084659,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -8301,9 +9102,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049128,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -8332,9 +9136,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067778,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -8363,9 +9170,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049226,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -8394,9 +9204,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 687345,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -8425,9 +9238,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049212,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -8456,9 +9272,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067814,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -8487,9 +9306,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2055760,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -8518,9 +9340,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067859,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -8549,9 +9374,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049185,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -8580,9 +9408,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067822,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -8611,9 +9442,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067789,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -8642,9 +9476,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067799,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -8673,9 +9510,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2049174,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -8704,9 +9544,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067818,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -8735,9 +9578,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GU2015DHS",
    "dataId": 2067871,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -8766,9 +9612,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2022928,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -8797,9 +9646,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 768933,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -8828,9 +9680,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1050629,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -8859,9 +9714,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 988760,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -8890,9 +9748,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 938115,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -8921,9 +9782,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1221170,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -8952,9 +9816,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2028506,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -8983,9 +9850,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2034500,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -9014,9 +9884,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1070912,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -9045,9 +9918,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1218297,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -9076,9 +9952,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1221467,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -9107,9 +9986,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1084158,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -9138,9 +10020,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2034341,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -9169,9 +10054,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 267383,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -9200,9 +10088,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1076967,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -9231,9 +10122,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 828056,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -9262,9 +10156,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1182579,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -9293,9 +10190,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2040627,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -9324,9 +10224,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1126249,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -9355,9 +10258,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 5185798,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -9386,9 +10292,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2022811,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -9417,9 +10326,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1043372,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -9448,9 +10360,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1084162,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -9479,9 +10394,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 930524,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -9510,9 +10428,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1129861,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -9541,9 +10462,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2040777,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -9572,9 +10496,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 1188696,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -9603,9 +10530,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2040721,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -9634,9 +10564,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 740313,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -9665,9 +10598,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 965651,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -9696,9 +10632,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GU2015DHS",
    "dataId": 2040846,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -9727,9 +10666,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005302,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -9758,9 +10700,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2990230,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -9789,9 +10734,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2990243,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -9820,9 +10768,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005291,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -9851,9 +10802,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 6469624,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -9882,9 +10836,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2996156,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -9913,9 +10870,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2990253,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -9944,9 +10904,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2996171,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -9975,9 +10938,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2996169,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -10006,9 +10972,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2996157,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -10037,9 +11006,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2996158,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -10068,9 +11040,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2990239,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -10099,9 +11074,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2996165,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -10130,9 +11108,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 368357,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -10161,9 +11142,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012286,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -10192,9 +11176,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 7084029,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -10223,9 +11210,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005310,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -10254,9 +11244,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012273,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -10285,9 +11278,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005292,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -10316,9 +11312,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 686382,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -10347,9 +11346,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005311,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -10378,9 +11380,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012275,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -10409,9 +11414,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 2990237,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -10440,9 +11448,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012284,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -10471,9 +11482,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005297,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -10502,9 +11516,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012288,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -10533,9 +11550,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012282,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -10564,9 +11584,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012274,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -10595,9 +11618,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3005337,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -10626,9 +11652,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012279,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -10657,9 +11686,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GU2015DHS",
    "dataId": 3012261,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -10688,9 +11720,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 5444621,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -10719,9 +11754,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 1532608,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -10750,9 +11788,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 7857530,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -10781,9 +11822,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6071094,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -10812,9 +11856,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 4303156,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -10843,9 +11890,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 2702280,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -10874,9 +11924,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 86850,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -10905,9 +11958,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6125074,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -10936,9 +11992,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 7821629,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -10967,9 +12026,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 4931690,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -10998,9 +12060,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 2702295,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -11029,9 +12094,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 7112849,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -11060,9 +12128,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 3767413,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -11091,9 +12162,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 502335,
    "characteristicId": 10000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -11122,9 +12196,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 1553290,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -11153,9 +12230,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 7690565,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -11184,9 +12264,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 5203982,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -11215,9 +12298,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 3624261,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -11246,9 +12332,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 5469698,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -11277,9 +12366,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 687015,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -11308,9 +12400,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6490852,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -11339,9 +12434,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 7710282,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -11370,9 +12468,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 7030775,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -11401,9 +12502,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 135642,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -11432,9 +12536,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 3474443,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -11463,9 +12570,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6975868,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -11494,9 +12604,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 5198891,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -11525,9 +12638,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6505458,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -11556,9 +12672,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6437262,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -11587,9 +12706,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 4088106,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -11618,9 +12740,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GU2015DHS",
    "dataId": 6145905,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  },
@@ -11649,9 +12774,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6330814,
    "characteristicId": 410027,
+   "country": "Guatemala",
+   "region": "Alta Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -11680,9 +12808,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6113185,
    "characteristicId": 410026,
+   "country": "Guatemala",
+   "region": "Baja Verapaz",
    "fetched": "2026-11-01"
   }
  },
@@ -11711,9 +12842,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 3645101,
    "characteristicId": 410005,
+   "country": "Guatemala",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -11742,9 +12876,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 1572716,
    "characteristicId": 410015,
+   "country": "Guatemala",
+   "region": "Chimaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -11773,9 +12910,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 2702274,
    "characteristicId": 410031,
+   "country": "Guatemala",
+   "region": "Chiquimula",
    "fetched": "2026-11-01"
   }
  },
@@ -11804,9 +12944,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 5196503,
    "characteristicId": 410013,
+   "country": "Guatemala",
+   "region": "El Progreso",
    "fetched": "2026-11-01"
   }
  },
@@ -11835,9 +12978,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 3853261,
    "characteristicId": 410016,
+   "country": "Guatemala",
+   "region": "Escuintla",
    "fetched": "2026-11-01"
   }
  },
@@ -11866,9 +13012,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 4362126,
    "characteristicId": 410011,
+   "country": "Guatemala",
+   "region": "Guatemala municipio",
    "fetched": "2026-11-01"
   }
  },
@@ -11897,9 +13046,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 3541034,
    "characteristicId": 410024,
+   "country": "Guatemala",
+   "region": "Huehuetenango",
    "fetched": "2026-11-01"
   }
  },
@@ -11928,9 +13080,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6925381,
    "characteristicId": 410029,
+   "country": "Guatemala",
+   "region": "Izabal",
    "fetched": "2026-11-01"
   }
  },
@@ -11959,9 +13114,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 5226932,
    "characteristicId": 410032,
+   "country": "Guatemala",
+   "region": "Jalapa",
    "fetched": "2026-11-01"
   }
  },
@@ -11990,9 +13148,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 7830734,
    "characteristicId": 410033,
+   "country": "Guatemala",
+   "region": "Jutiapa",
    "fetched": "2026-11-01"
   }
  },
@@ -12021,9 +13182,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 5574284,
    "characteristicId": 410001,
+   "country": "Guatemala",
+   "region": "Metropolitana",
    "fetched": "2026-11-01"
   }
  },
@@ -12052,9 +13216,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 502492,
    "characteristicId": 1000,
+   "country": "Guatemala",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -12083,9 +13250,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6127560,
    "characteristicId": 410007,
+   "country": "Guatemala",
+   "region": "Nor-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -12114,9 +13284,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6025990,
    "characteristicId": 410003,
+   "country": "Guatemala",
+   "region": "Nor-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -12145,9 +13318,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 2694623,
    "characteristicId": 410002,
+   "country": "Guatemala",
+   "region": "Norte",
    "fetched": "2026-11-01"
   }
  },
@@ -12176,9 +13352,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 83095,
    "characteristicId": 410008,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -12207,9 +13386,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 7069940,
    "characteristicId": 410028,
+   "country": "Guatemala",
+   "region": "Petén",
    "fetched": "2026-11-01"
   }
  },
@@ -12238,9 +13420,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 687506,
    "characteristicId": 410020,
+   "country": "Guatemala",
+   "region": "Quetzaltenango",
    "fetched": "2026-11-01"
   }
  },
@@ -12269,9 +13454,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6987482,
    "characteristicId": 410025,
+   "country": "Guatemala",
+   "region": "Quiché",
    "fetched": "2026-11-01"
   }
  },
@@ -12300,9 +13488,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6030395,
    "characteristicId": 410022,
+   "country": "Guatemala",
+   "region": "Retalhuleu",
    "fetched": "2026-11-01"
   }
  },
@@ -12331,9 +13522,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 7830782,
    "characteristicId": 410014,
+   "country": "Guatemala",
+   "region": "Sacatepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -12362,9 +13556,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 1334221,
    "characteristicId": 410023,
+   "country": "Guatemala",
+   "region": "San Marcos",
    "fetched": "2026-11-01"
   }
  },
@@ -12393,9 +13590,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6817748,
    "characteristicId": 410017,
+   "country": "Guatemala",
+   "region": "Santa Rosa",
    "fetched": "2026-11-01"
   }
  },
@@ -12424,9 +13624,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 1553269,
    "characteristicId": 410018,
+   "country": "Guatemala",
+   "region": "Sololá",
    "fetched": "2026-11-01"
   }
  },
@@ -12455,9 +13658,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 2709747,
    "characteristicId": 410021,
+   "country": "Guatemala",
+   "region": "Suchitepéquez",
    "fetched": "2026-11-01"
   }
  },
@@ -12486,9 +13692,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 6993503,
    "characteristicId": 410006,
+   "country": "Guatemala",
+   "region": "Sur-Occidente",
    "fetched": "2026-11-01"
   }
  },
@@ -12517,9 +13726,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 7916039,
    "characteristicId": 410004,
+   "country": "Guatemala",
+   "region": "Sur-Oriente",
    "fetched": "2026-11-01"
   }
  },
@@ -12548,9 +13760,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 2709728,
    "characteristicId": 410019,
+   "country": "Guatemala",
+   "region": "Totonicapán",
    "fetched": "2026-11-01"
   }
  },
@@ -12579,9 +13794,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GU2015DHS",
    "dataId": 4383599,
    "characteristicId": 410030,
+   "country": "Guatemala",
+   "region": "Zacapa",
    "fetched": "2026-11-01"
   }
  }

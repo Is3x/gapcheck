@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 4850203,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 6800768,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 62254,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 4088126,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 1168457,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 6555709,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 753894,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 213113,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 6379423,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 5944390,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 7156724,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 4616500,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "CG2011DHS",
    "dataId": 6647781,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "CG2011DHS",
    "dataId": 700083,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "CG2011DHS",
    "dataId": 364900,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 6351541,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 4886305,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 2183500,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 7737478,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 1195896,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 1257609,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 750340,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 477796,
    "characteristicId": 10000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 6894827,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 1583772,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 6100046,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 5200574,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "CG2011DHS",
    "dataId": 3975107,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 2175176,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 7660255,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 5154762,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 3463627,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 1164838,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 6897326,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 751833,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 399904,
    "characteristicId": 10000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 7787756,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 589195,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 2158167,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 6328483,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "CG2011DHS",
    "dataId": 6778034,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1664919,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1673800,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1688875,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1688826,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1196790,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1664915,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 752421,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 213148,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1664884,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 6646373,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1681000,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1681007,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "CG2011DHS",
    "dataId": 1688811,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 334884,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 1800036,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 6362634,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 5462978,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 1165307,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 5977988,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 753211,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 354152,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 5255760,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 3461592,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 4175739,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 1807351,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "CG2011DHS",
    "dataId": 4266484,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "CG2011DHS",
    "dataId": 732191,
    "characteristicId": 10000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 474208,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 2964501,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 1039744,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 5266253,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 104323,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 5518393,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 6727302,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 754360,
    "characteristicId": 10000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 5520010,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 2971196,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 7072603,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 4063069,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "CG2011DHS",
    "dataId": 2971207,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 6094657,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 3966162,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 1038723,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 7625272,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 2956170,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 1489919,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 6614668,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 798810,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 6727368,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 7173682,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 2948938,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 5412840,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "CG2011DHS",
    "dataId": 2971206,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 6263114,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 3826848,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 4804970,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 252831,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 1196393,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 1664889,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 752000,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 619130,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 7592575,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 7219950,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 563432,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 5088773,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "CG2011DHS",
    "dataId": 4088117,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 163904,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 4941905,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 2152090,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 6647372,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 1167579,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 4738833,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 753247,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 624212,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 7591035,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 1524373,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 6403965,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 1250725,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "CG2011DHS",
    "dataId": 4704742,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2135575,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2144692,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2151642,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2151659,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 1196919,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2135567,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 752626,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 289641,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2135620,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 6646467,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2128166,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2128206,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "CG2011DHS",
    "dataId": 2151731,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1024346,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1979634,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1991562,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1130457,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1166156,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 963978,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1070966,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 191093,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1164359,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1043332,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1100809,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 1985976,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "CG2011DHS",
    "dataId": 909656,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2956720,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2964856,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2971561,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2971582,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 1196737,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2956714,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 752314,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 365100,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2956766,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 6645914,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2949374,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2949332,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "CG2011DHS",
    "dataId": 2971550,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 1456561,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 6827765,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 6523114,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 2692760,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 1165477,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 4766896,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 753623,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 774047,
    "characteristicId": 10000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 2678103,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 2692836,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 7282864,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 3534641,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "CG2011DHS",
    "dataId": 268371,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 4392005,
    "characteristicId": 394009,
+   "country": "Congo",
+   "region": "Bouénza",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 7112876,
    "characteristicId": 394003,
+   "country": "Congo",
+   "region": "Brazzaville 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 2692135,
    "characteristicId": 394013,
+   "country": "Congo",
+   "region": "Cuvette",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 167825,
    "characteristicId": 394014,
+   "country": "Congo",
+   "region": "Cuvette-Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 1197302,
    "characteristicId": 394006,
+   "country": "Congo",
+   "region": "Kouilou",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 4275566,
    "characteristicId": 394008,
+   "country": "Congo",
+   "region": "Lékoumou",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 750415,
    "characteristicId": 394016,
+   "country": "Congo",
+   "region": "Likouala",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 683935,
    "characteristicId": 1000,
+   "country": "Congo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 247360,
    "characteristicId": 394007,
+   "country": "Congo",
+   "region": "Niari",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 6373993,
    "characteristicId": 394012,
+   "country": "Congo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 2670665,
    "characteristicId": 394004,
+   "country": "Congo",
+   "region": "Pointe-Noire 2009",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 5034175,
    "characteristicId": 394010,
+   "country": "Congo",
+   "region": "Pool",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "CG2011DHS",
    "dataId": 7389115,
    "characteristicId": 394015,
+   "country": "Congo",
+   "region": "Sangha",
    "fetched": "2026-11-01"
   }
  }

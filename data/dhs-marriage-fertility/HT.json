@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 4241173,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 5776971,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 5373689,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 4132954,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 409884,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 244410,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 6341501,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 1087144,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 4340787,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 4990816,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 610095,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "HT2016DHS",
    "dataId": 3812084,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "HT2016DHS",
    "dataId": 4426,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "HT2016DHS",
    "dataId": 657256,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 1394555,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 5901583,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 7558730,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 5220629,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 293250,
    "characteristicId": 10000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 2177947,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 2169258,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 1086722,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 6298790,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 4157333,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 7089717,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "HT2016DHS",
    "dataId": 207552,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 6788193,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 3519037,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 2178017,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 6349621,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 293244,
    "characteristicId": 10000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 6755863,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 6624466,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 1087780,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 7914674,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 5457356,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 5786483,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "HT2016DHS",
    "dataId": 7972639,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1720264,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1720280,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1696420,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 616056,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1696387,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1704839,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1087356,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1712001,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1696390,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1720256,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "HT2016DHS",
    "dataId": 1711985,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 5681570,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 278766,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 7621957,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 1820491,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 595722,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 1820517,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 5791789,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 1087621,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 7396648,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 6379733,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 7455388,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "HT2016DHS",
    "dataId": 5528305,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "HT2016DHS",
    "dataId": 583157,
    "characteristicId": 10000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 1373891,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 299823,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 6153731,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 7181828,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 39744,
    "characteristicId": 10000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 5686382,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 1385257,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 5729800,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 3006476,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 6614404,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 3020774,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "HT2016DHS",
    "dataId": 5667998,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 1441389,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 6183561,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 2997459,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 5251791,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 727808,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 7181814,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 7977423,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 3020727,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 97602,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 5686384,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 7333825,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "HT2016DHS",
    "dataId": 6874751,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 5239618,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 5946366,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 7062085,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 7008581,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 726419,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 1696456,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 7884365,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 1085926,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 618520,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 3769249,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 7323227,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "HT2016DHS",
    "dataId": 7752504,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 5352270,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 6345706,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 1575751,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 5313583,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 763445,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 2085535,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 5619896,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 1087538,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 7527220,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 2085379,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 5520366,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "HT2016DHS",
    "dataId": 398376,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2091565,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2091590,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2085267,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2085221,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 616271,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2085256,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2078188,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 1087336,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2071433,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2085232,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2091581,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "HT2016DHS",
    "dataId": 2071424,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 1231355,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 1112836,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 1141551,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 5458463,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 191639,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 2036033,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 2029950,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 941042,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 920886,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 1109620,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 700640,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "HT2016DHS",
    "dataId": 1209364,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 3020978,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 3020977,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 2997790,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 2997701,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 615865,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 2997738,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 3013467,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 1087399,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 3006710,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 2997709,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 3020980,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "HT2016DHS",
    "dataId": 3006695,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 2718762,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 7132295,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 6292393,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 5457924,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 65584,
    "characteristicId": 10000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 7499415,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 6138855,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 1086906,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 3688176,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 5461704,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 6084963,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "HT2016DHS",
    "dataId": 4925093,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 5249545,
    "characteristicId": 412006,
+   "country": "Haiti",
+   "region": "Artibonite",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 5840914,
    "characteristicId": 412007,
+   "country": "Haiti",
+   "region": "Centre",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 6724408,
    "characteristicId": 412010,
+   "country": "Haiti",
+   "region": "Grande-Anse",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 6323537,
    "characteristicId": 412001,
+   "country": "Haiti",
+   "region": "Metropolitan area",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 729201,
    "characteristicId": 1000,
+   "country": "Haiti",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 6613012,
    "characteristicId": 412011,
+   "country": "Haiti",
+   "region": "Nippes",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 4196918,
    "characteristicId": 412004,
+   "country": "Haiti",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 1086574,
    "characteristicId": 412005,
+   "country": "Haiti",
+   "region": "North-East",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 2696339,
    "characteristicId": 412012,
+   "country": "Haiti",
+   "region": "North-West",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 7063831,
    "characteristicId": 412002,
+   "country": "Haiti",
+   "region": "Rest of West",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 119417,
    "characteristicId": 412008,
+   "country": "Haiti",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "HT2016DHS",
    "dataId": 7508211,
    "characteristicId": 412003,
+   "country": "Haiti",
+   "region": "South-East",
    "fetched": "2026-11-01"
   }
  }

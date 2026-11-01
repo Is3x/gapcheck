@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 5941708,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 4321443,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 102856,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 5819443,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 5287077,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 2127624,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 33169,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 7588447,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 7635051,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 5124964,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 4042323,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 1568257,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 114320,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 4511598,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 4862884,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 4180271,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 4619632,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PH2022DHS",
    "dataId": 428934,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "PH2022DHS",
    "dataId": 784752,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 4028228,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 7686610,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 6035875,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 7632847,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 4395732,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 2227750,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 6478166,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 7325004,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 5393503,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 7982786,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 1256942,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 3770967,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 594817,
    "characteristicId": 10000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 7987135,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 2252603,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 1248933,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 537336,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PH2022DHS",
    "dataId": 6948639,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2144034,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2143941,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2135028,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2143926,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2127650,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 7481554,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2143938,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2135033,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2143931,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2150704,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 6209747,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2127600,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 289351,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2150683,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2127637,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2127703,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PH2022DHS",
    "dataId": 2150714,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 2381638,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 7714495,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 4933715,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 548585,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 5695276,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 6356669,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 3325893,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 7270439,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 2381617,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 7425481,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 249074,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 5390035,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 651134,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 5548645,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 4583708,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 6388692,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 6658966,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PH2022DHS",
    "dataId": 7389163,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "PH2022DHS",
    "dataId": 796362,
    "characteristicId": 10000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2281082,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 5070683,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 1340302,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 6997405,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2289359,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2289325,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 5330538,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 559446,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 5362801,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2301820,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 6118933,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2289305,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 36284,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 5543084,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 6265,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2289341,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 2289292,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PH2022DHS",
    "dataId": 7877518,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 2281902,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 7316954,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 3344687,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 2281913,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 283664,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 6164594,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 4521451,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 5570909,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 4576940,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 6476264,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 1402594,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 2290120,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 628280,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 7119087,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 5813585,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 5990233,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 7446974,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PH2022DHS",
    "dataId": 3591584,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281713,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281698,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2295925,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281659,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289949,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 7482017,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281676,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2295911,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281666,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2302257,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 6209942,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289909,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 300648,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2295884,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2302276,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289958,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289919,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PH2022DHS",
    "dataId": 2302258,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1048274,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1226122,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1975060,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1981616,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1185329,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1155193,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1981568,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 896613,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1981617,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1123320,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1070900,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1067927,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 173810,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1137791,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 949375,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1209614,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 1186735,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PH2022DHS",
    "dataId": 729360,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281321,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281204,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2295301,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281220,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289462,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 7482012,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281223,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2295315,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2281221,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2301901,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 6209935,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289448,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 300561,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2295300,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2301941,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289553,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2289450,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PH2022DHS",
    "dataId": 2301928,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 6224695,
    "characteristicId": 439019,
+   "country": "Philippines",
+   "region": "BARMM",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 5242004,
    "characteristicId": 439009,
+   "country": "Philippines",
+   "region": "Bicol",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 6472199,
    "characteristicId": 439005,
+   "country": "Philippines",
+   "region": "Cagayan Valley",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 3407811,
    "characteristicId": 439007,
+   "country": "Philippines",
+   "region": "CALABARAZON",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 2698575,
    "characteristicId": 439020,
+   "country": "Philippines",
+   "region": "Caraga",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 1460101,
    "characteristicId": 439006,
+   "country": "Philippines",
+   "region": "Central Luzon",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 318094,
    "characteristicId": 439012,
+   "country": "Philippines",
+   "region": "Central Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 5456548,
    "characteristicId": 439003,
+   "country": "Philippines",
+   "region": "Cordillera Administ.",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 7716375,
    "characteristicId": 439017,
+   "country": "Philippines",
+   "region": "Davao",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 3330944,
    "characteristicId": 439013,
+   "country": "Philippines",
+   "region": "Eastern Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 5686861,
    "characteristicId": 439004,
+   "country": "Philippines",
+   "region": "Ilocos",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 7668259,
    "characteristicId": 439008,
+   "country": "Philippines",
+   "region": "MIMAROPA",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 746963,
    "characteristicId": 1000,
+   "country": "Philippines",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 5461784,
    "characteristicId": 439002,
+   "country": "Philippines",
+   "region": "National Capital Region",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 7220588,
    "characteristicId": 439016,
+   "country": "Philippines",
+   "region": "Northern Mindanao",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 4925045,
    "characteristicId": 439018,
+   "country": "Philippines",
+   "region": "SOCCSKSARGEN",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 2698596,
    "characteristicId": 439011,
+   "country": "Philippines",
+   "region": "Western Visayas",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PH2022DHS",
    "dataId": 589384,
    "characteristicId": 439015,
+   "country": "Philippines",
+   "region": "Zamboanga Peninsula",
    "fetched": "2026-11-01"
   }
  }

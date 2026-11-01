@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 4222890,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 3791725,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 5933020,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 1387641,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 3785714,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 5607917,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 7952976,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 7752279,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 1759836,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 6445504,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 3738855,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 443613,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 4339314,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 4347414,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 92783,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 99527,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 1767402,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 7343087,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 5939760,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 611085,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TD2014DHS",
    "dataId": 7301501,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "TD2014DHS",
    "dataId": 502878,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "TD2014DHS",
    "dataId": 65767,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 4343626,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 6064409,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 4645348,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 7635287,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 6104053,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 7390275,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 545280,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 5228339,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 4041734,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 1603166,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 2216570,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 2853124,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 7252713,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 5704587,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 3449297,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 547860,
    "characteristicId": 10000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 4629286,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 261352,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 4659889,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 5632490,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TD2014DHS",
    "dataId": 1337674,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 7285409,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 5837933,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 148480,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 3997755,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 5984818,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 6824664,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 6596037,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 1319801,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 5168513,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 2216530,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 18330,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 3877270,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 7723555,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 464362,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 5883549,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 789371,
    "characteristicId": 10000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 5161500,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 4583042,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 6534806,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 4736019,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TD2014DHS",
    "dataId": 3708840,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1767494,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759878,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1775263,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1767468,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1775208,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1774685,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1767431,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1775260,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759852,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759864,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759949,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759910,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1775205,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1767484,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1775255,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 220790,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1767503,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1774705,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1767434,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759857,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TD2014DHS",
    "dataId": 1759962,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 6855839,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 7096441,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 593428,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 5072092,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 7102302,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 7510576,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 6285979,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 4337204,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 3515049,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 6955301,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 1880060,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 6324056,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 4754778,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 170311,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 6934742,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 792919,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 4490037,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 1517120,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 7775324,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 4796635,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TD2014DHS",
    "dataId": 4043561,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "TD2014DHS",
    "dataId": 641048,
    "characteristicId": 10000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 7672905,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 6422764,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 3072771,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 7018157,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 3058087,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 5083297,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 615750,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 6094249,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 807620,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 231992,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 6661023,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 375380,
    "characteristicId": 10000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 6023761,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 1536430,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 5995090,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TD2014DHS",
    "dataId": 708101,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 5794006,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 16119,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3065603,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3050668,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 6101127,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 6722084,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3050682,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 5390303,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3057911,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 300256,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 1401132,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 4302735,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 808607,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3050670,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 6408576,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 188173,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3050680,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 7624785,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 1475529,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 704971,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TD2014DHS",
    "dataId": 3057905,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 3883084,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 17338,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 4843316,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 1767357,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 1571252,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 392456,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 5938944,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 5286322,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 6350013,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 6808182,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 3989116,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 4132076,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 5230940,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 3668881,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 6546295,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 397085,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 4112400,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 6702512,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 4857144,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 7008306,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TD2014DHS",
    "dataId": 4622974,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 5426473,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 5434611,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 4571110,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 6137512,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 5468557,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 2066193,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 2054706,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 7045153,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 6061606,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 7899632,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 4685095,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 6807001,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 4118952,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 2054711,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 5149886,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 556252,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 1266926,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 127879,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 4803224,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 4739011,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TD2014DHS",
    "dataId": 6526688,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2054462,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2059946,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2047462,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2054380,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2047618,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2066000,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2054362,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2047470,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2060001,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2060021,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2059916,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2060029,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2047628,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2054437,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2047746,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 273787,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2054467,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2066064,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2054454,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2060144,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TD2014DHS",
    "dataId": 2060120,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 981519,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1075344,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1100656,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 2026436,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1211922,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -6627,9 +7266,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 749424,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -6658,9 +7300,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 2026312,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -6689,9 +7334,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1186726,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -6720,9 +7368,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 872221,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -6751,9 +7402,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1111360,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -6782,9 +7436,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 756207,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -6813,9 +7470,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1138709,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -6844,9 +7504,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 878700,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -6875,9 +7538,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1013824,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -6906,9 +7572,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1209548,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -6937,9 +7606,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 264273,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6968,9 +7640,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 825726,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -6999,9 +7674,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 2038660,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -7030,9 +7708,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1079828,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -7061,9 +7742,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 1166054,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -7092,9 +7776,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TD2014DHS",
    "dataId": 2032817,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -7123,9 +7810,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3050837,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -7154,9 +7844,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058100,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -7185,9 +7878,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3065770,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -7216,9 +7912,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3050813,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -7247,9 +7946,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3065748,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -7278,9 +7980,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3072802,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -7309,9 +8014,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3050869,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -7340,9 +8048,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3065752,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -7371,9 +8082,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058162,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -7402,9 +8116,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058118,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -7433,9 +8150,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058131,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -7464,9 +8184,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058159,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -7495,9 +8218,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3065747,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -7526,9 +8252,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3050897,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -7557,9 +8286,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3065800,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -7588,9 +8320,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 375382,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -7619,9 +8354,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3050890,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -7650,9 +8388,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3072838,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -7681,9 +8422,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3050870,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -7712,9 +8456,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058161,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -7743,9 +8490,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TD2014DHS",
    "dataId": 3058101,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -7774,9 +8524,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 4914119,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -7805,9 +8558,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 7816713,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -7836,9 +8592,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 1540967,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -7867,9 +8626,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 4773935,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -7898,9 +8660,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 5798754,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -7929,9 +8694,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 2722108,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -7960,9 +8728,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 119029,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -7991,9 +8762,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 2722394,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -8022,9 +8796,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 5192906,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -8053,9 +8830,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 3540642,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -8084,9 +8864,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 6981521,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -8115,9 +8898,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 6813576,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -8146,9 +8932,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 1321307,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -8177,9 +8966,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 30811,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -8208,9 +9000,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 5957995,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -8239,9 +9034,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 198223,
    "characteristicId": 10000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -8270,9 +9068,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 5540509,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -8301,9 +9102,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 4364899,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -8332,9 +9136,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 6621929,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -8363,9 +9170,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 2708451,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -8394,9 +9204,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TD2014DHS",
    "dataId": 3846762,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  },
@@ -8425,9 +9238,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 5562693,
    "characteristicId": 445023,
+   "country": "Chad",
+   "region": "Barh El Gazal",
    "fetched": "2026-11-01"
   }
  },
@@ -8456,9 +9272,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 388033,
    "characteristicId": 445005,
+   "country": "Chad",
+   "region": "Batha",
    "fetched": "2026-11-01"
   }
  },
@@ -8487,9 +9306,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 6769296,
    "characteristicId": 445006,
+   "country": "Chad",
+   "region": "Borkou/Tibesti",
    "fetched": "2026-11-01"
   }
  },
@@ -8518,9 +9340,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 4938796,
    "characteristicId": 445007,
+   "country": "Chad",
+   "region": "Chari Baguirmi",
    "fetched": "2026-11-01"
   }
  },
@@ -8549,9 +9374,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 395362,
    "characteristicId": 445024,
+   "country": "Chad",
+   "region": "Ennedi Est/Ennedi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -8580,9 +9408,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 51297,
    "characteristicId": 445008,
+   "country": "Chad",
+   "region": "Guéra",
    "fetched": "2026-11-01"
   }
  },
@@ -8611,9 +9442,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 5733087,
    "characteristicId": 445009,
+   "country": "Chad",
+   "region": "Hadjer-Lamis",
    "fetched": "2026-11-01"
   }
  },
@@ -8642,9 +9476,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 5417624,
    "characteristicId": 445010,
+   "country": "Chad",
+   "region": "Kanem",
    "fetched": "2026-11-01"
   }
  },
@@ -8673,9 +9510,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 4357745,
    "characteristicId": 445011,
+   "country": "Chad",
+   "region": "Lac",
    "fetched": "2026-11-01"
   }
  },
@@ -8704,9 +9544,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 2708405,
    "characteristicId": 445012,
+   "country": "Chad",
+   "region": "Logone Occidental",
    "fetched": "2026-11-01"
   }
  },
@@ -8735,9 +9578,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 6700300,
    "characteristicId": 445013,
+   "country": "Chad",
+   "region": "Logone Oriental",
    "fetched": "2026-11-01"
   }
  },
@@ -8766,9 +9612,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 4793345,
    "characteristicId": 445014,
+   "country": "Chad",
+   "region": "Mandoul",
    "fetched": "2026-11-01"
   }
  },
@@ -8797,9 +9646,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 7421316,
    "characteristicId": 445015,
+   "country": "Chad",
+   "region": "Mayo Kebbi Est",
    "fetched": "2026-11-01"
   }
  },
@@ -8828,9 +9680,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 5793020,
    "characteristicId": 445016,
+   "country": "Chad",
+   "region": "Mayo Kebbi Ouest",
    "fetched": "2026-11-01"
   }
  },
@@ -8859,9 +9714,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 7365386,
    "characteristicId": 445017,
+   "country": "Chad",
+   "region": "Moyen Chari",
    "fetched": "2026-11-01"
   }
  },
@@ -8890,9 +9748,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 643390,
    "characteristicId": 1000,
+   "country": "Chad",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -8921,9 +9782,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 2715913,
    "characteristicId": 445018,
+   "country": "Chad",
+   "region": "Ouaddaï",
    "fetched": "2026-11-01"
   }
  },
@@ -8952,9 +9816,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 2722082,
    "characteristicId": 445019,
+   "country": "Chad",
+   "region": "Salamat",
    "fetched": "2026-11-01"
   }
  },
@@ -8983,9 +9850,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 7487979,
    "characteristicId": 445025,
+   "country": "Chad",
+   "region": "Sila",
    "fetched": "2026-11-01"
   }
  },
@@ -9014,9 +9884,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 6376472,
    "characteristicId": 445020,
+   "country": "Chad",
+   "region": "Tandjilé",
    "fetched": "2026-11-01"
   }
  },
@@ -9045,9 +9918,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TD2014DHS",
    "dataId": 7039310,
    "characteristicId": 445021,
+   "country": "Chad",
+   "region": "Wadi Fira",
    "fetched": "2026-11-01"
   }
  }

@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "RW2025DHS",
    "dataId": 6678866,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "RW2025DHS",
    "dataId": 550486,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "RW2025DHS",
    "dataId": 151836,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "RW2025DHS",
    "dataId": 2825699,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "RW2025DHS",
    "dataId": 5542048,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "RW2025DHS",
    "dataId": 7708263,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "RW2025DHS",
    "dataId": 153918,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "RW2025DHS",
    "dataId": 153408,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "RW2025DHS",
    "dataId": 7740065,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "RW2025DHS",
    "dataId": 5644072,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "RW2025DHS",
    "dataId": 396718,
    "characteristicId": 10000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "RW2025DHS",
    "dataId": 7943089,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "RW2025DHS",
    "dataId": 7061416,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "RW2025DHS",
    "dataId": 308360,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "RW2025DHS",
    "dataId": 7882333,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "RW2025DHS",
    "dataId": 2840708,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "RW2025DHS",
    "dataId": 822429,
    "characteristicId": 10000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "RW2025DHS",
    "dataId": 1572034,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "RW2025DHS",
    "dataId": 5326086,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "RW2025DHS",
    "dataId": 2840763,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "RW2025DHS",
    "dataId": 2834314,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "RW2025DHS",
    "dataId": 150770,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "RW2025DHS",
    "dataId": 2825710,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "RW2025DHS",
    "dataId": 3973829,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "RW2025DHS",
    "dataId": 2840937,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "RW2025DHS",
    "dataId": 3853137,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "RW2025DHS",
    "dataId": 4192438,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "RW2025DHS",
    "dataId": 150734,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "RW2025DHS",
    "dataId": 2825796,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "RW2025DHS",
    "dataId": 2841168,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "RW2025DHS",
    "dataId": 5020639,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "RW2025DHS",
    "dataId": 105986,
    "characteristicId": 10000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "RW2025DHS",
    "dataId": 6282481,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "RW2025DHS",
    "dataId": 6992753,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "RW2025DHS",
    "dataId": 676754,
    "characteristicId": 10000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "RW2025DHS",
    "dataId": 2825775,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "RW2025DHS",
    "dataId": 2841095,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "RW2025DHS",
    "dataId": 7880078,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "RW2025DHS",
    "dataId": 5454252,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "RW2025DHS",
    "dataId": 2841118,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "RW2025DHS",
    "dataId": 53057,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "RW2025DHS",
    "dataId": 1379383,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "RW2025DHS",
    "dataId": 2841096,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "RW2025DHS",
    "dataId": 281023,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "RW2025DHS",
    "dataId": 5393671,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "RW2025DHS",
    "dataId": 2840914,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "RW2025DHS",
    "dataId": 150407,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "RW2025DHS",
    "dataId": 5641257,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "RW2025DHS",
    "dataId": 7041420,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "RW2025DHS",
    "dataId": 6824158,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "RW2025DHS",
    "dataId": 6854745,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "RW2025DHS",
    "dataId": 7108745,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "RW2025DHS",
    "dataId": 150331,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "RW2025DHS",
    "dataId": 3532946,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "RW2025DHS",
    "dataId": 5832546,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "RW2025DHS",
    "dataId": 138943,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "RW2025DHS",
    "dataId": 2834350,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "RW2025DHS",
    "dataId": 2841016,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "RW2025DHS",
    "dataId": 150807,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "RW2025DHS",
    "dataId": 2825743,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "RW2025DHS",
    "dataId": 4087063,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "RW2025DHS",
    "dataId": 2841024,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "RW2025DHS",
    "dataId": 1015928,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "RW2025DHS",
    "dataId": 821714,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "RW2025DHS",
    "dataId": 350639,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "RW2025DHS",
    "dataId": 740228,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "RW2025DHS",
    "dataId": 2841342,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "RW2025DHS",
    "dataId": 1010603,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "RW2025DHS",
    "dataId": 2834378,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "RW2025DHS",
    "dataId": 2841130,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "RW2025DHS",
    "dataId": 150233,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "RW2025DHS",
    "dataId": 2825793,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "RW2025DHS",
    "dataId": 4087090,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "RW2025DHS",
    "dataId": 2841151,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "RW2025DHS",
    "dataId": 7315883,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "RW2025DHS",
    "dataId": 3759481,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "RW2025DHS",
    "dataId": 803441,
    "characteristicId": 10000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "RW2025DHS",
    "dataId": 7551402,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "RW2025DHS",
    "dataId": 6513917,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "RW2025DHS",
    "dataId": 2840240,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "RW2025DHS",
    "dataId": 2834101,
    "characteristicId": 442005,
+   "country": "Rwanda",
+   "region": "East",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "RW2025DHS",
    "dataId": 6458628,
    "characteristicId": 442001,
+   "country": "Rwanda",
+   "region": "Kigali",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "RW2025DHS",
    "dataId": 152318,
    "characteristicId": 1000,
+   "country": "Rwanda",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "RW2025DHS",
    "dataId": 5471150,
    "characteristicId": 442004,
+   "country": "Rwanda",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "RW2025DHS",
    "dataId": 4640056,
    "characteristicId": 442002,
+   "country": "Rwanda",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "RW2025DHS",
    "dataId": 5474859,
    "characteristicId": 442003,
+   "country": "Rwanda",
+   "region": "West",
    "fetched": "2026-11-01"
   }
  }

@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 4332193,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 6263259,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 3622665,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 6362045,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 3818840,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 160391,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 5358841,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 7451659,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 4290302,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 515441,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZW2015DHS",
    "dataId": 58784,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "ZW2015DHS",
    "dataId": 517097,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "ZW2015DHS",
    "dataId": 534546,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 5050840,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 1605176,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 1241796,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 6306043,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 6525389,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 5752573,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 2228256,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 5775301,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 2236800,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 6831946,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZW2015DHS",
    "dataId": 831151,
    "characteristicId": 10000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 75370,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 3345042,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 6911095,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 7868019,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 189558,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 7096407,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 6960360,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 6133155,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 5563508,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 2236763,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZW2015DHS",
    "dataId": 699905,
    "characteristicId": 10000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1789534,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1789522,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1796415,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1796407,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1789524,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 7901700,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1781181,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1543750,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 1773573,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 6777226,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZW2015DHS",
    "dataId": 222947,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 1881308,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 7036011,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 1903180,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 6957070,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 1881287,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 7590229,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 7781864,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 3337120,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 1589679,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 4967192,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZW2015DHS",
    "dataId": 824580,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "ZW2015DHS",
    "dataId": 548818,
    "characteristicId": 10000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 677179,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 6754728,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 3103970,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 7222353,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 815719,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 6866533,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 3096545,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 7523493,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 3081582,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 5216126,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZW2015DHS",
    "dataId": 440189,
    "characteristicId": 10000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 5108223,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 42496,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 3103940,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 158210,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 815878,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 3089772,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 3096537,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 6715444,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 1384976,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 6771418,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZW2015DHS",
    "dataId": 813872,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 5279530,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 4817816,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 7926792,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 50283,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 4988891,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 3431233,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 4007361,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 450010,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 4857238,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 1773550,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZW2015DHS",
    "dataId": 222915,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 2132490,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 162357,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 2147541,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 7511846,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 4564491,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 6036440,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 7861197,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 5200590,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 601826,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 6592282,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZW2015DHS",
    "dataId": 580392,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2132341,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2132330,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2130814,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2130827,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2132322,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 7901518,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2123910,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 1543785,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 2140205,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 6777561,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZW2015DHS",
    "dataId": 288374,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 900766,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 6498355,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 876243,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 2092201,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 1141440,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 2086051,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 1128960,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 759851,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 2078803,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 1083920,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZW2015DHS",
    "dataId": 280870,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3089892,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3089889,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3104035,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3104057,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3089888,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 7901954,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3096618,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 1543781,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 3081631,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 6777063,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZW2015DHS",
    "dataId": 378629,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 7728670,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 3401050,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 7566722,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 2749666,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 2733253,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 5112465,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 6219134,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 3559023,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 1555618,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 4800333,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZW2015DHS",
    "dataId": 657651,
    "characteristicId": 10000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 7410440,
    "characteristicId": 457010,
+   "country": "Zimbabwe",
+   "region": "Bulawayo",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 5920369,
    "characteristicId": 457009,
+   "country": "Zimbabwe",
+   "region": "Harare Chitungwiza",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 4920180,
    "characteristicId": 457001,
+   "country": "Zimbabwe",
+   "region": "Manicaland",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 5766371,
    "characteristicId": 457002,
+   "country": "Zimbabwe",
+   "region": "Mashonaland Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 7118521,
    "characteristicId": 457003,
+   "country": "Zimbabwe",
+   "region": "Mashonaland East",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 5631200,
    "characteristicId": 457004,
+   "country": "Zimbabwe",
+   "region": "Mashonaland West",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 1409794,
    "characteristicId": 457008,
+   "country": "Zimbabwe",
+   "region": "Masvingo",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 209658,
    "characteristicId": 457005,
+   "country": "Zimbabwe",
+   "region": "Matabeleland North",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 7434822,
    "characteristicId": 457006,
+   "country": "Zimbabwe",
+   "region": "Matabeleland South",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 6284295,
    "characteristicId": 457007,
+   "country": "Zimbabwe",
+   "region": "Midlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZW2015DHS",
    "dataId": 436707,
    "characteristicId": 1000,
+   "country": "Zimbabwe",
+   "region": null,
    "fetched": "2026-11-01"
   }
  }

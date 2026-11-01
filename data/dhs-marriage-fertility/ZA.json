@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 7876694,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 4119773,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 415395,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 5215519,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 6864434,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 568226,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 3661380,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 6546396,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 958874,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZA2016DHS",
    "dataId": 4448151,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "ZA2016DHS",
    "dataId": 429536,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "ZA2016DHS",
    "dataId": 780847,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 1425819,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 7341452,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 2244487,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 2235226,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 4306526,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 104251,
    "characteristicId": 10000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 3588575,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 5854614,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 959365,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZA2016DHS",
    "dataId": 6496341,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 6176455,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 2226659,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 6610178,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 7054848,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 7473232,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 83541,
    "characteristicId": 10000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 2226645,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 3504573,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 958827,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZA2016DHS",
    "dataId": 7964724,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 1881893,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 7890145,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 1881909,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 3577961,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 5576583,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 67816,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 423830,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 1572327,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 959544,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZA2016DHS",
    "dataId": 5313985,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "ZA2016DHS",
    "dataId": 223519,
    "characteristicId": 10000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 3088127,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 3070366,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 3088279,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 3080103,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 4186937,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 806819,
    "characteristicId": 10000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 394240,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 49985,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 7409924,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZA2016DHS",
    "dataId": 5722888,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 1427272,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 7018050,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 3088036,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 662460,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 3088120,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 377557,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 7610472,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 5987140,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 5083117,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZA2016DHS",
    "dataId": 6415692,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 5139975,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 6691509,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 4013529,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 1797478,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 610461,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 208,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 6303512,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 4234477,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 959870,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZA2016DHS",
    "dataId": 6553158,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 7067314,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 5121391,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 2113794,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 2106882,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 2113780,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 114957,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 1568305,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 6465700,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 959752,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZA2016DHS",
    "dataId": 6838892,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2113400,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2099865,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2113367,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2106626,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2113373,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 285813,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2099891,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2099836,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 960055,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZA2016DHS",
    "dataId": 2113355,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 1221444,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 888628,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 1021669,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 2076224,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 789420,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 277570,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 1091536,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 1182633,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 963941,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZA2016DHS",
    "dataId": 900680,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3088306,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3070516,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3088302,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3080101,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3088309,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 377779,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3070533,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3070529,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 959996,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZA2016DHS",
    "dataId": 3088318,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 2736646,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 6164747,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 7619847,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 6195731,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 7244760,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 430778,
    "characteristicId": 10000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 4702893,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 479255,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 959637,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZA2016DHS",
    "dataId": 4188946,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 5631838,
    "characteristicId": 455002,
+   "country": "South Africa",
+   "region": "Eastern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 64871,
    "characteristicId": 455004,
+   "country": "South Africa",
+   "region": "Free State",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 5689774,
    "characteristicId": 455007,
+   "country": "South Africa",
+   "region": "Gauteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 7978929,
    "characteristicId": 455005,
+   "country": "South Africa",
+   "region": "KwaZulu Natal",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 2736635,
    "characteristicId": 455008,
+   "country": "South Africa",
+   "region": "Mpumalanga",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 517696,
    "characteristicId": 1000,
+   "country": "South Africa",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 3558972,
    "characteristicId": 455006,
+   "country": "South Africa",
+   "region": "North West",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 2758704,
    "characteristicId": 455003,
+   "country": "South Africa",
+   "region": "Northern Cape",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 959400,
    "characteristicId": 455009,
+   "country": "South Africa",
+   "region": "Northern Province",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZA2016DHS",
    "dataId": 2736632,
    "characteristicId": 455001,
+   "country": "South Africa",
+   "region": "Western Cape",
    "fetched": "2026-11-01"
   }
  }

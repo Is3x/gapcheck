@@ -4,12 +4,13 @@
   "private": true,
   "description": "Guess-then-reveal quiz that measures the gap between what people believe and what surveys find.",
   "scripts": {
-    "test": "node --test && node scripts/validate.js",
+    "test": "node --test && node scripts/validate.js && node scripts/build-index.mjs --check",
     "test:browser": "node scripts/test-browser.mjs",
     "validate": "node scripts/validate.js",
     "ingest:dhs": "node scripts/ingest/dhs.mjs",
     "recheck:dhs": "node scripts/recheck-dhs.mjs",
-    "check:links": "node scripts/check-links.mjs"
+    "check:links": "node scripts/check-links.mjs",
+    "build:index": "node scripts/build-index.mjs"
   },
   "engines": {
     "node": ">=18"

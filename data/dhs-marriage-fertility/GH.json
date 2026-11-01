@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 4394924,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 2328365,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 714708,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 623258,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 211764,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 5504813,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 6694486,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 582338,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 6661371,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 834668,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 2309696,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 7885533,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 5955586,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 996276,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 7586511,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 3927169,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GH2022DHS",
    "dataId": 99685,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "GH2022DHS",
    "dataId": 477021,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "GH2022DHS",
    "dataId": 617732,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 5384928,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 4470933,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 718301,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 4396769,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 4841182,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 6621125,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 6982935,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 790356,
    "characteristicId": 10000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 4841188,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 834588,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 5680508,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 490284,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 4105547,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 996629,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 4612383,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 3648004,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GH2022DHS",
    "dataId": 2850681,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 5340980,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 6826046,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 716265,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 7043963,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 2845607,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 5479681,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 5975193,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 320222,
    "characteristicId": 10000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 6908452,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 858727,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 6110133,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 6393329,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 467418,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 997631,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 4581710,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 6675621,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GH2022DHS",
    "dataId": 2467030,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2316179,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2328397,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 713645,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2316163,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 4004712,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2309707,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2322694,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 304381,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2316151,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 837026,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2309747,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2309733,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2328387,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 997129,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 1422575,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2328399,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GH2022DHS",
    "dataId": 2328391,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 6299814,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 7783823,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 712541,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 7862838,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 7669418,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 5563666,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 2372513,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 745193,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 7722039,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 835414,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 2379710,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 3881691,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 560201,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 997746,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 335686,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 3453790,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GH2022DHS",
    "dataId": 6938522,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "GH2022DHS",
    "dataId": 304290,
    "characteristicId": 10000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 803827,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 2328839,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 5134278,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 5663635,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 6402319,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 5819162,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 7472572,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 304626,
    "characteristicId": 10000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 148113,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 7194940,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 5362512,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 5330884,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 2328818,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 7432410,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 242523,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 2328816,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GH2022DHS",
    "dataId": 7455470,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 803329,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 5376959,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 7573536,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 1403852,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 2316542,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 6747190,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 7005255,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 304540,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 2316543,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 6103551,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 5703787,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 7432397,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 2328804,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 377306,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 5786831,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 7218576,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GH2022DHS",
    "dataId": 6416696,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 4451602,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 2328344,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 717501,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 3921201,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 5615612,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 6648620,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 415652,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 304360,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 3636313,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 858812,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 5762421,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 5013391,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 4048260,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 997471,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 5814604,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 6417439,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GH2022DHS",
    "dataId": 6204381,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 7802014,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 7868174,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 722545,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 4004706,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 2316431,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 6912541,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 5168798,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 639671,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 2316409,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 835904,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 4915468,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 2310021,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 2328686,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 998764,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 81469,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 3357935,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GH2022DHS",
    "dataId": 7079789,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2316361,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328558,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 713611,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2316374,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 4004663,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2309915,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2322835,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 304436,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2316341,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 836981,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2309949,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2309953,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328581,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 997160,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 1422554,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328575,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328570,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 2316854,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 1160902,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 1195354,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 876608,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 958087,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 2310269,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 734862,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 304613,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 958123,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 1159589,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 1017468,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 997119,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 2328903,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 800115,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 2328914,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 1153277,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GH2022DHS",
    "dataId": 719850,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2316748,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328854,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 713640,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2316718,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 4004627,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2310211,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2323117,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 304616,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2316703,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 836959,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2310208,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2310204,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328850,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 997124,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 1422534,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328847,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GH2022DHS",
    "dataId": 2328852,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 2693376,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 1393755,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 722448,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 2693382,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 6431302,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 6888214,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -6627,9 +7266,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 5308062,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -6658,9 +7300,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 29929,
    "characteristicId": 10000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6689,9 +7334,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 6384700,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -6720,9 +7368,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 835757,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -6751,9 +7402,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 3407739,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -6782,9 +7436,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 3616641,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -6813,9 +7470,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 3780643,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -6844,9 +7504,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 998575,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -6875,9 +7538,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 5143,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -6906,9 +7572,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 4807127,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -6937,9 +7606,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GH2022DHS",
    "dataId": 5579998,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -6968,9 +7640,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 455250,
    "characteristicId": 408016,
+   "country": "Ghana",
+   "region": "Ahafo",
    "fetched": "2026-11-01"
   }
  },
@@ -6999,9 +7674,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 51972,
    "characteristicId": 408006,
+   "country": "Ghana",
+   "region": "Ashanti",
    "fetched": "2026-11-01"
   }
  },
@@ -7030,9 +7708,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 716162,
    "characteristicId": 408017,
+   "country": "Ghana",
+   "region": "Bono",
    "fetched": "2026-11-01"
   }
  },
@@ -7061,9 +7742,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 2693305,
    "characteristicId": 408018,
+   "country": "Ghana",
+   "region": "Bono East",
    "fetched": "2026-11-01"
   }
  },
@@ -7092,9 +7776,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 7337151,
    "characteristicId": 408002,
+   "country": "Ghana",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7123,9 +7810,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 5326631,
    "characteristicId": 408005,
+   "country": "Ghana",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -7154,9 +7844,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 4710514,
    "characteristicId": 408003,
+   "country": "Ghana",
+   "region": "Greater Accra",
    "fetched": "2026-11-01"
   }
  },
@@ -7185,9 +7878,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 337398,
    "characteristicId": 1000,
+   "country": "Ghana",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -7216,9 +7912,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 7340209,
    "characteristicId": 408021,
+   "country": "Ghana",
+   "region": "Northeast",
    "fetched": "2026-11-01"
   }
  },
@@ -7247,9 +7946,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 836035,
    "characteristicId": 408019,
+   "country": "Ghana",
+   "region": "Northern(post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -7278,9 +7980,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 2685516,
    "characteristicId": 408015,
+   "country": "Ghana",
+   "region": "Oti",
    "fetched": "2026-11-01"
   }
  },
@@ -7309,9 +8014,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 2685536,
    "characteristicId": 408020,
+   "country": "Ghana",
+   "region": "Savannah",
    "fetched": "2026-11-01"
   }
  },
@@ -7340,9 +8048,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 3761405,
    "characteristicId": 408011,
+   "country": "Ghana",
+   "region": "Upper East",
    "fetched": "2026-11-01"
   }
  },
@@ -7371,9 +8082,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 1013691,
    "characteristicId": 408010,
+   "country": "Ghana",
+   "region": "Upper West",
    "fetched": "2026-11-01"
   }
  },
@@ -7402,9 +8116,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 5321304,
    "characteristicId": 408014,
+   "country": "Ghana",
+   "region": "Volta (post 2022)",
    "fetched": "2026-11-01"
   }
  },
@@ -7433,9 +8150,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 6186479,
    "characteristicId": 408013,
+   "country": "Ghana",
+   "region": "Western North",
    "fetched": "2026-11-01"
   }
  },
@@ -7464,9 +8184,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GH2022DHS",
    "dataId": 3331246,
    "characteristicId": 408012,
+   "country": "Ghana",
+   "region": "Western (post 2022)",
    "fetched": "2026-11-01"
   }
  }

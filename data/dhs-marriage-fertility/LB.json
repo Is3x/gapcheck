@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 6557217,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 505580,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 1716888,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 2871689,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 1454785,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 874836,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 323501,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 709052,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 1137677,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 3947687,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 7406377,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 570436,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 5408834,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 7241675,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 514643,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 969352,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 4352385,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 6251832,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 5387341,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 648719,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LB2019DHS",
    "dataId": 3567936,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "LB2019DHS",
    "dataId": 641414,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "LB2019DHS",
    "dataId": 438337,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 5894006,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 2218807,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 2192682,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 3334792,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 5400436,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 894602,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 5759896,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 699796,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 1137273,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 6591591,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 3581015,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 686224,
    "characteristicId": 10000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 6457694,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 7930300,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 7910743,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 978902,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 1610529,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 2201071,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 6487599,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 5261554,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LB2019DHS",
    "dataId": 7536350,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 107219,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 2218770,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 5174934,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 7283667,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 1257364,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 875847,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 6283934,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 710114,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 1137528,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 6068060,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 200581,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 294896,
    "characteristicId": 10000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 7209453,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 4099877,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 2218799,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 968585,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 665196,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 6281233,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 2192661,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 2192696,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LB2019DHS",
    "dataId": 6584057,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1725759,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1733603,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1716950,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1716965,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1725795,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 875460,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1709200,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 699031,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1107898,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 194239,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 35595,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1733627,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1725806,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1733600,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 982070,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1733596,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1709151,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1716949,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1716954,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LB2019DHS",
    "dataId": 1725757,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 7324538,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 7409017,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 5385968,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 6159212,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 6697660,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 894435,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 1829964,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 709629,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 1137755,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 6194392,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 347576,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 558480,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 5796220,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 5484666,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 7408633,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 968896,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 4409892,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 1829923,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 7749394,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 7505798,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LB2019DHS",
    "dataId": 5722511,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "LB2019DHS",
    "dataId": 97686,
    "characteristicId": 10000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 1428565,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 7910239,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 3300762,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 1282314,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 3306566,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 6092312,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 3723495,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 588513,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 6149933,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 6618344,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 379238,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 203425,
    "characteristicId": 10000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 7813597,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 5721683,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 7910237,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 7313957,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 345105,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 1274518,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 7799270,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 6718075,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LB2019DHS",
    "dataId": 7758581,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 6153435,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 7975436,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 3300751,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 6718047,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 5542593,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 7299868,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 5850157,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 1281209,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 3306445,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 1582983,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 1235928,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 68160,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 6429793,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 3306459,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 7975424,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 1274473,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 6106609,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 1274454,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 150115,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 5235325,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LB2019DHS",
    "dataId": 7063215,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 5892729,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 4067260,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 5386096,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 6516301,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 5515762,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 874129,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 7628978,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 699861,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 1112099,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 456921,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 3939994,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 702294,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 156735,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 4652384,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 4777559,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 976936,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 5020333,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 1237982,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 149645,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 7895017,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LB2019DHS",
    "dataId": 6864373,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 4935064,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 7369550,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 5716744,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 4151317,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 6415438,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 894290,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 5277027,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 710797,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 1107135,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 7427460,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 2146220,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 815059,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 4049570,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 7149137,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 7389019,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 975847,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 185404,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 2146215,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 4205345,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 6245173,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LB2019DHS",
    "dataId": 5546749,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2136611,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153027,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153835,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153844,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2136636,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 875526,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2146067,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 698965,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 1107318,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 194441,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2146128,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 35836,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153033,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2136605,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2152975,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 992260,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153011,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2146098,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153807,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2153814,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LB2019DHS",
    "dataId": 2136598,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 900279,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -6627,9 +7266,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 1203767,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -6658,9 +7300,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 693178,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -6689,9 +7334,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 2069820,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -6720,9 +7368,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 1199945,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -6751,9 +7402,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 1141128,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -6782,9 +7436,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 981418,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -6813,9 +7470,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 2090228,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -6844,9 +7504,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 1201705,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -6875,9 +7538,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 1160836,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -6906,9 +7572,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 857227,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -6937,9 +7606,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 278335,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6968,9 +7640,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 467891,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -6999,9 +7674,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 2083663,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7030,9 +7708,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 775495,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -7061,9 +7742,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 1011273,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -7092,9 +7776,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 949707,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -7123,9 +7810,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 2076721,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -7154,9 +7844,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 2069765,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7185,9 +7878,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 988627,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -7216,9 +7912,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LB2019DHS",
    "dataId": 2083638,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -7247,9 +7946,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 3306583,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -7278,9 +7980,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1281289,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -7309,9 +8014,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1282323,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -7340,9 +8048,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1282347,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -7371,9 +8082,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 3306587,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -7402,9 +8116,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 875434,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -7433,9 +8150,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1274544,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -7464,9 +8184,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 699094,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -7495,9 +8218,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1107918,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -7526,9 +8252,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 194225,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -7557,9 +8286,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1274540,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -7588,9 +8320,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 35663,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -7619,9 +8354,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1281280,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -7650,9 +8388,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 3306598,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7681,9 +8422,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1281302,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -7712,9 +8456,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 982167,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -7743,9 +8490,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1281334,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -7774,9 +8524,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1274525,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -7805,9 +8558,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1282385,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7836,9 +8592,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 1282346,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -7867,9 +8626,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LB2019DHS",
    "dataId": 3306582,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -7898,9 +8660,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 2701889,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -7929,9 +8694,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 4999806,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -7960,9 +8728,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 6217538,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -7991,9 +8762,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 5827270,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -8022,9 +8796,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 1372716,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -8053,9 +8830,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 874961,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -8084,9 +8864,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 6799033,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -8115,9 +8898,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 710429,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -8146,9 +8932,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 1137408,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -8177,9 +8966,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 3322131,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -8208,9 +9000,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 404589,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -8239,9 +9034,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 749548,
    "characteristicId": 10000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -8270,9 +9068,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 2709111,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -8301,9 +9102,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 5435638,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -8332,9 +9136,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 4999826,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -8363,9 +9170,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 968797,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -8394,9 +9204,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 2709092,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -8425,9 +9238,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 6708315,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -8456,9 +9272,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 5638511,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -8487,9 +9306,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 5261820,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -8518,9 +9340,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LB2019DHS",
    "dataId": 5725859,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  },
@@ -8549,9 +9374,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 3316230,
    "characteristicId": 421011,
+   "country": "Liberia",
+   "region": "Bomi",
    "fetched": "2026-11-01"
   }
  },
@@ -8580,9 +9408,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 5476489,
    "characteristicId": 421021,
+   "country": "Liberia",
+   "region": "Bong",
    "fetched": "2026-11-01"
   }
  },
@@ -8611,9 +9442,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 7834086,
    "characteristicId": 421013,
+   "country": "Liberia",
+   "region": "Gbarpolu",
    "fetched": "2026-11-01"
   }
  },
@@ -8642,9 +9476,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 341680,
    "characteristicId": 421015,
+   "country": "Liberia",
+   "region": "Grand Bassa",
    "fetched": "2026-11-01"
   }
  },
@@ -8673,9 +9510,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 1607242,
    "characteristicId": 421012,
+   "country": "Liberia",
+   "region": "Grand Cape Mount",
    "fetched": "2026-11-01"
   }
  },
@@ -8704,9 +9544,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 874998,
    "characteristicId": 421007,
+   "country": "Liberia",
+   "region": "Grand Gedeh",
    "fetched": "2026-11-01"
   }
  },
@@ -8735,9 +9578,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 2835036,
    "characteristicId": 421018,
+   "country": "Liberia",
+   "region": "Grand Kru",
    "fetched": "2026-11-01"
   }
  },
@@ -8766,9 +9612,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 701384,
    "characteristicId": 421020,
+   "country": "Liberia",
+   "region": "Lofa",
    "fetched": "2026-11-01"
   }
  },
@@ -8797,9 +9646,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 1112311,
    "characteristicId": 421014,
+   "country": "Liberia",
+   "region": "Margibi",
    "fetched": "2026-11-01"
   }
  },
@@ -8828,9 +9680,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 2709076,
    "characteristicId": 421019,
+   "country": "Liberia",
+   "region": "Maryland",
    "fetched": "2026-11-01"
   }
  },
@@ -8859,9 +9714,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 1387025,
    "characteristicId": 421004,
+   "country": "Liberia",
+   "region": "Montserrado incl. Monrovia",
    "fetched": "2026-11-01"
   }
  },
@@ -8890,9 +9748,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 744490,
    "characteristicId": 1000,
+   "country": "Liberia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -8921,9 +9782,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 308937,
    "characteristicId": 421022,
+   "country": "Liberia",
+   "region": "Nimba",
    "fetched": "2026-11-01"
   }
  },
@@ -8952,9 +9816,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 2701847,
    "characteristicId": 421009,
+   "country": "Liberia",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -8983,9 +9850,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 5476505,
    "characteristicId": 421002,
+   "country": "Liberia",
+   "region": "North Western",
    "fetched": "2026-11-01"
   }
  },
@@ -9014,9 +9884,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 977959,
    "characteristicId": 421016,
+   "country": "Liberia",
+   "region": "River Cess",
    "fetched": "2026-11-01"
   }
  },
@@ -9045,9 +9918,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 1274022,
    "characteristicId": 421017,
+   "country": "Liberia",
+   "region": "River Gee",
    "fetched": "2026-11-01"
   }
  },
@@ -9076,9 +9952,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 518450,
    "characteristicId": 421006,
+   "country": "Liberia",
+   "region": "Sinoe",
    "fetched": "2026-11-01"
   }
  },
@@ -9107,9 +9986,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 7524863,
    "characteristicId": 421003,
+   "country": "Liberia",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -9138,9 +10020,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 6332220,
    "characteristicId": 421005,
+   "country": "Liberia",
+   "region": "South Eastern A",
    "fetched": "2026-11-01"
   }
  },
@@ -9169,9 +10054,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LB2019DHS",
    "dataId": 6926728,
    "characteristicId": 421008,
+   "country": "Liberia",
+   "region": "South Eastern B",
    "fetched": "2026-11-01"
   }
  }

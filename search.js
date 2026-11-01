@@ -1,0 +1,114 @@
+'use strict';
+// Ask Gapcheck: match a pasted viral take to verified questions using data/search-index.json.
+// Runs entirely in the browser (nothing is sent anywhere). It only picks questions; every figure
+// shown afterwards comes from the question bank. Works in Node too (for tests) via module.exports.
+var GapSearch = (function(){
+  var MAX_RESULTS = 3;
+
+  function norm(s){
+    return String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  function has(text, phrase){ return (' ' + text + ' ').indexOf(' ' + phrase + ' ') !== -1; }
+
+  // Places first, longest name first, each match removed so "papua new guinean" isn't also "guinean".
+  function findPlaces(index, text){
+    var rest = ' ' + text + ' ', hits = [];
+    for (var i = 0; i < index.places.length; i++) {
+      var p = index.places[i], needle = ' ' + p[0] + ' ';
+      if (rest.indexOf(needle) !== -1) {
+        hits.push({country: p[1], region: p[2]});
+        rest = rest.split(needle).join(' ');
+      }
+    }
+    return {hits: hits, rest: rest.trim()};
+  }
+
+  function scoreTopics(index, text){
+    var scores = [];
+    Object.keys(index.topics).forEach(function(key){
+      var words = index.topics[key], score = 0;
+      Object.keys(words).forEach(function(w){ if (has(text, w)) score += words[w]; });
+      if (score > 0) scores.push({key: key, score: score});
+    });
+    scores.sort(function(a, b){ return b.score - a.score || (a.key < b.key ? -1 : 1); });
+    if (!scores.length) return [];
+    var top = scores[0].score;
+    return scores.filter(function(s){ return s.score >= top * 0.6; }).slice(0, 4);
+  }
+
+  function entryObj(index, e){
+    return {id: e[0], pack: index.packs[e[1]].id, packIndex: e[1], file: e[2], topic: e[3], country: e[4], region: e[5], sameAs: e[6]};
+  }
+
+  // Deterministic pick so the same take always gets the same answer.
+  function hash(s){ var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
+
+  // Returns {mode, topics, places, results:[entry]} where mode is one of:
+  // 'match' (topic + place), 'topic' (topic only), 'place' (place only), 'none'.
+  function match(index, query){
+    var text = norm(query);
+    var placed = findPlaces(index, text);
+    var topics = scoreTopics(index, placed.rest);
+    var places = placed.hits;
+    var all = index.entries.map(function(e){ return entryObj(index, e); });
+    var topicKeys = topics.map(function(t){ return t.key; });
+    var results = [];
+    var add = function(e){ if (e && results.indexOf(e) === -1 && results.length < MAX_RESULTS) results.push(e); };
+    var rank = function(e){ return topicKeys.indexOf(e.topic); };
+
+    if (!topics.length && !places.length) return {mode: 'none', topics: [], places: [], results: []};
+
+    if (topics.length && places.length) {
+      places.forEach(function(p){
+        var here = all.filter(function(e){ return rank(e) !== -1 && e.country === p.country && (p.region ? e.region === p.region : !e.region); });
+        here.sort(function(a, b){ return rank(a) - rank(b) || (a.topic.indexOf('featured:') === 0 ? -1 : 1); });
+        here.forEach(add);
+        if (p.region) { // add the country-level figure for context
+          all.filter(function(e){ return rank(e) !== -1 && e.country === p.country && !e.region; })
+            .sort(function(a, b){ return rank(a) - rank(b); }).forEach(add);
+        }
+      });
+      results = dropDuplicates(results);
+      if (results.length) return {mode: 'match', topics: topicKeys, places: places, results: results};
+    }
+
+    if (topics.length) {
+      // No usable place: featured questions first, then the topic's national figure in a few countries.
+      var pool = all.filter(function(e){ return rank(e) !== -1 && !e.region; });
+      pool.filter(function(e){ return e.topic.indexOf('featured:') === 0; }).sort(function(a, b){ return rank(a) - rank(b); }).forEach(add);
+      var national = pool.filter(function(e){ return e.topic.indexOf('featured:') !== 0 && rank(e) === Math.min.apply(null, pool.filter(function(x){ return x.topic.indexOf('featured:') !== 0; }).map(rank)); });
+      var start = national.length ? hash(text) % national.length : 0;
+      for (var i = 0; i < national.length && results.length < MAX_RESULTS; i++) add(national[(start + i * 7) % national.length]);
+      return {mode: places.length ? 'topic-elsewhere' : 'topic', topics: topicKeys, places: places, results: dropDuplicates(results)};
+    }
+
+    // Place but no recognisable topic: a few different checks about that place.
+    var p0 = places[0], seenTopic = {};
+    all.filter(function(e){ return e.country === p0.country && (p0.region ? e.region === p0.region : !e.region); })
+      .sort(function(a, b){ return hash(text + a.topic) - hash(text + b.topic); })
+      .forEach(function(e){ if (!seenTopic[e.topic]) { seenTopic[e.topic] = 1; add(e); } });
+    return {mode: 'place', topics: [], places: places, results: results};
+  }
+
+  // A featured question that duplicates a generated one (same template, country and region) wins.
+  function dropDuplicates(list){
+    return list.filter(function(e){
+      if (e.topic.indexOf('featured:') === 0) return true;
+      return !list.some(function(f){ return f.sameAs === e.topic && f.country === e.country && f.region === e.region; });
+    });
+  }
+
+  var cache = null;
+  function load(url){
+    if (!cache) {
+      cache = fetch(url).then(function(res){
+        if (!res.ok) throw new Error(url + ': HTTP ' + res.status);
+        return res.json();
+      }).catch(function(err){ cache = null; throw err; });
+    }
+    return cache;
+  }
+
+  return {norm: norm, match: match, load: load};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports = GapSearch;

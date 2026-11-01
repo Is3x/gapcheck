@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 4265397,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 4768192,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 160700,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 4303861,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 611390,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 6519969,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 6448008,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 661063,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 4294496,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 6690568,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 1512681,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MZ2022DHS",
    "dataId": 3993210,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "MZ2022DHS",
    "dataId": 668272,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "MZ2022DHS",
    "dataId": 616353,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 5702571,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 6895185,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7701381,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 6006292,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 6584342,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 538868,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 2394909,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 718609,
    "characteristicId": 10000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7656342,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 1345040,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 4147668,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MZ2022DHS",
    "dataId": 5647571,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 7079924,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 6724254,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 3874054,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 7848407,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 1342193,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 1540596,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 4393721,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 693408,
    "characteristicId": 10000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 7190047,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 98977,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5235463,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MZ2022DHS",
    "dataId": 2381760,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2395248,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2375511,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2375531,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2375507,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 5599407,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2389580,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2395245,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 312913,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2395251,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2389589,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2389594,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MZ2022DHS",
    "dataId": 2382068,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 2394951,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 2375283,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 6036341,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 6976881,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 4822071,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 177388,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 6288880,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 415440,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 5037561,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 2389294,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 4232316,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MZ2022DHS",
    "dataId": 4605969,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "MZ2022DHS",
    "dataId": 613577,
    "characteristicId": 10000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 840217,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7935603,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 6526713,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 5193607,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 6697478,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 182401,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7585714,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 69703,
    "characteristicId": 10000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 108938,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 620474,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 946164,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MZ2022DHS",
    "dataId": 2381598,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 839854,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 418888,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 7761964,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 39133,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 6584442,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5936242,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 2394512,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 636838,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 2394538,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 2388893,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 946013,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5482934,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 383757,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 415317,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 4104164,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 246698,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 6379789,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 3529635,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 3414803,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 830664,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 2395181,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 1318198,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 4038041,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MZ2022DHS",
    "dataId": 5273294,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 2395531,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 4100520,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 6782386,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 7791730,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 5025266,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 3663684,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 6703884,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 570043,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 6001396,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 4677049,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 5884942,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MZ2022DHS",
    "dataId": 7110578,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2395405,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2375743,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2375709,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2375739,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 5599388,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2389750,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2395418,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 312958,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2395396,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2389760,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2389782,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2382145,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 1038220,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 2396676,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 931799,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 6118254,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 1106081,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 1154501,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 1229398,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 180482,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 884730,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 2390465,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 2390450,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MZ2022DHS",
    "dataId": 993242,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2394655,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2374854,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2374863,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2374844,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 5599311,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2389030,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2394659,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 312745,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2394660,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2388997,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2389041,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MZ2022DHS",
    "dataId": 2381574,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7877545,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7992461,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 7530817,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 3540852,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 5893071,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 94027,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 6522884,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 93516,
    "characteristicId": 10000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 4300165,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 425087,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 5201992,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MZ2022DHS",
    "dataId": 2713275,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 51283,
    "characteristicId": 431002,
+   "country": "Mozambique",
+   "region": "Cabo Delgado",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 6037991,
    "characteristicId": 431009,
+   "country": "Mozambique",
+   "region": "Gaza",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5281158,
    "characteristicId": 431008,
+   "country": "Mozambique",
+   "region": "Inhambane",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 2705393,
    "characteristicId": 431006,
+   "country": "Mozambique",
+   "region": "Manica",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5691271,
    "characteristicId": 431011,
+   "country": "Mozambique",
+   "region": "Maputo Cidade",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5798707,
    "characteristicId": 431010,
+   "country": "Mozambique",
+   "region": "Maputo Provincia",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5899689,
    "characteristicId": 431003,
+   "country": "Mozambique",
+   "region": "Nampula",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 666268,
    "characteristicId": 1000,
+   "country": "Mozambique",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 2719695,
    "characteristicId": 431001,
+   "country": "Mozambique",
+   "region": "Niassa",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 3840517,
    "characteristicId": 431007,
+   "country": "Mozambique",
+   "region": "Sofala",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 4840218,
    "characteristicId": 431005,
+   "country": "Mozambique",
+   "region": "Tete",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MZ2022DHS",
    "dataId": 5448513,
    "characteristicId": 431004,
+   "country": "Mozambique",
+   "region": "Zambézia",
    "fetched": "2026-11-01"
   }
  }

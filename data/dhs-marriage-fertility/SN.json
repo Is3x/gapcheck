@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 6900916,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 4976959,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 4185294,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 7367578,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 4156265,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 2262019,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 5314810,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 1004158,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 7778902,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 512424,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 5954383,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 6509550,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 6887136,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 6456883,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "SN2023DHS",
    "dataId": 7268922,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "SN2023DHS",
    "dataId": 817757,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "SN2023DHS",
    "dataId": 300588,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 136146,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 2260791,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 6089801,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 7043350,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 645406,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 3806416,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 3360090,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 1002398,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 4312718,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 670523,
    "characteristicId": 10000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 1562113,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 6620990,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 173862,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 3733538,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "SN2023DHS",
    "dataId": 2268830,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 7152662,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 6049202,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 6410012,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 5583989,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 5400095,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 7778217,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 288895,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 1004193,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 6543345,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 630405,
    "characteristicId": 10000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 5851088,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 7631554,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 7137827,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 6704787,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "SN2023DHS",
    "dataId": 5685809,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2284136,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2262057,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2270192,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2262090,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2270160,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2262088,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2262072,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 1002742,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2262102,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 35864,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2284146,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2277232,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2277222,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2284150,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "SN2023DHS",
    "dataId": 2270194,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 2386901,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 5336996,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 7353993,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 5743550,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 7468774,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 5359948,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 399854,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 1003675,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 1377512,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 430904,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 278701,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 2380718,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 5764395,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 5824684,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "SN2023DHS",
    "dataId": 3427355,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "SN2023DHS",
    "dataId": 107064,
    "characteristicId": 10000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 1135553,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 5355384,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 2295381,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 695929,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 7441277,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 5529242,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 371260,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 2295357,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 2289531,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 575083,
    "characteristicId": 10000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 6416975,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 5845037,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 5649744,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 7302959,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "SN2023DHS",
    "dataId": 7239754,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 1135179,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 620997,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 5751249,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 696112,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 2295253,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 2289426,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 2289415,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 6409908,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 2289453,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 133250,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 7455612,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 176246,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 88049,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 7427071,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "SN2023DHS",
    "dataId": 5656726,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 6204274,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 4868095,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 5919340,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 315970,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 4735483,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 646311,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 4502531,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 1021555,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 3587918,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 632449,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 5832161,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 199738,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 6197971,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 3806033,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "SN2023DHS",
    "dataId": 4102906,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 4266578,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 4423260,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 3340997,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 7777985,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 7005458,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 5609820,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 1437378,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 1002996,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 2290370,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 352326,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 5684784,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 4775780,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 4628555,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 1325607,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "SN2023DHS",
    "dataId": 553688,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2302505,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290165,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2296058,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290154,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2296096,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290256,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290201,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 1002659,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290225,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 35951,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2302552,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2282027,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2282043,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2302454,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "SN2023DHS",
    "dataId": 2296079,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 2310872,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 1185518,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 1215961,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 697463,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 848379,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 988338,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 1065055,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 2298411,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 1124646,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 166184,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 2310958,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 906201,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 2305077,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 1180137,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "SN2023DHS",
    "dataId": 1004294,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2302110,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290196,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2296061,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290175,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2296071,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2291954,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2290203,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 1002662,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2291955,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 35934,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2310856,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2282046,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2304867,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2302114,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "SN2023DHS",
    "dataId": 2296054,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 225016,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 5149510,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 3372473,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 7129716,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 5312901,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 2700235,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 652397,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 1001643,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 5061444,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 463092,
    "characteristicId": 10000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 626317,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 3967577,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 6799081,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 5294286,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "SN2023DHS",
    "dataId": 1490827,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 7465240,
    "characteristicId": 444002,
+   "country": "Senegal",
+   "region": "Dakar",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 5468024,
    "characteristicId": 444005,
+   "country": "Senegal",
+   "region": "Diourbel",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 2708058,
    "characteristicId": 444010,
+   "country": "Senegal",
+   "region": "Fatick",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 666583,
    "characteristicId": 444007,
+   "country": "Senegal",
+   "region": "Kaffrine",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 6205323,
    "characteristicId": 444008,
+   "country": "Senegal",
+   "region": "Kaolack (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 122732,
    "characteristicId": 444020,
+   "country": "Senegal",
+   "region": "Kédougou",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 6190277,
    "characteristicId": 444015,
+   "country": "Senegal",
+   "region": "Kolda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 1003826,
    "characteristicId": 444009,
+   "country": "Senegal",
+   "region": "Louga",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 2700225,
    "characteristicId": 444017,
+   "country": "Senegal",
+   "region": "Matam",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 639568,
    "characteristicId": 1000,
+   "country": "Senegal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 7089558,
    "characteristicId": 444018,
+   "country": "Senegal",
+   "region": "Saint Louis",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 4551434,
    "characteristicId": 444014,
+   "country": "Senegal",
+   "region": "Sédhiou",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 2834835,
    "characteristicId": 444021,
+   "country": "Senegal",
+   "region": "Tambacounda (2010)",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 2721778,
    "characteristicId": 444003,
+   "country": "Senegal",
+   "region": "Thiès",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "SN2023DHS",
    "dataId": 2708061,
    "characteristicId": 444012,
+   "country": "Senegal",
+   "region": "Ziguinchor",
    "fetched": "2026-11-01"
   }
  }

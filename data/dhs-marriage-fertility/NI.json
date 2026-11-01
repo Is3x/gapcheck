@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 6263560,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 1423117,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 367909,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 4882507,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 182029,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 6079535,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 843926,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 5546102,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NI2012DHS",
    "dataId": 1542751,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "NI2012DHS",
    "dataId": 181678,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "NI2012DHS",
    "dataId": 185848,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 7989706,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 2221180,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 5063712,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 2203941,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 672333,
    "characteristicId": 10000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 3581173,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 843504,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 104959,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NI2012DHS",
    "dataId": 5386107,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 4099822,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 5038181,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 4809664,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 6281218,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 6765,
    "characteristicId": 10000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 204232,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 820165,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 5251728,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NI2012DHS",
    "dataId": 4423889,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1757096,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1756248,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1749418,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1742042,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 185549,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1742037,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 819662,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1757122,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NI2012DHS",
    "dataId": 1749462,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 4990360,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 3377050,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 6602191,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 7921555,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 185993,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 1560577,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 844529,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 1850170,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NI2012DHS",
    "dataId": 6988717,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "NI2012DHS",
    "dataId": 826151,
    "characteristicId": 10000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 7381339,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 3052712,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 7751213,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 3044974,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 813933,
    "characteristicId": 10000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 434456,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 5953168,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NI2012DHS",
    "dataId": 6606550,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 3053028,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 3052691,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 5093375,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 7886095,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 639210,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 3044928,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 6863274,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 159239,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NI2012DHS",
    "dataId": 5586250,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 4651596,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 7954987,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 5087976,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 1237795,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 181385,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 1742009,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 819789,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 6148609,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NI2012DHS",
    "dataId": 5587701,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 7645172,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 5890485,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 6402090,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 4433030,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 183959,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 658784,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 843720,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 7498410,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NI2012DHS",
    "dataId": 6274083,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2180082,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2197337,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2188772,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2171014,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 183936,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2171025,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 819620,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2180077,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NI2012DHS",
    "dataId": 2188825,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 2112234,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 1007809,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 989872,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 1226142,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 191030,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 1013487,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 1162428,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 1109791,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NI2012DHS",
    "dataId": 1034452,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3053428,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3060757,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3039343,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3045307,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 185727,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3045226,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 819723,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3053440,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NI2012DHS",
    "dataId": 3039323,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 6348024,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 2721628,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 5745304,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 3436340,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 668837,
    "characteristicId": 10000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 1267532,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 820595,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 5027331,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NI2012DHS",
    "dataId": 7578078,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 1492119,
    "characteristicId": 434006,
+   "country": "Niger",
+   "region": "Agadez",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 6343891,
    "characteristicId": 434010,
+   "country": "Niger",
+   "region": "Diffa",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 3838745,
    "characteristicId": 434002,
+   "country": "Niger",
+   "region": "Dosso",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 172620,
    "characteristicId": 434003,
+   "country": "Niger",
+   "region": "Maradi",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 181433,
    "characteristicId": 1000,
+   "country": "Niger",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 7571228,
    "characteristicId": 434001,
+   "country": "Niger",
+   "region": "Niamey",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 820057,
    "characteristicId": 434005,
+   "country": "Niger",
+   "region": "Tahoua",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 2707821,
    "characteristicId": 434007,
+   "country": "Niger",
+   "region": "Tillabéri",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NI2012DHS",
    "dataId": 3608740,
    "characteristicId": 434009,
+   "country": "Niger",
+   "region": "Zinder",
    "fetched": "2026-11-01"
   }
  }

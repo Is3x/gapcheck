@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 6501272,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 6871984,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 3405315,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 4622893,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 5500756,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 7871978,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 143586,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 456908,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 4192103,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KY2012DHS",
    "dataId": 7357301,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "KY2012DHS",
    "dataId": 142767,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "KY2012DHS",
    "dataId": 142762,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1725032,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1724337,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1725077,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1725020,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1716121,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1725014,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 143726,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1724292,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 1725022,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KY2012DHS",
    "dataId": 21409,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 640568,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 1470011,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 611709,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 1822608,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 5558186,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 7497459,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 143430,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 6334170,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 7730710,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KY2012DHS",
    "dataId": 4960159,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "KY2012DHS",
    "dataId": 216710,
    "characteristicId": 10000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 1577603,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 1373846,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 3025201,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 7530822,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 97630,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 6867106,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 370603,
    "characteristicId": 10000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 4806304,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 3025151,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KY2012DHS",
    "dataId": 4987452,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 5660256,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 5238854,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 1367256,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 7011265,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 4151512,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 3025128,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 130970,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 7824139,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 7063758,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KY2012DHS",
    "dataId": 332592,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 361860,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 485609,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 6236594,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 3709437,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 2129221,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 2136251,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 144042,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 6769891,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 5780006,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KY2012DHS",
    "dataId": 6528939,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2136137,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2152311,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2136170,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2136138,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2128984,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2136149,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 143801,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2152299,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 2136144,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KY2012DHS",
    "dataId": 21525,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 787774,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 791455,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 1072110,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 937079,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 2069170,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 2063217,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 715688,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 973116,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 846854,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KY2012DHS",
    "dataId": 963892,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3025528,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3032825,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3025544,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3025519,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3010587,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3025535,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 143711,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3032738,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 3025520,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KY2012DHS",
    "dataId": 21282,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 470576,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 401255,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 2701313,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 4246470,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 6300954,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 7988787,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 579468,
    "characteristicId": 10000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 7654875,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 3767435,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KY2012DHS",
    "dataId": 6037424,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 5923265,
    "characteristicId": 420008,
+   "country": "Kyrgyz Republic",
+   "region": "Batken",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 4944965,
    "characteristicId": 420001,
+   "country": "Kyrgyz Republic",
+   "region": "Bishkek",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 6868365,
    "characteristicId": 420011,
+   "country": "Kyrgyz Republic",
+   "region": "Chui",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 4679413,
    "characteristicId": 420006,
+   "country": "Kyrgyz Republic",
+   "region": "Djalal-Abad",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 7607591,
    "characteristicId": 420005,
+   "country": "Kyrgyz Republic",
+   "region": "Issyk-Kul",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 5461615,
    "characteristicId": 420007,
+   "country": "Kyrgyz Republic",
+   "region": "Naryn",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 144163,
    "characteristicId": 1000,
+   "country": "Kyrgyz Republic",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 7080900,
    "characteristicId": 420012,
+   "country": "Kyrgyz Republic",
+   "region": "Osh City",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 6468442,
    "characteristicId": 420009,
+   "country": "Kyrgyz Republic",
+   "region": "Osh Oblast",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KY2012DHS",
    "dataId": 2701346,
    "characteristicId": 420010,
+   "country": "Kyrgyz Republic",
+   "region": "Talas",
    "fetched": "2026-11-01"
   }
  }

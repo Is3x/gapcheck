@@ -84,9 +84,12 @@ var FEED_AVATAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8c2.7
 function post(o){
   var head = o.who === 'feed'
     ? '<span class="name">The Feed</span><span class="badge take">Viral take</span><span class="meta">· not a real account</span>'
+    : o.who === 'you'
+    ? '<span class="name">You</span><span class="meta">· just now</span>'
     : '<span class="name">Gapcheck</span>' + (o.badge ? '<span class="badge check">' + o.badge + '</span>' : '') + (o.meta ? '<span class="meta">· ' + o.meta + '</span>' : '');
+  var avatar = o.who === 'feed' ? 'feed">' + FEED_AVATAR : o.who === 'you' ? 'you">You' : 'gc">G';
   return '<article class="post' + (o.cls ? ' ' + o.cls : '') + '"' + (o.id ? ' id="' + o.id + '"' : '') + (o.focusable ? ' tabindex="-1"' : '') + '>' +
-    '<div class="rail"><div class="avatar ' + (o.who === 'feed' ? 'feed">' + FEED_AVATAR : 'gc">G') + '</div></div>' +
+    '<div class="rail"><div class="avatar ' + avatar + '</div></div>' +
     '<div class="body">' + (o.pinned ? '<div class="pinned">Pinned</div>' : '') + '<div class="head">' + head + '</div>' + o.content + '</div>' +
   '</article>';
 }
@@ -95,6 +98,74 @@ function totalQuestions(){
   var n = 0;
   PACKS.forEach(function(p){ n += p.questions ? p.questions.length : p.manifest.count; });
   return n;
+}
+
+// ---- Ask Gapcheck: paste a viral take, get the closest verified checks (search runs in the browser) ----
+function composeHtml(){
+  return '<form class="post compose" id="askForm" autocomplete="off">' +
+    '<div class="rail"><div class="avatar you" aria-hidden="true">You</div></div>' +
+    '<div class="body">' +
+      '<label class="compose-label" for="askInput">Ask Gapcheck</label>' +
+      '<textarea id="askInput" maxlength="280" rows="2" placeholder="Saw a viral take? Paste it here. Chat, is this real?"></textarea>' +
+      '<div class="compose-row"><span class="small muted">Searches ' + totalQuestions().toLocaleString('en-US') + ' verified checks in your browser. Nothing you type is sent anywhere.</span>' +
+      '<button type="submit" id="askBtn">Check it</button></div>' +
+    '</div>' +
+  '</form>';
+}
+
+function fetchQuestion(e){
+  var pack = packById(e.pack);
+  if (!pack) return Promise.resolve(null);
+  var find = function(qs){ return qs.filter(function(q){ return q.id === e.id; })[0] || null; };
+  return pack.questions ? Promise.resolve(find(pack.questions)) : loadFile(pack, {file: e.file}).then(find);
+}
+
+var ASK_REPLIES = {
+  match: 'Here’s the closest verified data we have. Guess first, then see the numbers.',
+  topic: 'Here’s what we have verified on that topic. Guess first, then see the numbers.',
+  place: 'We couldn’t tell the topic, so here’s what we can check about {place}. Guess first.',
+  none: 'We don’t have verified data on that yet. Gapcheck only answers with figures traced to a named survey, so nothing is guessed or generated. We cover marriage, children, fertility, family planning, gender, education and migration.'
+};
+
+var askSeq = 0;
+function ask(){
+  var input = document.getElementById('askInput'), btn = document.getElementById('askBtn');
+  var text = input.value.trim();
+  if (!text) { input.focus(); return; }
+  btn.disabled = true;
+  btn.textContent = 'Checking…';
+  var gen = feedGen, k = ++askSeq;
+  GapSearch.load('data/search-index.json').then(function(index){
+    var r = GapSearch.match(index, text);
+    return Promise.all(r.results.map(fetchQuestion)).then(function(qs){ return {r: r, qs: qs.filter(Boolean)}; });
+  }).then(function(out){
+    if (gen !== feedGen) return;
+    renderAnswer(k, text, out.r, out.qs, null);
+    input.value = '';
+  }, function(err){
+    if (gen !== feedGen) return;
+    renderAnswer(k, text, null, [], err);
+  }).then(function(){ btn.disabled = false; btn.textContent = 'Check it'; });
+}
+
+function renderAnswer(k, text, r, qs, err){
+  var reply;
+  if (err) reply = 'Search didn’t load: ' + esc(String(err.message || err)) + '. Try again in a moment.';
+  else if (!qs.length) reply = ASK_REPLIES.none;
+  else if (r.mode === 'topic-elsewhere') reply = 'We don’t have verified figures on that for ' + esc(r.places.map(function(p){ return p.region || p.country; }).join(', ')) + ' yet. Here’s the same topic where we do. Guess first.';
+  else reply = esc(ASK_REPLIES[r.mode] || ASK_REPLIES.match).replace('{place}', esc(r.places.length ? (r.places[0].region ? r.places[0].region + ', ' + r.places[0].country : r.places[0].country) : ''));
+  var html = post({who:'you', id:'you' + k, cls:'has-reply', content:'<p class="ask-text">' + esc(text) + '</p>'}) +
+    post({who:'gc', id:'ans' + k, cls:'reply', meta:'replying to you', focusable:true, content:'<p class="ask-reply">' + reply + '</p>'});
+  qs.forEach(function(q){
+    var n = items.length;
+    items.push(q);
+    seen[q.id] = true;
+    html += threadHtml(q, n);
+  });
+  document.getElementById('askForm').insertAdjacentHTML('afterend', html);
+  var you = document.getElementById('you' + k);
+  document.getElementById('ans' + k).focus({preventScroll: true});
+  scrollToEl(you);
 }
 
 function introPost(){
@@ -443,7 +514,7 @@ function showTab(id){
   feedGen++;
   loading = false; // any in-flight load belongs to the previous tab and will discard itself
   renderTabs();
-  feed.innerHTML = (tab === 'foryou' ? introPost() : '') + '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
+  feed.innerHTML = (tab === 'foryou' ? composeHtml() + introPost() : '') + '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
   window.scrollTo(0, 0);
   loadMore();
 }
@@ -543,6 +614,11 @@ function onAction(e){
   else if (action === 'retry') loadMore();
 }
 feed.addEventListener('click', onAction);
+feed.addEventListener('submit', function(e){
+  if (e.target.id !== 'askForm') return;
+  e.preventDefault();
+  ask();
+});
 tabsEl.addEventListener('click', onAction);
 window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {passive: true});
 

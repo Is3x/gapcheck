@@ -10,7 +10,7 @@ const version = JSON.parse(read('package.json')).version;
 
 test('index.html asset links carry the package version (cache-busting)', () => {
   const html = read('index.html');
-  for (const asset of ['styles.css', 'share.js', 'app.js']) {
+  for (const asset of ['styles.css', 'share.js', 'search.js', 'app.js']) {
     assert.ok(html.includes(asset + '?v=' + version), asset + ' should be linked as ' + asset + '?v=' + version);
   }
 });

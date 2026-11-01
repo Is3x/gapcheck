@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 3466512,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 2757711,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 5338316,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 5020683,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 1037942,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 1529780,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 706926,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 5315211,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 4266139,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 970895,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ZM2024DHS",
    "dataId": 5772891,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "ZM2024DHS",
    "dataId": 343901,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "ZM2024DHS",
    "dataId": 119078,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 3780167,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 6260145,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 7553769,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 4323729,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 1037652,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 4169154,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 462737,
    "characteristicId": 10000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 181401,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 1526126,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 977337,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ZM2024DHS",
    "dataId": 5886804,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 319956,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 3621848,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 2728969,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 6645023,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 1037690,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 5184795,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 580480,
    "characteristicId": 10000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 4674672,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 1611215,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 971337,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ZM2024DHS",
    "dataId": 2728961,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 2745839,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 6647000,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 2729621,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 7849668,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 1036802,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 2745837,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 612391,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 2729651,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 2757713,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 979954,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ZM2024DHS",
    "dataId": 2729618,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 2746182,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 7136003,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 3609986,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 240899,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 1037503,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 6369258,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 602891,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 1380290,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 666195,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 975689,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ZM2024DHS",
    "dataId": 7525782,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "ZM2024DHS",
    "dataId": 670626,
    "characteristicId": 10000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 2746047,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 7023078,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 5204979,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 107946,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 884927,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 6077499,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 343858,
    "characteristicId": 10000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 1540945,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 2758084,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 713059,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ZM2024DHS",
    "dataId": 6875580,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 2746029,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 6069967,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 2729891,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 5644180,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 885009,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 7741434,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 587661,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 6521864,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 5493315,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 713058,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ZM2024DHS",
    "dataId": 564858,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 3853620,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 6069961,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 268079,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 3702168,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 1037615,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 5424071,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 587667,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 3747307,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 5493354,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 979940,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ZM2024DHS",
    "dataId": 3331821,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 2745691,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 3859802,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 5612397,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 6041629,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 1034898,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 5733152,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 428427,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 344613,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 6956515,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 979926,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ZM2024DHS",
    "dataId": 6383584,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2745551,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 6647018,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2729333,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 7849653,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 1036882,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2745556,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 612478,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2729359,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2757311,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 979879,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2729319,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 2745583,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 1204339,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 1209579,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 1095947,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 883710,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 1192506,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 134378,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 943926,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 2757451,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 979064,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ZM2024DHS",
    "dataId": 2729418,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2746101,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 6647078,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2758334,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 7849618,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 1036791,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2746087,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 612470,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2758346,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2758091,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 980016,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ZM2024DHS",
    "dataId": 2758333,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 2746786,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 3396040,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 1378945,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 364087,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 1037531,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 6914560,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 584148,
    "characteristicId": 10000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 3394114,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 568891,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 972595,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ZM2024DHS",
    "dataId": 5553776,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 7807537,
    "characteristicId": 456001,
+   "country": "Zambia",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 550288,
    "characteristicId": 456002,
+   "country": "Zambia",
+   "region": "Copperbelt",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 44863,
    "characteristicId": 456012,
+   "country": "Zambia",
+   "region": "Eastern",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 1393483,
    "characteristicId": 456004,
+   "country": "Zambia",
+   "region": "Luapula",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 1037903,
    "characteristicId": 456005,
+   "country": "Zambia",
+   "region": "Lusaka",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 4800264,
    "characteristicId": 456011,
+   "country": "Zambia",
+   "region": "Muchinga",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 67122,
    "characteristicId": 1000,
+   "country": "Zambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 2759124,
    "characteristicId": 456007,
+   "country": "Zambia",
+   "region": "North-Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 5635530,
    "characteristicId": 456010,
+   "country": "Zambia",
+   "region": "Northern",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 976584,
    "characteristicId": 456008,
+   "country": "Zambia",
+   "region": "Southern",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ZM2024DHS",
    "dataId": 5442431,
    "characteristicId": 456009,
+   "country": "Zambia",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  }

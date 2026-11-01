@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 4503613,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 5393247,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 4094912,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 102422,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 2261605,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 5863406,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 7054536,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 5070739,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 512297,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 7988754,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NP2022DHS",
    "dataId": 6363865,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "NP2022DHS",
    "dataId": 743291,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "NP2022DHS",
    "dataId": 674755,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 4093021,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 176269,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 7397485,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 2852849,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 3770508,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 5254578,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 7316382,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 319478,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 589115,
    "characteristicId": 10000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 7876992,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NP2022DHS",
    "dataId": 7661854,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 5002591,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 2275352,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 6463079,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 4934455,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 3338102,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 448430,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 7687146,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 4741747,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 700635,
    "characteristicId": 10000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 6176701,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NP2022DHS",
    "dataId": 7949706,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2261596,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2276724,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2261608,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2269746,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2261656,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2269747,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 7202045,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2276727,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 299400,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2269760,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "NP2022DHS",
    "dataId": 2276765,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 3332697,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 5996442,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 5744915,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 7762061,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 536695,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 3740229,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 7883619,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 256239,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 312562,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 7118700,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NP2022DHS",
    "dataId": 5396455,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "NP2022DHS",
    "dataId": 299336,
    "characteristicId": 10000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 2289261,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 5212438,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 2289192,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 5689536,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 6876588,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 2295022,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 2280937,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 349216,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 300434,
    "characteristicId": 10000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 2295025,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NP2022DHS",
    "dataId": 2280927,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 2289190,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 229423,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 2289167,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 6380975,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 7725489,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 2294989,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 7202259,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 7572820,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 114863,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 1425730,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NP2022DHS",
    "dataId": 2280926,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 4119812,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 6853821,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 3981842,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 6499113,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 3417284,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 7413899,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 7631516,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 7028700,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 399819,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 7821643,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NP2022DHS",
    "dataId": 3580677,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 5964457,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 405157,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 2289787,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 6838871,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 46775,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 2295744,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 5622740,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 465690,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 300601,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 1255316,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NP2022DHS",
    "dataId": 7520149,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2289707,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2281428,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2289711,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2295670,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2289769,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2295672,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 7173149,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2281431,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 300575,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2295657,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NP2022DHS",
    "dataId": 2281434,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 882912,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 908658,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 1126348,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 2298066,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 886735,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 847395,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 926322,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 1119240,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 194182,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 1024756,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NP2022DHS",
    "dataId": 923250,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2289554,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2281061,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2289606,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2295144,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2289459,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2295401,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 7173146,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2281080,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 300437,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2295150,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NP2022DHS",
    "dataId": 2281138,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 4455212,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 5128159,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 7099191,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 6210262,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 154565,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 4559156,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 4828428,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 494341,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 435431,
    "characteristicId": 10000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 2706832,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NP2022DHS",
    "dataId": 6311547,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 507508,
    "characteristicId": 436013,
+   "country": "Nepal",
+   "region": "Bagmati province",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 3324467,
    "characteristicId": 436014,
+   "country": "Nepal",
+   "region": "Gandaki province",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 6465066,
    "characteristicId": 436022,
+   "country": "Nepal",
+   "region": "Hill",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 4589548,
    "characteristicId": 436016,
+   "country": "Nepal",
+   "region": "Karnali province",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 7126326,
    "characteristicId": 436011,
+   "country": "Nepal",
+   "region": "Koshi province",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 6177004,
    "characteristicId": 436015,
+   "country": "Nepal",
+   "region": "Lumbini province",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 7661433,
    "characteristicId": 436012,
+   "country": "Nepal",
+   "region": "Madhesh province",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 4517422,
    "characteristicId": 436021,
+   "country": "Nepal",
+   "region": "Mountain",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 601349,
    "characteristicId": 1000,
+   "country": "Nepal",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 5461911,
    "characteristicId": 436017,
+   "country": "Nepal",
+   "region": "Sudurpashchim province",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NP2022DHS",
    "dataId": 1471699,
    "characteristicId": 436023,
+   "country": "Nepal",
+   "region": "Terai",
    "fetched": "2026-11-01"
   }
  }

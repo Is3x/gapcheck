@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TJ2023DHS",
    "dataId": 4982581,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TJ2023DHS",
    "dataId": 6878375,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TJ2023DHS",
    "dataId": 376828,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TJ2023DHS",
    "dataId": 843012,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TJ2023DHS",
    "dataId": 724166,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TJ2023DHS",
    "dataId": 7778273,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "TJ2023DHS",
    "dataId": 587576,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TJ2023DHS",
    "dataId": 4982424,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TJ2023DHS",
    "dataId": 182224,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TJ2023DHS",
    "dataId": 2453734,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TJ2023DHS",
    "dataId": 843005,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TJ2023DHS",
    "dataId": 465107,
    "characteristicId": 10000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TJ2023DHS",
    "dataId": 6354179,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TJ2023DHS",
    "dataId": 2459729,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TJ2023DHS",
    "dataId": 2460281,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TJ2023DHS",
    "dataId": 2453797,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TJ2023DHS",
    "dataId": 841826,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TJ2023DHS",
    "dataId": 319708,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TJ2023DHS",
    "dataId": 2460272,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TJ2023DHS",
    "dataId": 5756,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TJ2023DHS",
    "dataId": 2441863,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TJ2023DHS",
    "dataId": 6749550,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TJ2023DHS",
    "dataId": 842425,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TJ2023DHS",
    "dataId": 430465,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TJ2023DHS",
    "dataId": 3331903,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "TJ2023DHS",
    "dataId": 531557,
    "characteristicId": 10000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TJ2023DHS",
    "dataId": 698513,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TJ2023DHS",
    "dataId": 2441845,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TJ2023DHS",
    "dataId": 5968829,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TJ2023DHS",
    "dataId": 6892422,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TJ2023DHS",
    "dataId": 155187,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TJ2023DHS",
    "dataId": 7890489,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TJ2023DHS",
    "dataId": 4385874,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TJ2023DHS",
    "dataId": 3897309,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TJ2023DHS",
    "dataId": 5905720,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TJ2023DHS",
    "dataId": 841703,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TJ2023DHS",
    "dataId": 20773,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TJ2023DHS",
    "dataId": 455998,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TJ2023DHS",
    "dataId": 549631,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TJ2023DHS",
    "dataId": 651934,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TJ2023DHS",
    "dataId": 6227940,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TJ2023DHS",
    "dataId": 850540,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TJ2023DHS",
    "dataId": 710077,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TJ2023DHS",
    "dataId": 4368021,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2459773,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2460371,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2453834,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TJ2023DHS",
    "dataId": 841843,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TJ2023DHS",
    "dataId": 319770,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2460384,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TJ2023DHS",
    "dataId": 2458819,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TJ2023DHS",
    "dataId": 2442169,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TJ2023DHS",
    "dataId": 727708,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TJ2023DHS",
    "dataId": 1229419,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TJ2023DHS",
    "dataId": 179795,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TJ2023DHS",
    "dataId": 882862,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2458601,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2441859,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2452562,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TJ2023DHS",
    "dataId": 841807,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TJ2023DHS",
    "dataId": 318712,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TJ2023DHS",
    "dataId": 2441851,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TJ2023DHS",
    "dataId": 2729957,
    "characteristicId": 531004,
+   "country": "Tajikistan",
+   "region": "DRS",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TJ2023DHS",
    "dataId": 7176563,
    "characteristicId": 531001,
+   "country": "Tajikistan",
+   "region": "Dushanbe",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TJ2023DHS",
    "dataId": 5732985,
    "characteristicId": 531002,
+   "country": "Tajikistan",
+   "region": "GBAO",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TJ2023DHS",
    "dataId": 850610,
    "characteristicId": 531005,
+   "country": "Tajikistan",
+   "region": "Khatlon",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TJ2023DHS",
    "dataId": 726961,
    "characteristicId": 1000,
+   "country": "Tajikistan",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TJ2023DHS",
    "dataId": 122679,
    "characteristicId": 531003,
+   "country": "Tajikistan",
+   "region": "Sughd",
    "fetched": "2026-11-01"
   }
  }

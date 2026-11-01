@@ -25,6 +25,15 @@ Every check can be shared as media, made from the data in the browser by `share.
 
 A recorded video appears under the check with **Share** (the phone's share sheet, where the browser supports sharing files) and **Download**. Nothing is uploaded anywhere.
 
+### Ask Gapcheck
+
+At the top of the **For you** feed, people can paste a viral take they've seen ("Girls in Jigawa are all married off before 18") and press **Check it**. Their take appears as their own post, Gapcheck replies, and the closest verified checks follow as normal guess-first threads.
+
+- It only ever **picks** verified questions; every figure still comes from the question bank. If nothing matches, it says *"We don't have verified data on that yet"*. It never guesses, and no AI writes an answer.
+- It runs entirely in the browser against `data/search-index.json` (about 140 KB compressed, loaded on first use). Nothing typed is sent anywhere.
+- Matching: places first (country names, demonyms like "Nigerian", region names like "Jigawa"; longest name wins), then topic words. Words come from `scripts/search-synonyms.json` plus each template's claim, and rarer words and multi-word phrases count for more. A place plus a topic gives that place's figure (and the national one for a region); a topic alone gives featured questions or the topic in a few countries; a place alone gives a few checks about that place.
+- Featured questions that duplicate a generated one (Nigeria's fertility rate) are shown once.
+
 All visuals, in the feed and in shared media, are drawn by the app from the data (SVG and canvas), so there are no images to license or source. Chart colours are separate from text colours (`--mark-*` tokens in `styles.css`) and were picked to stay distinguishable for colour-blind readers in both light and dark mode; if you change them, keep "you" and "reality" far apart in hue and test them.
 
 ## Data integrity rules
@@ -61,6 +70,9 @@ scripts/ingest/dhs-templates.json  hand-reviewed question templates for that pac
 scripts/ingest/lib.mjs         shared ingest helpers (fetching, cleaning, dedupe, diffing)
 scripts/recheck-dhs.mjs        re-fetches a random sample and compares (npm run recheck:dhs)
 scripts/check-links.mjs        checks every source link still works (npm run check:links)
+search.js                      Ask Gapcheck matching (browser + Node)
+scripts/build-index.mjs        builds data/search-index.json (npm run build:index)
+scripts/search-synonyms.json   search words per topic, place aliases (search aids only, never data)
 scripts/test-browser.mjs       end-to-end test in headless Chrome (npm run test:browser)
 tests/                         unit and validator tests (npm test)
 .github/workflows/ci.yml       CI: tests on every push, live source re-check every Monday
@@ -90,7 +102,7 @@ Everything needs Node 18 or later and installs no dependencies. Every script exi
 
 | Command | What it checks | Network |
 |---|---|---|
-| `npm test` | Unit tests for the ingest helpers, the validator's own rules (each rule is tested to fail on a bad example), release consistency (asset versions, footer version, a card colour for every category), then the validator over the whole bank | no |
+| `npm test` | Unit tests for the ingest helpers, Ask Gapcheck matching, the validator's own rules (each rule is tested to fail on a bad example), release consistency (asset versions, footer version, a card colour for every category), then the validator over the whole bank and a check that the search index is up to date | no |
 | `npm run test:browser` | The real site in headless Chrome at phone width (light) and desktop width (dark): feed, tabs, answering, running score and score card, result images, image share, video recording, generated pack, labels, no horizontal overflow, no console errors, and the error screen when a fetch fails. Needs Chrome or Chromium (`CHROME_PATH` to point at one). | no |
 | `npm run recheck:dhs` | Re-fetches a random sample of generated figures from the live DHS API and compares | yes |
 | `npm run check:links` | Every distinct source page/report link, plus a sample of API links, still loads | yes |
@@ -130,6 +142,7 @@ The pack id stays `dhs-marriage-fertility` (it's in every question id and file p
 
 ```sh
 npm run ingest:dhs        # fetch + rebuild data/dhs-marriage-fertility (add -- --dry to only print counts)
+npm run build:index       # rebuild the Ask Gapcheck search index (npm test fails if it's stale)
 npm run validate
 npm run recheck:dhs       # or: npm run recheck:dhs -- 200
 ```
@@ -139,6 +152,7 @@ To add a template, add an entry to `dhs-templates.json` using an indicator ID fr
 - **Age ranges:** use `{ages}`, which comes from the national row's own label (e.g. "Total 15-49"), not the survey's interview range: men are often interviewed up to 59 but indicators are reported for 15–49. Set `"sex": "M"` on men's templates.
 - **Different periods:** if national and regional figures cover different periods (under-five mortality: five years national, ten years regional), give `questionRegional`/`populationRegional` wording and set `regionalPeriodDiffers` so the two are never compared in the explanation.
 - **Ranges:** pick `min`/`max` from the real data; ingest fails if any value falls outside.
+- **Search words:** add an entry for the template key in `scripts/search-synonyms.json` (`build:index` fails without one).
 - **New categories** need a card colour in `CARD_COLOURS` in `app.js` (with at least 7:1 contrast against the card text); `npm test` fails otherwise.
 
 ## Add a question

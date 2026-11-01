@@ -169,6 +169,17 @@ input[type=range]{width:100%; accent-color:var(--mark-you); margin:14px 0 6px; h
 .note{font-size:13px; color:var(--muted);}
 .sharetxt{margin:8px 0 0;}
 .act:disabled{opacity:.5;}
+/* Ask Gapcheck compose box and the user's own posts */
+.avatar.you{background:var(--line); color:var(--fg); font-family:var(--body); font-size:12px; font-weight:700;}
+.compose{border-bottom:1px solid var(--line);}
+.compose-label{display:block; font-weight:700; font-size:15px; margin-bottom:2px;}
+.compose textarea{display:block; width:100%; box-sizing:border-box; min-height:64px; resize:vertical; padding:6px 0 10px; border:0; border-bottom:1px solid var(--line); background:transparent; color:var(--fg); font:inherit; font-size:18px; line-height:1.4;}
+.compose textarea::placeholder{color:var(--muted);}
+.compose textarea:focus{outline:none; border-bottom-color:var(--truth);}
+.compose-row{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 14px; margin-top:10px;}
+.compose-row .small{flex:1 1 200px;}
+.ask-text{font-size:18px; line-height:1.4; margin:4px 0 0; white-space:pre-wrap; overflow-wrap:anywhere;}
+.ask-reply{margin:4px 0 0;}
 /* The Feed's claim as a picture */
 .claimcard{
   position:relative; margin-top:10px; aspect-ratio:4/3; padding:26px 24px 18px;

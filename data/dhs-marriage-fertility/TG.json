@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 7808621,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 5009782,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 1775812,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 1768045,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 495679,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 7335051,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TG2013DHS",
    "dataId": 3826291,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "TG2013DHS",
    "dataId": 19874,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "TG2013DHS",
    "dataId": 715302,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 7316390,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 5615972,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 5260333,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 6397460,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 705475,
    "characteristicId": 10000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 3771101,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "TG2013DHS",
    "dataId": 176312,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 7687053,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 5011423,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 6846392,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 2233795,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 658969,
    "characteristicId": 10000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 3359438,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "TG2013DHS",
    "dataId": 2233822,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 1768060,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 1783015,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 1775827,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 1768056,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 46583,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 1775800,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TG2013DHS",
    "dataId": 1768066,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 3696607,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 6607998,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 7781778,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 7172852,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 594311,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 209871,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TG2013DHS",
    "dataId": 5676103,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "TG2013DHS",
    "dataId": 104561,
    "characteristicId": 10000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 3467010,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 5880080,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 803678,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 6707579,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 743051,
    "characteristicId": 10000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 6875668,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "TG2013DHS",
    "dataId": 4992286,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 7659578,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 4165623,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 803677,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 6455512,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 54401,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 5987222,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TG2013DHS",
    "dataId": 198908,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 7205504,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 4297560,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 7719361,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 6053868,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 102126,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 5934392,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "TG2013DHS",
    "dataId": 7577461,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 5105446,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 6156397,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 3335688,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 6743781,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 601972,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 1597212,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TG2013DHS",
    "dataId": 380671,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 2055032,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 2066744,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 2048316,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 2055018,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 46646,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 2048304,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TG2013DHS",
    "dataId": 2055011,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 908558,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 1214848,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 2021492,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 1177786,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 191647,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 1029951,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TG2013DHS",
    "dataId": 1116418,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 3051025,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 3072956,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 3065918,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 3051010,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 46477,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 3065898,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TG2013DHS",
    "dataId": 3051009,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 2716004,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 5349174,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 3559158,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 2716012,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 703247,
    "characteristicId": 10000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 369606,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "TG2013DHS",
    "dataId": 2715995,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 6369551,
    "characteristicId": 446005,
+   "country": "Togo",
+   "region": "Centrale",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 2722168,
    "characteristicId": 446006,
+   "country": "Togo",
+   "region": "Kara",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 5716760,
    "characteristicId": 446003,
+   "country": "Togo",
+   "region": "Lomé",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 5562684,
    "characteristicId": 446002,
+   "country": "Togo",
+   "region": "Maritime",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 12182,
    "characteristicId": 1000,
+   "country": "Togo",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 2876889,
    "characteristicId": 446004,
+   "country": "Togo",
+   "region": "Plateaux",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TG2013DHS",
    "dataId": 7711652,
    "characteristicId": 446007,
+   "country": "Togo",
+   "region": "Savanes",
    "fetched": "2026-11-01"
   }
  }

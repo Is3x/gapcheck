@@ -1,0 +1,103 @@
+#!/usr/bin/env node
+// Builds data/search-index.json for Ask Gapcheck from every pack plus scripts/search-synonyms.json.
+// The index only says which verified question matches which words and place; no figures are in it.
+// Exit codes: 0 ok, 1 problem (missing synonyms, or --check found a stale index), 2 couldn't read inputs.
+// Usage: node scripts/build-index.mjs [--check]
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const OUT = path.join(ROOT, 'data', 'search-index.json');
+const CHECK = process.argv.includes('--check');
+
+const read = p => {
+  try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8')); }
+  catch (e) { console.error('build-index: cannot read ' + p + ': ' + e.message); process.exit(2); }
+};
+// Same normalisation as search.js: lowercase, no accents or apostrophes, words separated by single spaces.
+export const norm = s => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+
+const syn = read('scripts/search-synonyms.json');
+const templates = read('scripts/ingest/dhs-templates.json').templates;
+const problems = [];
+
+// Topics: hand-written synonyms plus words from the template's claim and category.
+const STOP = new Set('a an and are as at be been but by can do does for from has have how in is it its just like many most much no not now of on or our out so than that the their them they this to too up very was were what when who why will with you your all any some there here into over get got'.split(' '));
+const topicWords = {};
+const addWords = (key, words) => { (topicWords[key] = topicWords[key] || new Set()); words.map(norm).filter(w => w && !STOP.has(w)).forEach(w => topicWords[key].add(w)); };
+for (const t of templates) {
+  if (!syn.topics[t.key]) problems.push('no search synonyms for template ' + t.key);
+  addWords(t.key, (syn.topics[t.key] || []).concat(norm(t.category), norm(t.claim.replace(/\{\w+\}/g, ' ')).split(' ')));
+}
+
+const entries = [];
+const countries = new Set(), regionsByCountry = {};
+const packs = read('data/packs.json');
+packs.forEach((pack, packIndex) => {
+  if (pack.file) {
+    for (const q of read(pack.file)) {
+      const key = 'featured:' + q.id;
+      if (!syn.topics[key]) problems.push('no search synonyms for featured question ' + q.id);
+      addWords(key, (syn.topics[key] || []).concat(norm(q.category), norm(q.claim).split(' ')));
+      const country = syn.featuredPlaces[q.id] || '';
+      const region = (syn.featuredRegions || {})[q.id] || '';
+      if (country) countries.add(country);
+      entries.push([q.id, packIndex, pack.file, key, country, region, syn.featuredSameAs[q.id] || '']);
+    }
+    return;
+  }
+  const dir = path.dirname(pack.manifest);
+  for (const f of read(pack.manifest).files) {
+    for (const q of read(path.join(dir, f.file))) {
+      const p = q.provenance || {};
+      if (!p.template || !p.country) { problems.push(q.id + ': provenance lacks template/country (re-run ingest)'); continue; }
+      countries.add(p.country);
+      if (p.region) (regionsByCountry[p.country] = regionsByCountry[p.country] || new Set()).add(p.region);
+      entries.push([q.id, packIndex, f.file, p.template, p.country, p.region || '', '']);
+    }
+  }
+});
+
+// Rarer words weigh more: weight = ln(1 + topics / topics containing the word); multi-word phrases
+// ("babies die") are more specific than single words ("babies"), so each extra word adds half again.
+const topicKeys = Object.keys(topicWords).sort();
+const df = {};
+for (const k of topicKeys) for (const w of topicWords[k]) df[w] = (df[w] || 0) + 1;
+const topics = {};
+for (const k of topicKeys) {
+  topics[k] = {};
+  for (const w of [...topicWords[k]].sort()) topics[k][w] = Number((Math.log(1 + topicKeys.length / df[w]) * (1 + 0.5 * (w.split(' ').length - 1))).toFixed(3));
+}
+
+// Places: country names + aliases, and region names that aren't generic words.
+const stop = new Set(syn.regionStopwords.map(norm));
+const places = []; // [alias, country, region]
+for (const c of [...countries].sort()) {
+  const aliases = new Set([norm(c)].concat((syn.placeAliases[c] || []).map(norm)));
+  if (!syn.placeAliases[c] && c !== 'United States') problems.push('no place aliases for ' + c);
+  for (const a of aliases) places.push([a, c, '']);
+  for (const r of [...(regionsByCountry[c] || [])].sort()) {
+    const a = norm(r);
+    if (a.length < 4 || stop.has(a) || a.split(' ').every(w => stop.has(w))) continue;
+    places.push([a, c, r]);
+  }
+}
+places.sort((x, y) => y[0].length - x[0].length || (x[0] < y[0] ? -1 : 1)); // longest alias first
+
+if (problems.length) {
+  console.error('build-index: ' + problems.length + ' problem(s); nothing written');
+  problems.slice(0, 30).forEach(p => console.error('  ' + p));
+  process.exit(1);
+}
+
+const index = { version: 1, packs: packs.map(p => ({ id: p.id, file: p.file || null, dir: p.manifest ? path.dirname(p.manifest) + '/' : null })), topics, places, entries };
+const json = JSON.stringify(index) + '\n';
+if (CHECK) {
+  const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
+  if (current !== json) { console.error('build-index: data/search-index.json is stale; run npm run build:index'); process.exit(1); }
+  console.log('build-index: index is up to date (' + entries.length + ' questions)');
+} else {
+  fs.writeFileSync(OUT, json);
+  console.log('build-index: ' + entries.length + ' questions, ' + topicKeys.length + ' topics, ' + places.length + ' place names -> data/search-index.json (' + Math.round(json.length / 1024) + ' KB)');
+}

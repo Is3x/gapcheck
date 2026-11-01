@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 5815415,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 5923605,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 4470976,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 740038,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 5134867,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 7585027,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 6337193,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 3524546,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GM2019DHS",
    "dataId": 102124,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "GM2019DHS",
    "dataId": 461284,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "GM2019DHS",
    "dataId": 425960,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 1441502,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 6297286,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 7550456,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 739296,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 4750548,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 5635817,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 5216084,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 2167746,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GM2019DHS",
    "dataId": 15680,
    "characteristicId": 10000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 7956737,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 553662,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 3348193,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 740270,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 5578991,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 2159755,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 7772329,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 6022050,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GM2019DHS",
    "dataId": 755566,
    "characteristicId": 10000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1719673,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1695780,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1719681,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 739520,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1719666,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1711474,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1704246,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 1704254,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GM2019DHS",
    "dataId": 215320,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 1496926,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 388520,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 5296849,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 740363,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 4713167,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 5988269,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 1826302,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 5901650,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GM2019DHS",
    "dataId": 228427,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "GM2019DHS",
    "dataId": 666455,
    "characteristicId": 10000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 7163877,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 1550337,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 5099883,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 740625,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 1280786,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 96835,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 1329971,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 1235568,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GM2019DHS",
    "dataId": 664075,
    "characteristicId": 10000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 5096039,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 6092365,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 6580624,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 740546,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 1280765,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 3300402,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 7888397,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 1475036,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GM2019DHS",
    "dataId": 832938,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 6373743,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 6263079,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 344675,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 740409,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 1260410,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 4234974,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 5073354,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 6944838,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GM2019DHS",
    "dataId": 769051,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 477641,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 1517796,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 6418075,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 739091,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 6002904,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 6576802,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 7576181,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 4746033,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GM2019DHS",
    "dataId": 581116,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2065520,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2059509,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2065527,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 739581,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2065536,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2046999,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2053857,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 2053753,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GM2019DHS",
    "dataId": 272896,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 1123027,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 1201711,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 1112651,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 1126861,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 6758882,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 1031317,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 2027574,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 2027642,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GM2019DHS",
    "dataId": 162059,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 1280837,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 3306220,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 1280851,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 739504,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 1280880,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 3300468,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 1235673,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 1235684,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GM2019DHS",
    "dataId": 203312,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 549407,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 2701651,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 7756575,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 739150,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 5169594,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 6821136,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 2686090,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 7258634,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GM2019DHS",
    "dataId": 710029,
    "characteristicId": 10000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 5606007,
    "characteristicId": 533001,
+   "country": "Gambia",
+   "region": "Banjul",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 7620590,
    "characteristicId": 533008,
+   "country": "Gambia",
+   "region": "Basse",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 1451188,
    "characteristicId": 533003,
+   "country": "Gambia",
+   "region": "Brikama",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 739233,
    "characteristicId": 533007,
+   "country": "Gambia",
+   "region": "Janjanbureh",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 4580686,
    "characteristicId": 533002,
+   "country": "Gambia",
+   "region": "Kanifing",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 4399514,
    "characteristicId": 533005,
+   "country": "Gambia",
+   "region": "Kerewan",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 5709331,
    "characteristicId": 533006,
+   "country": "Gambia",
+   "region": "Kuntaur",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 6369889,
    "characteristicId": 533004,
+   "country": "Gambia",
+   "region": "Mansakonko",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GM2019DHS",
    "dataId": 620145,
    "characteristicId": 1000,
+   "country": "Gambia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  }

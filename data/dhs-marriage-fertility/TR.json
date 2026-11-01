@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "TR2013DHS",
    "dataId": 787472,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "TR2013DHS",
    "dataId": 759534,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "TR2013DHS",
    "dataId": 221613,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "TR2013DHS",
    "dataId": 838036,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "TR2013DHS",
    "dataId": 790422,
    "characteristicId": 10000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "TR2013DHS",
    "dataId": 125302,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "TR2013DHS",
    "dataId": 43572,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "TR2013DHS",
    "dataId": 278789,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "TR2013DHS",
    "dataId": 194165,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "TR2013DHS",
    "dataId": 376464,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "TR2013DHS",
    "dataId": 809926,
    "characteristicId": 1000,
+   "country": "Turkey",
+   "region": null,
    "fetched": "2026-11-01"
   }
  }

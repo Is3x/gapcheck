@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 4016979,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 6397577,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 6499258,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 6981848,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 4419434,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 5818035,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 6656436,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 127871,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 3970593,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 506065,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "LS2023DHS",
    "dataId": 4861440,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "LS2023DHS",
    "dataId": 129180,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "LS2023DHS",
    "dataId": 127610,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 1494157,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 2593879,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 6292004,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 6644664,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 4588122,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 660184,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 591864,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 779088,
    "characteristicId": 10000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 2593884,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 6877431,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "LS2023DHS",
    "dataId": 5209089,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 1607475,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 6771795,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 7930191,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 6121906,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 5135185,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 7203738,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 7099039,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 739077,
    "characteristicId": 10000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 6996370,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 2588485,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "LS2023DHS",
    "dataId": 108405,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2600638,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2594336,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2600626,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 359555,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2600651,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2594371,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2588938,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 129955,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2594363,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2588924,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "LS2023DHS",
    "dataId": 2606252,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 2601246,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 2594800,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 7410020,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 3626655,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 3964008,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 4401062,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 6464521,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 128228,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 4518558,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 7336860,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "LS2023DHS",
    "dataId": 5334002,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "LS2023DHS",
    "dataId": 709120,
    "characteristicId": 10000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 2601075,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 2594665,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 6728354,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 5515838,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 6093885,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 5761174,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 7578074,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 22713,
    "characteristicId": 10000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 2594705,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 6961180,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "LS2023DHS",
    "dataId": 7097971,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 5197011,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 7461180,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 132708,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 5809055,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 2601066,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 2594670,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 617423,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 67227,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 5331844,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 6277203,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "LS2023DHS",
    "dataId": 5094227,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 1735754,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 4234756,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 7894984,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 4804824,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 6317953,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 3776540,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 1528634,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 769066,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 3446580,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 7616910,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "LS2014DHS",
    "dataId": 1735757,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 2601033,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 1354773,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 2601042,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 4963605,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 2601037,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 1269707,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 1596145,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 128783,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 7922926,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 5714544,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "LS2023DHS",
    "dataId": 4920590,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2600909,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2594534,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2600898,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 359542,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2600889,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2594552,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2589052,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 129881,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2594555,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2589046,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "LS2023DHS",
    "dataId": 2606286,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 680360,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1119903,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 2601790,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1023555,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1221425,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1013216,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 697273,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 173869,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1147671,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1207659,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "LS2023DHS",
    "dataId": 1006335,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2601225,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2594796,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2601190,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 359519,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2601192,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2594768,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2589236,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 129948,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2594764,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2589218,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "LS2023DHS",
    "dataId": 2606331,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 2704155,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 2711873,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 4129549,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 7182965,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 6813429,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 4884443,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 6767627,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 35137,
    "characteristicId": 10000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 3436480,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 5172814,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "LS2023DHS",
    "dataId": 7965345,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 2704116,
    "characteristicId": 423003,
+   "country": "Lesotho",
+   "region": "Berea",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 7491758,
    "characteristicId": 423001,
+   "country": "Lesotho",
+   "region": "Butha-Buthe",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 3736190,
    "characteristicId": 423002,
+   "country": "Lesotho",
+   "region": "Leribe",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 2704142,
    "characteristicId": 423005,
+   "country": "Lesotho",
+   "region": "Mafeteng",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 5027197,
    "characteristicId": 423004,
+   "country": "Lesotho",
+   "region": "Maseru",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 2711869,
    "characteristicId": 423006,
+   "country": "Lesotho",
+   "region": "Mohale's Hoek",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 7394343,
    "characteristicId": 423009,
+   "country": "Lesotho",
+   "region": "Mokhotlong",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 128548,
    "characteristicId": 1000,
+   "country": "Lesotho",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 146358,
    "characteristicId": 423008,
+   "country": "Lesotho",
+   "region": "Qasha's Nek",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 4727002,
    "characteristicId": 423007,
+   "country": "Lesotho",
+   "region": "Quthing",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "LS2023DHS",
    "dataId": 5410767,
    "characteristicId": 423010,
+   "country": "Lesotho",
+   "region": "Thaba-Tseka",
    "fetched": "2026-11-01"
   }
  }

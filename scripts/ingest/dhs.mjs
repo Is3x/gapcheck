@@ -127,7 +127,7 @@ async function main() {
             surveyYear: vars.year,
             population: fill(population, vars) + '; fieldwork ' + (survey.FieldworkStart || '?').slice(0, 7) + ' to ' + (survey.FieldworkEnd || '?').slice(0, 7),
             dataKind: 'survey',
-            provenance: { source: 'DHS Program Indicator Data API', indicatorId: t.indicatorId, surveyId: row.SurveyId, dataId: row.DataId, characteristicId: row.CharacteristicId, fetched: today },
+            provenance: { source: 'DHS Program Indicator Data API', indicatorId: t.indicatorId, template: t.key, surveyId: row.SurveyId, dataId: row.DataId, characteristicId: row.CharacteristicId, country, region, fetched: today },
           };
         } catch (e) { problem(t.key + ' ' + row.SurveyId + ': ' + e.message); continue; }
         if (/\d/.test(claim)) { problem(q.id + ': claim contains a digit: ' + claim); continue; }

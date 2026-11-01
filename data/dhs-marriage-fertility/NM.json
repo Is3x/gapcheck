@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 5017591,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 4410987,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 7708829,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 6539334,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 3868882,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 4146405,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 441848,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 7904454,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 7327710,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 6445638,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 731676,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 7661885,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 7818819,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "NM2013DHS",
    "dataId": 1747631,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "NM2013DHS",
    "dataId": 373179,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "NM2013DHS",
    "dataId": 732285,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 5620714,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 6503381,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 7899017,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 1473827,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 234223,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 7367158,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 1743,
    "characteristicId": 10000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 3713878,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 3764459,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 2213543,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 707051,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 4344474,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 7145729,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "NM2013DHS",
    "dataId": 6437461,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 5128220,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 4954704,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 6029999,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 1555457,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 2196707,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 148531,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 410879,
    "characteristicId": 10000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 4734816,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 3426857,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 7212828,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 708312,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 2204780,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 7700416,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "NM2013DHS",
    "dataId": 5913654,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 3522863,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 5334204,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 1865224,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 3971568,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 6931217,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 1865468,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 776755,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 361732,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 73040,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 3572406,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 707964,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 6538177,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 1851028,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "NM2013DHS",
    "dataId": 7915567,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "NM2013DHS",
    "dataId": 607488,
    "characteristicId": 10000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 3045350,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 813535,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 3060876,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 575612,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 5090951,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 941477,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 803801,
    "characteristicId": 10000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 386589,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 7618476,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 3053526,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 3053584,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 6711659,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 3053592,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "NM2013DHS",
    "dataId": 5390447,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 3045323,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 813449,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 1441257,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 3045340,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 238900,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 942789,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 373148,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 7618457,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 3053520,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 3053563,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 3053534,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 3045334,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 7215836,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "NM2013DHS",
    "dataId": 206094,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 656035,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 6560225,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 5153575,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 4857181,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 6793835,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 4975845,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 705409,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 6263721,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 5924263,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 4763566,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 706379,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 603396,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 7648422,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "NM2013DHS",
    "dataId": 152331,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 6140766,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 6843214,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 7080810,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 4742242,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 398425,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 3504990,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 294183,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 6695495,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 102777,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 4219790,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 706878,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 2198607,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 5628462,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "NM2013DHS",
    "dataId": 7195048,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2198468,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2198111,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2198097,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2198488,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2189995,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 7670860,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 294130,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2181265,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 5780938,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2181234,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 704934,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2198424,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2181202,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "NM2013DHS",
    "dataId": 2189985,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 908239,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 930871,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1233365,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1191821,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1091409,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 956880,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 156457,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1025278,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 787967,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1969917,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1021787,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 796635,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1969971,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "NM2013DHS",
    "dataId": 1209365,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3045409,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3060897,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3060919,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3045441,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3039491,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 7670378,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 373175,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3053674,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 5780119,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3053661,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 705167,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3045423,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3053638,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "NM2013DHS",
    "dataId": 3039510,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 5156329,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 7897335,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 2719866,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 113833,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 2697678,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 2697720,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 408542,
    "characteristicId": 10000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 2705481,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 1551224,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 6032496,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 730704,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 7206847,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 7728941,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "NM2013DHS",
    "dataId": 2697683,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 2713441,
    "characteristicId": 435014,
+   "country": "Namibia",
+   "region": "Erongo",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 2719790,
    "characteristicId": 435017,
+   "country": "Namibia",
+   "region": "Hardap",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 7436271,
    "characteristicId": 435018,
+   "country": "Namibia",
+   "region": "Karas",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 7883197,
    "characteristicId": 435009,
+   "country": "Namibia",
+   "region": "Kavango",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 3534318,
    "characteristicId": 435015,
+   "country": "Namibia",
+   "region": "Khomas",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 5145847,
    "characteristicId": 435006,
+   "country": "Namibia",
+   "region": "Kunene",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 51707,
    "characteristicId": 1000,
+   "country": "Namibia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 3545452,
    "characteristicId": 435003,
+   "country": "Namibia",
+   "region": "Ohangwena",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 6120778,
    "characteristicId": 435012,
+   "country": "Namibia",
+   "region": "Omaheke",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 7930177,
    "characteristicId": 435002,
+   "country": "Namibia",
+   "region": "Omusati",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 704805,
    "characteristicId": 435004,
+   "country": "Namibia",
+   "region": "Oshana",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 1236096,
    "characteristicId": 435005,
+   "country": "Namibia",
+   "region": "Oshikoto",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 2705465,
    "characteristicId": 435013,
+   "country": "Namibia",
+   "region": "Otjozondjupa",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "NM2013DHS",
    "dataId": 6766099,
    "characteristicId": 435008,
+   "country": "Namibia",
+   "region": "Zambezi",
    "fetched": "2026-11-01"
   }
  }

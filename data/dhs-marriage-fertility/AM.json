@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 4857345,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 7696197,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 5600906,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 5955303,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 7926631,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 6466769,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 655897,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 292811,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 7661923,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 6105628,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 4146989,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "AM2016DHS",
    "dataId": 7157603,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "AM2016DHS",
    "dataId": 776729,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "AM2016DHS",
    "dataId": 787566,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1670044,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1654564,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1661529,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1669317,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1669342,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1669338,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 211559,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1670058,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1670054,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1654576,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 3692345,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "AM2016DHS",
    "dataId": 1654553,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 7313876,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 1781769,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 7591826,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 3674537,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 5000494,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 3879641,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 682592,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 4547983,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 7631271,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 6020440,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 1481916,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "AM2016DHS",
    "dataId": 2870956,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "AM2016DHS",
    "dataId": 109309,
    "characteristicId": 10000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 2927726,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 919772,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 5082989,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 2950097,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 1204846,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 5851389,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 608484,
    "characteristicId": 10000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 6223721,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 5392236,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 7452085,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 622916,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "AM2016DHS",
    "dataId": 2942745,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 7084881,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 919963,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 2935575,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 2949905,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 1204329,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 111294,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 44388,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 5967583,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 434621,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 7608557,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 2942581,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "AM2016DHS",
    "dataId": 4146286,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 2839535,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 2095690,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 7090592,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 2102317,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 3443448,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 6713087,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 283087,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 6480435,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 7856999,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 7227096,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 4645340,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "AM2016DHS",
    "dataId": 2095650,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2081669,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2074915,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2089197,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2095171,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2095153,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2095178,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 282919,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2081703,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2081725,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2075036,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 3687598,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "AM2016DHS",
    "dataId": 2074926,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 984951,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 1167785,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 1077205,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 166724,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 1013870,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 1984527,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "AM2016DHS",
    "dataId": 1209366,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2959485,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2943447,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2951750,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2950761,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2950765,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2950771,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 362794,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2959511,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2959486,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2943414,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 3719205,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "AM2016DHS",
    "dataId": 2943428,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 3696751,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 3774452,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 5191659,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 2689965,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 7049897,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 6523185,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 335713,
    "characteristicId": 10000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 6711292,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 6598360,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 5526219,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 3925997,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "AM2016DHS",
    "dataId": 2668430,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 2682762,
    "characteristicId": 103001,
+   "country": "Armenia",
+   "region": "Aragatsotn",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 5445614,
    "characteristicId": 103002,
+   "country": "Armenia",
+   "region": "Ararat",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 5399699,
    "characteristicId": 103003,
+   "country": "Armenia",
+   "region": "Armavir",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 25709,
    "characteristicId": 103004,
+   "country": "Armenia",
+   "region": "Gegharkunik",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 7756775,
    "characteristicId": 103006,
+   "country": "Armenia",
+   "region": "Kotayk",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 7954046,
    "characteristicId": 103005,
+   "country": "Armenia",
+   "region": "Lori",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 703988,
    "characteristicId": 1000,
+   "country": "Armenia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 431528,
    "characteristicId": 103007,
+   "country": "Armenia",
+   "region": "Shirak",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 5846050,
    "characteristicId": 103008,
+   "country": "Armenia",
+   "region": "Syunik",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 3976205,
    "characteristicId": 103010,
+   "country": "Armenia",
+   "region": "Tavush",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 6545480,
    "characteristicId": 103009,
+   "country": "Armenia",
+   "region": "Vayots Dzor",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "AM2016DHS",
    "dataId": 2668440,
    "characteristicId": 103011,
+   "country": "Armenia",
+   "region": "Yerevan",
    "fetched": "2026-11-01"
   }
  }

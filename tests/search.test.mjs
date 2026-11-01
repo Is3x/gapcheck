@@ -1,0 +1,61 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const GapSearch = createRequire(import.meta.url)(path.join(ROOT, 'search.js'));
+const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'search-index.json'), 'utf8'));
+const ask = q => GapSearch.match(index, q);
+const ids = r => r.results.map(e => e.id);
+
+const cases = [
+  ['Nigerian women have like seven kids', 'match', id => id === 'ng-total-fertility-rate'],
+  ['Polygamy is everywhere in Kenya', 'match', id => /^dhs-polygyny-ke\d{4}dhs-national$/.test(id)],
+  ['Girls in Jigawa are married off before 18', 'match', id => /^dhs-child-marriage-ng\d{4}dhs-jigawa-/.test(id)],
+  ['Most men in Ghana think beating your wife is fine', 'match', id => /^dhs-wife-beating-men-gh/.test(id)],
+  ['babies die all the time in Papua New Guinea', 'match', id => /^dhs-under5-mortality-pg/.test(id)],
+  ['Nobody in Zambia uses birth control', 'match', id => /^dhs-modern-contraception-zm/.test(id)],
+  ['nobody wants to get married anymore', 'topic', id => id === 'us-young-adults-want-marriage'],
+  ['Immigrants are taking over', 'topic', id => id === 'intl-immigrant-population-share'],
+  ['Our parents are pressuring us to marry', 'topic', id => id === 'us-young-adults-no-parental-marriage-pressure'],
+];
+for (const [q, mode, first] of cases) {
+  test('ask: ' + q, () => {
+    const r = ask(q);
+    assert.equal(r.mode, mode, JSON.stringify(ids(r)));
+    assert.ok(r.results.length >= 1 && first(r.results[0].id), 'first result was ' + ids(r)[0]);
+  });
+}
+
+test('ask: no match returns nothing rather than a guess', () => {
+  const r = ask('aliens built the pyramids');
+  assert.equal(r.mode, 'none');
+  assert.deepEqual(r.results, []);
+});
+
+test('ask: a region alone offers checks about that region', () => {
+  const r = ask('Lagos');
+  assert.equal(r.mode, 'place');
+  assert.ok(r.results.length > 0 && r.results.every(e => e.region === 'Lagos'));
+});
+
+test('ask: featured questions replace duplicate generated ones', () => {
+  const r = ask('Nigerian women have like seven kids');
+  assert.ok(!r.results.some(e => /^dhs-tfr-ng\d{4}dhs-national$/.test(e.id)), ids(r).join(','));
+});
+
+test('ask: "us" is not read as the United States', () => {
+  assert.ok(!ask('they keep telling us to have kids').places.some(p => p.country === 'United States'));
+});
+
+test('ask: the same take always gets the same answer', () => {
+  assert.deepEqual(ids(ask('kids')), ids(ask('kids')));
+});
+
+test('ask: every result points at a real question', () => {
+  const all = new Set(index.entries.map(e => e[0]));
+  for (const q of ['kids in Kenya', 'literacy in Nepal', 'polygamy', 'Lagos']) ask(q).results.forEach(e => assert.ok(all.has(e.id)));
+});

@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 4845120,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 392489,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 5813788,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 7826355,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 4543285,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 5215781,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 6793880,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 5926051,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 4469908,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 6634726,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 7912325,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 6870751,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 7320012,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 6827477,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 7040187,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 5159482,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 6072618,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 453914,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 4282713,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 1748926,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 1748931,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 1339455,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 1592187,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 5235341,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 7081069,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 770328,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "PG2017DHS",
    "dataId": 1741644,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "PG2017DHS",
    "dataId": 112536,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "PG2017DHS",
    "dataId": 413331,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 7681567,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 5268084,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 2860217,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 2839410,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 2232859,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 3824011,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 4503009,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 3594861,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 5766956,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 5529455,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 2224686,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 6591573,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 5102117,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 377613,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 390574,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 6481017,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 3588553,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 111557,
    "characteristicId": 10000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 2224664,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 4809601,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 7530351,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 2216181,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 7910729,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 1597116,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 411150,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 771345,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "PG2017DHS",
    "dataId": 3327711,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6297511,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 2232800,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 7540761,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6970253,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6287639,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 658706,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 3686525,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 214271,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6297524,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 1249858,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 5149187,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6068252,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 4577257,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 3694649,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 7677250,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 2233053,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6632650,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 560046,
    "characteristicId": 10000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6274183,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 7283531,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 6603707,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 5167456,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 2232798,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 650723,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 7683803,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 771135,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "PG2017DHS",
    "dataId": 7289592,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755804,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 5840210,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755832,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1741714,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755823,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1741704,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1748950,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755811,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755826,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1748968,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1749005,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755836,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1741701,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1741705,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1732816,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1741697,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1748983,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 798199,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1748999,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1749027,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1749013,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1732819,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755789,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1749009,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 1755861,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 769411,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "PG2017DHS",
    "dataId": 204264,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 7975092,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6883187,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6940526,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6947653,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 7929180,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 4263229,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 70412,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 1582427,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 7975151,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6988789,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 7098357,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6069767,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6883834,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 84221,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 1578439,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 5905696,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 1568610,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 109012,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 7914390,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 5887420,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 7782620,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 3682643,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 5634128,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 4256630,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 4928812,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 770969,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "PG2017DHS",
    "dataId": 6109195,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "PG2017DHS",
    "dataId": 219619,
    "characteristicId": 10000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1290684,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 6580557,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 7163828,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 7206803,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1290697,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 291646,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 534817,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1214177,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1290679,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 6604835,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1283840,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1290665,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 6565909,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 520992,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 6238726,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1275728,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 5356555,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 675407,
    "characteristicId": 10000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1283812,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 7751295,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1283833,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 3307322,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 7910253,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 285285,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 6260512,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 1275729,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "PG2017DHS",
    "dataId": 7744183,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1290640,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 5099757,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1290563,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1275680,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 7765511,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 6252591,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 5356542,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1221648,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1290592,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 7895825,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1283782,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 495034,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 4968451,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 5363866,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 7149189,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 6280178,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 4062086,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 590156,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1283733,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 6763179,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 7049137,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 3307253,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 1290548,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 6246591,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 392891,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 89442,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "PG2017DHS",
    "dataId": 6565893,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 3675023,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 5428126,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 1755728,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 1741633,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 4889296,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 5132521,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 7891686,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 1755730,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 3567463,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 7777890,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 4456126,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 1563646,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 5422305,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 7829804,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 7299170,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 117968,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 1748902,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 804513,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 4536115,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 6716705,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 7584674,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -6627,9 +7266,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 4415466,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -6658,9 +7300,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 4665230,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -6689,9 +7334,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 5005473,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -6720,9 +7368,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 7312868,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -6751,9 +7402,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 772671,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -6782,9 +7436,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "PG2017DHS",
    "dataId": 6708631,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -6813,9 +7470,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 2017102,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -6844,9 +7504,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 6418336,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -6875,9 +7538,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 5352493,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -6906,9 +7572,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 5332093,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -6937,9 +7606,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 4440053,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -6968,9 +7640,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 229964,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -6999,9 +7674,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 7799382,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -7030,9 +7708,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 665132,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -7061,9 +7742,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 7495064,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -7092,9 +7776,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 6191376,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -7123,9 +7810,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 5829837,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -7154,9 +7844,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 5037777,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -7185,9 +7878,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 6396852,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -7216,9 +7912,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 7632830,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -7247,9 +7946,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 1491482,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -7278,9 +7980,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 7516738,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -7309,9 +8014,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 651812,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -7340,9 +8048,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 62986,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -7371,9 +8082,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 2004190,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -7402,9 +8116,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 4784135,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -7433,9 +8150,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 4897622,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -7464,9 +8184,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 5836212,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -7495,9 +8218,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 5589908,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -7526,9 +8252,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 236650,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -7557,9 +8286,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 1499083,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -7588,9 +8320,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 772326,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -7619,9 +8354,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "PG2017DHS",
    "dataId": 4106978,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -7650,9 +8388,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016792,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -7681,9 +8422,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 5840804,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -7712,9 +8456,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016558,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -7743,9 +8490,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2010359,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -7774,9 +8524,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016835,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -7805,9 +8558,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2010163,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -7836,9 +8592,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003738,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -7867,9 +8626,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016516,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -7898,9 +8660,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016606,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -7929,9 +8694,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003750,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -7960,9 +8728,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003858,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -7991,9 +8762,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016627,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -8022,9 +8796,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2010241,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -8053,9 +8830,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2010267,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -8084,9 +8864,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 1997095,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -8115,9 +8898,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2010249,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -8146,9 +8932,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003945,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -8177,9 +8966,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 798351,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -8208,9 +9000,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003697,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -8239,9 +9034,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003906,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -8270,9 +9068,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003689,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -8301,9 +9102,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 1997104,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -8332,9 +9136,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016576,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -8363,9 +9170,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2003944,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -8394,9 +9204,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 2016865,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -8425,9 +9238,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 769873,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -8456,9 +9272,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "PG2017DHS",
    "dataId": 204347,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -8487,9 +9306,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 720708,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -8518,9 +9340,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1076973,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -8549,9 +9374,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1020756,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -8580,9 +9408,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1013493,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -8611,9 +9442,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 839314,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -8642,9 +9476,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1195662,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -8673,9 +9510,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1028088,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -8704,9 +9544,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 2121496,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -8735,9 +9578,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 720707,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -8766,9 +9612,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 991688,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -8797,9 +9646,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 692401,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -8828,9 +9680,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 894146,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -8859,9 +9714,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1050330,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -8890,9 +9748,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 2108973,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -8921,9 +9782,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 872209,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -8952,9 +9816,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1079779,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -8983,9 +9850,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 2121799,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -9014,9 +9884,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 193561,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -9045,9 +9918,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 986596,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -9076,9 +9952,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1154411,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -9107,9 +9986,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1126326,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -9138,9 +10020,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 680452,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -9169,9 +10054,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 984092,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -9200,9 +10088,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1207673,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -9231,9 +10122,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 2129549,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -9262,9 +10156,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1079777,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -9293,9 +10190,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "PG2017DHS",
    "dataId": 1150256,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -9324,9 +10224,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291898,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -9355,9 +10258,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 5832861,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -9386,9 +10292,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291925,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -9417,9 +10326,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1276382,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -9448,9 +10360,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291889,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -9479,9 +10394,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1276413,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -9510,9 +10428,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284535,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -9541,9 +10462,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291903,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -9572,9 +10496,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291928,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -9603,9 +10530,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284616,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -9634,9 +10564,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284612,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -9665,9 +10598,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291926,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -9696,9 +10632,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1276360,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -9727,9 +10666,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1276386,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -9758,9 +10700,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1292160,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -9789,9 +10734,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1276381,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -9820,9 +10768,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284586,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -9851,9 +10802,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 798157,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -9882,9 +10836,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284611,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -9913,9 +10870,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284617,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -9944,9 +10904,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284527,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -9975,9 +10938,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1292218,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -10006,9 +10972,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1291927,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -10037,9 +11006,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1284618,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -10068,9 +11040,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 1300289,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -10099,9 +11074,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 769450,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -10130,9 +11108,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "PG2017DHS",
    "dataId": 204169,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -10161,9 +11142,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 3547421,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -10192,9 +11176,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 6920578,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -10223,9 +11210,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2719978,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -10254,9 +11244,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2713461,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -10285,9 +11278,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2719989,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -10316,9 +11312,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 1387175,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -10347,9 +11346,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 234736,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -10378,9 +11380,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 4641035,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -10409,9 +11414,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 3547444,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -10440,9 +11448,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 7129699,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -10471,9 +11482,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2697866,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -10502,9 +11516,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 6824187,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -10533,9 +11550,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 6941039,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -10564,9 +11584,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 227973,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -10595,9 +11618,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 306702,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -10626,9 +11652,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 4349586,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -10657,9 +11686,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2697832,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -10688,9 +11720,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 764743,
    "characteristicId": 10000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -10719,9 +11754,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2697804,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -10750,9 +11788,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2826454,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -10781,9 +11822,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2697846,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -10812,9 +11856,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2705499,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -10843,9 +11890,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 6522851,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -10874,9 +11924,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 1487861,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -10905,9 +11958,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 7567015,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -10936,9 +11992,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 771982,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -10967,9 +12026,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "PG2017DHS",
    "dataId": 2834935,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -10998,9 +12060,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 3975591,
    "characteristicId": 609045,
+   "country": "Papua New Guinea",
+   "region": "Autonomous Region of Bougainville",
    "fetched": "2026-11-01"
   }
  },
@@ -11029,9 +12094,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 5268444,
    "characteristicId": 609013,
+   "country": "Papua New Guinea",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -11060,9 +12128,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 7371488,
    "characteristicId": 609024,
+   "country": "Papua New Guinea",
+   "region": "Chimbu (Simbu)",
    "fetched": "2026-11-01"
   }
  },
@@ -11091,9 +12162,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 437100,
    "characteristicId": 609043,
+   "country": "Papua New Guinea",
+   "region": "East New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -11122,9 +12196,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 193753,
    "characteristicId": 609033,
+   "country": "Papua New Guinea",
+   "region": "East Sepik",
    "fetched": "2026-11-01"
   }
  },
@@ -11153,9 +12230,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 3436450,
    "characteristicId": 609025,
+   "country": "Papua New Guinea",
+   "region": "Eastern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -11184,9 +12264,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 7449143,
    "characteristicId": 609022,
+   "country": "Papua New Guinea",
+   "region": "Enga",
    "fetched": "2026-11-01"
   }
  },
@@ -11215,9 +12298,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 7586477,
    "characteristicId": 609012,
+   "country": "Papua New Guinea",
+   "region": "Gulf",
    "fetched": "2026-11-01"
   }
  },
@@ -11246,9 +12332,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 6805602,
    "characteristicId": 609026,
+   "country": "Papua New Guinea",
+   "region": "Hela",
    "fetched": "2026-11-01"
   }
  },
@@ -11277,9 +12366,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 3394587,
    "characteristicId": 609020,
+   "country": "Papua New Guinea",
+   "region": "Highlands region",
    "fetched": "2026-11-01"
   }
  },
@@ -11308,9 +12400,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 6331084,
    "characteristicId": 609040,
+   "country": "Papua New Guinea",
+   "region": "Islands region",
    "fetched": "2026-11-01"
   }
  },
@@ -11339,9 +12434,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 2719962,
    "characteristicId": 609027,
+   "country": "Papua New Guinea",
+   "region": "Jiwaka",
    "fetched": "2026-11-01"
   }
  },
@@ -11370,9 +12468,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 5247427,
    "characteristicId": 609032,
+   "country": "Papua New Guinea",
+   "region": "Madang",
    "fetched": "2026-11-01"
   }
  },
@@ -11401,9 +12502,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 3617519,
    "characteristicId": 609041,
+   "country": "Papua New Guinea",
+   "region": "Manus",
    "fetched": "2026-11-01"
   }
  },
@@ -11432,9 +12536,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 2805627,
    "characteristicId": 609015,
+   "country": "Papua New Guinea",
+   "region": "Milne Bay",
    "fetched": "2026-11-01"
   }
  },
@@ -11463,9 +12570,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 3644566,
    "characteristicId": 609030,
+   "country": "Papua New Guinea",
+   "region": "Momase region",
    "fetched": "2026-11-01"
   }
  },
@@ -11494,9 +12604,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 7668002,
    "characteristicId": 609031,
+   "country": "Papua New Guinea",
+   "region": "Morobe",
    "fetched": "2026-11-01"
   }
  },
@@ -11525,9 +12638,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 699119,
    "characteristicId": 1000,
+   "country": "Papua New Guinea",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -11556,9 +12672,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 179974,
    "characteristicId": 609014,
+   "country": "Papua New Guinea",
+   "region": "National Capital District",
    "fetched": "2026-11-01"
   }
  },
@@ -11587,9 +12706,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 2697782,
    "characteristicId": 609042,
+   "country": "Papua New Guinea",
+   "region": "New Ireland",
    "fetched": "2026-11-01"
   }
  },
@@ -11618,9 +12740,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 5885735,
    "characteristicId": 609016,
+   "country": "Papua New Guinea",
+   "region": "Northern (Oro)",
    "fetched": "2026-11-01"
   }
  },
@@ -11649,9 +12774,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 6210509,
    "characteristicId": 609021,
+   "country": "Papua New Guinea",
+   "region": "Southern Highlands",
    "fetched": "2026-11-01"
   }
  },
@@ -11680,9 +12808,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 4999843,
    "characteristicId": 609010,
+   "country": "Papua New Guinea",
+   "region": "Southern region",
    "fetched": "2026-11-01"
   }
  },
@@ -11711,9 +12842,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 2697778,
    "characteristicId": 609044,
+   "country": "Papua New Guinea",
+   "region": "West New Britain",
    "fetched": "2026-11-01"
   }
  },
@@ -11742,9 +12876,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 2842350,
    "characteristicId": 609034,
+   "country": "Papua New Guinea",
+   "region": "West Sepik (Sandaun)",
    "fetched": "2026-11-01"
   }
  },
@@ -11773,9 +12910,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 770093,
    "characteristicId": 609011,
+   "country": "Papua New Guinea",
+   "region": "Western",
    "fetched": "2026-11-01"
   }
  },
@@ -11804,9 +12944,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "PG2017DHS",
    "dataId": 604595,
    "characteristicId": 609023,
+   "country": "Papua New Guinea",
+   "region": "Western Highlands",
    "fetched": "2026-11-01"
   }
  }

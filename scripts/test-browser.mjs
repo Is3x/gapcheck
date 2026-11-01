@@ -108,6 +108,13 @@ try {
     check(await evaluate(`document.querySelectorAll('.claimcard .cc-q').length > 0`), 'The Feed posts lead with a claim card');
     await shot(`feed-${width}-${scheme}`);
 
+    // Ask Gapcheck: a pasted take gets the matching verified check, and pasted HTML stays text.
+    await evaluate(`(() => { const i = document.getElementById('askInput'); i.value = 'Polygamy is everywhere in Kenya'; document.getElementById('askForm').requestSubmit(); return true; })()`);
+    check(await waitFor(`document.getElementById('you1') && document.querySelector('#ans1') && items.some(q => /^dhs-polygyny-ke/.test(q.id) && document.getElementById('q' + items.indexOf(q)))`), 'Ask Gapcheck answers a take with the matching verified check');
+    await evaluate(`(() => { const i = document.getElementById('askInput'); i.value = '<img src=x onerror="window.__xss=1"> aliens built the pyramids'; document.getElementById('askForm').requestSubmit(); return true; })()`);
+    check(await waitFor(`document.getElementById('ans2')`), 'Ask Gapcheck answers a take it has no data for');
+    check(await evaluate(`!document.querySelector('#you2 img') && !window.__xss && /No verified data|don’t have verified data/i.test(document.getElementById('ans2').textContent)`), 'pasted HTML is shown as text, and no-match says so');
+    await evaluate('window.scrollTo(0, 0)');
     for (let n = 0; n < 12; n++) check(await answer(n), `answered thread ${n}`);
     check(await evaluate(`/^12 checked · avg [\\d.]+ off$/.test(document.getElementById('tally').textContent)`), 'tally shows 12 checked with a running average');
     check(await evaluate(`!!document.getElementById('m10') && /^Chat, is this real\\? I averaged/.test(document.getElementById('shareTxt10').textContent)`), 'score card at 10 with mantra-first share text');

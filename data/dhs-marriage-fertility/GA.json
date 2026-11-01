@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 3482964,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 2262673,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 5222867,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 7929513,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 493808,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 199708,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 4060616,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 4989549,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 7572808,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 4119741,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 3538199,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "GA2019DHS",
    "dataId": 4517031,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "GA2019DHS",
    "dataId": 826803,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "GA2019DHS",
    "dataId": 41376,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 3823430,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 4093045,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 273446,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 2852843,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 707665,
    "characteristicId": 10000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 5305728,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 4647832,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 7474157,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 4993191,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 7099945,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 4917780,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "GA2019DHS",
    "dataId": 7258770,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 80256,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 7250129,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 5279393,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 2268680,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 36295,
    "characteristicId": 10000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 3855738,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 5058942,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 4684417,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 3693935,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 7013997,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 6001594,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "GA2019DHS",
    "dataId": 6775095,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 7913412,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1686590,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1695115,
    "characteristicId": 407001,
+   "country": "Gabon",
+   "region": "Libreville,Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1703538,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 215049,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1710834,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1710832,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1695167,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1686599,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1686635,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "GA2012DHS",
    "dataId": 1695118,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 607217,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 6878923,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 470955,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 4988548,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 422965,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 4458942,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 3504233,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 5603693,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 631786,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 2388013,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 5945070,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "GA2019DHS",
    "dataId": 5969868,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "GA2019DHS",
    "dataId": 787016,
    "characteristicId": 10000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 2310810,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 1123921,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 7439249,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 6236178,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 301518,
    "characteristicId": 10000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 7434617,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 2291809,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 1425738,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 660927,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 2291812,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 749648,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "GA2019DHS",
    "dataId": 2304750,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 2310745,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 1123786,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 7588291,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 2297991,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 301509,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 5393128,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 2291784,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 6752402,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 7432546,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 371304,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 766700,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "GA2019DHS",
    "dataId": 7434612,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 4163368,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 5355486,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 3487074,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 4874674,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 55097,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 7771725,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 6403385,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 6642167,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 5536374,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 371291,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 4048604,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "GA2019DHS",
    "dataId": 1555371,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 2285254,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 2263423,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 75399,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 6472109,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 733726,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 6971905,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 5857710,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 6295873,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 5732510,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 7917595,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 4011598,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "GA2019DHS",
    "dataId": 7855140,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2285169,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2263092,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2271663,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2271585,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 299711,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2278077,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2263113,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2271615,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2278057,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2263098,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2285174,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "GA2019DHS",
    "dataId": 2278050,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 1123149,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 2290782,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 737059,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 900834,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 177554,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 829383,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 991748,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 1054904,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 852422,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 2290754,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 2303102,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "GA2019DHS",
    "dataId": 2282558,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2312299,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2293823,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2300167,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2300151,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 302305,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2306291,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2293795,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2300191,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2306342,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2293794,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2312328,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "GA2019DHS",
    "dataId": 2306293,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 466822,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 5058366,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 4903382,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 4161596,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 28802,
    "characteristicId": 10000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 1236170,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 5172583,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 5403414,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 3939653,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 2694893,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 7276125,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "GA2019DHS",
    "dataId": 4517715,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 6842743,
    "characteristicId": 407009,
+   "country": "Gabon",
+   "region": "Estuaire (excluding Libreville)",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 2694877,
    "characteristicId": 407007,
+   "country": "Gabon",
+   "region": "Haut-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 3845892,
    "characteristicId": 407015,
+   "country": "Gabon",
+   "region": "Libreville",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 2702502,
    "characteristicId": 407010,
+   "country": "Gabon",
+   "region": "Moyen-Ogooué",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 75771,
    "characteristicId": 1000,
+   "country": "Gabon",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 5539109,
    "characteristicId": 407013,
+   "country": "Gabon",
+   "region": "Ngounié",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 4365730,
    "characteristicId": 407014,
+   "country": "Gabon",
+   "region": "Nyanga",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 2702508,
    "characteristicId": 407003,
+   "country": "Gabon",
+   "region": "Ogooué Ivindo",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 5362443,
    "characteristicId": 407006,
+   "country": "Gabon",
+   "region": "Ogooué-Lolo",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 6075112,
    "characteristicId": 407011,
+   "country": "Gabon",
+   "region": "Ogooué-Maritime (excluding Port-Gentil)",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 7699307,
    "characteristicId": 407016,
+   "country": "Gabon",
+   "region": "Port-Gentil",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "GA2019DHS",
    "dataId": 60803,
    "characteristicId": 407004,
+   "country": "Gabon",
+   "region": "Woleu Ntem",
    "fetched": "2026-11-01"
   }
  }

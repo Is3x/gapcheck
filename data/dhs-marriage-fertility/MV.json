@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 5500668,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 6522879,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 73722,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 7655552,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 4139189,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 6546743,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MV2016DHS",
    "dataId": 2862749,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "MV2016DHS",
    "dataId": 372066,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "MV2016DHS",
    "dataId": 51152,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 7721084,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 2220224,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 295438,
    "characteristicId": 10000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 24640,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 5596885,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 3921852,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MV2016DHS",
    "dataId": 408773,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 5201276,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 6967064,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 683031,
    "characteristicId": 10000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 2220212,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 1615009,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 1539100,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MV2016DHS",
    "dataId": 7858177,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 1719161,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 1743319,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 217967,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 1743323,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 1736211,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 1719163,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MV2016DHS",
    "dataId": 1736197,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 6242089,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 3595031,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 678632,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 6644735,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 4579109,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 593331,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MV2016DHS",
    "dataId": 3436928,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "MV2016DHS",
    "dataId": 832806,
    "characteristicId": 10000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 3036251,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 3034829,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 4831,
    "characteristicId": 10000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 6590027,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 1475572,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 3036243,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MV2016DHS",
    "dataId": 7918634,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 5525998,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 3034780,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 372036,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 91792,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 5101668,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 4674211,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MV2016DHS",
    "dataId": 489375,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 4146512,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 7352581,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 717073,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 3452663,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 5395447,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 1346032,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MV2016DHS",
    "dataId": 6885145,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 5742764,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 1391161,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 490393,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 297633,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 3413995,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 2158043,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MV2016DHS",
    "dataId": 5104274,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 2157921,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 2183186,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 292044,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 2183178,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 2165936,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 2157934,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MV2016DHS",
    "dataId": 2165924,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 1188298,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 2094631,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 129121,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 790842,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 855434,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 2074291,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MV2016DHS",
    "dataId": 1017680,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 3036484,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 3042888,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 372140,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 3042876,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 3019577,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 3036481,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MV2016DHS",
    "dataId": 3019571,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 5061525,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 6975834,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 790001,
    "characteristicId": 10000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 4383404,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 2713303,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 1572720,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MV2016DHS",
    "dataId": 7830566,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 2697579,
    "characteristicId": 512004,
+   "country": "Maldives",
+   "region": "Central",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 382181,
    "characteristicId": 512001,
+   "country": "Maldives",
+   "region": "Malé",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 643026,
    "characteristicId": 1000,
+   "country": "Maldives",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 5739233,
    "characteristicId": 512002,
+   "country": "Maldives",
+   "region": "North",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 7828716,
    "characteristicId": 512003,
+   "country": "Maldives",
+   "region": "North Central",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 1321497,
    "characteristicId": 512006,
+   "country": "Maldives",
+   "region": "South",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MV2016DHS",
    "dataId": 7487868,
    "characteristicId": 512005,
+   "country": "Maldives",
+   "region": "South Central",
    "fetched": "2026-11-01"
   }
  }

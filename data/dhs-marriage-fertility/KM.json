@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KM2012DHS",
    "dataId": 5387361,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KM2012DHS",
    "dataId": 829692,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KM2012DHS",
    "dataId": 6494490,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "KM2012DHS",
    "dataId": 514637,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "KM2012DHS",
    "dataId": 20828,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "KM2012DHS",
    "dataId": 113244,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "KM2012DHS",
    "dataId": 6466103,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "KM2012DHS",
    "dataId": 576307,
    "characteristicId": 10000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "KM2012DHS",
    "dataId": 4511273,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "KM2012DHS",
    "dataId": 1363311,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "KM2012DHS",
    "dataId": 7943324,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "KM2012DHS",
    "dataId": 294805,
    "characteristicId": 10000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "KM2012DHS",
    "dataId": 192585,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "KM2012DHS",
    "dataId": 4599372,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KM2012DHS",
    "dataId": 1719097,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KM2012DHS",
    "dataId": 217904,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KM2012DHS",
    "dataId": 1727613,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "KM2012DHS",
    "dataId": 1743173,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KM2012DHS",
    "dataId": 1323568,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KM2012DHS",
    "dataId": 627158,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KM2012DHS",
    "dataId": 442720,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "KM2012DHS",
    "dataId": 7341719,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "KM2012DHS",
    "dataId": 470089,
    "characteristicId": 10000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KM2012DHS",
    "dataId": 3010073,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KM2012DHS",
    "dataId": 370565,
    "characteristicId": 10000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KM2012DHS",
    "dataId": 3025071,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "KM2012DHS",
    "dataId": 5241661,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KM2012DHS",
    "dataId": 8657,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KM2012DHS",
    "dataId": 768700,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KM2012DHS",
    "dataId": 3024971,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "KM2012DHS",
    "dataId": 3032221,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "KM2012DHS",
    "dataId": 149656,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "KM2012DHS",
    "dataId": 96083,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "KM2012DHS",
    "dataId": 5750109,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "KM2012DHS",
    "dataId": 4777535,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KM2012DHS",
    "dataId": 7638684,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KM2012DHS",
    "dataId": 597178,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KM2012DHS",
    "dataId": 1452506,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "KM2012DHS",
    "dataId": 5710806,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KM2012DHS",
    "dataId": 2128606,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KM2012DHS",
    "dataId": 289902,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KM2012DHS",
    "dataId": 2135956,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "KM2012DHS",
    "dataId": 2152074,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KM2012DHS",
    "dataId": 2068912,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KM2012DHS",
    "dataId": 168462,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KM2012DHS",
    "dataId": 894743,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "KM2012DHS",
    "dataId": 2075645,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KM2012DHS",
    "dataId": 3010061,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KM2012DHS",
    "dataId": 370578,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KM2012DHS",
    "dataId": 3025102,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "KM2012DHS",
    "dataId": 3032281,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KM2012DHS",
    "dataId": 5638291,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KM2012DHS",
    "dataId": 339610,
    "characteristicId": 10000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KM2012DHS",
    "dataId": 390771,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "KM2012DHS",
    "dataId": 5579843,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KM2012DHS",
    "dataId": 7525235,
    "characteristicId": 419002,
+   "country": "Comoros",
+   "region": "Mwali",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KM2012DHS",
    "dataId": 339629,
    "characteristicId": 1000,
+   "country": "Comoros",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KM2012DHS",
    "dataId": 3316189,
    "characteristicId": 419003,
+   "country": "Comoros",
+   "region": "Ndzuwani",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "KM2012DHS",
    "dataId": 5476321,
    "characteristicId": 419001,
+   "country": "Comoros",
+   "region": "Ngazidja",
    "fetched": "2026-11-01"
   }
  }

@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 3883343,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 3939958,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 7635261,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 6602928,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 794880,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 5918089,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 6361782,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 5421038,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 4406590,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 798069,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 630748,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 5784206,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 4153903,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 6077192,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 299999,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "MM2016DHS",
    "dataId": 1726446,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "MM2016DHS",
    "dataId": 106450,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "MM2016DHS",
    "dataId": 750169,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 176406,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 2201897,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 520116,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 649642,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 794580,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 4334301,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 3367502,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 6196740,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 5681446,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 48508,
    "characteristicId": 10000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 3524916,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 7700327,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 2219672,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 5315327,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 7144036,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "MM2016DHS",
    "dataId": 3877598,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 377707,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 5737285,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 4941594,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 5559149,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 794969,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 6702433,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 4385451,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 7982363,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 6195368,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 556169,
    "characteristicId": 10000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 4198269,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 3962061,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 5684209,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 7779064,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 2219645,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "MM2016DHS",
    "dataId": 7411293,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1709888,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1709829,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1709742,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1717626,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 774399,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1734222,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1734230,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1709836,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1709853,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 217342,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1709881,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1726538,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1734244,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1717690,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1734252,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "MM2016DHS",
    "dataId": 1726530,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 547932,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 7741911,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 6454326,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 1509337,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 794862,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 5712482,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 5115263,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 4201057,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 1857705,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 556602,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 7205704,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 304685,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 5353710,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 6162510,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 3422882,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "MM2016DHS",
    "dataId": 3369939,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "MM2016DHS",
    "dataId": 33378,
    "characteristicId": 10000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 3019138,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 1078961,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 7744270,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 5231499,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 5678563,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 1188821,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 1583754,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 1385173,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 1359663,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 604543,
    "characteristicId": 10000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 7319114,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 74404,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 3034515,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 5093434,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 5265935,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "MM2016DHS",
    "dataId": 7181700,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 6859914,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 1081738,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 521504,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 1352214,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 6621557,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 1201415,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 3034516,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 3019094,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 575617,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 371828,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 3019122,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 5223773,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 7823950,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 1483164,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 7333612,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "MM2016DHS",
    "dataId": 3026828,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 6856047,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 7740897,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 5593879,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 7912279,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 796315,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 1734164,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 3889395,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 6023413,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 571749,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 460589,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 1239377,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 7240634,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 4352367,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 4337042,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 7040613,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "MM2016DHS",
    "dataId": 4823830,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 4380034,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 3575701,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 141704,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 1516192,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 796885,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 2182576,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 439736,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 6683844,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 2165371,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 121277,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 2165349,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 37016,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 2182583,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 6959216,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 5446620,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "MM2016DHS",
    "dataId": 5976077,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2165081,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2165048,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2165071,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2157189,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 774127,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2173675,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2173700,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2165036,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2165030,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 291797,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2165098,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2174246,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2173713,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2157205,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2173687,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "MM2016DHS",
    "dataId": 2174248,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1223420,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1151030,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 727867,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1954157,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 829601,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1968394,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1968400,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1190096,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1961947,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 151936,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 908527,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1947092,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 691473,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1954208,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 719997,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "MM2016DHS",
    "dataId": 1025257,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3019308,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3019239,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3019247,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3036098,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 774585,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3034667,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3034662,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3019300,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3019290,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 372079,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3019297,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3026939,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3034661,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3036089,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3034655,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "MM2016DHS",
    "dataId": 3026934,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 6942370,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 5273619,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 5760520,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 126536,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 795031,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 3507155,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 34780,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 4997257,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 2713052,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 818617,
    "characteristicId": 10000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 5818984,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 357882,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 5476299,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 6662395,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 6720931,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "MM2016DHS",
    "dataId": 2705113,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 4195715,
    "characteristicId": 535014,
+   "country": "Myanmar",
+   "region": "Ayeyarwaddy",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 5878543,
    "characteristicId": 535007,
+   "country": "Myanmar",
+   "region": "Bago",
    "fetched": "2026-11-01"
   }
  },
@@ -6627,9 +7266,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 2713039,
    "characteristicId": 535004,
+   "country": "Myanmar",
+   "region": "Chin",
    "fetched": "2026-11-01"
   }
  },
@@ -6658,9 +7300,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 5557403,
    "characteristicId": 535001,
+   "country": "Myanmar",
+   "region": "Kachin",
    "fetched": "2026-11-01"
   }
  },
@@ -6689,9 +7334,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 796069,
    "characteristicId": 535002,
+   "country": "Myanmar",
+   "region": "Kayah",
    "fetched": "2026-11-01"
   }
  },
@@ -6720,9 +7368,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 410233,
    "characteristicId": 535003,
+   "country": "Myanmar",
+   "region": "Kayin",
    "fetched": "2026-11-01"
   }
  },
@@ -6751,9 +7402,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 5323945,
    "characteristicId": 535008,
+   "country": "Myanmar",
+   "region": "Magway",
    "fetched": "2026-11-01"
   }
  },
@@ -6782,9 +7436,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 3467009,
    "characteristicId": 535009,
+   "country": "Myanmar",
+   "region": "Mandalay",
    "fetched": "2026-11-01"
   }
  },
@@ -6813,9 +7470,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 6746842,
    "characteristicId": 535010,
+   "country": "Myanmar",
+   "region": "Mon",
    "fetched": "2026-11-01"
   }
  },
@@ -6844,9 +7504,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 789266,
    "characteristicId": 1000,
+   "country": "Myanmar",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6875,9 +7538,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 6593047,
    "characteristicId": 535015,
+   "country": "Myanmar",
+   "region": "NayPyitaw",
    "fetched": "2026-11-01"
   }
  },
@@ -6906,9 +7572,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 2705099,
    "characteristicId": 535011,
+   "country": "Myanmar",
+   "region": "Rakhine",
    "fetched": "2026-11-01"
   }
  },
@@ -6937,9 +7606,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 6346949,
    "characteristicId": 535005,
+   "country": "Myanmar",
+   "region": "Sagaing",
    "fetched": "2026-11-01"
   }
  },
@@ -6968,9 +7640,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 5716304,
    "characteristicId": 535013,
+   "country": "Myanmar",
+   "region": "Shan",
    "fetched": "2026-11-01"
   }
  },
@@ -6999,9 +7674,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 6955935,
    "characteristicId": 535006,
+   "country": "Myanmar",
+   "region": "Taninthayi",
    "fetched": "2026-11-01"
   }
  },
@@ -7030,9 +7708,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "MM2016DHS",
    "dataId": 6494983,
    "characteristicId": 535012,
+   "country": "Myanmar",
+   "region": "Yangon",
    "fetched": "2026-11-01"
   }
  }

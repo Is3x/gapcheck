@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 5108319,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 5466196,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 3727072,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 3708626,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 6634323,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 4045369,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 5756078,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 7583955,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 7452317,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 506776,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 1141000,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 3655314,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "BJ2017DHS",
    "dataId": 7947146,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "BJ2017DHS",
    "dataId": 407730,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "BJ2017DHS",
    "dataId": 106009,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 7935776,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 476233,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 141767,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 5603521,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 4614702,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 1426109,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 7737586,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 4120816,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2871521,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 482031,
    "characteristicId": 10000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 1139070,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 243449,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2147107,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 4652934,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 5795467,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 2146922,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7353048,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7527369,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 2137553,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 356261,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 1595339,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 6715718,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 629966,
    "characteristicId": 10000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 1140018,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 4985517,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "BJ2017DHS",
    "dataId": 3442151,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1660223,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1668104,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1643029,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1660259,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1652851,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 5192772,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1668090,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1652822,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1652878,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 210969,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1139253,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1660258,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "BJ2017DHS",
    "dataId": 1643014,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 330824,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 7191156,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 4545611,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 1793303,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 6043847,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 503440,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 4751171,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 567075,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 6332927,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 226078,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 1139639,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 3511124,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "BJ2017DHS",
    "dataId": 1800531,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "BJ2017DHS",
    "dataId": 210909,
    "characteristicId": 10000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 475087,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 7926149,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 6712155,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 5376615,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2946356,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 191193,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2968761,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2946217,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 1207391,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 694467,
    "characteristicId": 10000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2953694,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2953817,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "BJ2017DHS",
    "dataId": 2961667,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 2953649,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 495604,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 112305,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 1257394,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 4231946,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7903985,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7079318,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 2946156,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 1207745,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 724122,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7151792,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 6727343,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "BJ2017DHS",
    "dataId": 6109865,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 7988328,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 1668047,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 6197181,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 4529007,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 7753869,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 5516295,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 7061563,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 6100510,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 1652796,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 716971,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 1139207,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 6724220,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "BJ2017DHS",
    "dataId": 666,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 388666,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 6186244,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 7574002,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 5864295,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 1483529,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 39981,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 4211644,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 3422049,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 4948672,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 417667,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 1140995,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 3818137,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "BJ2017DHS",
    "dataId": 6677645,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2131826,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2130547,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2139815,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2131838,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2123610,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 5193387,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2130545,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2123554,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2123546,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 288247,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 1138893,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2131781,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2139813,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 818413,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1095643,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1147033,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 3514013,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1988334,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 871041,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 6797261,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1999682,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1988251,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 255869,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1218861,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1021580,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "BJ2017DHS",
    "dataId": 1981689,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2955000,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2970238,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2963308,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2955007,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2947570,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 5192446,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2970237,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2947525,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2947548,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 364470,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 1139220,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2954948,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "BJ2017DHS",
    "dataId": 2963300,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 1518457,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 3705877,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 4740757,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 6441835,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 6936168,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 4681631,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 5944672,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 177713,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 6634179,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 573425,
    "characteristicId": 10000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 1139508,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 587046,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "BJ2017DHS",
    "dataId": 3493899,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 2677692,
    "characteristicId": 387009,
+   "country": "Benin",
+   "region": "Alibori",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 5483510,
    "characteristicId": 387002,
+   "country": "Benin",
+   "region": "Atacora",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7521074,
    "characteristicId": 387005,
+   "country": "Benin",
+   "region": "Atlantique",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 4963018,
    "characteristicId": 387008,
+   "country": "Benin",
+   "region": "Borgou",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 2670123,
    "characteristicId": 387018,
+   "country": "Benin",
+   "region": "Collines",
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 6236999,
    "characteristicId": 387012,
+   "country": "Benin",
+   "region": "Couffo",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 5795555,
    "characteristicId": 387003,
+   "country": "Benin",
+   "region": "Donga",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 3365861,
    "characteristicId": 387006,
+   "country": "Benin",
+   "region": "Littoral (Cotonou)",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 4567496,
    "characteristicId": 387011,
+   "country": "Benin",
+   "region": "Mono",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 118039,
    "characteristicId": 1000,
+   "country": "Benin",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 1138804,
    "characteristicId": 387014,
+   "country": "Benin",
+   "region": "Ouémé",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 7561286,
    "characteristicId": 387015,
+   "country": "Benin",
+   "region": "Plateau",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "BJ2017DHS",
    "dataId": 173202,
    "characteristicId": 387017,
+   "country": "Benin",
+   "region": "Zou",
    "fetched": "2026-11-01"
   }
  }

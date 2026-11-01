@@ -24,9 +24,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 2829454,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -55,9 +58,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 7912587,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -86,9 +92,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 3324359,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -117,9 +126,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 4437852,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -148,9 +160,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 7812013,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -179,9 +194,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 3598606,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -210,9 +228,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 6492894,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -241,9 +262,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 4139843,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -272,9 +296,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 402325,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -303,9 +330,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 7176859,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -334,9 +364,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 507709,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -365,9 +398,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 6692486,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -396,9 +432,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 7132609,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -427,9 +466,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 3330718,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -458,9 +500,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
+   "template": "child-marriage",
    "surveyId": "ET2024DHS",
    "dataId": 690186,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -489,9 +534,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_M_MNA",
+   "template": "ideal-men",
    "surveyId": "ET2024DHS",
    "dataId": 349917,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -520,9 +568,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_IDLC_W_MNA",
+   "template": "ideal-women",
    "surveyId": "ET2024DHS",
    "dataId": 468160,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -551,9 +602,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 4154573,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -582,9 +636,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 5288031,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -613,9 +670,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 6282588,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -644,9 +704,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 7189802,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -675,9 +738,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 598561,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -706,9 +772,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 6209628,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -737,9 +806,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 5615635,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -768,9 +840,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 7605270,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -799,9 +874,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 489570,
    "characteristicId": 10000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -830,9 +908,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 2797403,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -861,9 +942,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 4675765,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -892,9 +976,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 6691924,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -923,9 +1010,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 5325218,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -954,9 +1044,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 6288939,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -985,9 +1078,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_M_LIT",
+   "template": "literacy-men",
    "surveyId": "ET2024DHS",
    "dataId": 712055,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -1016,9 +1112,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 7274905,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -1047,9 +1146,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 422953,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -1078,9 +1180,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 3384787,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -1109,9 +1214,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 2817873,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -1140,9 +1248,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 429321,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -1171,9 +1282,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 2802279,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -1202,9 +1316,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 2797296,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -1233,9 +1350,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 3616493,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -1264,9 +1384,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 54576,
    "characteristicId": 10000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1295,9 +1418,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 6187204,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -1326,9 +1452,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 7392650,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -1357,9 +1486,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 2817865,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -1388,9 +1520,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 6531398,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -1419,9 +1554,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 3406142,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -1450,9 +1588,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "ED_LITR_W_LIT",
+   "template": "literacy-women",
    "surveyId": "ET2024DHS",
    "dataId": 688246,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -1481,9 +1622,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2829855,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -1512,9 +1656,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2822345,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -1543,9 +1690,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2814499,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -1574,9 +1724,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2829808,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -1605,9 +1758,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2829829,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -1636,9 +1792,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2803502,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -1667,9 +1826,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2822443,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -1698,9 +1860,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2814548,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -1729,9 +1894,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 349594,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -1760,9 +1928,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2822412,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -1791,9 +1962,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2822439,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -1822,9 +1996,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2829867,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -1853,9 +2030,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2829863,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -1884,9 +2064,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 2829835,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -1915,9 +2098,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
+   "template": "marriage-age",
    "surveyId": "ET2024DHS",
    "dataId": 689054,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -1946,9 +2132,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 6591555,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -1977,9 +2166,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 267875,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -2008,9 +2200,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 5651375,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -2039,9 +2234,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 3406312,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -2070,9 +2268,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 281034,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -2101,9 +2302,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 7241689,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -2132,9 +2336,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 6187013,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -2163,9 +2370,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 4574614,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -2194,9 +2404,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 90248,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2225,9 +2438,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 7640100,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -2256,9 +2472,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 2823539,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -2287,9 +2506,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 5323528,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -2318,9 +2540,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 7655024,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -2349,9 +2574,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 7108764,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -2380,9 +2608,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FP_CUSM_W_MOD",
+   "template": "modern-contraception",
    "surveyId": "ET2024DHS",
    "dataId": 690104,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -2411,9 +2642,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MSTA_W_NMA",
+   "template": "never-married",
    "surveyId": "ET2024DHS",
    "dataId": 404549,
    "characteristicId": 10000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2442,9 +2676,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 6825696,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -2473,9 +2710,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 1124462,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -2504,9 +2744,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 6972879,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -2535,9 +2778,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 7123894,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -2566,9 +2812,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 2830948,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -2597,9 +2846,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 361401,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -2628,9 +2880,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 2823183,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -2659,9 +2914,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 2815124,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -2690,9 +2948,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 349888,
    "characteristicId": 10000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -2721,9 +2982,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 2823170,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -2752,9 +3016,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 2823166,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -2783,9 +3050,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 107802,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -2814,9 +3084,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 2830953,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -2845,9 +3118,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 6993683,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -2876,9 +3152,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_M_WNM",
+   "template": "nomore-men",
    "surveyId": "ET2024DHS",
    "dataId": 1327506,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -2907,9 +3186,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 3649376,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -2938,9 +3220,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 1124166,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -2969,9 +3254,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 2815096,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -3000,9 +3288,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 7189702,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -3031,9 +3322,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 2830873,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3062,9 +3356,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 6556893,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -3093,9 +3390,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 2823117,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -3124,9 +3424,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 6972867,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -3155,9 +3458,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 131261,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3186,9 +3492,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 2823152,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -3217,9 +3526,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 2823116,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -3248,9 +3560,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 6825695,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -3279,9 +3594,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 2830866,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3310,9 +3628,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 6288832,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3341,9 +3662,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_DESL_W_WNM",
+   "template": "nomore-women",
    "surveyId": "ET2024DHS",
    "dataId": 519096,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -3372,9 +3696,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 7822507,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -3403,9 +3730,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 3894922,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -3434,9 +3764,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 6142041,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -3465,9 +3798,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 7293121,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -3496,9 +3832,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 4039688,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3527,9 +3866,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 2803471,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -3558,9 +3900,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 3746976,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -3589,9 +3934,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 5820953,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -3620,9 +3968,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 27493,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -3651,9 +4002,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 4424653,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -3682,9 +4036,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 1251215,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -3713,9 +4070,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 7718947,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -3744,9 +4104,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 4437839,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3775,9 +4138,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 6030056,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3806,9 +4172,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_CWIV_W_CWV",
+   "template": "polygyny",
    "surveyId": "ET2024DHS",
    "dataId": 688233,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -3837,9 +4206,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 3832598,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -3868,9 +4240,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 1345634,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -3899,9 +4274,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 5452724,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -3930,9 +4308,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 4890862,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -3961,9 +4342,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 2830695,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -3992,9 +4376,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 5163498,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -4023,9 +4410,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 7502710,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -4054,9 +4444,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 3753690,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -4085,9 +4478,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 97344,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4116,9 +4512,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 2823056,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -4147,9 +4546,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 5859026,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -4178,9 +4580,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 25037,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -4209,9 +4614,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 2830688,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -4240,9 +4648,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 5492695,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -4271,9 +4682,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_TNPG_W_CBR",
+   "template": "teen-births",
    "surveyId": "ET2024DHS",
    "dataId": 711256,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -4302,9 +4716,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2830564,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -4333,9 +4750,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2822969,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -4364,9 +4784,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2814979,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -4395,9 +4818,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2830539,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -4426,9 +4852,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2830590,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -4457,9 +4886,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2803559,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -4488,9 +4920,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2822943,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -4519,9 +4954,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2814989,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -4550,9 +4988,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 349755,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -4581,9 +5022,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2822965,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -4612,9 +5056,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2822924,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -4643,9 +5090,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2830530,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -4674,9 +5124,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2830572,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -4705,9 +5158,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 2830576,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -4736,9 +5192,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "FE_FRTR_W_TFR",
+   "template": "tfr",
    "surveyId": "ET2024DHS",
    "dataId": 689016,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -4767,9 +5226,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 1229133,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -4798,9 +5260,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 2820384,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -4829,9 +5294,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 1190059,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -4860,9 +5328,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 910687,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -4891,9 +5362,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 2819620,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -4922,9 +5396,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 814918,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -4953,9 +5430,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 947512,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -4984,9 +5464,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 2812601,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -5015,9 +5498,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 130365,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5046,9 +5532,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 957889,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -5077,9 +5566,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 2820386,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -5108,9 +5600,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 1007549,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -5139,9 +5634,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 983731,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -5170,9 +5668,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 1203690,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -5201,9 +5702,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "CM_ECMR_C_U5M",
+   "template": "under5-mortality",
    "surveyId": "ET2024DHS",
    "dataId": 1191748,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -5232,9 +5736,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2831152,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -5263,9 +5770,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2823253,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -5294,9 +5804,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2815228,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -5325,9 +5838,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2831142,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -5356,9 +5872,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2831145,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -5387,9 +5906,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2803697,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -5418,9 +5940,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2823257,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -5449,9 +5974,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2815221,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -5480,9 +6008,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 349935,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5511,9 +6042,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2823282,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -5542,9 +6076,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2823308,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -5573,9 +6110,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2831160,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -5604,9 +6144,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2831151,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -5635,9 +6178,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 2831143,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -5666,9 +6212,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "PR_WTFR_W_WFR",
+   "template": "wfr",
    "surveyId": "ET2024DHS",
    "dataId": 689030,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -5697,9 +6246,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 6087777,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -5728,9 +6280,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 511792,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -5759,9 +6314,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 5819705,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -5790,9 +6348,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 2840624,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -5821,9 +6382,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 524609,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -5852,9 +6416,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 5919689,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -5883,9 +6450,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 7609392,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -5914,9 +6484,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 1386483,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -5945,9 +6518,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 113727,
    "characteristicId": 10000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -5976,9 +6552,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 7338856,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -6007,9 +6586,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 4978108,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -6038,9 +6620,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 2840636,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -6069,9 +6654,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 7407935,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -6100,9 +6688,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 7849496,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -6131,9 +6722,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_M_AGR",
+   "template": "wife-beating-men",
    "surveyId": "ET2024DHS",
    "dataId": 688390,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  },
@@ -6162,9 +6756,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 2840457,
    "characteristicId": 406014,
+   "country": "Ethiopia",
+   "region": "Addis Ababa",
    "fetched": "2026-11-01"
   }
  },
@@ -6193,9 +6790,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 2825595,
    "characteristicId": 406002,
+   "country": "Ethiopia",
+   "region": "Afar",
    "fetched": "2026-11-01"
   }
  },
@@ -6224,9 +6824,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 352688,
    "characteristicId": 406003,
+   "country": "Ethiopia",
+   "region": "Amhara",
    "fetched": "2026-11-01"
   }
  },
@@ -6255,9 +6858,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 6229104,
    "characteristicId": 406006,
+   "country": "Ethiopia",
+   "region": "Benishangul-Gumuz",
    "fetched": "2026-11-01"
   }
  },
@@ -6286,9 +6892,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 2840446,
    "characteristicId": 406021,
+   "country": "Ethiopia",
+   "region": "Central Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -6317,9 +6926,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 6950845,
    "characteristicId": 406015,
+   "country": "Ethiopia",
+   "region": "Dire Dawa",
    "fetched": "2026-11-01"
   }
  },
@@ -6348,9 +6960,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 3893767,
    "characteristicId": 406012,
+   "country": "Ethiopia",
+   "region": "Gambela",
    "fetched": "2026-11-01"
   }
  },
@@ -6379,9 +6994,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 518573,
    "characteristicId": 406013,
+   "country": "Ethiopia",
+   "region": "Harari",
    "fetched": "2026-11-01"
   }
  },
@@ -6410,9 +7028,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 604268,
    "characteristicId": 1000,
+   "country": "Ethiopia",
+   "region": null,
    "fetched": "2026-11-01"
   }
  },
@@ -6441,9 +7062,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 6767693,
    "characteristicId": 406004,
+   "country": "Ethiopia",
+   "region": "Oromia",
    "fetched": "2026-11-01"
   }
  },
@@ -6472,9 +7096,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 5389694,
    "characteristicId": 406009,
+   "country": "Ethiopia",
+   "region": "Sidama",
    "fetched": "2026-11-01"
   }
  },
@@ -6503,9 +7130,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 2840424,
    "characteristicId": 406005,
+   "country": "Ethiopia",
+   "region": "Somali",
    "fetched": "2026-11-01"
   }
  },
@@ -6534,9 +7164,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 281013,
    "characteristicId": 406023,
+   "country": "Ethiopia",
+   "region": "South Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -6565,9 +7198,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 7106697,
    "characteristicId": 406022,
+   "country": "Ethiopia",
+   "region": "South West Ethiopia",
    "fetched": "2026-11-01"
   }
  },
@@ -6596,9 +7232,12 @@
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "WE_AWBT_W_AGR",
+   "template": "wife-beating-women",
    "surveyId": "ET2024DHS",
    "dataId": 711753,
    "characteristicId": 406001,
+   "country": "Ethiopia",
+   "region": "Tigray",
    "fetched": "2026-11-01"
   }
  }
