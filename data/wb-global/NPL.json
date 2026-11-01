@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-npl",
+  "category": "Fertility",
+  "claim": "Nobody in Nepal is having kids anymore.",
+  "question": "How many children would the average woman in Nepal have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in Nepal in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.3. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.961. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Nepal; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.961
+ },
+ {
+  "id": "wb-homicide-npl",
+  "category": "Safety",
+  "claim": "Nepal is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Nepal (2020)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 homicides per 100,000 people in Nepal in 2020 (official records, UN Office on Drugs and Crime). In 2010: 3.0. World in 2020: 5.3. Figures shown to one decimal; the exact published value is 2.13004129984372. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/VC.IHR.PSRC.P5?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Total population of Nepal, 2020",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.13004129984372
+ },
+ {
+  "id": "wb-inequality-npl",
+  "category": "Wealth",
+  "claim": "Nepal is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Nepal’s Gini index (2022)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 30,
+  "why": "30.0 Gini index in Nepal in 2022 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SI.POV.GINI?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Households in Nepal, from household surveys, 2022",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-npl",
+  "category": "Technology",
+  "claim": "Everyone in Nepal is online now.",
+  "question": "Out of 100 people in Nepal, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.3,
+  "why": "46.3% in Nepal in 2024 (official estimate, International Telecommunication Union). In 2014: 15.4%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 46.32189941. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Nepal, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 46.32189941
+ },
+ {
+  "id": "wb-life-expectancy-npl",
+  "category": "Health",
+  "claim": "People in Nepal don’t live long.",
+  "question": "How many years can a baby born in Nepal in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 70.6,
+  "why": "70.6 years in Nepal in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 67.8. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 70.636. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Nepal in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 70.636
+ },
+ {
+  "id": "wb-migrants-npl",
+  "category": "Migration",
+  "claim": "Nepal is full of people born somewhere else now.",
+  "question": "What share of people living in Nepal were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6% in Nepal in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Nepal at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-npl",
+  "category": "Wealth",
+  "claim": "Almost everyone in Nepal lives in extreme poverty.",
+  "question": "Out of 100 people in Nepal, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2022)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4% in Nepal in 2022 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2022: 10.9%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SI.POV.DDAY?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Population of Nepal, from household surveys, 2022",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-npl",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Nepal.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Nepal (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 66.5,
+  "why": "66.5 births per 1,000 women aged 15–19 in Nepal in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 84.5. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 66.489. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Nepal, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 66.489
+ },
+ {
+  "id": "wb-unemployment-npl",
+  "category": "Work",
+  "claim": "Nobody in Nepal can find a job.",
+  "question": "Out of 100 people in Nepal’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.5,
+  "why": "10.5% in Nepal in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 10.6%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 10.465. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Nepal, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 10.465
+ },
+ {
+  "id": "wb-urban-npl",
+  "category": "Cities",
+  "claim": "Most people in Nepal still live in villages.",
+  "question": "Out of 100 people in Nepal, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 67,
+  "why": "67.0% in Nepal in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 65.0%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 66.999424884859. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Nepal, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 66.999424884859
+ },
+ {
+  "id": "wb-women-parliament-npl",
+  "category": "Politics",
+  "claim": "Nepal’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Nepal’s national parliament (single or lower chamber), how many are held by women (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.1,
+  "why": "33.1% in Nepal in 2024 (official records, Inter-Parliamentary Union). In 2014: 29.5%. World in 2024: 27.0%. Figures shown to one decimal; the exact published value is 33.0882352941176. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SG.GEN.PARL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Seats in the single or lower chamber of Nepal’s national parliament, 2024",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 33.0882352941176
+ },
+ {
+  "id": "wb-women-work-npl",
+  "category": "Work",
+  "claim": "Women in Nepal don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Nepal, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.5,
+  "why": "27.5% in Nepal in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 27.0%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 27.473. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=NP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NPL/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Nepal, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Nepal",
+   "iso3": "NPL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 27.473
+ }
+]

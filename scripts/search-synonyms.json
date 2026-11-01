@@ -1,5 +1,5 @@
 {
-  "notes": "Search aids for Ask Gapcheck only: these words decide which verified question to show, never what any figure is. Topic keys are DHS template keys or featured:<question id>. Words are matched as whole words/phrases, case- and accent-insensitive; rarer words weigh more (computed by build-index). Place aliases add demonyms and common names to the country names in the data.",
+  "notes": "Search aids for Ask Gapcheck only: these words decide which verified question to show, never what any figure is. Topic keys are DHS template keys or featured:<question id>. Words are matched as whole words/phrases, case- and accent-insensitive; rarer words weigh more (computed by build-index). Place aliases add demonyms and common names to the country names in the data. templateSameAs: a modelled-estimate topic that gives way to the survey topic for the same place.",
   "topics": {
     "tfr": [
       "kids",
@@ -297,6 +297,149 @@
       "forced",
       "family pressure",
       "marriage"
+    ],
+    "wb-migrants": [
+      "immigrants",
+      "immigrant",
+      "migrants",
+      "migrant",
+      "migration",
+      "immigration",
+      "foreigners",
+      "foreign born",
+      "born abroad",
+      "born somewhere else",
+      "expats",
+      "outsiders"
+    ],
+    "wb-fertility": [
+      "kids",
+      "children",
+      "babies",
+      "birth rate",
+      "birthrate",
+      "fertility",
+      "fertility rate",
+      "having kids",
+      "having babies",
+      "big families",
+      "family size",
+      "population decline"
+    ],
+    "wb-teen-births": [
+      "teen pregnancy",
+      "teenage pregnancy",
+      "teen moms",
+      "teen mothers",
+      "teen births",
+      "teenagers",
+      "teens",
+      "pregnant teens",
+      "young mothers"
+    ],
+    "wb-women-work": [
+      "women work",
+      "working women",
+      "women in the workforce",
+      "stay at home",
+      "housewives",
+      "housewife",
+      "labour force",
+      "labor force",
+      "women dont work",
+      "career women",
+      "women"
+    ],
+    "wb-women-parliament": [
+      "parliament",
+      "politics",
+      "politicians",
+      "women in politics",
+      "female politicians",
+      "congress",
+      "senate",
+      "lawmakers",
+      "mps",
+      "mens club",
+      "government"
+    ],
+    "wb-homicide": [
+      "murder",
+      "murders",
+      "homicide",
+      "homicides",
+      "killings",
+      "violent",
+      "dangerous",
+      "crime",
+      "unsafe",
+      "killed",
+      "murder rate"
+    ],
+    "wb-poverty": [
+      "poor",
+      "poverty",
+      "extreme poverty",
+      "broke",
+      "starving",
+      "a day",
+      "destitute",
+      "poorest",
+      "hungry"
+    ],
+    "wb-inequality": [
+      "inequality",
+      "unequal",
+      "rich and poor",
+      "gap between rich and poor",
+      "the rich",
+      "billionaires",
+      "gini",
+      "wealth gap",
+      "income gap",
+      "one percent"
+    ],
+    "wb-life-expectancy": [
+      "life expectancy",
+      "die young",
+      "live long",
+      "lifespan",
+      "how long people live",
+      "die early",
+      "old age"
+    ],
+    "wb-unemployment": [
+      "unemployment",
+      "unemployed",
+      "jobless",
+      "no jobs",
+      "cant find a job",
+      "jobs",
+      "joblessness",
+      "out of work",
+      "job",
+      "find a job",
+      "find work",
+      "no work"
+    ],
+    "wb-internet": [
+      "internet",
+      "online",
+      "social media",
+      "smartphones",
+      "connected",
+      "offline",
+      "wifi"
+    ],
+    "wb-urban": [
+      "cities",
+      "city",
+      "urban",
+      "villages",
+      "village",
+      "rural",
+      "countryside",
+      "farmers"
     ]
   },
   "featuredPlaces": {
@@ -581,6 +724,261 @@
       "zimbabwean",
       "zimbabweans",
       "zim"
+    ],
+    "United Kingdom": [
+      "uk",
+      "britain",
+      "great britain",
+      "british",
+      "brits"
+    ],
+    "Germany": [
+      "german",
+      "germans"
+    ],
+    "France": [
+      "french"
+    ],
+    "Italy": [
+      "italian",
+      "italians"
+    ],
+    "Spain": [
+      "spanish",
+      "spaniards"
+    ],
+    "Netherlands": [
+      "dutch",
+      "holland"
+    ],
+    "Sweden": [
+      "swedish",
+      "swedes"
+    ],
+    "Norway": [
+      "norwegian",
+      "norwegians"
+    ],
+    "Denmark": [
+      "danish",
+      "danes"
+    ],
+    "Finland": [
+      "finnish",
+      "finns"
+    ],
+    "Poland": [
+      "polish",
+      "poles"
+    ],
+    "Russia": [
+      "russian",
+      "russians"
+    ],
+    "Ukraine": [
+      "ukrainian",
+      "ukrainians"
+    ],
+    "China": [
+      "chinese"
+    ],
+    "Japan": [
+      "japanese"
+    ],
+    "South Korea": [
+      "korea",
+      "korean",
+      "koreans"
+    ],
+    "North Korea": [
+      "dprk",
+      "north korean",
+      "north koreans"
+    ],
+    "Brazil": [
+      "brazilian",
+      "brazilians"
+    ],
+    "Mexico": [
+      "mexican",
+      "mexicans"
+    ],
+    "Canada": [
+      "canadian",
+      "canadians"
+    ],
+    "Australia": [
+      "australian",
+      "australians",
+      "aussie",
+      "aussies"
+    ],
+    "New Zealand": [
+      "kiwi",
+      "kiwis"
+    ],
+    "Argentina": [
+      "argentine",
+      "argentinian",
+      "argentinians"
+    ],
+    "Chile": [
+      "chilean",
+      "chileans"
+    ],
+    "Israel": [
+      "israeli",
+      "israelis"
+    ],
+    "Iran": [
+      "iranian",
+      "iranians"
+    ],
+    "Iraq": [
+      "iraqi",
+      "iraqis"
+    ],
+    "Saudi Arabia": [
+      "saudi",
+      "saudis"
+    ],
+    "United Arab Emirates": [
+      "uae",
+      "emirates",
+      "emirati",
+      "emiratis"
+    ],
+    "Qatar": [
+      "qatari"
+    ],
+    "Lebanon": [
+      "lebanese"
+    ],
+    "Syria": [
+      "syrian",
+      "syrians"
+    ],
+    "Morocco": [
+      "moroccan",
+      "moroccans"
+    ],
+    "Algeria": [
+      "algerian",
+      "algerians"
+    ],
+    "Tunisia": [
+      "tunisian",
+      "tunisians"
+    ],
+    "Libya": [
+      "libyan",
+      "libyans"
+    ],
+    "Sudan": [
+      "sudanese"
+    ],
+    "South Sudan": [
+      "south sudanese"
+    ],
+    "Somalia": [
+      "somali",
+      "somalis"
+    ],
+    "Botswana": [
+      "motswana",
+      "batswana"
+    ],
+    "Eswatini": [
+      "swaziland"
+    ],
+    "Ireland": [
+      "irish"
+    ],
+    "Portugal": [
+      "portuguese"
+    ],
+    "Greece": [
+      "greek",
+      "greeks"
+    ],
+    "Switzerland": [
+      "swiss"
+    ],
+    "Austria": [
+      "austrian",
+      "austrians"
+    ],
+    "Belgium": [
+      "belgian",
+      "belgians"
+    ],
+    "Hungary": [
+      "hungarian",
+      "hungarians"
+    ],
+    "Romania": [
+      "romanian",
+      "romanians"
+    ],
+    "Czechia": [
+      "czech",
+      "czech republic"
+    ],
+    "Vietnam": [
+      "vietnamese"
+    ],
+    "Thailand": [
+      "thai"
+    ],
+    "Malaysia": [
+      "malaysian",
+      "malaysians"
+    ],
+    "Singapore": [
+      "singaporean",
+      "singaporeans"
+    ],
+    "Sri Lanka": [
+      "sri lankan",
+      "sri lankans"
+    ],
+    "Cuba": [
+      "cuban",
+      "cubans"
+    ],
+    "Jamaica": [
+      "jamaican",
+      "jamaicans"
+    ],
+    "Venezuela": [
+      "venezuelan",
+      "venezuelans"
+    ],
+    "Ecuador": [
+      "ecuadorian",
+      "ecuadorians"
+    ],
+    "Bolivia": [
+      "bolivian",
+      "bolivians"
+    ],
+    "Uruguay": [
+      "uruguayan",
+      "uruguayans"
+    ],
+    "El Salvador": [
+      "salvadoran",
+      "salvadorans"
+    ],
+    "Trinidad and Tobago": [
+      "trinidad",
+      "trini"
+    ],
+    "Laos": [
+      "lao"
+    ],
+    "Hong Kong": [
+      "hk"
     ]
   },
   "regionStopwords": [
@@ -621,5 +1019,8 @@
     "great",
     "national",
     "metropolitan"
-  ]
+  ],
+  "templateSameAs": {
+    "wb-fertility": "tfr"
+  }
 }

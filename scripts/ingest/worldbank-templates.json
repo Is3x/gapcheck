@@ -1,0 +1,124 @@
+{
+  "pack": "wb-global",
+  "title": "World",
+  "subtitle": "World Bank · about 200 countries",
+  "notes": "Each template is reviewed by hand once, then filled for every economy's latest value from 2015 onwards. 'definition' is the first sentence of the indicator's World Bank source note, copied verbatim (ingest fails if it changes); 'originMatch' must match the indicator's sourceOrganization (ingest fails otherwise), so the credited original source stays true. Values are shown to one decimal; the exact published value is kept in actualExact and disclosed in the explanation. Claims must not contain digits.",
+  "minYear": 2015,
+  "templates": [
+    {
+      "key": "wb-migrants", "code": "SM.POP.TOTL.ZS", "category": "Migration", "dataKind": "estimate",
+      "claim": "{place} is full of people born somewhere else now.",
+      "question": "What share of people living in {place} were born in another country (international migrant stock, {year})?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Total population of {place} at mid-year {year}",
+      "definition": "International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.",
+      "origin": "UN Population Division, International Migrant Stock", "originMatch": "International Migrant Stock"
+    },
+    {
+      "key": "wb-fertility", "code": "SP.DYN.TFRT.IN", "category": "Fertility", "dataKind": "estimate",
+      "claim": "Nobody in {place} is having kids anymore.",
+      "question": "How many children would the average woman in {place} have over her lifetime at {year} birth rates (total fertility rate)?",
+      "unit": "children per woman", "min": 0, "max": 10,
+      "population": "Women in {place}; birth rates for {year}",
+      "definition": "Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.",
+      "origin": "UN Population Division, World Population Prospects", "originMatch": "World Population Prospects"
+    },
+    {
+      "key": "wb-teen-births", "code": "SP.ADO.TFRT", "category": "Fertility", "dataKind": "estimate",
+      "claim": "Teen pregnancy is out of control in {place}.",
+      "question": "How many babies are born each year per 1,000 women aged 15–19 in {place} ({year})?",
+      "unit": "births per 1,000 women aged 15–19", "min": 0, "max": 250,
+      "population": "Women aged 15–19 in {place}, {year}",
+      "definition": "Adolescent fertility rate is the number of births per 1,000 women ages 15-19.",
+      "origin": "UN Population Division, World Population Prospects", "originMatch": "World Population Prospects"
+    },
+    {
+      "key": "wb-women-work", "code": "SL.TLF.CACT.FE.ZS", "category": "Work", "dataKind": "estimate",
+      "claim": "Women in {place} don’t work outside the home.",
+      "question": "Out of 100 women aged 15 and over in {place}, how many are in the labour force, working or looking for work ({year}, ILO estimate)?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Women aged 15 and over in {place}, {year}",
+      "definition": "The labor force participation rate is the labor force as a percent of the population ages 15 and older.",
+      "origin": "International Labour Organization, ILO modelled estimates", "originMatch": "International Labour Organization"
+    },
+    {
+      "key": "wb-women-parliament", "code": "SG.GEN.PARL.ZS", "category": "Politics", "dataKind": "record",
+      "claim": "{place}’s parliament is still a men’s club.",
+      "question": "Out of 100 seats in {place}’s national parliament (single or lower chamber), how many are held by women ({year})?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Seats in the single or lower chamber of {place}’s national parliament, {year}",
+      "definition": "Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.",
+      "origin": "Inter-Parliamentary Union", "originMatch": "Inter-Parliamentary Union"
+    },
+    {
+      "key": "wb-homicide", "code": "VC.IHR.PSRC.P5", "category": "Safety", "dataKind": "record",
+      "claim": "{place} is one of the most violent places on earth.",
+      "question": "How many intentional homicides are recorded each year per 100,000 people in {place} ({year})?",
+      "unit": "homicides per 100,000 people", "min": 0, "max": 150,
+      "population": "Total population of {place}, {year}",
+      "definition": "An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.",
+      "origin": "UN Office on Drugs and Crime", "originMatch": "UNODC"
+    },
+    {
+      "key": "wb-poverty", "code": "SI.POV.DDAY", "category": "Wealth", "dataKind": "survey",
+      "claim": "Almost everyone in {place} lives in extreme poverty.",
+      "question": "Out of 100 people in {place}, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living ({year})?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Population of {place}, from household surveys, {year}",
+      "definition": "Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.",
+      "origin": "World Bank Poverty and Inequality Platform, from household surveys", "originMatch": "Poverty and Inequality Platform"
+    },
+    {
+      "key": "wb-inequality", "code": "SI.POV.GINI", "category": "Wealth", "dataKind": "survey",
+      "claim": "{place} is one of the most unequal places on earth.",
+      "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is {place}’s Gini index ({year})?",
+      "unit": "Gini index", "min": 15, "max": 70,
+      "population": "Households in {place}, from household surveys, {year}",
+      "definition": "Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.",
+      "origin": "World Bank Poverty and Inequality Platform, from household surveys", "originMatch": "Poverty and Inequality Platform"
+    },
+    {
+      "key": "wb-life-expectancy", "code": "SP.DYN.LE00.IN", "category": "Health", "dataKind": "estimate",
+      "claim": "People in {place} don’t live long.",
+      "question": "How many years can a baby born in {place} in {year} expect to live (life expectancy at birth)?",
+      "unit": "years", "min": 30, "max": 90,
+      "population": "Babies born in {place} in {year}",
+      "definition": "Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.",
+      "origin": "UN Population Division, World Population Prospects", "originMatch": "World Population Prospects"
+    },
+    {
+      "key": "wb-unemployment", "code": "SL.UEM.TOTL.ZS", "category": "Work", "dataKind": "estimate",
+      "claim": "Nobody in {place} can find a job.",
+      "question": "Out of 100 people in {place}’s labour force, how many are unemployed and looking for work ({year}, ILO estimate)?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Labour force of {place}, {year}",
+      "definition": "Unemployment refers to the share of the labor force that is without work but available for and seeking employment.",
+      "origin": "International Labour Organization, ILO modelled estimates", "originMatch": "International Labour Organization"
+    },
+    {
+      "key": "wb-internet", "code": "IT.NET.USER.ZS", "category": "Technology", "dataKind": "estimate",
+      "claim": "Everyone in {place} is online now.",
+      "question": "Out of 100 people in {place}, how many used the internet in the last three months ({year})?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Total population of {place}, {year}",
+      "definition": "Internet users are individuals who have used the Internet (from any location) in the last 3 months.",
+      "origin": "International Telecommunication Union", "originMatch": "International Telecommunication Union"
+    },
+    {
+      "key": "wb-urban", "code": "SP.URB.TOTL.IN.ZS", "category": "Cities", "dataKind": "estimate",
+      "claim": "Most people in {place} still live in villages.",
+      "question": "Out of 100 people in {place}, how many live in urban areas ({year})?",
+      "unit": "%", "min": 0, "max": 100,
+      "population": "Total population of {place}, {year}; urban areas as each country defines them",
+      "definition": "Urban population refers to people living in urban areas as defined by national statistical offices.",
+      "origin": "UN Population Division, World Urbanization Prospects", "originMatch": "World Urbanization Prospects"
+    }
+  ],
+  "names": {
+    "BHS": "The Bahamas", "COD": "Congo Democratic Republic", "COG": "Congo", "EGY": "Egypt", "FSM": "Micronesia",
+    "GMB": "Gambia", "HKG": "Hong Kong", "IRN": "Iran", "KOR": "South Korea", "LAO": "Laos", "MAC": "Macao",
+    "MAF": "St. Martin", "PRI": "Puerto Rico", "PRK": "North Korea", "SOM": "Somalia", "SXM": "Sint Maarten",
+    "VEN": "Venezuela", "VIR": "US Virgin Islands", "YEM": "Yemen", "TUR": "Turkey", "RUS": "Russia",
+    "SYR": "Syria", "VNM": "Vietnam", "SVK": "Slovakia", "BRN": "Brunei", "CZE": "Czechia"
+  }
+}

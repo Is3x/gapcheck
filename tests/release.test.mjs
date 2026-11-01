@@ -32,3 +32,11 @@ test('every category in the question bank has a claim-card colour', () => {
   const missing = [...categories].filter(c => !keys.has(c));
   assert.deepEqual(missing, [], 'categories without a CARD_COLOURS entry');
 });
+
+test('every claim-card colour has at least 7:1 contrast with the card text (#FAFAF7)', () => {
+  const lum = h => { const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(v => v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4)); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+  const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+  const colours = [...read('app.js').match(/var CARD_COLOURS = (\{[^}]*\})/)[1].matchAll(/(?:'([^']+)'|(\w+)):'(#[0-9A-Fa-f]{6})'/g)];
+  assert.ok(colours.length > 0);
+  for (const m of colours) assert.ok(ratio(m[3], '#FAFAF7') >= 7, (m[1] || m[2]) + ' ' + m[3] + ' contrast ' + ratio(m[3], '#FAFAF7').toFixed(2));
+});

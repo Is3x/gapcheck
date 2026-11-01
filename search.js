@@ -90,11 +90,14 @@ var GapSearch = (function(){
     return {mode: 'place', topics: [], places: places, results: results};
   }
 
-  // A featured question that duplicates a generated one (same template, country and region) wins.
+  // Duplicates of the same measure for the same place: a featured question beats a generated one, and a
+  // survey figure beats a modelled estimate of the same thing (e.g. DHS fertility over the UN estimate).
   function dropDuplicates(list){
     return list.filter(function(e){
       if (e.topic.indexOf('featured:') === 0) return true;
-      return !list.some(function(f){ return f.sameAs === e.topic && f.country === e.country && f.region === e.region; });
+      if (list.some(function(f){ return f.topic.indexOf('featured:') === 0 && f.sameAs === e.topic && f.country === e.country && f.region === e.region; })) return false;
+      if (e.sameAs && list.some(function(f){ return f.topic === e.sameAs && f.country === e.country && f.region === e.region; })) return false;
+      return true;
     });
   }
 

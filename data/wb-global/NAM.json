@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-nam",
+  "category": "Fertility",
+  "claim": "Nobody in Namibia is having kids anymore.",
+  "question": "How many children would the average woman in Namibia have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.2,
+  "why": "3.2 children per woman in Namibia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 3.6. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 3.211. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Namibia; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.211
+ },
+ {
+  "id": "wb-homicide-nam",
+  "category": "Safety",
+  "claim": "Namibia is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Namibia (2021)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 11.2,
+  "why": "11.2 homicides per 100,000 people in Namibia in 2021 (official records, UN Office on Drugs and Crime). In 2011: 14.4. World in 2021: 5.5. Figures shown to one decimal; the exact published value is 11.2077806904171. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/VC.IHR.PSRC.P5?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Total population of Namibia, 2021",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 11.2077806904171
+ },
+ {
+  "id": "wb-inequality-nam",
+  "category": "Wealth",
+  "claim": "Namibia is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Namibia’s Gini index (2015)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 59.1,
+  "why": "59.1 Gini index in Namibia in 2015 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SI.POV.GINI?format=json&date=2015"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Households in Namibia, from household surveys, 2015",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-nam",
+  "category": "Technology",
+  "claim": "Everyone in Namibia is online now.",
+  "question": "Out of 100 people in Namibia, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.9,
+  "why": "64.9% in Namibia in 2024 (official estimate, International Telecommunication Union). In 2014: 14.8%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 64.87460327. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Namibia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 64.87460327
+ },
+ {
+  "id": "wb-life-expectancy-nam",
+  "category": "Health",
+  "claim": "People in Namibia don’t live long.",
+  "question": "How many years can a baby born in Namibia in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 67.5,
+  "why": "67.5 years in Namibia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 59.3. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 67.516. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Namibia in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 67.516
+ },
+ {
+  "id": "wb-migrants-nam",
+  "category": "Migration",
+  "claim": "Namibia is full of people born somewhere else now.",
+  "question": "What share of people living in Namibia were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8% in Namibia in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Namibia at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-nam",
+  "category": "Wealth",
+  "claim": "Almost everyone in Namibia lives in extreme poverty.",
+  "question": "Out of 100 people in Namibia, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2015)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.9,
+  "why": "22.9% in Namibia in 2015 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2015: 13.4%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SI.POV.DDAY?format=json&date=2015"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Population of Namibia, from household surveys, 2015",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-nam",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Namibia.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Namibia (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 65.9,
+  "why": "65.9 births per 1,000 women aged 15–19 in Namibia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 77.0. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 65.946. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Namibia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 65.946
+ },
+ {
+  "id": "wb-unemployment-nam",
+  "category": "Work",
+  "claim": "Nobody in Namibia can find a job.",
+  "question": "Out of 100 people in Namibia’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.3,
+  "why": "19.3% in Namibia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 20.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 19.291. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Namibia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 19.291
+ },
+ {
+  "id": "wb-urban-nam",
+  "category": "Cities",
+  "claim": "Most people in Namibia still live in villages.",
+  "question": "Out of 100 people in Namibia, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.9,
+  "why": "50.9% in Namibia in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 45.5%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 50.8666984399326. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Namibia, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 50.8666984399326
+ },
+ {
+  "id": "wb-women-parliament-nam",
+  "category": "Politics",
+  "claim": "Namibia’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Namibia’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.3,
+  "why": "42.3% in Namibia in 2025 (official records, Inter-Parliamentary Union). In 2015: 41.3%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 42.3076923076923. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Namibia’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 42.3076923076923
+ },
+ {
+  "id": "wb-women-work-nam",
+  "category": "Work",
+  "claim": "Women in Namibia don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Namibia, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.9,
+  "why": "54.9% in Namibia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 56.4%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 54.918. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=NA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/NAM/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Namibia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Namibia",
+   "iso3": "NAM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 54.918
+ }
+]

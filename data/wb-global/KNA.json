@@ -1,0 +1,265 @@
+[
+ {
+  "id": "wb-fertility-kna",
+  "category": "Fertility",
+  "claim": "Nobody in St. Kitts and Nevis is having kids anymore.",
+  "question": "How many children would the average woman in St. Kitts and Nevis have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in St. Kitts and Nevis in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.7. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.526. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in St. Kitts and Nevis; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.526
+ },
+ {
+  "id": "wb-homicide-kna",
+  "category": "Safety",
+  "claim": "St. Kitts and Nevis is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in St. Kitts and Nevis (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 64.2,
+  "why": "64.2 homicides per 100,000 people in St. Kitts and Nevis in 2023 (official records, UN Office on Drugs and Crime). World in 2023: 5.2. Figures shown to one decimal; the exact published value is 64.1601437187219. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of St. Kitts and Nevis, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 64.1601437187219
+ },
+ {
+  "id": "wb-internet-kna",
+  "category": "Technology",
+  "claim": "Everyone in St. Kitts and Nevis is online now.",
+  "question": "Out of 100 people in St. Kitts and Nevis, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 76.9,
+  "why": "76.9% in St. Kitts and Nevis in 2024 (official estimate, International Telecommunication Union). In 2014: 65.4%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 76.88400269. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of St. Kitts and Nevis, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 76.88400269
+ },
+ {
+  "id": "wb-life-expectancy-kna",
+  "category": "Health",
+  "claim": "People in St. Kitts and Nevis don’t live long.",
+  "question": "How many years can a baby born in St. Kitts and Nevis in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 72.3,
+  "why": "72.3 years in St. Kitts and Nevis in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 71.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 72.281. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in St. Kitts and Nevis in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 72.281
+ },
+ {
+  "id": "wb-migrants-kna",
+  "category": "Migration",
+  "claim": "St. Kitts and Nevis is full of people born somewhere else now.",
+  "question": "What share of people living in St. Kitts and Nevis were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17,
+  "why": "17.0% in St. Kitts and Nevis in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of St. Kitts and Nevis at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-kna",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in St. Kitts and Nevis.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in St. Kitts and Nevis (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 36.4,
+  "why": "36.4 births per 1,000 women aged 15–19 in St. Kitts and Nevis in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 40.8. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 36.413. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in St. Kitts and Nevis, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 36.413
+ },
+ {
+  "id": "wb-urban-kna",
+  "category": "Cities",
+  "claim": "Most people in St. Kitts and Nevis still live in villages.",
+  "question": "Out of 100 people in St. Kitts and Nevis, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.9,
+  "why": "31.9% in St. Kitts and Nevis in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 31.3%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 31.8987713138283. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of St. Kitts and Nevis, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 31.8987713138283
+ },
+ {
+  "id": "wb-women-parliament-kna",
+  "category": "Politics",
+  "claim": "St. Kitts and Nevis’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in St. Kitts and Nevis’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.3,
+  "why": "31.3% in St. Kitts and Nevis in 2025 (official records, Inter-Parliamentary Union). In 2015: 13.3%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 31.25. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=KN",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KNA/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of St. Kitts and Nevis’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "St. Kitts and Nevis",
+   "iso3": "KNA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 31.25
+ }
+]

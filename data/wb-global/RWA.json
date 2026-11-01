@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-rwa",
+  "category": "Fertility",
+  "claim": "Nobody in Rwanda is having kids anymore.",
+  "question": "How many children would the average woman in Rwanda have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Rwanda in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 4.1. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 3.645. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Rwanda; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.645
+ },
+ {
+  "id": "wb-homicide-rwa",
+  "category": "Safety",
+  "claim": "Rwanda is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Rwanda (2020)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 homicides per 100,000 people in Rwanda in 2020 (official records, UN Office on Drugs and Crime). In 2010: 2.8. World in 2020: 5.3. Figures shown to one decimal; the exact published value is 3.61247427164444. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/VC.IHR.PSRC.P5?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Total population of Rwanda, 2020",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.61247427164444
+ },
+ {
+  "id": "wb-inequality-rwa",
+  "category": "Wealth",
+  "claim": "Rwanda is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Rwanda’s Gini index (2023)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 39.4,
+  "why": "39.4 Gini index in Rwanda in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 45.1. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SI.POV.GINI?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Households in Rwanda, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-rwa",
+  "category": "Technology",
+  "claim": "Everyone in Rwanda is online now.",
+  "question": "Out of 100 people in Rwanda, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.7,
+  "why": "31.7% in Rwanda in 2024 (official estimate, International Telecommunication Union). In 2014: 10.6%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 31.70330048. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Rwanda, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 31.70330048
+ },
+ {
+  "id": "wb-life-expectancy-rwa",
+  "category": "Health",
+  "claim": "People in Rwanda don’t live long.",
+  "question": "How many years can a baby born in Rwanda in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 68,
+  "why": "68.0 years in Rwanda in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 65.1. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 68.017. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Rwanda in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 68.017
+ },
+ {
+  "id": "wb-migrants-rwa",
+  "category": "Migration",
+  "claim": "Rwanda is full of people born somewhere else now.",
+  "question": "What share of people living in Rwanda were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6% in Rwanda in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Rwanda at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-rwa",
+  "category": "Wealth",
+  "claim": "Almost everyone in Rwanda lives in extreme poverty.",
+  "question": "Out of 100 people in Rwanda, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2023)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 38.6,
+  "why": "38.6% in Rwanda in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 65.2%. World in 2023: 10.5%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SI.POV.DDAY?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Population of Rwanda, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-rwa",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Rwanda.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Rwanda (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 30.6,
+  "why": "30.6 births per 1,000 women aged 15–19 in Rwanda in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 39.8. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 30.587. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Rwanda, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 30.587
+ },
+ {
+  "id": "wb-unemployment-rwa",
+  "category": "Work",
+  "claim": "Nobody in Rwanda can find a job.",
+  "question": "Out of 100 people in Rwanda’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.4,
+  "why": "11.4% in Rwanda in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 11.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 11.363. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Rwanda, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 11.363
+ },
+ {
+  "id": "wb-urban-rwa",
+  "category": "Cities",
+  "claim": "Most people in Rwanda still live in villages.",
+  "question": "Out of 100 people in Rwanda, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 30.9,
+  "why": "30.9% in Rwanda in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 18.2%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 30.9133840928162. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Rwanda, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 30.9133840928162
+ },
+ {
+  "id": "wb-women-parliament-rwa",
+  "category": "Politics",
+  "claim": "Rwanda’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Rwanda’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.8,
+  "why": "63.8% in Rwanda in 2025 (official records, Inter-Parliamentary Union). In 2015: 63.8%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 63.75. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Rwanda’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 63.75
+ },
+ {
+  "id": "wb-women-work-rwa",
+  "category": "Work",
+  "claim": "Women in Rwanda don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Rwanda, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.3,
+  "why": "57.3% in Rwanda in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 54.5%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 57.304. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=RW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/RWA/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Rwanda, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Rwanda",
+   "iso3": "RWA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 57.304
+ }
+]

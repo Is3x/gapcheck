@@ -30,6 +30,8 @@ function verdictFor(e){
   return {t:"Fully swayed by the feed.", good:false};
 }
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+var KIND_LABELS = {survey: 'Survey data', estimate: 'Official estimate', record: 'Official records'};
+function kindLabel(q){ return KIND_LABELS[q.dataKind] || 'Survey data'; }
 function withUnit(v, q){ return fmt(v, q.step) + (q.unit === '%' ? '%' : ' ' + q.unit); }
 function scrollToEl(el){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'}); }
 // Data files are cached by browsers (see _headers), so every request carries the app version from this
@@ -198,7 +200,8 @@ function introPost(){
 
 // The Feed's posts lead with a picture: the claim as a bold quote card, coloured by topic.
 // Each passes 7:1 contrast with the card text (#FAFAF7). tests/release.test.mjs checks every category in the data has one.
-var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C', Gender:'#5E3A6E', 'Family planning':'#6A4A12', Education:'#22577A', Nigeria:'#1B2823'};
+var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C', Gender:'#5E3A6E', 'Family planning':'#6A4A12', Education:'#22577A', Nigeria:'#1B2823',
+  Migration:'#33415C', Work:'#5C3D1E', Politics:'#6B2D45', Safety:'#3A3D44', Wealth:'#28503A', Health:'#1C5560', Technology:'#363C78', Cities:'#4A4E33'};
 function claimCard(q){
   return '<div class="claimcard" style="--cc:' + (CARD_COLOURS[q.category] || '#1B2823') + '">' +
     '<span class="cc-mark" aria-hidden="true">“</span>' +
@@ -258,7 +261,7 @@ function revealHtml(q, n){
   }
 
   return post({who:'gc', id:'r' + n, cls:'reply', badge:'✓ Checked',
-    meta:'#' + esc(q.category) + ' · ' + (q.dataKind === 'estimate' ? 'Official estimate' : 'Survey data'), focusable:true, content:
+    meta:'#' + esc(q.category) + ' · ' + kindLabel(q), focusable:true, content:
     '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + (diff === 0 ? 'Exactly right.' : diffTxt + ' off.') + '</em></div>' +
     // The drawn chart shows first; prepareImages() swaps in the result image once it's rendered.
     '<div class="media resultimg" id="res' + n + '">' + compare + '</div>' +
@@ -358,7 +361,7 @@ function cardFor(n){
     guess: a.guess, actual: q.actual, crowd: q.crowd,
     guessTxt: fmt(a.guess, q.step), actualTxt: fmt(q.actual, q.step), crowdTxt: q.crowd != null ? fmt(q.crowd, q.step) : '',
     verdict: v.t, diff: diff === 0 ? 'Exactly right.' : diffTxt + ' off.', good: v.good,
-    source: q.sourceName, kind: q.dataKind === 'estimate' ? 'Official estimate' : 'Survey data'
+    source: q.sourceName, kind: kindLabel(q)
   };
 }
 
@@ -712,9 +715,9 @@ tabsEl.addEventListener('click', onAction);
 window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {passive: true});
 
 function renderFoot(){
-  var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Survey data generated ' + esc(p.manifest.generated) + '.</li>'; }).join('');
+  var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Data fetched ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.8 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.9 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +

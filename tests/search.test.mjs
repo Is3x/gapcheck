@@ -22,6 +22,21 @@ const cases = [
   ['Immigrants are taking over', 'topic', id => id === 'intl-immigrant-population-share'],
   ['Our parents are pressuring us to marry', 'topic', id => id === 'us-young-adults-no-parental-marriage-pressure'],
 ];
+// World Bank pack (official estimates and records)
+cases.push(
+  ['The murder rate in Jamaica is insane', 'match', id => id === 'wb-homicide-jam'],
+  ['Koreans arent having babies anymore', 'match', id => id === 'wb-fertility-kor'],
+  ['Britain is full of foreigners', 'match', id => id === 'wb-migrants-gbr'],
+  ['Immigrants are taking over Germany', 'match', id => id === 'wb-migrants-deu'],
+  ['Nobody in Spain can find a job', 'match', id => id === 'wb-unemployment-esp'],
+  ['Nigeria parliament has no women', 'match', id => id === 'wb-women-parliament-nga'],
+);
+test('ask: a survey figure beats a modelled estimate of the same measure and place', () => {
+  const r = ask('Women in Kenya have lots of kids');
+  assert.ok(/^dhs-tfr-ke/.test(r.results[0].id), r.results.map(e => e.id).join(','));
+  assert.ok(!r.results.some(e => e.id === 'wb-fertility-ken'), 'UN estimate should give way to the DHS survey');
+});
+
 for (const [q, mode, first] of cases) {
   test('ask: ' + q, () => {
     const r = ask(q);

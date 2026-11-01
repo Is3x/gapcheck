@@ -1,0 +1,362 @@
+[
+ {
+  "id": "wb-fertility-gmb",
+  "category": "Fertility",
+  "claim": "Nobody in Gambia is having kids anymore.",
+  "question": "How many children would the average woman in Gambia have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Gambia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 5.2. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 3.907. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Gambia; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.907
+ },
+ {
+  "id": "wb-inequality-gmb",
+  "category": "Wealth",
+  "claim": "Gambia is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Gambia’s Gini index (2020)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 38.8,
+  "why": "38.8 Gini index in Gambia in 2020 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2010: 43.6. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SI.POV.GINI?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Households in Gambia, from household surveys, 2020",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-gmb",
+  "category": "Technology",
+  "claim": "Everyone in Gambia is online now.",
+  "question": "Out of 100 people in Gambia, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.5,
+  "why": "49.5% in Gambia in 2024 (official estimate, International Telecommunication Union). In 2014: 15.6%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 49.49430084. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Gambia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 49.49430084
+ },
+ {
+  "id": "wb-life-expectancy-gmb",
+  "category": "Health",
+  "claim": "People in Gambia don’t live long.",
+  "question": "How many years can a baby born in Gambia in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 66.1,
+  "why": "66.1 years in Gambia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 62.6. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 66.057. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Gambia in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 66.057
+ },
+ {
+  "id": "wb-migrants-gmb",
+  "category": "Migration",
+  "claim": "Gambia is full of people born somewhere else now.",
+  "question": "What share of people living in Gambia were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in Gambia in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Gambia at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-gmb",
+  "category": "Wealth",
+  "claim": "Almost everyone in Gambia lives in extreme poverty.",
+  "question": "Out of 100 people in Gambia, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2020)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0% in Gambia in 2020 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2010: 34.2%. World in 2020: 11.4%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SI.POV.DDAY?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Population of Gambia, from household surveys, 2020",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-gmb",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Gambia.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Gambia (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 56.1,
+  "why": "56.1 births per 1,000 women aged 15–19 in Gambia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 81.7. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 56.138. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Gambia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 56.138
+ },
+ {
+  "id": "wb-unemployment-gmb",
+  "category": "Work",
+  "claim": "Nobody in Gambia can find a job.",
+  "question": "Out of 100 people in Gambia’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.5,
+  "why": "6.5% in Gambia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 7.2%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 6.521. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Gambia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 6.521
+ },
+ {
+  "id": "wb-urban-gmb",
+  "category": "Cities",
+  "claim": "Most people in Gambia still live in villages.",
+  "question": "Out of 100 people in Gambia, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65,
+  "why": "65.0% in Gambia in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 59.2%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 64.9884861325581. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Gambia, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 64.9884861325581
+ },
+ {
+  "id": "wb-women-parliament-gmb",
+  "category": "Politics",
+  "claim": "Gambia’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Gambia’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.6,
+  "why": "8.6% in Gambia in 2025 (official records, Inter-Parliamentary Union). In 2015: 9.4%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 8.62068965517241. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Gambia’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 8.62068965517241
+ },
+ {
+  "id": "wb-women-work-gmb",
+  "category": "Work",
+  "claim": "Women in Gambia don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Gambia, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.5,
+  "why": "45.5% in Gambia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 44.5%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 45.459. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=GM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GMB/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Gambia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Gambia",
+   "iso3": "GMB",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 45.459
+ }
+]

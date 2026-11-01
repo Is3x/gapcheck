@@ -1,0 +1,231 @@
+[
+ {
+  "id": "wb-fertility-bmu",
+  "category": "Fertility",
+  "claim": "Nobody in Bermuda is having kids anymore.",
+  "question": "How many children would the average woman in Bermuda have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.4,
+  "why": "1.4 children per woman in Bermuda in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.4. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.405. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Bermuda; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.405
+ },
+ {
+  "id": "wb-homicide-bmu",
+  "category": "Safety",
+  "claim": "Bermuda is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Bermuda (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2 homicides per 100,000 people in Bermuda in 2023 (official records, UN Office on Drugs and Crime). In 2013: 7.9. World in 2023: 5.2. Figures shown to one decimal; the exact published value is 6.18257133141674. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of Bermuda, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 6.18257133141674
+ },
+ {
+  "id": "wb-internet-bmu",
+  "category": "Technology",
+  "claim": "Everyone in Bermuda is online now.",
+  "question": "Out of 100 people in Bermuda, how many used the internet in the last three months (2017)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 98.4,
+  "why": "98.4% in Bermuda in 2017 (official estimate, International Telecommunication Union). In 2007: 74.4%. World in 2017: 46.3%. Figures shown to one decimal; the exact published value is 98.37. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/IT.NET.USER.ZS?format=json&date=2017"
+   }
+  ],
+  "surveyYear": "2017",
+  "population": "Total population of Bermuda, 2017",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2017,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 98.37
+ },
+ {
+  "id": "wb-life-expectancy-bmu",
+  "category": "Health",
+  "claim": "People in Bermuda don’t live long.",
+  "question": "How many years can a baby born in Bermuda in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 82.5,
+  "why": "82.5 years in Bermuda in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 80.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 82.49. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Bermuda in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 82.49
+ },
+ {
+  "id": "wb-migrants-bmu",
+  "category": "Migration",
+  "claim": "Bermuda is full of people born somewhere else now.",
+  "question": "What share of people living in Bermuda were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.2,
+  "why": "31.2% in Bermuda in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Bermuda at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-bmu",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Bermuda.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Bermuda (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 births per 1,000 women aged 15–19 in Bermuda in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 6.9. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 1.527. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Bermuda, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.527
+ },
+ {
+  "id": "wb-urban-bmu",
+  "category": "Cities",
+  "claim": "Most people in Bermuda still live in villages.",
+  "question": "Out of 100 people in Bermuda, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 100,
+  "why": "100.0% in Bermuda in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 100.0%. World in 2025: 57.8%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BMU/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Bermuda, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Bermuda",
+   "iso3": "BMU",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ }
+]

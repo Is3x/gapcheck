@@ -16,7 +16,7 @@ The feed is image-led, like a real timeline: every thread opens with a picture, 
 2. **Gapcheck** replies with the survey question and a slider. A generated visual (a 100-dot grid for percentages, a row of ten figures for fertility rates) fills in as you drag.
 3. When you lock in your guess, **Gapcheck** posts the check, led by a result image: **the gap line**, the question's full scale as a number line with *You* and *Reality* as dots, the band between them labelled "The gap", and the crowd's average guess as a third dot where the source measured one, followed by the verdict, explanation, source links and share buttons. The image is rendered on the spot from the data; until it's ready (or if the browser can't draw it) the same comparison shows as an SVG chart.
 
-The feed is endless. Tabs along the top pick where posts come from: **For you** (the Featured posts first, then generated ones), **Featured** (the hand-written questions) or a generated pack such as **Family & society**. More threads load as you scroll, each from a randomly chosen country so one country doesn't dominate. The top bar shows how many you've checked and your running average, and every ten checks a score card appears with a share line. Each check is labelled **Survey data** or **Official estimate** (see `dataKind`).
+The feed is endless. Tabs along the top pick where posts come from: **For you** (the Featured posts first, then generated ones), **Featured** (the hand-written questions) or a generated pack such as **Family & society** (DHS) or **World** (World Bank). More threads load as you scroll, each from a randomly chosen country so one country doesn't dominate. The top bar shows how many you've checked and your running average, and every ten checks a score card appears with a share line. Each check is labelled **Survey data**, **Official estimate** or **Official records** (see `dataKind`).
 
 Every check can be shared as media, made from the data in the browser by `share.js`:
 
@@ -46,7 +46,9 @@ These are non-negotiable.
 
 The same standard covers numbers in the `why` text, not just `actual` and `crowd`.
 
-**Amendment to rule 3 (decided 2026-11-01):** official modelled estimates from a primary statistical body (e.g. UN Population Division, World Bank, IOM/UN DESA migrant stock) may ship alongside survey-measured figures, as long as each question is labelled with `dataKind` (`"survey"` or `"estimate"`) and never mixes the two for its main figure. Rules 1 and 2 apply to both unchanged.
+**Amendment to rule 3 (decided 2026-11-01):** official modelled estimates from a primary statistical body (e.g. UN Population Division, World Bank, IOM/UN DESA migrant stock) may ship alongside survey-measured figures, as long as each question is labelled with `dataKind` (`"survey"`, `"estimate"`, or `"record"` for counts from official registers such as parliament seats or recorded homicides) and never mixes kinds for its main figure. Rules 1 and 2 apply to all of them unchanged.
+
+**Display precision (decided 2026-11-01):** figures published with more decimals than are readable (the World Bank API gives values like 4.21348314606742) are shown to one decimal using standard rounding. The exact published value is kept in `actualExact`, disclosed in the explanation, and the validator checks the shown value is that exact value correctly rounded, never nudged.
 
 ## Engineering rules
 
@@ -70,7 +72,8 @@ scripts/validate.js            schema check for every question in every pack (np
 scripts/ingest/dhs.mjs         builds the DHS pack from the DHS Program API (npm run ingest:dhs)
 scripts/ingest/dhs-templates.json  hand-reviewed question templates for that pack
 scripts/ingest/lib.mjs         shared ingest helpers (fetching, cleaning, dedupe, diffing)
-scripts/recheck-dhs.mjs        re-fetches a random sample and compares (npm run recheck:dhs)
+scripts/recheck.mjs            re-fetches a random sample from every pack's source API and compares (npm run recheck)
+scripts/ingest/worldbank.mjs   builds the World pack from the World Bank API (npm run ingest:wb)
 scripts/check-links.mjs        checks every source link still works (npm run check:links)
 search.js                      Ask Gapcheck matching (browser + Node)
 scripts/build-index.mjs        builds data/search-index.json (npm run build:index)
@@ -88,7 +91,7 @@ wrangler.toml                  Cloudflare project + database binding
 
 ## Run locally
 
-Asset links in `index.html` carry the version (`app.js?v=0.8.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
+Asset links in `index.html` carry the version (`app.js?v=0.9.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
 
 
 `app.js` loads `data/packs.json`, `questions.json` and the pack files with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:
@@ -142,7 +145,7 @@ Everything needs Node 18 or later and installs no dependencies. Every script exi
 |---|---|---|
 | `npm test` | Unit tests for the ingest helpers, Ask Gapcheck matching, the validator's own rules (each rule is tested to fail on a bad example), release consistency (asset versions, footer version, a card colour for every category), then the validator over the whole bank and a check that the search index is up to date | no |
 | `npm run test:browser` | The real site in headless Chrome at phone width (light) and desktop width (dark): feed, tabs, answering, running score and score card, result images, image share, video recording, generated pack, labels, no horizontal overflow, no console errors, and the error screen when a fetch fails. Needs Chrome or Chromium (`CHROME_PATH` to point at one). | no |
-| `npm run recheck:dhs` | Re-fetches a random sample of generated figures from the live DHS API and compares | yes |
+| `npm run recheck` | Re-fetches a random sample of generated figures from every pack's live source API (DHS, World Bank) and compares, at full precision | yes |
 | `npm run check:links` | Every distinct source page/report link, plus a sample of API links, still loads | yes |
 
 CI runs `npm test` and `npm run test:browser` on every push. Every Monday (and on demand from the Actions tab) it runs the recheck and the link check; a red run there means a source revised a figure or a link broke, which needs a re-ingest or a source update, not a code fix.
@@ -163,7 +166,7 @@ Hand-writing is how Featured questions are made. Everything else is generated fr
 2. **The ingest script** fetches every value for those indicators, fills the templates and writes one file per country plus a manifest. Every number in the generated `why` text comes from the same source and survey: the national figure, the previous survey, the highest and lowest region, and a paired indicator where the template names one. Each question records its `provenance` (indicator, survey and record IDs) and links both the survey's report and the exact API query. The script exits `1` and writes nothing if any value is out of range, two records for the same place disagree, a claim would contain a digit, a placeholder can't be filled, or **an indicator's official definition no longer matches the one quoted in the template** (the wording then needs a human re-review). It exits `2` on any network or HTTP failure.
    Before writing, it compares the new build with the pack on disk and prints what changed (questions added and removed, every value that changed, countries that disappeared). It **refuses to write if the pack shrank by more than 10%**, since a partial API outage can return a normal response with fewer rows; pass `--allow-shrink` only when the shrink is expected. Output is sorted by id so diffs stay readable.
 3. **`npm run validate`** checks every generated question like a hand-written one.
-4. **`npm run recheck:dhs`** re-fetches a random sample (default 50) from the live API and fails on any mismatch. Run it before committing regenerated data. CI also runs it weekly.
+4. **`npm run recheck`** re-fetches a random sample (default 50) across every generated pack from its live source API and fails on any mismatch. Run it before committing regenerated data. CI also runs it weekly.
 
 ### DHS: Family & society
 
@@ -182,7 +185,7 @@ The pack id stays `dhs-marriage-fertility` (it's in every question id and file p
 npm run ingest:dhs        # fetch + rebuild data/dhs-marriage-fertility (add -- --dry to only print counts)
 npm run build:index       # rebuild the Ask Gapcheck search index (npm test fails if it's stale)
 npm run validate
-npm run recheck:dhs       # or: npm run recheck:dhs -- 200
+npm run recheck           # or: npm run recheck -- 200
 ```
 
 To add a template, add an entry to `dhs-templates.json` using an indicator ID from `https://api.dhsprogram.com/rest/dhs/indicators`, copy its `Definition` verbatim into `definition` (ingest fails if it doesn't match), and write question wording that doesn't go beyond it. Things the DHS data has taught us to check:
@@ -192,6 +195,23 @@ To add a template, add an entry to `dhs-templates.json` using an indicator ID fr
 - **Ranges:** pick `min`/`max` from the real data; ingest fails if any value falls outside.
 - **Search words:** add an entry for the template key in `scripts/search-synonyms.json` (`build:index` fails without one).
 - **New categories** need a card colour in `CARD_COLOURS` in `app.js` (with at least 7:1 contrast against the card text); `npm test` fails otherwise.
+
+### World Bank: World
+
+Built from the [World Bank World Development Indicators API](https://api.worldbank.org/v2/) (licensed CC BY 4.0; the citation is in the manifest and footer). Twelve templates in `scripts/ingest/worldbank-templates.json`, filled for every economy's latest value from 2015 onwards (about 217 economies, 2,300+ checks): migrant share, fertility, teen births, women in the labour force, women in parliament, homicide rate, extreme poverty ($3.00 a day, 2021 prices), inequality (Gini), life expectancy, unemployment, internet use, urbanisation.
+
+- The World Bank compiles these from other bodies; every check credits the original one (UN Population Division, ILO, Inter-Parliamentary Union, UNODC, ITU, or the World Bank's own household-survey platform). Ingest fails if an indicator's definition (first sentence of its source note, quoted verbatim) or its original source changes.
+- Labels follow the source: modelled estimates (UN, ILO, ITU) are `estimate` and say *"national surveys can give different figures"*; parliament seats and homicides are `record`; poverty and inequality come from household surveys (`survey`).
+- Explanations add the value ten years earlier and the world figure for the same year, both from the same indicator.
+- Country names follow DHS's where both packs cover a country (e.g. "Congo Democratic Republic", "Turkey"), so search finds both; awkward World Bank names ("Korea, Rep.") are mapped in the template file, and ingest fails if a new one appears.
+- Where a place has both a DHS survey figure and the UN estimate of the same measure (fertility), Ask Gapcheck shows the survey (`templateSameAs` in `search-synonyms.json`).
+
+```sh
+npm run ingest:wb         # fetch + rebuild data/wb-global (add -- --dry to only print counts)
+npm run build:index
+npm run validate
+npm run recheck
+```
 
 ## Add a question
 
@@ -235,7 +255,8 @@ To add a template, add an entry to `dhs-templates.json` using an indicator ID fr
    | `extraSources` | no | Array of `{ "name", "url" }` for any other source the `why` text relies on (e.g. a world average from a second dataset, or a topline with a breakdown the main source doesn't print). Shown as "Also:" links after the main source. |
    | `surveyYear` | yes | Fieldwork year: `"2023"` or `"2023-24"`. This may differ from the publication year in `sourceName`. |
    | `population` | yes | Who was surveyed: country, ages, any sample restrictions. |
-   | `dataKind` | yes | `"survey"` for a figure measured by a survey, `"estimate"` for an official modelled estimate. Shown on every check. |
+   | `dataKind` | yes | `"survey"` for a figure measured by a survey, `"estimate"` for an official modelled estimate, `"record"` for a count from official registers. Shown on every check. |
+   | `actualExact` | no | The exact published value when `actual` is shown rounded to the step's precision. Must round to `actual`. |
    | `provenance` | no | Machine-readable origin (source, indicator, survey and record IDs, fetch date). Generated questions always have it. |
 
 3. Run `npm run validate` and fix anything it reports.

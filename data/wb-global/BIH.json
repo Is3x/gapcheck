@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-bih",
+  "category": "Fertility",
+  "claim": "Nobody in Bosnia and Herzegovina is having kids anymore.",
+  "question": "How many children would the average woman in Bosnia and Herzegovina have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Bosnia and Herzegovina in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.3. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.492. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Bosnia and Herzegovina; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.492
+ },
+ {
+  "id": "wb-homicide-bih",
+  "category": "Safety",
+  "claim": "Bosnia and Herzegovina is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Bosnia and Herzegovina (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2 homicides per 100,000 people in Bosnia and Herzegovina in 2023 (official records, UN Office on Drugs and Crime). In 2013: 1.3. World in 2023: 5.2. Figures shown to one decimal; the exact published value is 1.22446173133237. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of Bosnia and Herzegovina, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.22446173133237
+ },
+ {
+  "id": "wb-inequality-bih",
+  "category": "Wealth",
+  "claim": "Bosnia and Herzegovina is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Bosnia and Herzegovina’s Gini index (2021)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 30.3,
+  "why": "30.3 Gini index in Bosnia and Herzegovina in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2011: 33.3. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SI.POV.GINI?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Households in Bosnia and Herzegovina, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-bih",
+  "category": "Technology",
+  "claim": "Everyone in Bosnia and Herzegovina is online now.",
+  "question": "Out of 100 people in Bosnia and Herzegovina, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 86.1,
+  "why": "86.1% in Bosnia and Herzegovina in 2024 (official estimate, International Telecommunication Union). In 2014: 49.9%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 86.10091103. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Bosnia and Herzegovina, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 86.10091103
+ },
+ {
+  "id": "wb-life-expectancy-bih",
+  "category": "Health",
+  "claim": "People in Bosnia and Herzegovina don’t live long.",
+  "question": "How many years can a baby born in Bosnia and Herzegovina in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 78,
+  "why": "78.0 years in Bosnia and Herzegovina in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 77.1. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 78.044. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Bosnia and Herzegovina in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 78.044
+ },
+ {
+  "id": "wb-migrants-bih",
+  "category": "Migration",
+  "claim": "Bosnia and Herzegovina is full of people born somewhere else now.",
+  "question": "What share of people living in Bosnia and Herzegovina were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.1,
+  "why": "1.1% in Bosnia and Herzegovina in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Bosnia and Herzegovina at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-bih",
+  "category": "Wealth",
+  "claim": "Almost everyone in Bosnia and Herzegovina lives in extreme poverty.",
+  "question": "Out of 100 people in Bosnia and Herzegovina, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.3,
+  "why": "0.3% in Bosnia and Herzegovina in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2011: 0.9%. World in 2021: 11.3%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SI.POV.DDAY?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Population of Bosnia and Herzegovina, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-bih",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Bosnia and Herzegovina.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Bosnia and Herzegovina (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 10.8,
+  "why": "10.8 births per 1,000 women aged 15–19 in Bosnia and Herzegovina in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 10.3. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 10.783. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Bosnia and Herzegovina, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 10.783
+ },
+ {
+  "id": "wb-unemployment-bih",
+  "category": "Work",
+  "claim": "Nobody in Bosnia and Herzegovina can find a job.",
+  "question": "Out of 100 people in Bosnia and Herzegovina’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11,
+  "why": "11.0% in Bosnia and Herzegovina in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 27.7%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 11.037. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Bosnia and Herzegovina, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 11.037
+ },
+ {
+  "id": "wb-urban-bih",
+  "category": "Cities",
+  "claim": "Most people in Bosnia and Herzegovina still live in villages.",
+  "question": "Out of 100 people in Bosnia and Herzegovina, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.7,
+  "why": "52.7% in Bosnia and Herzegovina in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 47.6%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 52.6915440779561. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Bosnia and Herzegovina, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 52.6915440779561
+ },
+ {
+  "id": "wb-women-parliament-bih",
+  "category": "Politics",
+  "claim": "Bosnia and Herzegovina’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Bosnia and Herzegovina’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0% in Bosnia and Herzegovina in 2025 (official records, Inter-Parliamentary Union). In 2015: 21.4%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 19.047619047619. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Bosnia and Herzegovina’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 19.047619047619
+ },
+ {
+  "id": "wb-women-work-bih",
+  "category": "Work",
+  "claim": "Women in Bosnia and Herzegovina don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Bosnia and Herzegovina, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.2,
+  "why": "39.2% in Bosnia and Herzegovina in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 38.8%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 39.241. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=BA",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BIH/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Bosnia and Herzegovina, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Bosnia and Herzegovina",
+   "iso3": "BIH",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 39.241
+ }
+]

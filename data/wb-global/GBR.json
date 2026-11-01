@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-gbr",
+  "category": "Fertility",
+  "claim": "Nobody in United Kingdom is having kids anymore.",
+  "question": "How many children would the average woman in United Kingdom have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in United Kingdom in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.8. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.551. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in United Kingdom; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.551
+ },
+ {
+  "id": "wb-homicide-gbr",
+  "category": "Safety",
+  "claim": "United Kingdom is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in United Kingdom (2021)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 1.1,
+  "why": "1.1 homicides per 100,000 people in United Kingdom in 2021 (official records, UN Office on Drugs and Crime). In 2011: 1.0. World in 2021: 5.5. Figures shown to one decimal; the exact published value is 1.11868407522333. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/VC.IHR.PSRC.P5?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Total population of United Kingdom, 2021",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.11868407522333
+ },
+ {
+  "id": "wb-inequality-gbr",
+  "category": "Wealth",
+  "claim": "United Kingdom is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is United Kingdom’s Gini index (2021)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 32.4,
+  "why": "32.4 Gini index in United Kingdom in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2011: 33.2. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SI.POV.GINI?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Households in United Kingdom, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-gbr",
+  "category": "Technology",
+  "claim": "Everyone in United Kingdom is online now.",
+  "question": "Out of 100 people in United Kingdom, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 95.5,
+  "why": "95.5% in United Kingdom in 2024 (official estimate, International Telecommunication Union). In 2014: 91.6%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 95.4720993. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of United Kingdom, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 95.4720993
+ },
+ {
+  "id": "wb-life-expectancy-gbr",
+  "category": "Health",
+  "claim": "People in United Kingdom don’t live long.",
+  "question": "How many years can a baby born in United Kingdom in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 81.4,
+  "why": "81.4 years in United Kingdom in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 81.3. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 81.3868536585366. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in United Kingdom in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 81.3868536585366
+ },
+ {
+  "id": "wb-migrants-gbr",
+  "category": "Migration",
+  "claim": "United Kingdom is full of people born somewhere else now.",
+  "question": "What share of people living in United Kingdom were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.1,
+  "why": "17.1% in United Kingdom in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of United Kingdom at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-gbr",
+  "category": "Wealth",
+  "claim": "Almost everyone in United Kingdom lives in extreme poverty.",
+  "question": "Out of 100 people in United Kingdom, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.4,
+  "why": "0.4% in United Kingdom in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2011: 0.3%. World in 2021: 11.3%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SI.POV.DDAY?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Population of United Kingdom, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-gbr",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in United Kingdom.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in United Kingdom (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 7.8,
+  "why": "7.8 births per 1,000 women aged 15–19 in United Kingdom in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 15.8. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 7.817. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in United Kingdom, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 7.817
+ },
+ {
+  "id": "wb-unemployment-gbr",
+  "category": "Work",
+  "claim": "Nobody in United Kingdom can find a job.",
+  "question": "Out of 100 people in United Kingdom’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7% in United Kingdom in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 5.6%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 4.746. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of United Kingdom, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 4.746
+ },
+ {
+  "id": "wb-urban-gbr",
+  "category": "Cities",
+  "claim": "Most people in United Kingdom still live in villages.",
+  "question": "Out of 100 people in United Kingdom, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 83.3,
+  "why": "83.3% in United Kingdom in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 81.8%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 83.323608078271. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of United Kingdom, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 83.323608078271
+ },
+ {
+  "id": "wb-women-parliament-gbr",
+  "category": "Politics",
+  "claim": "United Kingdom’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in United Kingdom’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.5,
+  "why": "40.5% in United Kingdom in 2025 (official records, Inter-Parliamentary Union). In 2015: 29.4%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 40.4615384615385. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of United Kingdom’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 40.4615384615385
+ },
+ {
+  "id": "wb-women-work-gbr",
+  "category": "Work",
+  "claim": "Women in United Kingdom don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in United Kingdom, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.3,
+  "why": "57.3% in United Kingdom in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 56.7%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 57.333. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=GB",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GBR/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in United Kingdom, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "United Kingdom",
+   "iso3": "GBR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 57.333
+ }
+]

@@ -1,0 +1,166 @@
+[
+ {
+  "id": "wb-fertility-mnp",
+  "category": "Fertility",
+  "claim": "Nobody in Northern Mariana Islands is having kids anymore.",
+  "question": "How many children would the average woman in Northern Mariana Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3 children per woman in Northern Mariana Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 3.4. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 2.324. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=MP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MNP/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Northern Mariana Islands; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Northern Mariana Islands",
+   "iso3": "MNP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.324
+ },
+ {
+  "id": "wb-life-expectancy-mnp",
+  "category": "Health",
+  "claim": "People in Northern Mariana Islands don’t live long.",
+  "question": "How many years can a baby born in Northern Mariana Islands in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 78.9,
+  "why": "78.9 years in Northern Mariana Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 77.4. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 78.947. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MNP/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Northern Mariana Islands in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Northern Mariana Islands",
+   "iso3": "MNP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 78.947
+ },
+ {
+  "id": "wb-migrants-mnp",
+  "category": "Migration",
+  "claim": "Northern Mariana Islands is full of people born somewhere else now.",
+  "question": "What share of people living in Northern Mariana Islands were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.7,
+  "why": "49.7% in Northern Mariana Islands in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=MP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MNP/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Northern Mariana Islands at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Northern Mariana Islands",
+   "iso3": "MNP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-mnp",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Northern Mariana Islands.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Northern Mariana Islands (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 25.3,
+  "why": "25.3 births per 1,000 women aged 15–19 in Northern Mariana Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 40.2. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 25.313. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=MP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MNP/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Northern Mariana Islands, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Northern Mariana Islands",
+   "iso3": "MNP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 25.313
+ },
+ {
+  "id": "wb-urban-mnp",
+  "category": "Cities",
+  "claim": "Most people in Northern Mariana Islands still live in villages.",
+  "question": "Out of 100 people in Northern Mariana Islands, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 92.2,
+  "why": "92.2% in Northern Mariana Islands in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 91.3%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 92.1765383642716. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MP",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MNP/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Northern Mariana Islands, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Northern Mariana Islands",
+   "iso3": "MNP",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 92.1765383642716
+ }
+]

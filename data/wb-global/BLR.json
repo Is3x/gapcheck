@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-blr",
+  "category": "Fertility",
+  "claim": "Nobody in Belarus is having kids anymore.",
+  "question": "How many children would the average woman in Belarus have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2 children per woman in Belarus in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.7. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.217. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Belarus; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.217
+ },
+ {
+  "id": "wb-homicide-blr",
+  "category": "Safety",
+  "claim": "Belarus is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Belarus (2019)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 homicides per 100,000 people in Belarus in 2019 (official records, UN Office on Drugs and Crime). In 2009: 5.1. World in 2019: 5.4. Figures shown to one decimal; the exact published value is 2.38463165310244. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/VC.IHR.PSRC.P5?format=json&date=2019"
+   }
+  ],
+  "surveyYear": "2019",
+  "population": "Total population of Belarus, 2019",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2019,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.38463165310244
+ },
+ {
+  "id": "wb-inequality-blr",
+  "category": "Wealth",
+  "claim": "Belarus is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Belarus’s Gini index (2020)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 24.4,
+  "why": "24.4 Gini index in Belarus in 2020 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2010: 28.6. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SI.POV.GINI?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Households in Belarus, from household surveys, 2020",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-blr",
+  "category": "Technology",
+  "claim": "Everyone in Belarus is online now.",
+  "question": "Out of 100 people in Belarus, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 94.3,
+  "why": "94.3% in Belarus in 2024 (official estimate, International Telecommunication Union). In 2014: 59.0%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 94.26182128. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Belarus, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 94.26182128
+ },
+ {
+  "id": "wb-life-expectancy-blr",
+  "category": "Health",
+  "claim": "People in Belarus don’t live long.",
+  "question": "How many years can a baby born in Belarus in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 74.4,
+  "why": "74.4 years in Belarus in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 73.0. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 74.3653414634147. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Belarus in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 74.3653414634147
+ },
+ {
+  "id": "wb-migrants-blr",
+  "category": "Migration",
+  "claim": "Belarus is full of people born somewhere else now.",
+  "question": "What share of people living in Belarus were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.6,
+  "why": "11.6% in Belarus in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Belarus at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-blr",
+  "category": "Wealth",
+  "claim": "Almost everyone in Belarus lives in extreme poverty.",
+  "question": "Out of 100 people in Belarus, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2020)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0,
+  "why": "0.0% in Belarus in 2020 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2010: 0.2%. World in 2020: 11.4%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SI.POV.DDAY?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Population of Belarus, from household surveys, 2020",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-blr",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Belarus.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Belarus (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 8.2,
+  "why": "8.2 births per 1,000 women aged 15–19 in Belarus in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 21.1. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 8.171. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Belarus, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 8.171
+ },
+ {
+  "id": "wb-unemployment-blr",
+  "category": "Work",
+  "claim": "Nobody in Belarus can find a job.",
+  "question": "Out of 100 people in Belarus’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4% in Belarus in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 5.9%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 3.38. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Belarus, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.38
+ },
+ {
+  "id": "wb-urban-blr",
+  "category": "Cities",
+  "claim": "Most people in Belarus still live in villages.",
+  "question": "Out of 100 people in Belarus, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 79.5,
+  "why": "79.5% in Belarus in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 76.6%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 79.4945820380127. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Belarus, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 79.4945820380127
+ },
+ {
+  "id": "wb-women-parliament-blr",
+  "category": "Politics",
+  "claim": "Belarus’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Belarus’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.9,
+  "why": "33.9% in Belarus in 2025 (official records, Inter-Parliamentary Union). In 2015: 27.3%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 33.9449541284404. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Belarus’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 33.9449541284404
+ },
+ {
+  "id": "wb-women-work-blr",
+  "category": "Work",
+  "claim": "Women in Belarus don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Belarus, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.8,
+  "why": "56.8% in Belarus in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 58.7%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 56.769. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=BY",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BLR/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Belarus, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Belarus",
+   "iso3": "BLR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 56.769
+ }
+]

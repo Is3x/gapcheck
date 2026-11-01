@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-fra",
+  "category": "Fertility",
+  "claim": "Nobody in France is having kids anymore.",
+  "question": "How many children would the average woman in France have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6 children per woman in France in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.0. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.61. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in France; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.61
+ },
+ {
+  "id": "wb-homicide-fra",
+  "category": "Safety",
+  "claim": "France is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in France (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3 homicides per 100,000 people in France in 2023 (official records, UN Office on Drugs and Crime). In 2013: 1.2. World in 2023: 5.2. Figures shown to one decimal; the exact published value is 1.33506280409367. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of France, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.33506280409367
+ },
+ {
+  "id": "wb-inequality-fra",
+  "category": "Wealth",
+  "claim": "France is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is France’s Gini index (2023)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 31.8,
+  "why": "31.8 Gini index in France in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 32.5. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SI.POV.GINI?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Households in France, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-fra",
+  "category": "Technology",
+  "claim": "Everyone in France is online now.",
+  "question": "Out of 100 people in France, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 88.7,
+  "why": "88.7% in France in 2024 (official estimate, International Telecommunication Union). In 2014: 83.8%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 88.65381638. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of France, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 88.65381638
+ },
+ {
+  "id": "wb-life-expectancy-fra",
+  "category": "Health",
+  "claim": "People in France don’t live long.",
+  "question": "How many years can a baby born in France in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 83,
+  "why": "83.0 years in France in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 82.7. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 82.9804878048781. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in France in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 82.9804878048781
+ },
+ {
+  "id": "wb-migrants-fra",
+  "category": "Migration",
+  "claim": "France is full of people born somewhere else now.",
+  "question": "What share of people living in France were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in France in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of France at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-fra",
+  "category": "Wealth",
+  "claim": "Almost everyone in France lives in extreme poverty.",
+  "question": "Out of 100 people in France, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2023)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.1,
+  "why": "0.1% in France in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 0.1%. World in 2023: 10.5%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SI.POV.DDAY?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Population of France, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-fra",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in France.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in France (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 births per 1,000 women aged 15–19 in France in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 8.8. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 3.302. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in France, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.302
+ },
+ {
+  "id": "wb-unemployment-fra",
+  "category": "Work",
+  "claim": "Nobody in France can find a job.",
+  "question": "Out of 100 people in France’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.5,
+  "why": "7.5% in France in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 10.4%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 7.542. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of France, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 7.542
+ },
+ {
+  "id": "wb-urban-fra",
+  "category": "Cities",
+  "claim": "Most people in France still live in villages.",
+  "question": "Out of 100 people in France, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 78.8,
+  "why": "78.8% in France in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 77.8%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 78.8449650563584. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of France, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 78.8449650563584
+ },
+ {
+  "id": "wb-women-parliament-fra",
+  "category": "Politics",
+  "claim": "France’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in France’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 36.2,
+  "why": "36.2% in France in 2025 (official records, Inter-Parliamentary Union). In 2015: 26.2%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 36.1739130434783. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of France’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 36.1739130434783
+ },
+ {
+  "id": "wb-women-work-fra",
+  "category": "Work",
+  "claim": "Women in France don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in France, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 51.5,
+  "why": "51.5% in France in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 51.0%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 51.48. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=FR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FRA/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in France, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "France",
+   "iso3": "FRA",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 51.48
+ }
+]

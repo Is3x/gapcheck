@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-cmr",
+  "category": "Fertility",
+  "claim": "Nobody in Cameroon is having kids anymore.",
+  "question": "How many children would the average woman in Cameroon have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3 children per woman in Cameroon in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 4.8. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 4.261. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Cameroon; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 4.261
+ },
+ {
+  "id": "wb-homicide-cmr",
+  "category": "Safety",
+  "claim": "Cameroon is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Cameroon (2022)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 6.8,
+  "why": "6.8 homicides per 100,000 people in Cameroon in 2022 (official records, UN Office on Drugs and Crime). In 2012: 4.2. World in 2022: 5.3. Figures shown to one decimal; the exact published value is 6.76008919336955. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/VC.IHR.PSRC.P5?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Total population of Cameroon, 2022",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 6.76008919336955
+ },
+ {
+  "id": "wb-inequality-cmr",
+  "category": "Wealth",
+  "claim": "Cameroon is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Cameroon’s Gini index (2021)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 42.2,
+  "why": "42.2 Gini index in Cameroon in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SI.POV.GINI?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Households in Cameroon, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-cmr",
+  "category": "Technology",
+  "claim": "Everyone in Cameroon is online now.",
+  "question": "Out of 100 people in Cameroon, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.3,
+  "why": "46.3% in Cameroon in 2024 (official estimate, International Telecommunication Union). In 2014: 16.2%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 46.25880051. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Cameroon, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 46.25880051
+ },
+ {
+  "id": "wb-life-expectancy-cmr",
+  "category": "Health",
+  "claim": "People in Cameroon don’t live long.",
+  "question": "How many years can a baby born in Cameroon in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 64,
+  "why": "64.0 years in Cameroon in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 59.1. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 63.968. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Cameroon in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 63.968
+ },
+ {
+  "id": "wb-migrants-cmr",
+  "category": "Migration",
+  "claim": "Cameroon is full of people born somewhere else now.",
+  "question": "What share of people living in Cameroon were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2% in Cameroon in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Cameroon at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-cmr",
+  "category": "Wealth",
+  "claim": "Almost everyone in Cameroon lives in extreme poverty.",
+  "question": "Out of 100 people in Cameroon, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.7,
+  "why": "26.7% in Cameroon in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2021: 11.3%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SI.POV.DDAY?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Population of Cameroon, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-cmr",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Cameroon.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Cameroon (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 105.4,
+  "why": "105.4 births per 1,000 women aged 15–19 in Cameroon in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 120.3. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 105.389. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Cameroon, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 105.389
+ },
+ {
+  "id": "wb-unemployment-cmr",
+  "category": "Work",
+  "claim": "Nobody in Cameroon can find a job.",
+  "question": "Out of 100 people in Cameroon’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6% in Cameroon in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 3.5%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 3.602. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Cameroon, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.602
+ },
+ {
+  "id": "wb-urban-cmr",
+  "category": "Cities",
+  "claim": "Most people in Cameroon still live in villages.",
+  "question": "Out of 100 people in Cameroon, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 55.7,
+  "why": "55.7% in Cameroon in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 52.6%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 55.6692041661323. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Cameroon, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 55.6692041661323
+ },
+ {
+  "id": "wb-women-parliament-cmr",
+  "category": "Politics",
+  "claim": "Cameroon’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Cameroon’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 33.9,
+  "why": "33.9% in Cameroon in 2025 (official records, Inter-Parliamentary Union). In 2015: 31.1%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 33.8888888888889. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Cameroon’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 33.8888888888889
+ },
+ {
+  "id": "wb-women-work-cmr",
+  "category": "Work",
+  "claim": "Women in Cameroon don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Cameroon, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.6,
+  "why": "56.6% in Cameroon in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 65.6%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 56.595. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=CM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CMR/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Cameroon, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Cameroon",
+   "iso3": "CMR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 56.595
+ }
+]

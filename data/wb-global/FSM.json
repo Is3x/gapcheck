@@ -1,0 +1,265 @@
+[
+ {
+  "id": "wb-fertility-fsm",
+  "category": "Fertility",
+  "claim": "Nobody in Micronesia is having kids anymore.",
+  "question": "How many children would the average woman in Micronesia have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Micronesia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 3.1. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 2.743. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Micronesia; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.743
+ },
+ {
+  "id": "wb-homicide-fsm",
+  "category": "Safety",
+  "claim": "Micronesia is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Micronesia (2019)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 0.9,
+  "why": "0.9 homicides per 100,000 people in Micronesia in 2019 (official records, UN Office on Drugs and Crime). World in 2019: 5.4. Figures shown to one decimal; the exact published value is 0.906766290056401. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/VC.IHR.PSRC.P5?format=json&date=2019"
+   }
+  ],
+  "surveyYear": "2019",
+  "population": "Total population of Micronesia, 2019",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2019,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.906766290056401
+ },
+ {
+  "id": "wb-internet-fsm",
+  "category": "Technology",
+  "claim": "Everyone in Micronesia is online now.",
+  "question": "Out of 100 people in Micronesia, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39.5,
+  "why": "39.5% in Micronesia in 2024 (official estimate, International Telecommunication Union). In 2014: 29.6%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 39.52360153. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Micronesia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 39.52360153
+ },
+ {
+  "id": "wb-life-expectancy-fsm",
+  "category": "Health",
+  "claim": "People in Micronesia don’t live long.",
+  "question": "How many years can a baby born in Micronesia in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 67.4,
+  "why": "67.4 years in Micronesia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 65.3. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 67.357. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Micronesia in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 67.357
+ },
+ {
+  "id": "wb-migrants-fsm",
+  "category": "Migration",
+  "claim": "Micronesia is full of people born somewhere else now.",
+  "question": "What share of people living in Micronesia were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6% in Micronesia in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Micronesia at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-fsm",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Micronesia.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Micronesia (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 43.7,
+  "why": "43.7 births per 1,000 women aged 15–19 in Micronesia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 47.8. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 43.692. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Micronesia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 43.692
+ },
+ {
+  "id": "wb-urban-fsm",
+  "category": "Cities",
+  "claim": "Most people in Micronesia still live in villages.",
+  "question": "Out of 100 people in Micronesia, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5% in Micronesia in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 22.3%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 22.4809290622703. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Micronesia, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 22.4809290622703
+ },
+ {
+  "id": "wb-women-parliament-fsm",
+  "category": "Politics",
+  "claim": "Micronesia’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Micronesia’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4% in Micronesia in 2025 (official records, Inter-Parliamentary Union). In 2015: 0.0%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 21.4285714285714. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=FM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/FSM/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Micronesia’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Micronesia",
+   "iso3": "FSM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 21.4285714285714
+ }
+]

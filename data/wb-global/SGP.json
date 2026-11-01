@@ -1,0 +1,330 @@
+[
+ {
+  "id": "wb-fertility-sgp",
+  "category": "Fertility",
+  "claim": "Nobody in Singapore is having kids anymore.",
+  "question": "How many children would the average woman in Singapore have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1,
+  "why": "1.0 children per woman in Singapore in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.3. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 0.97. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Singapore; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.97
+ },
+ {
+  "id": "wb-homicide-sgp",
+  "category": "Safety",
+  "claim": "Singapore is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Singapore (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 0.1,
+  "why": "0.1 homicides per 100,000 people in Singapore in 2023 (official records, UN Office on Drugs and Crime). In 2013: 0.3. World in 2023: 5.2. Figures shown to one decimal; the exact published value is 0.0690954942050905. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of Singapore, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.0690954942050905
+ },
+ {
+  "id": "wb-internet-sgp",
+  "category": "Technology",
+  "claim": "Everyone in Singapore is online now.",
+  "question": "Out of 100 people in Singapore, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 94.4,
+  "why": "94.4% in Singapore in 2024 (official estimate, International Telecommunication Union). In 2014: 79.0%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 94.37757178. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Singapore, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 94.37757178
+ },
+ {
+  "id": "wb-life-expectancy-sgp",
+  "category": "Health",
+  "claim": "People in Singapore don’t live long.",
+  "question": "How many years can a baby born in Singapore in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 83.3,
+  "why": "83.3 years in Singapore in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 82.5. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 83.3463414634146. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Singapore in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 83.3463414634146
+ },
+ {
+  "id": "wb-migrants-sgp",
+  "category": "Migration",
+  "claim": "Singapore is full of people born somewhere else now.",
+  "question": "What share of people living in Singapore were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.7,
+  "why": "48.7% in Singapore in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Singapore at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-sgp",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Singapore.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Singapore (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2 births per 1,000 women aged 15–19 in Singapore in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 3.0. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 2.214. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Singapore, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.214
+ },
+ {
+  "id": "wb-unemployment-sgp",
+  "category": "Work",
+  "claim": "Nobody in Singapore can find a job.",
+  "question": "Out of 100 people in Singapore’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8% in Singapore in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 3.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 2.818. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Singapore, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.818
+ },
+ {
+  "id": "wb-urban-sgp",
+  "category": "Cities",
+  "claim": "Most people in Singapore still live in villages.",
+  "question": "Out of 100 people in Singapore, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 100,
+  "why": "100.0% in Singapore in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 100.0%. World in 2025: 57.8%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Singapore, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-women-parliament-sgp",
+  "category": "Politics",
+  "claim": "Singapore’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Singapore’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.3,
+  "why": "32.3% in Singapore in 2025 (official records, Inter-Parliamentary Union). In 2015: 23.9%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 32.3232323232323. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Singapore’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 32.3232323232323
+ },
+ {
+  "id": "wb-women-work-sgp",
+  "category": "Work",
+  "claim": "Women in Singapore don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Singapore, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.6,
+  "why": "63.6% in Singapore in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 61.3%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 63.569. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=SG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SGP/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Singapore, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Singapore",
+   "iso3": "SGP",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 63.569
+ }
+]

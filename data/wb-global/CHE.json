@@ -1,0 +1,394 @@
+[
+ {
+  "id": "wb-fertility-che",
+  "category": "Fertility",
+  "claim": "Nobody in Switzerland is having kids anymore.",
+  "question": "How many children would the average woman in Switzerland have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3 children per woman in Switzerland in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.5. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.29. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Switzerland; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.29
+ },
+ {
+  "id": "wb-homicide-che",
+  "category": "Safety",
+  "claim": "Switzerland is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Switzerland (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 0.6,
+  "why": "0.6 homicides per 100,000 people in Switzerland in 2023 (official records, UN Office on Drugs and Crime). In 2013: 0.7. World in 2023: 5.2. Figures shown to one decimal; the exact published value is 0.597481940544685. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of Switzerland, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.597481940544685
+ },
+ {
+  "id": "wb-inequality-che",
+  "category": "Wealth",
+  "claim": "Switzerland is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Switzerland’s Gini index (2023)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 33.5,
+  "why": "33.5 Gini index in Switzerland in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 32.5. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SI.POV.GINI?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Households in Switzerland, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-che",
+  "category": "Technology",
+  "claim": "Everyone in Switzerland is online now.",
+  "question": "Out of 100 people in Switzerland, how many used the internet in the last three months (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 97.3,
+  "why": "97.3% in Switzerland in 2025 (official estimate, International Telecommunication Union). In 2015: 87.5%. World in 2025: 73.6%. Figures shown to one decimal; the exact published value is 97.32103855. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/IT.NET.USER.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Switzerland, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 97.32103855
+ },
+ {
+  "id": "wb-life-expectancy-che",
+  "category": "Health",
+  "claim": "People in Switzerland don’t live long.",
+  "question": "How many years can a baby born in Switzerland in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 84.4,
+  "why": "84.4 years in Switzerland in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 83.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 84.4073170731707. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Switzerland in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 84.4073170731707
+ },
+ {
+  "id": "wb-migrants-che",
+  "category": "Migration",
+  "claim": "Switzerland is full of people born somewhere else now.",
+  "question": "What share of people living in Switzerland were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.1,
+  "why": "31.1% in Switzerland in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Switzerland at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-che",
+  "category": "Wealth",
+  "claim": "Almost everyone in Switzerland lives in extreme poverty.",
+  "question": "Out of 100 people in Switzerland, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2023)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.1,
+  "why": "0.1% in Switzerland in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 0.0%. World in 2023: 10.5%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SI.POV.DDAY?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Population of Switzerland, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-che",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Switzerland.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Switzerland (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 births per 1,000 women aged 15–19 in Switzerland in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 3.0. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 1.48. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Switzerland, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.48
+ },
+ {
+  "id": "wb-unemployment-che",
+  "category": "Work",
+  "claim": "Nobody in Switzerland can find a job.",
+  "question": "Out of 100 people in Switzerland’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.9,
+  "why": "4.9% in Switzerland in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 4.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 4.873. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Switzerland, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 4.873
+ },
+ {
+  "id": "wb-urban-che",
+  "category": "Cities",
+  "claim": "Most people in Switzerland still live in villages.",
+  "question": "Out of 100 people in Switzerland, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 85.7,
+  "why": "85.7% in Switzerland in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 75.6%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 85.7272157802756. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Switzerland, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 85.7272157802756
+ },
+ {
+  "id": "wb-women-parliament-che",
+  "category": "Politics",
+  "claim": "Switzerland’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Switzerland’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 39,
+  "why": "39.0% in Switzerland in 2025 (official records, Inter-Parliamentary Union). In 2015: 32.0%. World in 2025: 27.2%. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Switzerland’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-women-work-che",
+  "category": "Work",
+  "claim": "Women in Switzerland don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Switzerland, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.2,
+  "why": "62.2% in Switzerland in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 62.4%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 62.223. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=CH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHE/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Switzerland, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Switzerland",
+   "iso3": "CHE",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 62.223
+ }
+]

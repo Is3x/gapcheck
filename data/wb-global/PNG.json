@@ -1,0 +1,298 @@
+[
+ {
+  "id": "wb-fertility-png",
+  "category": "Fertility",
+  "claim": "Nobody in Papua New Guinea is having kids anymore.",
+  "question": "How many children would the average woman in Papua New Guinea have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Papua New Guinea in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 3.6. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 3.072. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Papua New Guinea; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.072
+ },
+ {
+  "id": "wb-internet-png",
+  "category": "Technology",
+  "claim": "Everyone in Papua New Guinea is online now.",
+  "question": "Out of 100 people in Papua New Guinea, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.8,
+  "why": "18.8% in Papua New Guinea in 2024 (official estimate, International Telecommunication Union). In 2014: 6.5%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 18.81159973. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Papua New Guinea, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 18.81159973
+ },
+ {
+  "id": "wb-life-expectancy-png",
+  "category": "Health",
+  "claim": "People in Papua New Guinea don’t live long.",
+  "question": "How many years can a baby born in Papua New Guinea in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 66.3,
+  "why": "66.3 years in Papua New Guinea in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 64.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 66.256. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Papua New Guinea in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 66.256
+ },
+ {
+  "id": "wb-migrants-png",
+  "category": "Migration",
+  "claim": "Papua New Guinea is full of people born somewhere else now.",
+  "question": "What share of people living in Papua New Guinea were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.3,
+  "why": "0.3% in Papua New Guinea in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Papua New Guinea at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-png",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Papua New Guinea.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Papua New Guinea (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 53.5,
+  "why": "53.5 births per 1,000 women aged 15–19 in Papua New Guinea in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 64.4. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 53.518. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Papua New Guinea, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 53.518
+ },
+ {
+  "id": "wb-unemployment-png",
+  "category": "Work",
+  "claim": "Nobody in Papua New Guinea can find a job.",
+  "question": "Out of 100 people in Papua New Guinea’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6% in Papua New Guinea in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 2.5%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 2.571. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Papua New Guinea, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.571
+ },
+ {
+  "id": "wb-urban-png",
+  "category": "Cities",
+  "claim": "Most people in Papua New Guinea still live in villages.",
+  "question": "Out of 100 people in Papua New Guinea, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.8,
+  "why": "15.8% in Papua New Guinea in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 13.2%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 15.7797448680276. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Papua New Guinea, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 15.7797448680276
+ },
+ {
+  "id": "wb-women-parliament-png",
+  "category": "Politics",
+  "claim": "Papua New Guinea’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Papua New Guinea’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7% in Papua New Guinea in 2025 (official records, Inter-Parliamentary Union). In 2015: 2.7%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 2.7027027027027. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Papua New Guinea’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.7027027027027
+ },
+ {
+  "id": "wb-women-work-png",
+  "category": "Work",
+  "claim": "Women in Papua New Guinea don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Papua New Guinea, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.8,
+  "why": "50.8% in Papua New Guinea in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 48.8%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 50.822. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=PG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PNG/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Papua New Guinea, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Papua New Guinea",
+   "iso3": "PNG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 50.822
+ }
+]

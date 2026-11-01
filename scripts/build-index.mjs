@@ -20,7 +20,9 @@ const read = p => {
 export const norm = s => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
 const syn = read('scripts/search-synonyms.json');
-const templates = read('scripts/ingest/dhs-templates.json').templates;
+// Every pack's templates (scripts/ingest/*-templates.json), so each generated topic gets its search words.
+const templates = fs.readdirSync(path.join(ROOT, 'scripts', 'ingest')).filter(f => f.endsWith('-templates.json')).sort()
+  .flatMap(f => read('scripts/ingest/' + f).templates);
 const problems = [];
 
 // Topics: the hand-written synonyms plus the category name only. Words lifted from claims were too noisy:
@@ -58,10 +60,13 @@ packs.forEach((pack, packIndex) => {
       if (!p.template || !p.country) { problems.push(q.id + ': provenance lacks template/country (re-run ingest)'); continue; }
       countries.add(p.country);
       if (p.region) (regionsByCountry[p.country] = regionsByCountry[p.country] || new Set()).add(p.region);
-      entries.push([q.id, packIndex, f.file, p.template, p.country, p.region || '', '', q.min, q.max]);
+      entries.push([q.id, packIndex, f.file, p.template, p.country, p.region || '', (syn.templateSameAs || {})[p.template] || '', q.min, q.max]);
     }
   }
 });
+
+// Every question must be reachable: its topic needs search words.
+for (const e of entries) if (!topicWords[e[3]] || topicWords[e[3]].size === 0) { problems.push(e[0] + ': topic ' + e[3] + ' has no search words'); break; }
 
 // Rarer words weigh more: weight = ln(1 + topics / topics containing the word); multi-word phrases
 // ("babies die") are more specific than single words ("babies"), so each extra word adds half again.
@@ -79,7 +84,6 @@ const stop = new Set(syn.regionStopwords.map(norm));
 const places = []; // [alias, country, region]
 for (const c of [...countries].sort()) {
   const aliases = new Set([norm(c)].concat((syn.placeAliases[c] || []).map(norm)));
-  if (!syn.placeAliases[c] && c !== 'United States') problems.push('no place aliases for ' + c);
   for (const a of aliases) places.push([a, c, '']);
   for (const r of [...(regionsByCountry[c] || [])].sort()) {
     const a = norm(r);

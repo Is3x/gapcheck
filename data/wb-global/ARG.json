@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-arg",
+  "category": "Fertility",
+  "claim": "Nobody in Argentina is having kids anymore.",
+  "question": "How many children would the average woman in Argentina have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Argentina in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.4. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.504. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Argentina; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.504
+ },
+ {
+  "id": "wb-homicide-arg",
+  "category": "Safety",
+  "claim": "Argentina is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Argentina (2023)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 4.5,
+  "why": "4.5 homicides per 100,000 people in Argentina in 2023 (official records, UN Office on Drugs and Crime). In 2013: 7.2. World in 2023: 5.2. Figures shown to one decimal; the exact published value is 4.49291137824536. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/VC.IHR.PSRC.P5?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of Argentina, 2023",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 4.49291137824536
+ },
+ {
+  "id": "wb-inequality-arg",
+  "category": "Wealth",
+  "claim": "Argentina is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Argentina’s Gini index (2024)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 42.4,
+  "why": "42.4 Gini index in Argentina in 2024 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2014: 41.8. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SI.POV.GINI?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Households in Argentina, from household surveys, 2024",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-arg",
+  "category": "Technology",
+  "claim": "Everyone in Argentina is online now.",
+  "question": "Out of 100 people in Argentina, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 89.7,
+  "why": "89.7% in Argentina in 2024 (official estimate, International Telecommunication Union). In 2014: 64.7%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 89.66715228. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Argentina, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 89.66715228
+ },
+ {
+  "id": "wb-life-expectancy-arg",
+  "category": "Health",
+  "claim": "People in Argentina don’t live long.",
+  "question": "How many years can a baby born in Argentina in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 77.5,
+  "why": "77.5 years in Argentina in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 76.3. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 77.543. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Argentina in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 77.543
+ },
+ {
+  "id": "wb-migrants-arg",
+  "category": "Migration",
+  "claim": "Argentina is full of people born somewhere else now.",
+  "question": "What share of people living in Argentina were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.3,
+  "why": "4.3% in Argentina in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Argentina at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-arg",
+  "category": "Wealth",
+  "claim": "Almost everyone in Argentina lives in extreme poverty.",
+  "question": "Out of 100 people in Argentina, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1,
+  "why": "1.0% in Argentina in 2024 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2014: 1.1%. World in 2024: 10.1%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SI.POV.DDAY?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Population of Argentina, from household surveys, 2024",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-arg",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Argentina.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Argentina (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 25.6,
+  "why": "25.6 births per 1,000 women aged 15–19 in Argentina in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 66.6. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 25.56. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Argentina, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 25.56
+ },
+ {
+  "id": "wb-unemployment-arg",
+  "category": "Work",
+  "claim": "Nobody in Argentina can find a job.",
+  "question": "Out of 100 people in Argentina’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.1,
+  "why": "7.1% in Argentina in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 7.6%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 7.145. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Argentina, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 7.145
+ },
+ {
+  "id": "wb-urban-arg",
+  "category": "Cities",
+  "claim": "Most people in Argentina still live in villages.",
+  "question": "Out of 100 people in Argentina, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 92.4,
+  "why": "92.4% in Argentina in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 91.5%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 92.3519221615173. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Argentina, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 92.3519221615173
+ },
+ {
+  "id": "wb-women-parliament-arg",
+  "category": "Politics",
+  "claim": "Argentina’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Argentina’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.2,
+  "why": "41.2% in Argentina in 2025 (official records, Inter-Parliamentary Union). World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 41.2451361867704. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Argentina’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 41.2451361867704
+ },
+ {
+  "id": "wb-women-work-arg",
+  "category": "Work",
+  "claim": "Women in Argentina don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Argentina, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.5,
+  "why": "52.5% in Argentina in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 47.5%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 52.469. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=AR",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/ARG/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Argentina, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Argentina",
+   "iso3": "ARG",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 52.469
+ }
+]

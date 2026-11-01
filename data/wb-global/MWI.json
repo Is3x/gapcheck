@@ -1,0 +1,362 @@
+[
+ {
+  "id": "wb-fertility-mwi",
+  "category": "Fertility",
+  "claim": "Nobody in Malawi is having kids anymore.",
+  "question": "How many children would the average woman in Malawi have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6 children per woman in Malawi in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 4.6. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 3.59. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Malawi; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.59
+ },
+ {
+  "id": "wb-inequality-mwi",
+  "category": "Wealth",
+  "claim": "Malawi is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Malawi’s Gini index (2019)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 38.5,
+  "why": "38.5 Gini index in Malawi in 2019 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SI.POV.GINI?format=json&date=2019"
+   }
+  ],
+  "surveyYear": "2019",
+  "population": "Households in Malawi, from household surveys, 2019",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-mwi",
+  "category": "Technology",
+  "claim": "Everyone in Malawi is online now.",
+  "question": "Out of 100 people in Malawi, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0% in Malawi in 2024 (official estimate, International Telecommunication Union). In 2014: 5.8%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 18.96159935. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Malawi, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 18.96159935
+ },
+ {
+  "id": "wb-life-expectancy-mwi",
+  "category": "Health",
+  "claim": "People in Malawi don’t live long.",
+  "question": "How many years can a baby born in Malawi in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 67.6,
+  "why": "67.6 years in Malawi in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 61.7. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 67.561. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Malawi in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 67.561
+ },
+ {
+  "id": "wb-migrants-mwi",
+  "category": "Migration",
+  "claim": "Malawi is full of people born somewhere else now.",
+  "question": "What share of people living in Malawi were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.9,
+  "why": "0.9% in Malawi in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Malawi at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-mwi",
+  "category": "Wealth",
+  "claim": "Almost everyone in Malawi lives in extreme poverty.",
+  "question": "Out of 100 people in Malawi, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2019)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 75.4,
+  "why": "75.4% in Malawi in 2019 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SI.POV.DDAY?format=json&date=2019"
+   }
+  ],
+  "surveyYear": "2019",
+  "population": "Population of Malawi, from household surveys, 2019",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2019,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-mwi",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Malawi.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Malawi (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 113.3,
+  "why": "113.3 births per 1,000 women aged 15–19 in Malawi in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 132.1. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 113.322. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Malawi, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 113.322
+ },
+ {
+  "id": "wb-unemployment-mwi",
+  "category": "Work",
+  "claim": "Nobody in Malawi can find a job.",
+  "question": "Out of 100 people in Malawi’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.1,
+  "why": "5.1% in Malawi in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 5.0%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 5.072. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Malawi, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 5.072
+ },
+ {
+  "id": "wb-urban-mwi",
+  "category": "Cities",
+  "claim": "Most people in Malawi still live in villages.",
+  "question": "Out of 100 people in Malawi, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.6,
+  "why": "17.6% in Malawi in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 15.8%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 17.5949868386317. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Malawi, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 17.5949868386317
+ },
+ {
+  "id": "wb-women-parliament-mwi",
+  "category": "Politics",
+  "claim": "Malawi’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Malawi’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 21.4,
+  "why": "21.4% in Malawi in 2025 (official records, Inter-Parliamentary Union). In 2015: 16.7%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 21.4285714285714. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Malawi’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 21.4285714285714
+ },
+ {
+  "id": "wb-women-work-mwi",
+  "category": "Work",
+  "claim": "Women in Malawi don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Malawi, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 58.2,
+  "why": "58.2% in Malawi in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 62.2%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 58.18. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=MW",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/MWI/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Malawi, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Malawi",
+   "iso3": "MWI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 58.18
+ }
+]

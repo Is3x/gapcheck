@@ -1,0 +1,231 @@
+[
+ {
+  "id": "wb-fertility-chi",
+  "category": "Fertility",
+  "claim": "Nobody in Channel Islands is having kids anymore.",
+  "question": "How many children would the average woman in Channel Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.4,
+  "why": "1.4 children per woman in Channel Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.5. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.37. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Channel Islands; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.37
+ },
+ {
+  "id": "wb-life-expectancy-chi",
+  "category": "Health",
+  "claim": "People in Channel Islands don’t live long.",
+  "question": "How many years can a baby born in Channel Islands in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 81.2,
+  "why": "81.2 years in Channel Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 81.6. World in 2024: 73.5. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Channel Islands in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-migrants-chi",
+  "category": "Migration",
+  "claim": "Channel Islands is full of people born somewhere else now.",
+  "question": "What share of people living in Channel Islands were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.9,
+  "why": "50.9% in Channel Islands in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Channel Islands at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-chi",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Channel Islands.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Channel Islands (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 8.3,
+  "why": "8.3 births per 1,000 women aged 15–19 in Channel Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 13.6. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 8.271. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Channel Islands, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 8.271
+ },
+ {
+  "id": "wb-unemployment-chi",
+  "category": "Work",
+  "claim": "Nobody in Channel Islands can find a job.",
+  "question": "Out of 100 people in Channel Islands’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.2,
+  "why": "6.2% in Channel Islands in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 7.9%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 6.169. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Channel Islands, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 6.169
+ },
+ {
+  "id": "wb-urban-chi",
+  "category": "Cities",
+  "claim": "Most people in Channel Islands still live in villages.",
+  "question": "Out of 100 people in Channel Islands, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.6,
+  "why": "32.6% in Channel Islands in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 32.7%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 32.6430856346098. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Channel Islands, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 32.6430856346098
+ },
+ {
+  "id": "wb-women-work-chi",
+  "category": "Work",
+  "claim": "Women in Channel Islands don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Channel Islands, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.2,
+  "why": "49.2% in Channel Islands in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 51.2%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 49.249. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=JG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CHI/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Channel Islands, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Channel Islands",
+   "iso3": "CHI",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 49.249
+ }
+]

@@ -1,0 +1,297 @@
+[
+ {
+  "id": "wb-fertility-khm",
+  "category": "Fertility",
+  "claim": "Nobody in Cambodia is having kids anymore.",
+  "question": "How many children would the average woman in Cambodia have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Cambodia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.7. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 2.548. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Cambodia; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 2.548
+ },
+ {
+  "id": "wb-internet-khm",
+  "category": "Technology",
+  "claim": "Everyone in Cambodia is online now.",
+  "question": "Out of 100 people in Cambodia, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 68.5,
+  "why": "68.5% in Cambodia in 2024 (official estimate, International Telecommunication Union). In 2014: 14.0%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 68.47530365. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Cambodia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 68.47530365
+ },
+ {
+  "id": "wb-life-expectancy-khm",
+  "category": "Health",
+  "claim": "People in Cambodia don’t live long.",
+  "question": "How many years can a baby born in Cambodia in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 70.8,
+  "why": "70.8 years in Cambodia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 69.1. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 70.817. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Cambodia in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 70.817
+ },
+ {
+  "id": "wb-migrants-khm",
+  "category": "Migration",
+  "claim": "Cambodia is full of people born somewhere else now.",
+  "question": "What share of people living in Cambodia were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.5,
+  "why": "0.5% in Cambodia in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Cambodia at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-khm",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Cambodia.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Cambodia (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 47.3,
+  "why": "47.3 births per 1,000 women aged 15–19 in Cambodia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 54.5. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 47.306. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Cambodia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 47.306
+ },
+ {
+  "id": "wb-unemployment-khm",
+  "category": "Work",
+  "claim": "Nobody in Cambodia can find a job.",
+  "question": "Out of 100 people in Cambodia’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.3,
+  "why": "0.3% in Cambodia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 0.4%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 0.263. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Cambodia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.263
+ },
+ {
+  "id": "wb-urban-khm",
+  "category": "Cities",
+  "claim": "Most people in Cambodia still live in villages.",
+  "question": "Out of 100 people in Cambodia, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.1,
+  "why": "41.1% in Cambodia in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 30.1%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 41.10561939401. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Cambodia, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 41.10561939401
+ },
+ {
+  "id": "wb-women-parliament-khm",
+  "category": "Politics",
+  "claim": "Cambodia’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Cambodia’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.6,
+  "why": "13.6% in Cambodia in 2025 (official records, Inter-Parliamentary Union). In 2015: 20.3%. World in 2025: 27.2%. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Cambodia’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-women-work-khm",
+  "category": "Work",
+  "claim": "Women in Cambodia don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Cambodia, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 77.4,
+  "why": "77.4% in Cambodia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 73.4%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 77.351. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=KH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/KHM/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Cambodia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Cambodia",
+   "iso3": "KHM",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 77.351
+ }
+]

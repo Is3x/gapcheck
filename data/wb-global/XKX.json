@@ -1,0 +1,264 @@
+[
+ {
+  "id": "wb-fertility-xkx",
+  "category": "Fertility",
+  "claim": "Nobody in Kosovo is having kids anymore.",
+  "question": "How many children would the average woman in Kosovo have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Kosovo in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.9. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.538. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Kosovo; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.538
+ },
+ {
+  "id": "wb-homicide-xkx",
+  "category": "Safety",
+  "claim": "Kosovo is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Kosovo (2021)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 homicides per 100,000 people in Kosovo in 2021 (official records, UN Office on Drugs and Crime). In 2011: 3.5. World in 2021: 5.5. Figures shown to one decimal; the exact published value is 1.89497747704421. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/VC.IHR.PSRC.P5?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Total population of Kosovo, 2021",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.89497747704421
+ },
+ {
+  "id": "wb-inequality-xkx",
+  "category": "Wealth",
+  "claim": "Kosovo is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Kosovo’s Gini index (2022)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 38.3,
+  "why": "38.3 Gini index in Kosovo in 2022 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2012: 29.0. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/SI.POV.GINI?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Households in Kosovo, from household surveys, 2022",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-xkx",
+  "category": "Technology",
+  "claim": "Everyone in Kosovo is online now.",
+  "question": "Out of 100 people in Kosovo, how many used the internet in the last three months (2018)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 89.4,
+  "why": "89.4% in Kosovo in 2018 (official estimate, International Telecommunication Union). World in 2018: 49.4%. Figures shown to one decimal; the exact published value is 89.4430319734879. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/IT.NET.USER.ZS?format=json&date=2018"
+   }
+  ],
+  "surveyYear": "2018",
+  "population": "Total population of Kosovo, 2018",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2018,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 89.4430319734879
+ },
+ {
+  "id": "wb-life-expectancy-xkx",
+  "category": "Health",
+  "claim": "People in Kosovo don’t live long.",
+  "question": "How many years can a baby born in Kosovo in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 78.2,
+  "why": "78.2 years in Kosovo in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 76.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 78.222. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Kosovo in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 78.222
+ },
+ {
+  "id": "wb-poverty-xkx",
+  "category": "Wealth",
+  "claim": "Almost everyone in Kosovo lives in extreme poverty.",
+  "question": "Out of 100 people in Kosovo, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2022)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10,
+  "why": "10.0% in Kosovo in 2022 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2012: 3.9%. World in 2022: 10.9%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/SI.POV.DDAY?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Population of Kosovo, from household surveys, 2022",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-xkx",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Kosovo.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Kosovo (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 7.7,
+  "why": "7.7 births per 1,000 women aged 15–19 in Kosovo in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 11.0. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 7.707. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Kosovo, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 7.707
+ },
+ {
+  "id": "wb-urban-xkx",
+  "category": "Cities",
+  "claim": "Most people in Kosovo still live in villages.",
+  "question": "Out of 100 people in Kosovo, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.9,
+  "why": "50.9% in Kosovo in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 39.9%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 50.9260971650398. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=XK",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/XKX/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Kosovo, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Kosovo",
+   "iso3": "XKX",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 50.9260971650398
+ }
+]

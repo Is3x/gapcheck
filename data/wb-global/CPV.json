@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-cpv",
+  "category": "Fertility",
+  "claim": "Nobody in Cabo Verde is having kids anymore.",
+  "question": "How many children would the average woman in Cabo Verde have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Cabo Verde in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.0. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.511. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Cabo Verde; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.511
+ },
+ {
+  "id": "wb-homicide-cpv",
+  "category": "Safety",
+  "claim": "Cabo Verde is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Cabo Verde (2020)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 7,
+  "why": "7.0 homicides per 100,000 people in Cabo Verde in 2020 (official records, UN Office on Drugs and Crime). World in 2020: 5.3. Figures shown to one decimal; the exact published value is 6.99464423976475. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/VC.IHR.PSRC.P5?format=json&date=2020"
+   }
+  ],
+  "surveyYear": "2020",
+  "population": "Total population of Cabo Verde, 2020",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2020,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 6.99464423976475
+ },
+ {
+  "id": "wb-inequality-cpv",
+  "category": "Wealth",
+  "claim": "Cabo Verde is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Cabo Verde’s Gini index (2015)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 42.4,
+  "why": "42.4 Gini index in Cabo Verde in 2015 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SI.POV.GINI?format=json&date=2015"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Households in Cabo Verde, from household surveys, 2015",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-cpv",
+  "category": "Technology",
+  "claim": "Everyone in Cabo Verde is online now.",
+  "question": "Out of 100 people in Cabo Verde, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 74.7,
+  "why": "74.7% in Cabo Verde in 2024 (official estimate, International Telecommunication Union). In 2014: 40.3%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 74.73519897. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Cabo Verde, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 74.73519897
+ },
+ {
+  "id": "wb-life-expectancy-cpv",
+  "category": "Health",
+  "claim": "People in Cabo Verde don’t live long.",
+  "question": "How many years can a baby born in Cabo Verde in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 76.2,
+  "why": "76.2 years in Cabo Verde in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 73.8. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 76.224. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Cabo Verde in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 76.224
+ },
+ {
+  "id": "wb-migrants-cpv",
+  "category": "Migration",
+  "claim": "Cabo Verde is full of people born somewhere else now.",
+  "question": "What share of people living in Cabo Verde were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1% in Cabo Verde in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Cabo Verde at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-cpv",
+  "category": "Wealth",
+  "claim": "Almost everyone in Cabo Verde lives in extreme poverty.",
+  "question": "Out of 100 people in Cabo Verde, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2015)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.6,
+  "why": "14.6% in Cabo Verde in 2015 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2015: 13.4%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SI.POV.DDAY?format=json&date=2015"
+   }
+  ],
+  "surveyYear": "2015",
+  "population": "Population of Cabo Verde, from household surveys, 2015",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2015,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-cpv",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Cabo Verde.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Cabo Verde (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 37.9,
+  "why": "37.9 births per 1,000 women aged 15–19 in Cabo Verde in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 60.3. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 37.942. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Cabo Verde, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 37.942
+ },
+ {
+  "id": "wb-unemployment-cpv",
+  "category": "Work",
+  "claim": "Nobody in Cabo Verde can find a job.",
+  "question": "Out of 100 people in Cabo Verde’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.9,
+  "why": "11.9% in Cabo Verde in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 11.9%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 11.939. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Cabo Verde, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 11.939
+ },
+ {
+  "id": "wb-urban-cpv",
+  "category": "Cities",
+  "claim": "Most people in Cabo Verde still live in villages.",
+  "question": "Out of 100 people in Cabo Verde, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 77.6,
+  "why": "77.6% in Cabo Verde in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 66.9%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 77.6300668010068. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Cabo Verde, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 77.6300668010068
+ },
+ {
+  "id": "wb-women-parliament-cpv",
+  "category": "Politics",
+  "claim": "Cabo Verde’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Cabo Verde’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.4,
+  "why": "44.4% in Cabo Verde in 2025 (official records, Inter-Parliamentary Union). In 2015: 20.8%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 44.4444444444444. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Cabo Verde’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 44.4444444444444
+ },
+ {
+  "id": "wb-women-work-cpv",
+  "category": "Work",
+  "claim": "Women in Cabo Verde don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Cabo Verde, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 50.5,
+  "why": "50.5% in Cabo Verde in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 51.8%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 50.47. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=CV",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CPV/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Cabo Verde, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Cabo Verde",
+   "iso3": "CPV",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 50.47
+ }
+]

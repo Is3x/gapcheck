@@ -1,0 +1,199 @@
+[
+ {
+  "id": "wb-fertility-vgb",
+  "category": "Fertility",
+  "claim": "Nobody in British Virgin Islands is having kids anymore.",
+  "question": "How many children would the average woman in British Virgin Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1,
+  "why": "1.0 children per woman in British Virgin Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.2. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.048. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=VG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/VGB/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in British Virgin Islands; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.048
+ },
+ {
+  "id": "wb-internet-vgb",
+  "category": "Technology",
+  "claim": "Everyone in British Virgin Islands is online now.",
+  "question": "Out of 100 people in British Virgin Islands, how many used the internet in the last three months (2017)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 77.7,
+  "why": "77.7% in British Virgin Islands in 2017 (official estimate, International Telecommunication Union). World in 2017: 46.3%. Figures shown to one decimal; the exact published value is 77.7042682926829. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=VG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/VGB/indicator/IT.NET.USER.ZS?format=json&date=2017"
+   }
+  ],
+  "surveyYear": "2017",
+  "population": "Total population of British Virgin Islands, 2017",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "year": 2017,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 77.7042682926829
+ },
+ {
+  "id": "wb-life-expectancy-vgb",
+  "category": "Health",
+  "claim": "People in British Virgin Islands don’t live long.",
+  "question": "How many years can a baby born in British Virgin Islands in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 77.4,
+  "why": "77.4 years in British Virgin Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 76.5. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 77.431. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=VG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/VGB/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in British Virgin Islands in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 77.431
+ },
+ {
+  "id": "wb-migrants-vgb",
+  "category": "Migration",
+  "claim": "British Virgin Islands is full of people born somewhere else now.",
+  "question": "What share of people living in British Virgin Islands were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.1,
+  "why": "62.1% in British Virgin Islands in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=VG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/VGB/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of British Virgin Islands at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-vgb",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in British Virgin Islands.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in British Virgin Islands (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 15.1,
+  "why": "15.1 births per 1,000 women aged 15–19 in British Virgin Islands in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 20.9. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 15.143. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=VG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/VGB/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in British Virgin Islands, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 15.143
+ },
+ {
+  "id": "wb-urban-vgb",
+  "category": "Cities",
+  "claim": "Most people in British Virgin Islands still live in villages.",
+  "question": "Out of 100 people in British Virgin Islands, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 57.4,
+  "why": "57.4% in British Virgin Islands in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 49.5%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 57.3951909813643. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=VG",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/VGB/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of British Virgin Islands, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "British Virgin Islands",
+   "iso3": "VGB",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 57.3951909813643
+ }
+]

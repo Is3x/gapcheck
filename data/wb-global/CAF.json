@@ -1,0 +1,395 @@
+[
+ {
+  "id": "wb-fertility-caf",
+  "category": "Fertility",
+  "claim": "Nobody in Central African Republic is having kids anymore.",
+  "question": "How many children would the average woman in Central African Republic have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 6,
+  "why": "6.0 children per woman in Central African Republic in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 6.1. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 5.954. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Central African Republic; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 5.954
+ },
+ {
+  "id": "wb-homicide-caf",
+  "category": "Safety",
+  "claim": "Central African Republic is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Central African Republic (2016)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 20.1,
+  "why": "20.1 homicides per 100,000 people in Central African Republic in 2016 (official records, UN Office on Drugs and Crime). World in 2016: 6.0. Figures shown to one decimal; the exact published value is 20.120400654. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/VC.IHR.PSRC.P5?format=json&date=2016"
+   }
+  ],
+  "surveyYear": "2016",
+  "population": "Total population of Central African Republic, 2016",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2016,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 20.120400654
+ },
+ {
+  "id": "wb-inequality-caf",
+  "category": "Wealth",
+  "claim": "Central African Republic is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Central African Republic’s Gini index (2021)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 43,
+  "why": "43.0 Gini index in Central African Republic in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SI.POV.GINI?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Households in Central African Republic, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-caf",
+  "category": "Technology",
+  "claim": "Everyone in Central African Republic is online now.",
+  "question": "Out of 100 people in Central African Republic, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.8,
+  "why": "13.8% in Central African Republic in 2024 (official estimate, International Telecommunication Union). In 2014: 2.7%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 13.78250027. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Central African Republic, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 13.78250027
+ },
+ {
+  "id": "wb-life-expectancy-caf",
+  "category": "Health",
+  "claim": "People in Central African Republic don’t live long.",
+  "question": "How many years can a baby born in Central African Republic in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 57.7,
+  "why": "57.7 years in Central African Republic in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 40.3. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 57.671. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Central African Republic in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 57.671
+ },
+ {
+  "id": "wb-migrants-caf",
+  "category": "Migration",
+  "claim": "Central African Republic is full of people born somewhere else now.",
+  "question": "What share of people living in Central African Republic were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8% in Central African Republic in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Central African Republic at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-caf",
+  "category": "Wealth",
+  "claim": "Almost everyone in Central African Republic lives in extreme poverty.",
+  "question": "Out of 100 people in Central African Republic, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 71.6,
+  "why": "71.6% in Central African Republic in 2021 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2021: 11.3%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SI.POV.DDAY?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Population of Central African Republic, from household surveys, 2021",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-caf",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Central African Republic.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Central African Republic (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 161.3,
+  "why": "161.3 births per 1,000 women aged 15–19 in Central African Republic in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 165.6. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 161.348. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Central African Republic, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 161.348
+ },
+ {
+  "id": "wb-unemployment-caf",
+  "category": "Work",
+  "claim": "Nobody in Central African Republic can find a job.",
+  "question": "Out of 100 people in Central African Republic’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 6.3,
+  "why": "6.3% in Central African Republic in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 5.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 6.251. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Central African Republic, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 6.251
+ },
+ {
+  "id": "wb-urban-caf",
+  "category": "Cities",
+  "claim": "Most people in Central African Republic still live in villages.",
+  "question": "Out of 100 people in Central African Republic, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.6,
+  "why": "44.6% in Central African Republic in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 40.0%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 44.5532156681816. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Central African Republic, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 44.5532156681816
+ },
+ {
+  "id": "wb-women-parliament-caf",
+  "category": "Politics",
+  "claim": "Central African Republic’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Central African Republic’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.4,
+  "why": "11.4% in Central African Republic in 2025 (official records, Inter-Parliamentary Union). World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 11.4285714285714. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Central African Republic’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 11.4285714285714
+ },
+ {
+  "id": "wb-women-work-caf",
+  "category": "Work",
+  "claim": "Women in Central African Republic don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Central African Republic, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65.5,
+  "why": "65.5% in Central African Republic in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 65.3%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 65.464. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=CF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/CAF/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Central African Republic, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Central African Republic",
+   "iso3": "CAF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 65.464
+ }
+]

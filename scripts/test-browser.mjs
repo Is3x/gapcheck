@@ -183,6 +183,13 @@ try {
     check(firstNew >= n, 'generated pack tab starts with its own threads');
     check(await answer(firstNew) && await waitFor(`document.getElementById('r${firstNew}')`), 'a DHS question can be answered');
     check(await evaluate(`/Survey data/.test(document.getElementById('r${firstNew}').textContent)`), 'checks are labelled with their data kind');
+    // World Bank pack: loads, answers, labels, and discloses the exact value when it's shown rounded.
+    const wbFirst = await evaluate('items.length');
+    await evaluate(`window.scrollTo(0, 0); document.querySelector('[data-tab="wb-global"]').click()`);
+    check(await waitFor(`document.getElementById('lock${wbFirst}') && items[${wbFirst}].id.startsWith('wb-')`), 'World tab loads World Bank threads');
+    check(await answer(wbFirst) && await waitFor(`document.getElementById('r${wbFirst}')`), 'a World Bank question can be answered');
+    check(await evaluate(`(() => { const q = items[${wbFirst}], t = document.getElementById('r${wbFirst}').textContent;
+      return /Official (estimate|records)|Survey data/.test(t) && (q.actualExact === undefined || t.includes('exact published value is ' + q.actualExact)); })()`), 'World checks carry their label and disclose the exact value');
     check(!(await evaluate('document.documentElement.scrollWidth > document.documentElement.clientWidth')), 'no horizontal overflow');
     await shot(`end-${width}-${scheme}`);
     const csp = await evaluate('window.__csp || []');

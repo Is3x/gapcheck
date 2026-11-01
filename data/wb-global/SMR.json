@@ -1,0 +1,231 @@
+[
+ {
+  "id": "wb-fertility-smr",
+  "category": "Fertility",
+  "claim": "Nobody in San Marino is having kids anymore.",
+  "question": "How many children would the average woman in San Marino have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2 children per woman in San Marino in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.3. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.158. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in San Marino; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.158
+ },
+ {
+  "id": "wb-internet-smr",
+  "category": "Technology",
+  "claim": "Everyone in San Marino is online now.",
+  "question": "Out of 100 people in San Marino, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 97.4,
+  "why": "97.4% in San Marino in 2024 (official estimate, International Telecommunication Union). World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 97.35220337. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of San Marino, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 97.35220337
+ },
+ {
+  "id": "wb-life-expectancy-smr",
+  "category": "Health",
+  "claim": "People in San Marino don’t live long.",
+  "question": "How many years can a baby born in San Marino in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 85.8,
+  "why": "85.8 years in San Marino in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 84.4. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 85.817. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in San Marino in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 85.817
+ },
+ {
+  "id": "wb-migrants-smr",
+  "category": "Migration",
+  "claim": "San Marino is full of people born somewhere else now.",
+  "question": "What share of people living in San Marino were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4% in San Marino in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of San Marino at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-smr",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in San Marino.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in San Marino (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2 births per 1,000 women aged 15–19 in San Marino in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.4. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 1.173. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in San Marino, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.173
+ },
+ {
+  "id": "wb-urban-smr",
+  "category": "Cities",
+  "claim": "Most people in San Marino still live in villages.",
+  "question": "Out of 100 people in San Marino, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 97.2,
+  "why": "97.2% in San Marino in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 97.1%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 97.1870254171573. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of San Marino, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 97.1870254171573
+ },
+ {
+  "id": "wb-women-parliament-smr",
+  "category": "Politics",
+  "claim": "San Marino’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in San Marino’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35,
+  "why": "35.0% in San Marino in 2025 (official records, Inter-Parliamentary Union). In 2015: 16.7%. World in 2025: 27.2%. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=SM",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/SMR/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of San Marino’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "San Marino",
+   "iso3": "SMR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ }
+]

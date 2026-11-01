@@ -1,0 +1,362 @@
+[
+ {
+  "id": "wb-fertility-pse",
+  "category": "Fertility",
+  "claim": "Nobody in West Bank and Gaza is having kids anymore.",
+  "question": "How many children would the average woman in West Bank and Gaza have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3 children per woman in West Bank and Gaza in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 4.0. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 3.25. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in West Bank and Gaza; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.25
+ },
+ {
+  "id": "wb-homicide-pse",
+  "category": "Safety",
+  "claim": "West Bank and Gaza is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in West Bank and Gaza (2022)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 0.6,
+  "why": "0.6 homicides per 100,000 people in West Bank and Gaza in 2022 (official records, UN Office on Drugs and Crime). In 2012: 0.6. World in 2022: 5.3. Figures shown to one decimal; the exact published value is 0.622023007311598. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/VC.IHR.PSRC.P5?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Total population of West Bank and Gaza, 2022",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.622023007311598
+ },
+ {
+  "id": "wb-inequality-pse",
+  "category": "Wealth",
+  "claim": "West Bank and Gaza is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is West Bank and Gaza’s Gini index (2023)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 36.4,
+  "why": "36.4 Gini index in West Bank and Gaza in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SI.POV.GINI?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Households in West Bank and Gaza, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-pse",
+  "category": "Technology",
+  "claim": "Everyone in West Bank and Gaza is online now.",
+  "question": "Out of 100 people in West Bank and Gaza, how many used the internet in the last three months (2023)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 86.6,
+  "why": "86.6% in West Bank and Gaza in 2023 (official estimate, International Telecommunication Union). In 2013: 46.6%. World in 2023: 69.2%. Figures shown to one decimal; the exact published value is 86.63765334. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/IT.NET.USER.ZS?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Total population of West Bank and Gaza, 2023",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 86.63765334
+ },
+ {
+  "id": "wb-life-expectancy-pse",
+  "category": "Health",
+  "claim": "People in West Bank and Gaza don’t live long.",
+  "question": "How many years can a baby born in West Bank and Gaza in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 69.2,
+  "why": "69.2 years in West Bank and Gaza in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 72.8. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 69.213. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in West Bank and Gaza in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 69.213
+ },
+ {
+  "id": "wb-migrants-pse",
+  "category": "Migration",
+  "claim": "West Bank and Gaza is full of people born somewhere else now.",
+  "question": "What share of people living in West Bank and Gaza were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5,
+  "why": "5.0% in West Bank and Gaza in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of West Bank and Gaza at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-pse",
+  "category": "Wealth",
+  "claim": "Almost everyone in West Bank and Gaza lives in extreme poverty.",
+  "question": "Out of 100 people in West Bank and Gaza, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2023)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1% in West Bank and Gaza in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2023: 10.5%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SI.POV.DDAY?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Population of West Bank and Gaza, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-pse",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in West Bank and Gaza.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in West Bank and Gaza (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 35.3,
+  "why": "35.3 births per 1,000 women aged 15–19 in West Bank and Gaza in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 48.2. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 35.326. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in West Bank and Gaza, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 35.326
+ },
+ {
+  "id": "wb-unemployment-pse",
+  "category": "Work",
+  "claim": "Nobody in West Bank and Gaza can find a job.",
+  "question": "Out of 100 people in West Bank and Gaza’s labour force, how many are unemployed and looking for work (2022, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 24.4,
+  "why": "24.4% in West Bank and Gaza in 2022 (official estimate, International Labour Organization, ILO modelled estimates). In 2012: 19.2%. World in 2022: 5.2%. Figures shown to one decimal; the exact published value is 24.42. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SL.UEM.TOTL.ZS?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Labour force of West Bank and Gaza, 2022",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 24.42
+ },
+ {
+  "id": "wb-urban-pse",
+  "category": "Cities",
+  "claim": "Most people in West Bank and Gaza still live in villages.",
+  "question": "Out of 100 people in West Bank and Gaza, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 87.4,
+  "why": "87.4% in West Bank and Gaza in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 85.2%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 87.3818962963393. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of West Bank and Gaza, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 87.3818962963393
+ },
+ {
+  "id": "wb-women-work-pse",
+  "category": "Work",
+  "claim": "Women in West Bank and Gaza don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in West Bank and Gaza, how many are in the labour force, working or looking for work (2022, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.9,
+  "why": "18.9% in West Bank and Gaza in 2022 (official estimate, International Labour Organization, ILO modelled estimates). In 2012: 16.2%. World in 2022: 48.3%. Figures shown to one decimal; the exact published value is 18.934. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=PS",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PSE/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Women aged 15 and over in West Bank and Gaza, 2022",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "West Bank and Gaza",
+   "iso3": "PSE",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 18.934
+ }
+]

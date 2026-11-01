@@ -1,0 +1,328 @@
+[
+ {
+  "id": "wb-fertility-bhr",
+  "category": "Fertility",
+  "claim": "Nobody in Bahrain is having kids anymore.",
+  "question": "How many children would the average woman in Bahrain have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Bahrain in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.1. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.805. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Bahrain; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.805
+ },
+ {
+  "id": "wb-homicide-bhr",
+  "category": "Safety",
+  "claim": "Bahrain is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Bahrain (2022)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 0.2,
+  "why": "0.2 homicides per 100,000 people in Bahrain in 2022 (official records, UN Office on Drugs and Crime). In 2012: 0.7. World in 2022: 5.3. Figures shown to one decimal; the exact published value is 0.195636140255462. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/VC.IHR.PSRC.P5?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Total population of Bahrain, 2022",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 0.195636140255462
+ },
+ {
+  "id": "wb-internet-bhr",
+  "category": "Technology",
+  "claim": "Everyone in Bahrain is online now.",
+  "question": "Out of 100 people in Bahrain, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 100,
+  "why": "100.0% in Bahrain in 2024 (official estimate, International Telecommunication Union). In 2014: 90.5%. World in 2024: 71.2%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Bahrain, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-life-expectancy-bhr",
+  "category": "Health",
+  "claim": "People in Bahrain don’t live long.",
+  "question": "How many years can a baby born in Bahrain in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 81.4,
+  "why": "81.4 years in Bahrain in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 80.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 81.423. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Bahrain in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 81.423
+ },
+ {
+  "id": "wb-migrants-bhr",
+  "category": "Migration",
+  "claim": "Bahrain is full of people born somewhere else now.",
+  "question": "What share of people living in Bahrain were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.3,
+  "why": "52.3% in Bahrain in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Bahrain at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-bhr",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Bahrain.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Bahrain (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 7.2,
+  "why": "7.2 births per 1,000 women aged 15–19 in Bahrain in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 15.5. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 7.225. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Bahrain, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 7.225
+ },
+ {
+  "id": "wb-unemployment-bhr",
+  "category": "Work",
+  "claim": "Nobody in Bahrain can find a job.",
+  "question": "Out of 100 people in Bahrain’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.1,
+  "why": "1.1% in Bahrain in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 1.2%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 1.102. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Bahrain, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.102
+ },
+ {
+  "id": "wb-urban-bhr",
+  "category": "Cities",
+  "claim": "Most people in Bahrain still live in villages.",
+  "question": "Out of 100 people in Bahrain, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 100,
+  "why": "100.0% in Bahrain in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 100.0%. World in 2025: 57.8%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Bahrain, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-women-parliament-bhr",
+  "category": "Politics",
+  "claim": "Bahrain’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Bahrain’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0% in Bahrain in 2025 (official records, Inter-Parliamentary Union). In 2015: 7.5%. World in 2025: 27.2%. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Bahrain’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-women-work-bhr",
+  "category": "Work",
+  "claim": "Women in Bahrain don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Bahrain, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.3,
+  "why": "42.3% in Bahrain in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 43.4%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 42.294. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=BH",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BHR/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Bahrain, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Bahrain",
+   "iso3": "BHR",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 42.294
+ }
+]

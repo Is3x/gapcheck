@@ -1,0 +1,265 @@
+[
+ {
+  "id": "wb-fertility-pyf",
+  "category": "Fertility",
+  "claim": "Nobody in French Polynesia is having kids anymore.",
+  "question": "How many children would the average woman in French Polynesia have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in French Polynesia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 2.0. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.491. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in French Polynesia; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.491
+ },
+ {
+  "id": "wb-internet-pyf",
+  "category": "Technology",
+  "claim": "Everyone in French Polynesia is online now.",
+  "question": "Out of 100 people in French Polynesia, how many used the internet in the last three months (2017)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 72.7,
+  "why": "72.7% in French Polynesia in 2017 (official estimate, International Telecommunication Union). In 2007: 28.6%. World in 2017: 46.3%. Figures shown to one decimal; the exact published value is 72.7038953132942. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/IT.NET.USER.ZS?format=json&date=2017"
+   }
+  ],
+  "surveyYear": "2017",
+  "population": "Total population of French Polynesia, 2017",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2017,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 72.7038953132942
+ },
+ {
+  "id": "wb-life-expectancy-pyf",
+  "category": "Health",
+  "claim": "People in French Polynesia don’t live long.",
+  "question": "How many years can a baby born in French Polynesia in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 84.2,
+  "why": "84.2 years in French Polynesia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 82.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 84.192. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in French Polynesia in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 84.192
+ },
+ {
+  "id": "wb-migrants-pyf",
+  "category": "Migration",
+  "claim": "French Polynesia is full of people born somewhere else now.",
+  "question": "What share of people living in French Polynesia were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.7,
+  "why": "10.7% in French Polynesia in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of French Polynesia at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-pyf",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in French Polynesia.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in French Polynesia (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 23.8,
+  "why": "23.8 births per 1,000 women aged 15–19 in French Polynesia in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 39.8. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 23.844. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in French Polynesia, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 23.844
+ },
+ {
+  "id": "wb-unemployment-pyf",
+  "category": "Work",
+  "claim": "Nobody in French Polynesia can find a job.",
+  "question": "Out of 100 people in French Polynesia’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.7,
+  "why": "11.7% in French Polynesia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 11.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 11.662. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of French Polynesia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 11.662
+ },
+ {
+  "id": "wb-urban-pyf",
+  "category": "Cities",
+  "claim": "Most people in French Polynesia still live in villages.",
+  "question": "Out of 100 people in French Polynesia, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 61.8,
+  "why": "61.8% in French Polynesia in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 61.7%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 61.7583766473831. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of French Polynesia, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 61.7583766473831
+ },
+ {
+  "id": "wb-women-work-pyf",
+  "category": "Work",
+  "claim": "Women in French Polynesia don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in French Polynesia, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 46.6,
+  "why": "46.6% in French Polynesia in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 49.0%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 46.628. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=PF",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/PYF/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in French Polynesia, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "French Polynesia",
+   "iso3": "PYF",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 46.628
+ }
+]

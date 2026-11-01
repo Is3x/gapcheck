@@ -1,0 +1,394 @@
+[
+ {
+  "id": "wb-fertility-bel",
+  "category": "Fertility",
+  "claim": "Nobody in Belgium is having kids anymore.",
+  "question": "How many children would the average woman in Belgium have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.4,
+  "why": "1.4 children per woman in Belgium in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.7. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.44. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Belgium; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.44
+ },
+ {
+  "id": "wb-homicide-bel",
+  "category": "Safety",
+  "claim": "Belgium is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Belgium (2021)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 1.1,
+  "why": "1.1 homicides per 100,000 people in Belgium in 2021 (official records, UN Office on Drugs and Crime). World in 2021: 5.5. Figures shown to one decimal; the exact published value is 1.08030153549307. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/VC.IHR.PSRC.P5?format=json&date=2021"
+   }
+  ],
+  "surveyYear": "2021",
+  "population": "Total population of Belgium, 2021",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2021,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.08030153549307
+ },
+ {
+  "id": "wb-inequality-bel",
+  "category": "Wealth",
+  "claim": "Belgium is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Belgium’s Gini index (2023)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 26.8,
+  "why": "26.8 Gini index in Belgium in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 27.7. World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SI.POV.GINI?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Households in Belgium, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-bel",
+  "category": "Technology",
+  "claim": "Everyone in Belgium is online now.",
+  "question": "Out of 100 people in Belgium, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 95.8,
+  "why": "95.8% in Belgium in 2024 (official estimate, International Telecommunication Union). In 2014: 85.0%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 95.77579144. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Belgium, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 95.77579144
+ },
+ {
+  "id": "wb-life-expectancy-bel",
+  "category": "Health",
+  "claim": "People in Belgium don’t live long.",
+  "question": "How many years can a baby born in Belgium in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 82.3,
+  "why": "82.3 years in Belgium in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 81.3. World in 2024: 73.5. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Belgium in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-migrants-bel",
+  "category": "Migration",
+  "claim": "Belgium is full of people born somewhere else now.",
+  "question": "What share of people living in Belgium were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 20,
+  "why": "20.0% in Belgium in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Belgium at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-bel",
+  "category": "Wealth",
+  "claim": "Almost everyone in Belgium lives in extreme poverty.",
+  "question": "Out of 100 people in Belgium, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2023)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.1,
+  "why": "0.1% in Belgium in 2023 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). In 2013: 0.1%. World in 2023: 10.5%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SI.POV.DDAY?format=json&date=2023"
+   }
+  ],
+  "surveyYear": "2023",
+  "population": "Population of Belgium, from household surveys, 2023",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2023,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-bel",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Belgium.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Belgium (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 births per 1,000 women aged 15–19 in Belgium in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 7.2. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 3.504. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Belgium, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.504
+ },
+ {
+  "id": "wb-unemployment-bel",
+  "category": "Work",
+  "claim": "Nobody in Belgium can find a job.",
+  "question": "Out of 100 people in Belgium’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 5.9,
+  "why": "5.9% in Belgium in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 8.5%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 5.906. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Belgium, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 5.906
+ },
+ {
+  "id": "wb-urban-bel",
+  "category": "Cities",
+  "claim": "Most people in Belgium still live in villages.",
+  "question": "Out of 100 people in Belgium, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 87.7,
+  "why": "87.7% in Belgium in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 86.2%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 87.6726083114649. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Belgium, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 87.6726083114649
+ },
+ {
+  "id": "wb-women-parliament-bel",
+  "category": "Politics",
+  "claim": "Belgium’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Belgium’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41.3,
+  "why": "41.3% in Belgium in 2025 (official records, Inter-Parliamentary Union). In 2015: 39.3%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 41.3333333333333. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Belgium’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 41.3333333333333
+ },
+ {
+  "id": "wb-women-work-bel",
+  "category": "Work",
+  "claim": "Women in Belgium don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Belgium, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 49.8,
+  "why": "49.8% in Belgium in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 48.0%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 49.78. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=BE",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/BEL/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Belgium, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Belgium",
+   "iso3": "BEL",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 49.78
+ }
+]

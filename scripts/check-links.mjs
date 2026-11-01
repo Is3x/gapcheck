@@ -20,7 +20,8 @@ for (const pack of read('data/packs.json')) {
   for (const f of read(pack.manifest).files) questions.push(...read(path.join(dir, f.file)));
 }
 
-const isApi = u => u.startsWith('https://api.dhsprogram.com/rest/');
+// Per-question links (one per country or region) are sampled; distinct report/page links are all checked.
+const isApi = u => /^https:\/\/(api\.dhsprogram\.com\/rest\/|api\.worldbank\.org\/|data\.worldbank\.org\/indicator\/)/.test(u);
 const all = new Set();
 for (const q of questions) {
   all.add(q.sourceUrl);
@@ -30,17 +31,23 @@ const pages = [...all].filter(u => !isApi(u));
 const apis = [...all].filter(isApi).sort(() => Math.random() - 0.5).slice(0, API_SAMPLE);
 const targets = pages.concat(apis);
 
-async function check(url, retry = true) {
+// Publisher servers are sometimes flaky (data.worldbank.org returns 500/502/504 on and off), so timeouts and
+// 5xx responses get two more tries with a growing pause; a link is only reported broken if all three fail.
+async function check(url, attempt = 1) {
+  let result;
   try {
     // Ranged GET: some publishers reject HEAD, and PDFs can be tens of MB.
     const res = await fetch(url, { headers: { 'User-Agent': UA, Range: 'bytes=0-2047' }, redirect: 'follow', signal: AbortSignal.timeout(60000) });
     res.body?.cancel();
-    return { url, ok: res.status === 200 || res.status === 206, status: res.status };
+    result = { url, ok: res.status === 200 || res.status === 206, status: res.status, retryable: res.status >= 500 };
   } catch (e) {
-    // One retry for connection-level failures: publisher servers time out now and then.
-    if (retry) { await new Promise(r => setTimeout(r, 3000)); return check(url, false); }
-    return { url, ok: false, network: true, status: 'network: ' + (e.cause?.code || e.message) };
+    result = { url, ok: false, network: true, retryable: true, status: 'network: ' + (e.cause?.code || e.message) };
   }
+  if (!result.ok && result.retryable && attempt < 3) {
+    await new Promise(r => setTimeout(r, 4000 * attempt));
+    return check(url, attempt + 1);
+  }
+  return result;
 }
 
 const results = [];

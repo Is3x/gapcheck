@@ -1,0 +1,361 @@
+[
+ {
+  "id": "wb-fertility-gnq",
+  "category": "Fertility",
+  "claim": "Nobody in Equatorial Guinea is having kids anymore.",
+  "question": "How many children would the average woman in Equatorial Guinea have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 4.1,
+  "why": "4.1 children per woman in Equatorial Guinea in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 4.9. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 4.116. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Equatorial Guinea; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 4.116
+ },
+ {
+  "id": "wb-inequality-gnq",
+  "category": "Wealth",
+  "claim": "Equatorial Guinea is one of the most unequal places on earth.",
+  "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Equatorial Guinea’s Gini index (2022)?",
+  "unit": "Gini index",
+  "min": 15,
+  "max": 70,
+  "step": 0.1,
+  "actual": 38.5,
+  "why": "38.5 Gini index in Equatorial Guinea in 2022 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World Bank definition: “Gini index measures the extent to which the distribution of income (or, in some cases, consumption expenditure) among individuals or households within an economy deviates from a perfectly equal distribution.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.GINI?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SI.POV.GINI?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Households in Equatorial Guinea, from household surveys, 2022",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.GINI",
+   "template": "wb-inequality",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-internet-gnq",
+  "category": "Technology",
+  "claim": "Everyone in Equatorial Guinea is online now.",
+  "question": "Out of 100 people in Equatorial Guinea, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.3,
+  "why": "63.3% in Equatorial Guinea in 2024 (official estimate, International Telecommunication Union). In 2014: 18.9%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 63.29930115. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Equatorial Guinea, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 63.29930115
+ },
+ {
+  "id": "wb-life-expectancy-gnq",
+  "category": "Health",
+  "claim": "People in Equatorial Guinea don’t live long.",
+  "question": "How many years can a baby born in Equatorial Guinea in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 63.9,
+  "why": "63.9 years in Equatorial Guinea in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 60.2. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 63.906. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Equatorial Guinea in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 63.906
+ },
+ {
+  "id": "wb-migrants-gnq",
+  "category": "Migration",
+  "claim": "Equatorial Guinea is full of people born somewhere else now.",
+  "question": "What share of people living in Equatorial Guinea were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.2,
+  "why": "13.2% in Equatorial Guinea in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Equatorial Guinea at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-poverty-gnq",
+  "category": "Wealth",
+  "claim": "Almost everyone in Equatorial Guinea lives in extreme poverty.",
+  "question": "Out of 100 people in Equatorial Guinea, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2022)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.8,
+  "why": "8.8% in Equatorial Guinea in 2022 (from household surveys, World Bank Poverty and Inequality Platform, from household surveys). World in 2022: 10.9%. World Bank definition: “Poverty headcount ratio at $3.00 a day is the percentage of the population living on less than $3.00 a day at 2021 purchasing power adjusted prices.”",
+  "sourceName": "World Bank, World Development Indicators (World Bank Poverty and Inequality Platform, from household surveys)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SI.POV.DDAY?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SI.POV.DDAY?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Population of Equatorial Guinea, from household surveys, 2022",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SI.POV.DDAY",
+   "template": "wb-poverty",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-gnq",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Equatorial Guinea.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Equatorial Guinea (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 152.9,
+  "why": "152.9 births per 1,000 women aged 15–19 in Equatorial Guinea in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 171.9. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 152.865. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Equatorial Guinea, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 152.865
+ },
+ {
+  "id": "wb-unemployment-gnq",
+  "category": "Work",
+  "claim": "Nobody in Equatorial Guinea can find a job.",
+  "question": "Out of 100 people in Equatorial Guinea’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 8.3,
+  "why": "8.3% in Equatorial Guinea in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 7.8%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 8.337. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Equatorial Guinea, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 8.337
+ },
+ {
+  "id": "wb-urban-gnq",
+  "category": "Cities",
+  "claim": "Most people in Equatorial Guinea still live in villages.",
+  "question": "Out of 100 people in Equatorial Guinea, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 71.6,
+  "why": "71.6% in Equatorial Guinea in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 69.0%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 71.5761028458697. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Equatorial Guinea, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 71.5761028458697
+ },
+ {
+  "id": "wb-women-parliament-gnq",
+  "category": "Politics",
+  "claim": "Equatorial Guinea’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Equatorial Guinea’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31,
+  "why": "31.0% in Equatorial Guinea in 2025 (official records, Inter-Parliamentary Union). In 2015: 24.0%. World in 2025: 27.2%. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Equatorial Guinea’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-women-work-gnq",
+  "category": "Work",
+  "claim": "Women in Equatorial Guinea don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Equatorial Guinea, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 52.6,
+  "why": "52.6% in Equatorial Guinea in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 53.6%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 52.616. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=GQ",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/GNQ/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Equatorial Guinea, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Equatorial Guinea",
+   "iso3": "GNQ",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 52.616
+ }
+]

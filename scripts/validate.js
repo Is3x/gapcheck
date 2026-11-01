@@ -9,8 +9,8 @@ var path = require('path');
 var ROOT = path.join(__dirname, '..');
 var REQUIRED_STRINGS = ['id', 'category', 'claim', 'question', 'unit', 'why', 'sourceName', 'sourceUrl', 'surveyYear', 'population', 'dataKind'];
 var REQUIRED_NUMBERS = ['min', 'max', 'step', 'actual'];
-var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote', 'extraSources', 'provenance']);
-var DATA_KINDS = ['survey', 'estimate'];
+var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote', 'extraSources', 'provenance', 'actualExact']);
+var DATA_KINDS = ['survey', 'estimate', 'record'];
 var TEXT_FIELDS = ['category', 'claim', 'question', 'unit', 'why', 'sourceName', 'population', 'crowdNote'];
 var THIS_YEAR = new Date().getFullYear();
 
@@ -106,6 +106,18 @@ function checkQuestion(q, where, at, generated){
   if (isNum(q.actual) && isNum(q.step) && q.step > 0) {
     var decimals = q.step < 1 ? Math.round(-Math.log10(q.step)) : 0;
     if (Number(q.actual.toFixed(decimals)) !== q.actual) fail(where, 'actual ' + q.actual + ' has more decimals than step ' + q.step + ' can display');
+  }
+
+  // actualExact: the full published value when actual is shown rounded. The rounding must be the standard one
+  // at the step's precision (never nudged), and the exact value must also be inside the range.
+  if (q.actualExact !== undefined) {
+    if (!isNum(q.actualExact)) fail(where, 'actualExact must be a number');
+    else if (isNum(q.actual) && isNum(q.step) && q.step > 0) {
+      var d = q.step < 1 ? Math.round(-Math.log10(q.step)) : 0;
+      if (Number(q.actualExact.toFixed(d)) !== q.actual) fail(where, 'actual ' + q.actual + ' is not actualExact ' + q.actualExact + ' rounded to ' + d + ' decimal(s)');
+      if (q.actualExact === q.actual) fail(where, 'actualExact equals actual; omit it');
+      if (isNum(q.min) && isNum(q.max) && (q.actualExact < q.min || q.actualExact > q.max)) fail(where, 'actualExact outside [' + q.min + ', ' + q.max + ']');
+    }
   }
 
   var hasCrowd = q.crowd !== undefined, hasNote = q.crowdNote !== undefined;

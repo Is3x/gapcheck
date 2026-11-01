@@ -10,5 +10,11 @@
     "title": "Family & society",
     "subtitle": "DHS surveys · national and regional",
     "manifest": "data/dhs-marriage-fertility/manifest.json"
+  },
+  {
+    "id": "wb-global",
+    "title": "World",
+    "subtitle": "World Bank · about 200 countries",
+    "manifest": "data/wb-global/manifest.json"
   }
 ]

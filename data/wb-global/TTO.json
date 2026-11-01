@@ -1,0 +1,331 @@
+[
+ {
+  "id": "wb-fertility-tto",
+  "category": "Fertility",
+  "claim": "Nobody in Trinidad and Tobago is having kids anymore.",
+  "question": "How many children would the average woman in Trinidad and Tobago have over her lifetime at 2024 birth rates (total fertility rate)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Trinidad and Tobago in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 1.6. World in 2024: 2.2. Figures shown to one decimal; the exact published value is 1.536. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Total fertility rate represents the number of children that would be born to a woman if she were to live to the end of her childbearing years and bear children in accordance with age-specific fertility rates of the specified year.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SP.DYN.TFRT.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women in Trinidad and Tobago; birth rates for 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.TFRT.IN",
+   "template": "wb-fertility",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 1.536
+ },
+ {
+  "id": "wb-homicide-tto",
+  "category": "Safety",
+  "claim": "Trinidad and Tobago is one of the most violent places on earth.",
+  "question": "How many intentional homicides are recorded each year per 100,000 people in Trinidad and Tobago (2022)?",
+  "unit": "homicides per 100,000 people",
+  "min": 0,
+  "max": 150,
+  "step": 0.1,
+  "actual": 40.4,
+  "why": "40.4 homicides per 100,000 people in Trinidad and Tobago in 2022 (official records, UN Office on Drugs and Crime). In 2012: 27.1. World in 2022: 5.3. Figures shown to one decimal; the exact published value is 40.4432986623964. World Bank definition: “An intentional homicide is defined as an unlawful death inflicted upon a person with the intent to cause death or serious injury.”",
+  "sourceName": "World Bank, World Development Indicators (UN Office on Drugs and Crime)",
+  "sourceUrl": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/VC.IHR.PSRC.P5?format=json&date=2022"
+   }
+  ],
+  "surveyYear": "2022",
+  "population": "Total population of Trinidad and Tobago, 2022",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "VC.IHR.PSRC.P5",
+   "template": "wb-homicide",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2022,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 40.4432986623964
+ },
+ {
+  "id": "wb-internet-tto",
+  "category": "Technology",
+  "claim": "Everyone in Trinidad and Tobago is online now.",
+  "question": "Out of 100 people in Trinidad and Tobago, how many used the internet in the last three months (2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 82.2,
+  "why": "82.2% in Trinidad and Tobago in 2024 (official estimate, International Telecommunication Union). In 2014: 62.4%. World in 2024: 71.2%. Figures shown to one decimal; the exact published value is 82.15989685. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Internet users are individuals who have used the Internet (from any location) in the last 3 months.”",
+  "sourceName": "World Bank, World Development Indicators (International Telecommunication Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/IT.NET.USER.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Trinidad and Tobago, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "IT.NET.USER.ZS",
+   "template": "wb-internet",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 82.15989685
+ },
+ {
+  "id": "wb-life-expectancy-tto",
+  "category": "Health",
+  "claim": "People in Trinidad and Tobago don’t live long.",
+  "question": "How many years can a baby born in Trinidad and Tobago in 2024 expect to live (life expectancy at birth)?",
+  "unit": "years",
+  "min": 30,
+  "max": 90,
+  "step": 0.1,
+  "actual": 73.6,
+  "why": "73.6 years in Trinidad and Tobago in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 72.9. World in 2024: 73.5. Figures shown to one decimal; the exact published value is 73.617. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Life expectancy at birth indicates the number of years a newborn infant would live if prevailing patterns of mortality at the time of its birth were to stay the same throughout its life.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SP.DYN.LE00.IN?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Babies born in Trinidad and Tobago in 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.DYN.LE00.IN",
+   "template": "wb-life-expectancy",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 73.617
+ },
+ {
+  "id": "wb-migrants-tto",
+  "category": "Migration",
+  "claim": "Trinidad and Tobago is full of people born somewhere else now.",
+  "question": "What share of people living in Trinidad and Tobago were born in another country (international migrant stock, 2024)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 7.5,
+  "why": "7.5% in Trinidad and Tobago in 2024 (official estimate, UN Population Division, International Migrant Stock). World in 2024: 3.7%. This is a modelled estimate; national surveys can give different figures. World Bank definition: “International migrant stock (% of population) is the proportion of people at mid-year born in a country other than that in which they live.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, International Migrant Stock)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SM.POP.TOTL.ZS?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SM.POP.TOTL.ZS?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Total population of Trinidad and Tobago at mid-year 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SM.POP.TOTL.ZS",
+   "template": "wb-migrants",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "wb-teen-births-tto",
+  "category": "Fertility",
+  "claim": "Teen pregnancy is out of control in Trinidad and Tobago.",
+  "question": "How many babies are born each year per 1,000 women aged 15–19 in Trinidad and Tobago (2024)?",
+  "unit": "births per 1,000 women aged 15–19",
+  "min": 0,
+  "max": 250,
+  "step": 0.1,
+  "actual": 36,
+  "why": "36.0 births per 1,000 women aged 15–19 in Trinidad and Tobago in 2024 (official estimate, UN Population Division, World Population Prospects). In 2014: 39.4. World in 2024: 38.3. Figures shown to one decimal; the exact published value is 36.03. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Adolescent fertility rate is the number of births per 1,000 women ages 15-19.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Population Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.ADO.TFRT?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SP.ADO.TFRT?format=json&date=2024"
+   }
+  ],
+  "surveyYear": "2024",
+  "population": "Women aged 15–19 in Trinidad and Tobago, 2024",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.ADO.TFRT",
+   "template": "wb-teen-births",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2024,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 36.03
+ },
+ {
+  "id": "wb-unemployment-tto",
+  "category": "Work",
+  "claim": "Nobody in Trinidad and Tobago can find a job.",
+  "question": "Out of 100 people in Trinidad and Tobago’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3% in Trinidad and Tobago in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 2.4%. World in 2025: 4.8%. Figures shown to one decimal; the exact published value is 3.329. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Unemployment refers to the share of the labor force that is without work but available for and seeking employment.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SL.UEM.TOTL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Labour force of Trinidad and Tobago, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.UEM.TOTL.ZS",
+   "template": "wb-unemployment",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 3.329
+ },
+ {
+  "id": "wb-urban-tto",
+  "category": "Cities",
+  "claim": "Most people in Trinidad and Tobago still live in villages.",
+  "question": "Out of 100 people in Trinidad and Tobago, how many live in urban areas (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54,
+  "why": "54.0% in Trinidad and Tobago in 2025 (official estimate, UN Population Division, World Urbanization Prospects). In 2015: 53.9%. World in 2025: 57.8%. Figures shown to one decimal; the exact published value is 53.9696087417106. This is a modelled estimate; national surveys can give different figures. World Bank definition: “Urban population refers to people living in urban areas as defined by national statistical offices.”",
+  "sourceName": "World Bank, World Development Indicators (UN Population Division, World Urbanization Prospects)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SP.URB.TOTL.IN.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Total population of Trinidad and Tobago, 2025; urban areas as each country defines them",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SP.URB.TOTL.IN.ZS",
+   "template": "wb-urban",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 53.9696087417106
+ },
+ {
+  "id": "wb-women-parliament-tto",
+  "category": "Politics",
+  "claim": "Trinidad and Tobago’s parliament is still a men’s club.",
+  "question": "Out of 100 seats in Trinidad and Tobago’s national parliament (single or lower chamber), how many are held by women (2025)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.8,
+  "why": "23.8% in Trinidad and Tobago in 2025 (official records, Inter-Parliamentary Union). In 2015: 31.0%. World in 2025: 27.2%. Figures shown to one decimal; the exact published value is 23.8095238095238. World Bank definition: “Women in parliaments are the percentage of parliamentary seats in a single or lower chamber held by women.”",
+  "sourceName": "World Bank, World Development Indicators (Inter-Parliamentary Union)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SG.GEN.PARL.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Seats in the single or lower chamber of Trinidad and Tobago’s national parliament, 2025",
+  "dataKind": "record",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SG.GEN.PARL.ZS",
+   "template": "wb-women-parliament",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 23.8095238095238
+ },
+ {
+  "id": "wb-women-work-tto",
+  "category": "Work",
+  "claim": "Women in Trinidad and Tobago don’t work outside the home.",
+  "question": "Out of 100 women aged 15 and over in Trinidad and Tobago, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.8,
+  "why": "47.8% in Trinidad and Tobago in 2025 (official estimate, International Labour Organization, ILO modelled estimates). In 2015: 52.0%. World in 2025: 48.9%. Figures shown to one decimal; the exact published value is 47.77. This is a modelled estimate; national surveys can give different figures. World Bank definition: “The labor force participation rate is the labor force as a percent of the population ages 15 and older.”",
+  "sourceName": "World Bank, World Development Indicators (International Labour Organization, ILO modelled estimates)",
+  "sourceUrl": "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS?locations=TT",
+  "extraSources": [
+   {
+    "name": "World Bank API (exact value)",
+    "url": "https://api.worldbank.org/v2/country/TTO/indicator/SL.TLF.CACT.FE.ZS?format=json&date=2025"
+   }
+  ],
+  "surveyYear": "2025",
+  "population": "Women aged 15 and over in Trinidad and Tobago, 2025",
+  "dataKind": "estimate",
+  "provenance": {
+   "source": "World Bank WDI API",
+   "indicatorId": "SL.TLF.CACT.FE.ZS",
+   "template": "wb-women-work",
+   "country": "Trinidad and Tobago",
+   "iso3": "TTO",
+   "year": 2025,
+   "fetched": "2026-11-01"
+  },
+  "actualExact": 47.77
+ }
+]
