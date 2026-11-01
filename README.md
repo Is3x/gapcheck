@@ -2,7 +2,7 @@
 
 **Chat, is this real?**
 
-Viral clips make fringe positions feel like majorities. Gapcheck is a guess-then-reveal quiz that pushes back with data: you commit to a guess about a controversial but measurable topic (marriage, children, fertility, wealth, migration), then it shows you the published survey figure, how far off you were, and the primary source. At the end of a run you get a *perception score* (your average number of points off reality) and a line you can share.
+Viral clips make fringe positions feel like majorities. Gapcheck is a guess-then-reveal quiz that pushes back with data: you commit to a guess about a controversial but measurable topic (marriage, children, fertility, wealth, migration), then it shows you the published survey figure, how far off you were, and the primary source. As you go, it keeps a running *perception score* (your average number of points off reality), with a score card you can share every ten checks.
 
 It's a static site: plain HTML, CSS and vanilla JS, with no framework, no build step and no analytics.
 
@@ -14,7 +14,7 @@ The app is a single scrolling feed, laid out like a social timeline. Each questi
 2. **Gapcheck** replies with the survey question and a slider. A generated visual (a 100-dot grid for percentages, a row of ten figures for fertility rates) fills in as you drag.
 3. When you lock in your guess, **Gapcheck** posts the check: your guess, the crowd's average guess where the source measured one, and the reality, side by side, followed by the explanation, source links and a share button.
 
-You can answer posts in any order. The score card at the bottom of the feed fills in once every post has been checked.
+The feed is endless. Tabs along the top pick where posts come from: **For you** (the Featured posts first, then generated ones), **Featured** (the hand-written questions) or a generated pack such as **Marriage & fertility**. More threads load as you scroll, each from a randomly chosen country so one country doesn't dominate. The top bar shows how many you've checked and your running average, and every ten checks a score card appears with a share line. Each check is labelled **Survey data** or **Official estimate** (see `dataKind`).
 
 All visuals are drawn by the app from the data (SVG), so there are no images to license or source. Chart colours are separate from text colours (`--mark-*` tokens in `styles.css`) and were picked to stay distinguishable for colour-blind readers in both light and dark mode; if you change them, keep "you" and "reality" far apart in hue and test them.
 
@@ -28,6 +28,8 @@ These are non-negotiable.
 
 The same standard covers numbers in the `why` text, not just `actual` and `crowd`.
 
+**Amendment to rule 3 (decided 2026-11-01):** official modelled estimates from a primary statistical body (e.g. UN Population Division, World Bank, IOM/UN DESA migrant stock) may ship alongside survey-measured figures, as long as each question is labelled with `dataKind` (`"survey"` or `"estimate"`) and never mixes the two for its main figure. Rules 1 and 2 apply to both unchanged.
+
 ## Engineering rules
 
 - Static site, vanilla JS, no frameworks, no analytics, no build step for now.
@@ -36,16 +38,22 @@ The same standard covers numbers in the `why` text, not just `actual` and `crowd
 ## Project layout
 
 ```
-index.html          page shell (masthead, containers)
-styles.css          all styles; light/dark theme tokens live on :root
-app.js              the feed: pinned intro → one thread per question → score card; draws the SVG visuals
-questions.json      the question bank
-scripts/validate.js schema check for questions.json (npm run validate)
+index.html                     page shell (masthead, tabs, containers)
+styles.css                     all styles; light/dark theme tokens live on :root
+app.js                         the endless feed, tabs, score cards; draws the SVG visuals
+questions.json                 Featured: hand-written, hand-verified questions
+data/packs.json                list of packs shown as tabs (Featured + generated)
+data/<pack>/manifest.json      a generated pack: counts, citation, one file per country
+data/<pack>/<CC>.json          generated questions for one country (CC = DHS country code)
+scripts/validate.js            schema check for every question in every pack (npm run validate)
+scripts/ingest/dhs.mjs         builds the DHS pack from the DHS Program API (npm run ingest:dhs)
+scripts/ingest/dhs-templates.json  hand-reviewed question templates for that pack
+scripts/recheck-dhs.mjs        re-fetches a random sample and compares (npm run recheck:dhs)
 ```
 
 ## Run locally
 
-`app.js` loads `questions.json` with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:
+`app.js` loads `data/packs.json`, `questions.json` and the pack files with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:
 
 ```sh
 python3 -m http.server 8000
@@ -64,7 +72,28 @@ npx serve .
 npm run validate
 ```
 
-This needs Node 18 or later and installs no dependencies. The script checks that required fields are present and typed correctly, that `actual` (and `crowd`, if present) falls within `[min, max]`, that source URLs (including any in `extraSources`) are well-formed http(s), and that there are no duplicate ids or unknown fields. It exits `0` when everything passes, `1` if any check fails (every problem is listed), and `2` if the file can't be read or parsed.
+This needs Node 18 or later and installs no dependencies. It checks `questions.json` and every file of every pack listed in `data/packs.json` (including that each manifest's counts match its files and that it carries a citation). The script checks that required fields are present and typed correctly, that `actual` (and `crowd`, if present) falls within `[min, max]`, that source URLs (including any in `extraSources`) are well-formed http(s), that `actual` can be shown exactly at the slider's precision, and that there are no duplicate ids (across all files) or unknown fields. It exits `0` when everything passes, `1` if any check fails, and `2` if a file can't be read or parsed.
+
+## Generated packs
+
+Hand-writing is how Featured questions are made. Everything else is generated from primary-source APIs by an ingest script, so that each figure is fetched, not typed:
+
+1. **Templates** (`scripts/ingest/<source>-templates.json`) are written and reviewed by a person once each. A template names one indicator and gives the claim, question wording, unit, range and population, with `{place}` and `{year}` filled in per country, region and survey. Question wording must stay within the indicator's official definition, which is copied verbatim into the template from the source's own API.
+2. **The ingest script** fetches every value for those indicators, fills the templates and writes one file per country plus a manifest. Every number in the generated `why` text comes from the same source and survey: the national figure, the previous survey, the highest and lowest region, and a paired indicator where the template names one. Each question records its `provenance` (indicator, survey and record IDs) and links both the survey's report and the exact API query. The script exits `1` and writes nothing if any value is out of range, two records for the same place disagree, or a claim would contain a digit; it exits `2` on any network or HTTP failure.
+3. **`npm run validate`** checks every generated question like a hand-written one.
+4. **`npm run recheck:dhs`** re-fetches a random sample (default 50) from the live API and fails on any mismatch. Run it before committing regenerated data.
+
+### DHS: Marriage & fertility
+
+Built from the [DHS Program Indicator Data API](https://api.dhsprogram.com/) (open access; any app using it must show their citation, which the manifest stores and the footer displays). Ten templates (fertility rate, wanted fertility, ideal family size for women and men, wanting no more children for women and men, teenage childbearing, marriage by 18, median age at first marriage, never married) filled for each country's latest standard DHS survey from 2010 onwards, nationally and for every region. Only rows DHS marks as preferred are used; alternate boundary schemes (regions without a level rank, e.g. "Dhaka before 2015") are skipped.
+
+```sh
+npm run ingest:dhs        # fetch + rebuild data/dhs-marriage-fertility (add -- --dry to only print counts)
+npm run validate
+npm run recheck:dhs       # or: npm run recheck:dhs -- 200
+```
+
+To add a template, add an entry to `dhs-templates.json` using an indicator ID from `https://api.dhsprogram.com/rest/dhs/indicators`, copy its `Definition` verbatim into `definition`, and write question wording that doesn't go beyond it.
 
 ## Add a question
 
@@ -86,7 +115,8 @@ This needs Node 18 or later and installs no dependencies. The script checks that
      "sourceName": "Pew Research Center, 2024",
      "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/...",
      "surveyYear": "2023",
-     "population": "U.S. never-married adults ages 18–34 (sample: ...)"
+     "population": "U.S. never-married adults ages 18–34 (sample: ...)",
+     "dataKind": "survey"
    }
    ```
 
@@ -97,7 +127,7 @@ This needs Node 18 or later and installs no dependencies. The script checks that
    | `claim` | yes | The viral take "The Feed" posts. It paraphrases a narrative the `why` text answers, in a casual social-media voice. It must not contain digits: every figure in the app has to come from a sourced field, and the validator enforces this. |
    | `question` | yes | Keep it faithful to what the survey actually asked. |
    | `unit` | yes | `"%"` means the reveal says "percentage points"; any other unit is printed as written. |
-   | `min`, `max`, `step` | yes | Slider range. Steps below 1 display one decimal place. The slider starts at the midpoint. The visual depends on the range: `0–100` with whole steps gets the 100-dot grid, `0–10` gets ten figures, anything else gets a bar. |
+   | `min`, `max`, `step` | yes | Slider range. Values are shown with as many decimals as `step` has (`0.1` → one). The slider starts at the midpoint. The visual depends on the range: `0–100` gets the 100-dot grid, `0–10` gets ten figures, anything else gets a bar. |
    | `actual` | yes | The published figure, exactly as published. |
    | `crowd` | no | The public's average guess, if the source measured one. Shown as a "Crowd" visual between "You" and "Reality". |
    | `crowdNote` | with `crowd` | Caption under the comparison explaining what the crowd figure is. |
@@ -107,6 +137,8 @@ This needs Node 18 or later and installs no dependencies. The script checks that
    | `extraSources` | no | Array of `{ "name", "url" }` for any other source the `why` text relies on (e.g. a world average from a second dataset, or a topline with a breakdown the main source doesn't print). Shown as "Also:" links after the main source. |
    | `surveyYear` | yes | Fieldwork year: `"2023"` or `"2023-24"`. This may differ from the publication year in `sourceName`. |
    | `population` | yes | Who was surveyed: country, ages, any sample restrictions. |
+   | `dataKind` | yes | `"survey"` for a figure measured by a survey, `"estimate"` for an official modelled estimate. Shown on every check. |
+   | `provenance` | no | Machine-readable origin (source, indicator, survey and record IDs, fetch date). Generated questions always have it. |
 
 3. Run `npm run validate` and fix anything it reports.
 4. Serve the site locally and play through your new question once.

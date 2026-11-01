@@ -1,16 +1,21 @@
 'use strict';
-var QUESTIONS = []; // loaded from questions.json
+var PACKS = []; // from data/packs.json; Featured has .questions, generated packs have .manifest and load country files lazily
 
 var feed = document.getElementById('feed');
+var tabsEl = document.getElementById('tabs');
 var prog = document.getElementById('prog');
 var progFill = document.getElementById('progFill');
 var tally = document.getElementById('tally');
 var foot = document.getElementById('foot');
-var answers = []; // by question index: {guess, err}
-var scored = null; // {avgTxt, bestLine} once every question in the run is answered
+var items = [];   // questions shown this session, by thread number
+var answers = []; // by thread number: {guess, err}
+var seen = {};    // question ids already shown this session (across tabs)
+var checked = 0, errSum = 0;
+var tab = 'foryou', loading = false, exhausted = false;
+var BATCH = 3, MILESTONE = 10;
 var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
-function fmt(v, step){ return step < 1 ? Number(v).toFixed(1) : String(Math.round(v)); }
+function fmt(v, step){ return Number(v).toFixed(step < 1 ? Math.round(-Math.log10(step)) : 0); }
 function pct(v, q){ return ((v - q.min) / (q.max - q.min)) * 100; }
 function normErr(guess, q){ return Math.abs(guess - q.actual) / (q.max - q.min) * 100; }
 function verdictFor(e){
@@ -22,15 +27,16 @@ function verdictFor(e){
 }
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function withUnit(v, q){ return fmt(v, q.step) + (q.unit === '%' ? '%' : ' ' + q.unit); }
-function answeredCount(){
-  var n = 0;
-  for (var i = 0; i < QUESTIONS.length; i++) if (answers[i]) n++;
-  return n;
-}
 function scrollToEl(el){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'}); }
+function getJSON(url){
+  return fetch(url).then(function(res){
+    if (!res.ok) throw new Error(url + ': HTTP ' + res.status);
+    return res.json();
+  });
+}
 
 // ---- generated visuals: "out of 100" dot grid, a row of 10 figures, or a plain bar ----
-function isWaffle(q){ return q.min === 0 && q.max === 100 && q.step >= 1; }
+function isWaffle(q){ return q.min === 0 && q.max === 100; }
 function isIcons(q){ return q.min === 0 && q.max === 10; }
 function describe(q, v, who){ return who + ': ' + (isWaffle(q) ? fmt(v, q.step) + ' out of 100' : withUnit(v, q)); }
 
@@ -60,15 +66,15 @@ function iconRow(value, cls, label, animate){
     '<g class="ico">' + people + '</g><g class="ico ' + cls + '" clip-path="url(#' + id + ')">' + people + '</g></svg>';
 }
 
-function bar(value, q, cls, label){
-  return '<svg class="bar" viewBox="0 0 100 8" preserveAspectRatio="none" role="img" aria-label="' + esc(label) + '"><title>' + esc(label) + '</title>' +
-    '<rect class="track" x="0" y="0" width="100" height="8" rx="4"/><rect class="' + cls + '" x="0" y="0" width="' + pct(value, q) + '" height="8" rx="4"/></svg>';
+function bar(value, q, cls, label, animate){
+  return '<svg class="bar' + (animate ? ' anim' : '') + '" viewBox="0 0 100 10" preserveAspectRatio="none" role="img" aria-label="' + esc(label) + '"><title>' + esc(label) + '</title>' +
+    '<rect class="track" x="0" y="0" width="100" height="10"/><rect class="fill ' + cls + '" x="0" y="0" width="' + pct(value, q) + '" height="10"/></svg>';
 }
 
 function figure(q, value, cls, label, animate){
   if (isWaffle(q)) return waffle(value, cls, label, animate);
   if (isIcons(q)) return iconRow(value, cls, label, animate);
-  return bar(value, q, cls, label);
+  return bar(value, q, cls, label, animate);
 }
 
 // ---- posts ----
@@ -84,11 +90,17 @@ function post(o){
   '</article>';
 }
 
+function totalQuestions(){
+  var n = 0;
+  PACKS.forEach(function(p){ n += p.questions ? p.questions.length : p.manifest.count; });
+  return n;
+}
+
 function introPost(){
   var best = null;
   try { best = localStorage.getItem('gapcheck-best'); } catch(e){}
   return post({who:'gc', pinned:true, id:'intro', content:
-    '<div class="eyebrow">A reality check in ' + QUESTIONS.length + ' guesses</div>' +
+    '<div class="eyebrow">A reality check in ' + totalQuestions().toLocaleString('en-US') + ' guesses</div>' +
     '<h2>“Chat, is this real?” — answered with actual numbers.</h2>' +
     '<p>Your feed shows you the loudest 5% and makes them feel like the majority. This shows you the other 95%.</p>' +
     '<p>On marriage, children, fertility and migration, what most people believe about “most people” is measurably wrong — the algorithm amplifies the exception until it feels like the rule.</p>' +
@@ -98,29 +110,29 @@ function introPost(){
   });
 }
 
-function threadHtml(q, i){
-  var start = (q.min + q.max) / 2;
-  var claim = post({who:'feed', id:'q' + i, cls:'has-reply', content:
+function threadHtml(q, n){
+  var start = q.min + Math.round((q.max - q.min) / 2 / q.step) * q.step;
+  var claim = post({who:'feed', id:'q' + n, cls:'has-reply', content:
     '<p class="claim">' + esc(q.claim) + '</p><p class="hashtag">#' + esc(q.category) + '</p>'
   });
-  var ask = post({who:'gc', id:'ask' + i, cls:'reply', meta:'replying to The Feed', content:
+  var ask = post({who:'gc', id:'ask' + n, cls:'reply', meta:'replying to The Feed', content:
     '<p class="ask">' + esc(q.question) + '</p>' +
     '<div class="media">' +
       '<div class="gtop' + (isWaffle(q) ? '' : ' wide') + '">' +
-        '<div class="bigval"><span id="val' + i + '">' + fmt(start, q.step) + '</span><small>' + esc(q.unit) + '</small></div>' +
-        '<div class="preview" id="prev' + i + '">' + figure(q, start, 'you', describe(q, start, 'Your guess')) + '</div>' +
+        '<div class="bigval"><span id="val' + n + '">' + fmt(start, q.step) + '</span><small>' + esc(q.unit) + '</small></div>' +
+        '<div class="preview" id="prev' + n + '">' + figure(q, start, 'you', describe(q, start, 'Your guess')) + '</div>' +
       '</div>' +
       '<div class="small muted">Drag to your gut answer, then lock it in.</div>' +
-      '<input type="range" id="slider' + i + '" data-i="' + i + '" min="' + q.min + '" max="' + q.max + '" step="' + q.step + '" value="' + start + '" aria-label="Your guess">' +
+      '<input type="range" id="slider' + n + '" data-n="' + n + '" min="' + q.min + '" max="' + q.max + '" step="' + q.step + '" value="' + start + '" aria-label="Your guess">' +
       '<div class="rangeends"><span>' + q.min + '</span><span>' + q.max + '</span></div>' +
-      '<button id="lock' + i + '" data-action="lock" data-i="' + i + '">Lock in my guess</button>' +
+      '<button id="lock' + n + '" data-action="lock" data-n="' + n + '">Lock in my guess</button>' +
     '</div>'
   });
   return claim + ask;
 }
 
-function revealHtml(q, i){
-  var a = answers[i];
+function revealHtml(q, n){
+  var a = answers[n];
   var v = verdictFor(a.err);
   var diff = Math.abs(a.guess - q.actual);
   var diffTxt = (q.unit === '%') ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit;
@@ -140,7 +152,7 @@ function revealHtml(q, i){
       return '<div class="lbl"><i class="sw ' + s.cls + '"></i>' + s.name + '</div>' +
         figure(q, s.v, s.cls, describe(q, s.v, s.name), s.anim) +
         '<div class="num">' + fmt(s.v, q.step) + '</div>';
-    }).join('') + '</div><p class="small muted unitcap">' + esc(q.unit) + '</p>';
+    }).join('') + '</div><p class="small muted unitcap">' + esc(q.unit) + (isIcons(q) ? '' : ' · scale ' + q.min + '–' + q.max) + '</p>';
   }
 
   var extras = '';
@@ -150,59 +162,35 @@ function revealHtml(q, i){
     }).join(' · ');
   }
 
-  return post({who:'gc', id:'r' + i, cls:'reply', badge:'✓ Checked', meta:'#' + esc(q.category), focusable:true, content:
+  return post({who:'gc', id:'r' + n, cls:'reply', badge:'✓ Checked',
+    meta:'#' + esc(q.category) + ' · ' + (q.dataKind === 'estimate' ? 'Official estimate' : 'Survey data'), focusable:true, content:
     '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + (diff === 0 ? 'Exactly right.' : diffTxt + ' off.') + '</em></div>' +
     '<div class="media">' + compare + '</div>' +
     (q.crowd != null ? '<p class="small muted crowdnote">' + esc(q.crowdNote) + '</p>' : '') +
     '<div class="why"><p>' + esc(q.why) + '</p></div>' +
     '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a>' + extras + '</p>' +
     '<div class="actions">' +
-      '<button class="act" data-action="share" data-i="' + i + '">Share this check</button>' +
+      '<button class="act" data-action="share" data-n="' + n + '">Share this check</button>' +
       '<a class="act" href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">Open source ↗</a>' +
-      '<span class="note" id="note' + i + '" role="status"></span>' +
+      '<span class="note" id="note' + n + '" role="status"></span>' +
     '</div>'
   });
 }
 
-function resultsPost(){
-  var n = QUESTIONS.length, done = answeredCount();
-  if (done < n) {
-    return post({who:'gc', id:'results', badge:'Your score', content:
-      '<p class="muted" style="margin-top:6px">Check all ' + n + ' posts to get your perception score. <strong>' + (n - done) + ' to go.</strong></p>' +
-      (done > 0 ? '<div class="row" style="margin-top:4px"><button class="ghost" data-action="start">Next unchecked post</button></div>' : '')
-    });
-  }
-  if (!scored) scored = scoreRun();
-  var total = 0;
-  for (var i = 0; i < n; i++) total += answers[i].err;
-  var avg = total / n;
-  var v;
-  if (avg <= 5) v = "You read the world almost exactly as it is. Rare.";
-  else if (avg <= 10) v = "Better calibrated than most — the feed hasn’t got you yet.";
-  else if (avg <= 18) v = "Decently calibrated, with a few beliefs running ahead of the data.";
-  else v = "The loud minority has been doing your estimating for you. Good news: it’s fixable — you just did.";
-  var rows = '';
-  for (var j = 0; j < n; j++) {
-    var e = answers[j].err;
-    rows += '<li><span class="d ' + (e <= 8 ? 'good' : 'bad') + '">' + e.toFixed(1) + ' off</span><span class="q">' + esc(QUESTIONS[j].question) + '</span></li>';
-  }
-  return post({who:'gc', id:'results', badge:'Your score', focusable:true, content:
-    '<div class="eyebrow">Your perception score</div>' +
-    '<div class="score"><span class="n">' + scored.avgTxt + '</span><span class="muted">points off reality,<br>averaged across ' + n + ' guesses</span></div>' +
-    '<p>' + v + '</p>' + scored.bestLine +
-    '<ul class="recap">' + rows + '</ul>' +
-    '<div class="copybox"><strong>Pass it on.</strong> The whole point is that other people’s guesses are off too.' +
-      '<p class="small muted" style="margin:8px 0" id="shareTxt">' + esc(shareText()) + '</p>' +
-      '<button class="ghost" data-action="copy">Copy this</button> <span class="small muted" id="copied" role="status"></span>' +
-    '</div>' +
-    '<div class="row"><button class="ghost" data-action="again">Run it again</button></div>'
-  });
+function scoreLine(avg){
+  if (avg <= 5) return "You read the world almost exactly as it is. Rare.";
+  if (avg <= 10) return "Better calibrated than most — the feed hasn’t got you yet.";
+  if (avg <= 18) return "Decently calibrated, with a few beliefs running ahead of the data.";
+  return "The loud minority has been doing your estimating for you. Good news: it’s fixable — you just did.";
 }
 
-function scoreRun(){
-  var total = 0;
-  for (var i = 0; i < QUESTIONS.length; i++) total += answers[i].err;
-  var avgTxt = (total / QUESTIONS.length).toFixed(1);
+function shareText(avgTxt, count){
+  return 'Chat, is this real? I averaged ' + avgTxt + ' points off reality on Gapcheck — ' + count + ' guesses about marriage, children, fertility and migration vs. the actual survey data. Guess first, then see the numbers.';
+}
+
+// A score card every MILESTONE checks; also records the device best.
+function milestoneHtml(){
+  var avgTxt = (errSum / checked).toFixed(1);
   var bestLine = '';
   try {
     var prev = localStorage.getItem('gapcheck-best');
@@ -211,53 +199,161 @@ function scoreRun(){
       if (prev !== null) bestLine = '<p class="small muted">New best on this device (was ' + esc(prev) + ').</p>';
     }
   } catch(e){}
-  return {avgTxt: avgTxt, bestLine: bestLine};
-}
-
-function shareText(){
-  return 'Chat, is this real? I averaged ' + scored.avgTxt + ' points off reality on Gapcheck — ' + QUESTIONS.length + ' guesses about marriage, children, fertility and migration vs. the actual survey data. Guess first, then see the numbers.';
+  return post({who:'gc', id:'m' + checked, badge:'Your score', focusable:true, content:
+    '<div class="eyebrow">Your perception score · ' + checked + ' checked</div>' +
+    '<div class="score"><span class="n">' + avgTxt + '</span><span class="muted">points off reality,<br>averaged across ' + checked + ' guesses</span></div>' +
+    '<p>' + scoreLine(errSum / checked) + '</p>' + bestLine +
+    '<div class="copybox"><strong>Pass it on.</strong> The whole point is that other people’s guesses are off too.' +
+      '<p class="small muted" style="margin:8px 0" id="shareTxt' + checked + '">' + esc(shareText(avgTxt, checked)) + '</p>' +
+      '<button class="ghost" data-action="copy" data-k="' + checked + '">Copy this</button> <span class="small muted" id="copied' + checked + '" role="status"></span>' +
+    '</div>' +
+    '<p class="small muted" style="margin-top:12px">Keep scrolling — there’s more.</p>'
+  });
 }
 
 function updateProgress(){
-  var n = QUESTIONS.length, done = answeredCount();
   tally.hidden = false;
-  tally.textContent = done + '/' + n + ' checked';
+  tally.textContent = checked + ' checked' + (checked ? ' · avg ' + (errSum / checked).toFixed(1) + ' off' : '');
   prog.hidden = false;
-  progFill.style.width = (done / n * 100) + '%';
+  progFill.style.width = ((checked % MILESTONE) / MILESTONE * 100) + '%';
 }
 
-function render(){
-  feed.innerHTML = introPost() + QUESTIONS.map(threadHtml).join('') + '<div id="resultsWrap">' + resultsPost() + '</div>';
-  updateProgress();
-  renderFoot();
+// ---- where the next question comes from ----
+function featured(){ return PACKS.filter(function(p){ return p.questions; })[0]; }
+function generated(){ return PACKS.filter(function(p){ return p.manifest; }); }
+function packById(id){ return PACKS.filter(function(p){ return p.id === id; })[0]; }
+
+function nextFeatured(){
+  var f = featured();
+  if (!f) return null;
+  for (var i = 0; i < f.questions.length; i++) if (!seen[f.questions[i].id]) return f.questions[i];
+  return null;
+}
+
+function loadFile(pack, file){
+  if (!pack.cache[file.file]) {
+    pack.cache[file.file] = getJSON(pack.dir + file.file).catch(function(err){ delete pack.cache[file.file]; throw err; });
+  }
+  return pack.cache[file.file];
+}
+
+// Pick a country file uniformly (so big countries don't crowd out small ones), then an unseen question in it.
+function randomFrom(pack){
+  var open = pack.manifest.files.filter(function(f){ return !f.done; });
+  if (!open.length) return Promise.resolve(null);
+  var file = open[Math.floor(Math.random() * open.length)];
+  return loadFile(pack, file).then(function(qs){
+    var pool = qs.filter(function(q){ return !seen[q.id]; });
+    if (!pool.length) { file.done = true; return randomFrom(pack); }
+    return pool[Math.floor(Math.random() * pool.length)];
+  });
+}
+
+function nextQuestion(){
+  if (tab === 'foryou' || tab === 'featured') {
+    var f = nextFeatured();
+    if (f || tab === 'featured') return Promise.resolve(f);
+    var packs = generated().filter(function(p){ return p.manifest.files.some(function(x){ return !x.done; }); });
+    if (!packs.length) return Promise.resolve(null);
+    return randomFrom(packs[Math.floor(Math.random() * packs.length)]);
+  }
+  return randomFrom(packById(tab));
+}
+
+function setStatus(html){ document.getElementById('feedEnd').innerHTML = html; }
+
+function loadMore(){
+  if (loading || exhausted) return;
+  loading = true;
+  setStatus('<p class="status muted">Loading more checks…</p>');
+  var got = [];
+  function step(k){
+    if (k === 0) return Promise.resolve();
+    return nextQuestion().then(function(q){
+      if (!q) { exhausted = true; return; }
+      seen[q.id] = true;
+      got.push(q);
+      return step(k - 1);
+    });
+  }
+  step(BATCH).then(function(){
+    var end = document.getElementById('feedEnd');
+    got.forEach(function(q){
+      var n = items.length;
+      items.push(q);
+      end.insertAdjacentHTML('beforebegin', threadHtml(q, n));
+    });
+    loading = false;
+    if (exhausted) setStatus(endHtml()); else setStatus('');
+    if (!exhausted && nearBottom()) loadMore();
+  }).catch(function(err){
+    loading = false;
+    setStatus(post({who:'gc', content:
+      '<p class="status">Couldn’t load more checks.</p><p class="small muted">' + esc(String(err && err.message || err)) + '</p>' +
+      '<div class="row" style="margin-top:4px"><button class="ghost" data-action="retry">Try again</button></div>'}));
+  });
+}
+
+function endHtml(){
+  var other = generated()[0];
+  return post({who:'gc', content:
+    '<p class="status">You’ve checked every post in this tab.</p>' +
+    (tab === 'featured' && other ? '<div class="row" style="margin-top:4px"><button class="ghost" data-action="tab" data-tab="' + esc(other.id) + '">Keep going: ' + esc(other.title) + '</button></div>' : '')
+  });
+}
+
+function nearBottom(){
+  var s = document.getElementById('sentinel');
+  return s && s.getBoundingClientRect().top < window.innerHeight + 900;
+}
+
+function renderTabs(){
+  var tabs = [{id:'foryou', title:'For you'}].concat(PACKS.map(function(p){ return {id:p.id, title:p.title}; }));
+  tabsEl.innerHTML = tabs.map(function(t){
+    return '<button class="tab" role="tab" aria-selected="' + (t.id === tab) + '" data-action="tab" data-tab="' + esc(t.id) + '">' + esc(t.title) + '</button>';
+  }).join('');
+  tabsEl.hidden = false;
+}
+
+function showTab(id){
+  tab = id;
+  exhausted = false;
+  renderTabs();
+  feed.innerHTML = (tab === 'foryou' ? introPost() : '') + '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
+  window.scrollTo(0, 0);
+  loadMore();
 }
 
 // ---- actions ----
-function lock(i){
-  if (answers[i]) return;
-  var q = QUESTIONS[i];
-  var slider = document.getElementById('slider' + i);
+function lock(n){
+  if (answers[n]) return;
+  var q = items[n];
+  var slider = document.getElementById('slider' + n);
   var guess = Number(slider.value);
-  answers[i] = {guess: guess, err: normErr(guess, q)};
+  answers[n] = {guess: guess, err: normErr(guess, q)};
+  checked++;
+  errSum += answers[n].err;
   slider.disabled = true;
-  var btn = document.getElementById('lock' + i);
+  var btn = document.getElementById('lock' + n);
   btn.disabled = true;
   btn.textContent = 'Locked in';
-  var ask = document.getElementById('ask' + i);
+  var ask = document.getElementById('ask' + n);
   ask.classList.add('has-reply');
-  ask.insertAdjacentHTML('afterend', revealHtml(q, i));
+  ask.insertAdjacentHTML('afterend', revealHtml(q, n));
+  if (checked % MILESTONE === 0) document.getElementById('r' + n).insertAdjacentHTML('afterend', milestoneHtml());
   updateProgress();
-  document.getElementById('resultsWrap').innerHTML = resultsPost();
-  var r = document.getElementById('r' + i);
+  var r = document.getElementById('r' + n);
   r.focus({preventScroll: true});
   scrollToEl(r);
 }
 
 function nextUnchecked(){
-  for (var i = 0; i < QUESTIONS.length; i++) {
-    if (!answers[i]) { scrollToEl(document.getElementById('q' + i)); return; }
+  for (var n = 0; n < items.length; n++) {
+    var el = document.getElementById('q' + n);
+    if (!answers[n] && el) { scrollToEl(el); return; }
   }
-  scrollToEl(document.getElementById('results'));
+  var end = document.getElementById('feedEnd');
+  if (end) scrollToEl(end);
 }
 
 function selectText(el){
@@ -271,16 +367,16 @@ function copyText(text, note, onFail){
   } else { onFail(); }
 }
 
-function shareCard(i){
-  var q = QUESTIONS[i], a = answers[i];
+function shareCard(n){
+  var q = items[n], a = answers[n];
   var text = 'Chat, is this real? “' + q.claim + '” I guessed ' + withUnit(a.guess, q) + '; the data says ' + withUnit(q.actual, q) + ' (' + q.sourceName + '). Guess first, then see the numbers — Gapcheck.';
-  var note = document.getElementById('note' + i);
+  var note = document.getElementById('note' + n);
   if (navigator.share) {
     navigator.share({text: text}).catch(function(){});
     return;
   }
   copyText(text, note, function(){
-    var r = document.getElementById('r' + i);
+    var r = document.getElementById('r' + n);
     var p = r.querySelector('.sharetxt');
     if (!p) {
       r.querySelector('.actions').insertAdjacentHTML('afterend', '<p class="small muted sharetxt"></p>');
@@ -292,48 +388,47 @@ function shareCard(i){
   });
 }
 
-function copyScore(){
-  var note = document.getElementById('copied');
-  copyText(shareText(), note, function(){
-    selectText(document.getElementById('shareTxt'));
+function copyScore(k){
+  var txt = document.getElementById('shareTxt' + k), note = document.getElementById('copied' + k);
+  copyText(txt.textContent, note, function(){
+    selectText(txt);
     note.textContent = 'Clipboard blocked — text selected, copy it manually.';
   });
 }
 
-function again(){
-  answers = [];
-  scored = null;
-  render();
-  window.scrollTo(0, 0);
-}
-
 feed.addEventListener('input', function(e){
   var t = e.target;
-  if (t.type !== 'range' || t.getAttribute('data-i') === null) return;
-  var i = Number(t.getAttribute('data-i')), q = QUESTIONS[i], v = Number(t.value);
-  document.getElementById('val' + i).textContent = fmt(v, q.step);
-  document.getElementById('prev' + i).innerHTML = figure(q, v, 'you', describe(q, v, 'Your guess'));
+  if (t.type !== 'range' || t.getAttribute('data-n') === null) return;
+  var n = Number(t.getAttribute('data-n')), q = items[n], v = Number(t.value);
+  document.getElementById('val' + n).textContent = fmt(v, q.step);
+  document.getElementById('prev' + n).innerHTML = figure(q, v, 'you', describe(q, v, 'Your guess'));
 });
 
-feed.addEventListener('click', function(e){
+function onAction(e){
   var t = e.target.closest('[data-action]');
   if (!t) return;
-  var action = t.getAttribute('data-action'), i = Number(t.getAttribute('data-i'));
-  if (action === 'lock') lock(i);
+  var action = t.getAttribute('data-action'), n = Number(t.getAttribute('data-n'));
+  if (action === 'lock') lock(n);
   else if (action === 'start') nextUnchecked();
-  else if (action === 'share') shareCard(i);
-  else if (action === 'copy') copyScore();
-  else if (action === 'again') again();
-});
+  else if (action === 'share') shareCard(n);
+  else if (action === 'copy') copyScore(t.getAttribute('data-k'));
+  else if (action === 'tab') showTab(t.getAttribute('data-tab'));
+  else if (action === 'retry') loadMore();
+}
+feed.addEventListener('click', onAction);
+tabsEl.addEventListener('click', onAction);
+window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {passive: true});
 
 function renderFoot(){
+  var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Survey data generated ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.3 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.4 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +
     '<li>Ipsos — Perils of Perception (2023), 10,000 adults in 10 countries; immigrant-share actuals from the IOM World Migration Report 2022</li>' +
     '<li>UN DESA — World Population Prospects 2024 (world average fertility, 2.25)</li>' +
+    cites +
     '</ul>';
 }
 
@@ -343,17 +438,29 @@ function loadFailed(err){
   feed.innerHTML = post({who:'gc', content:
     '<div class="eyebrow">Something went wrong</div>' +
     '<h2>The question bank didn’t load.</h2>' +
-    '<p>Gapcheck reads its questions from questions.json. If you opened index.html straight from disk, serve the folder over HTTP instead (see the README).</p>' +
+    '<p>Gapcheck reads its questions from questions.json and data/. If you opened index.html straight from disk, serve the folder over HTTP instead (see the README).</p>' +
     '<p class="small muted">' + esc(String(err && err.message || err)) + '</p>'
   });
-  renderFoot();
 }
 
-fetch('questions.json').then(function(res){
-  if (!res.ok) throw new Error('questions.json: HTTP ' + res.status);
-  return res.json();
-}).then(function(data){
-  if (!Array.isArray(data) || data.length === 0) throw new Error('questions.json: expected a non-empty array');
-  QUESTIONS = data;
-  render();
+getJSON('data/packs.json').then(function(list){
+  return Promise.all(list.map(function(p){
+    if (p.file) return getJSON(p.file).then(function(qs){
+      if (!Array.isArray(qs) || qs.length === 0) throw new Error(p.file + ': expected a non-empty array');
+      p.questions = qs;
+      return p;
+    });
+    var mpath = p.manifest;
+    return getJSON(mpath).then(function(m){
+      p.manifest = m;
+      p.dir = mpath.slice(0, mpath.lastIndexOf('/') + 1);
+      p.cache = {};
+      return p;
+    });
+  }));
+}).then(function(packs){
+  PACKS = packs;
+  renderFoot();
+  showTab('foryou');
+  updateProgress();
 }).catch(loadFailed);
