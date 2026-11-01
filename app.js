@@ -39,7 +39,16 @@ function diffText(q, a){
   var diff = Math.abs(a.guess - q.actual);
   return diff === 0 ? 'Exactly right.' : (q.unit === '%' ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit) + ' off.';
 }
-function scrollToEl(el){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'}); }
+// block 'nearest' scrolls only as far as needed to show el (used for results, so the guess above stays in view).
+function scrollToEl(el, block){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: block || 'start'}); }
+// Posts scrolled into view keep clear of the sticky top bar, whose height changes (the tally wraps on phones,
+// the tabs hide on check pages); styles.css reads it as --topbar-h.
+(function(){
+  var bar = document.querySelector('.topbar');
+  function track(){ document.documentElement.style.setProperty('--topbar-h', bar.offsetHeight + 'px'); }
+  track();
+  if (window.ResizeObserver) new ResizeObserver(track).observe(bar); else window.addEventListener('resize', track);
+})();
 // Data files are cached by browsers (see _headers), so every request carries the app version from this
 // script's own ?v= tag: a deploy that changes data or the search index is picked up straight away.
 var VERSION = (function(){
@@ -820,7 +829,7 @@ function lock(n){
   syncAnswers();
   var r = document.getElementById('r' + n);
   r.focus({preventScroll: true});
-  scrollToEl(r);
+  scrollToEl(r, 'nearest');
 }
 
 function isFull(n){ return checkEl.contains(document.getElementById('q' + n)); }

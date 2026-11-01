@@ -156,6 +156,9 @@ try {
     }
     await evaluate('window.scrollTo(0, 0)');
     for (let n = 0; n < 12; n++) check(await answer(n), `answered thread ${n}`);
+    // After locking in, the result scrolls fully into view, never under the sticky top bar.
+    check(await evaluate(`(() => { const bar = document.querySelector('.topbar').getBoundingClientRect(), r = document.getElementById('r11').getBoundingClientRect();
+      return r.top >= bar.bottom - 1 && (r.bottom <= innerHeight + 1 || r.height > innerHeight - bar.bottom); })()`), 'a result lands in view, clear of the top bar');
     check(await evaluate(`/^12 checked · avg [\\d.]+ off$/.test(document.getElementById('tally').textContent)`), 'tally shows 12 checked with a running average');
     check(await evaluate(`!!document.getElementById('m10') && /^Chat, is this real\\? I averaged/.test(document.getElementById('shareTxt10').textContent)`), 'score card at 10 with mantra-first share text');
     check(await evaluate(`localStorage.getItem('gapcheck-best') !== null`), 'best score saved');

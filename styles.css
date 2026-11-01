@@ -87,7 +87,7 @@ a{color:var(--truth); text-decoration-thickness:1px; text-underline-offset:2px;}
 .post{
   display:grid; grid-template-columns:40px minmax(0,1fr); gap:0 12px;
   padding:14px 16px; border-bottom:1px solid var(--line);
-  scroll-margin-top:112px;
+  scroll-margin-top:calc(var(--topbar-h, 112px) + 8px); scroll-margin-bottom:12px;
 }
 .post.has-reply{border-bottom:0; padding-bottom:6px;}
 .post.reply{padding-top:6px;}
