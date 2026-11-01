@@ -2,6 +2,7 @@
   {
     "id": "us-young-adults-want-marriage",
     "category": "Marriage",
+    "claim": "Nobody wants to get married anymore.",
     "question": "Out of 100 never-married Americans aged 18–34, how many say they want to get married someday?",
     "unit": "%",
     "min": 0,
@@ -17,6 +18,7 @@
   {
     "id": "us-young-adults-dont-want-marriage",
     "category": "Marriage",
+    "claim": "Be honest: most of us are never getting married.",
     "question": "And how many of those same never-married young Americans say they do NOT want to get married — ever?",
     "unit": "%",
     "min": 0,
@@ -32,6 +34,7 @@
   {
     "id": "us-young-adults-want-children",
     "category": "Children",
+    "claim": "Young people are done with having kids.",
     "question": "Out of 100 American young adults (18–34) who don’t have children, how many say they want children someday?",
     "unit": "%",
     "min": 0,
@@ -47,6 +50,7 @@
   {
     "id": "us-young-women-want-children",
     "category": "Children",
+    "claim": "Young women just don’t want to be mothers anymore.",
     "question": "Among young American women (18–34) without children, how many say they want to be mothers someday?",
     "unit": "%",
     "min": 0,
@@ -62,6 +66,7 @@
   {
     "id": "ng-total-fertility-rate",
     "category": "Nigeria",
+    "claim": "Every Nigerian woman has like seven kids.",
     "question": "How many children does the average Nigerian woman have over her lifetime (total fertility rate)?",
     "unit": "children per woman",
     "min": 0,
@@ -83,6 +88,7 @@
   {
     "id": "ng-yobe-total-fertility-rate",
     "category": "Nigeria",
+    "claim": "Big families are just how it is in Nigeria. Everywhere.",
     "question": "Yobe has Nigeria’s highest fertility rate. How many children per woman?",
     "unit": "children per woman",
     "min": 0,
@@ -104,6 +110,7 @@
   {
     "id": "intl-immigrant-population-share",
     "category": "Perception",
+    "claim": "Feels like everyone around here was born somewhere else now.",
     "question": "Across 10 major countries surveyed, what share of the population are actually immigrants (born abroad)?",
     "unit": "%",
     "min": 0,
@@ -121,6 +128,7 @@
   {
     "id": "us-12th-grade-girls-want-marriage",
     "category": "Marriage",
+    "claim": "Teenage girls today don’t want marriage at all.",
     "question": "Out of 100 American 12th-grade girls, how many say they want to get married someday?",
     "unit": "%",
     "min": 0,
@@ -136,6 +144,7 @@
   {
     "id": "us-young-adults-no-parental-marriage-pressure",
     "category": "Marriage",
+    "claim": "Our parents are pressuring all of us into marriage.",
     "question": "How many never-married US young adults say they don’t feel much or any pressure from their parents to get married?",
     "unit": "%",
     "min": 0,

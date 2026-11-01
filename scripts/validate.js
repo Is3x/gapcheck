@@ -6,7 +6,7 @@ var fs = require('fs');
 var path = require('path');
 
 var file = process.argv[2] || path.join(__dirname, '..', 'questions.json');
-var REQUIRED_STRINGS = ['id', 'category', 'question', 'unit', 'why', 'sourceName', 'sourceUrl', 'surveyYear', 'population'];
+var REQUIRED_STRINGS = ['id', 'category', 'claim', 'question', 'unit', 'why', 'sourceName', 'sourceUrl', 'surveyYear', 'population'];
 var REQUIRED_NUMBERS = ['min', 'max', 'step', 'actual'];
 var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote', 'extraSources']);
 
@@ -53,6 +53,9 @@ data.forEach(function(q, i){
     if (seen[q.id] !== undefined) fail(where, 'duplicate id (also at #' + seen[q.id] + ')');
     else seen[q.id] = i;
   }
+
+  // Claims are the fictional "The Feed" voice: no figures, so no number can appear without a source.
+  if (typeof q.claim === 'string' && /\d/.test(q.claim)) fail(where, 'claim must not contain digits; figures belong in sourced fields');
 
   if (isNum(q.min) && isNum(q.max) && q.min >= q.max) fail(where, 'min must be less than max');
   if (isNum(q.step) && q.step <= 0) fail(where, 'step must be positive');
