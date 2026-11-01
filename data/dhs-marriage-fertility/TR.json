@@ -1,62 +1,31 @@
 [
  {
-  "id": "dhs-tfr-tr2013dhs-national",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Turkey.",
-  "question": "How many children would the average woman in Turkey have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
-  "unit": "children per woman",
+  "id": "dhs-child-marriage-tr2013dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Turkey are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Turkey, how many were first married by age 18 (2013 DHS)?",
+  "unit": "%",
   "min": 0,
-  "max": 10,
+  "max": 100,
   "step": 0.1,
-  "actual": 2.3,
-  "why": "2.3 children per woman in Turkey, according to the 2013 DHS. The previous DHS (2008) found 2.2. Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "actual": 14.7,
+  "why": "14.7% in Turkey, according to the 2013 DHS. The previous DHS (2008) found 14.0%. DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
   "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=TR2013DHS&breakdown=national&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=TR2013DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2013",
-  "population": "Women age 15–49 in Turkey; rate for the three years before the survey; fieldwork 2013-09 to 2014-01",
+  "population": "Women age 20–24 in Turkey; fieldwork 2013-09 to 2014-01",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
+   "indicatorId": "MA_MBAY_W_B18",
    "surveyId": "TR2013DHS",
-   "dataId": 278789,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-tr2013dhs-national",
-  "category": "Fertility",
-  "claim": "Women in Turkey have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Turkey have (wanted fertility rate, 2013 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 1.9,
-  "why": "1.9 children per woman in Turkey, according to the 2013 DHS. The previous DHS (2008) found 1.6. Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=TR2013DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2013",
-  "population": "Women age 15–49 in Turkey; births in the three years before the survey; fieldwork 2013-09 to 2014-01",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "TR2013DHS",
-   "dataId": 376464,
+   "dataId": 787472,
    "characteristicId": 1000,
    "fetched": "2026-11-01"
   }
@@ -89,6 +58,99 @@
    "surveyId": "TR2013DHS",
    "dataId": 759534,
    "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-tr2013dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Turkey marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Turkey (2013 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 21,
+  "why": "21.0 years in Turkey, according to the 2013 DHS. The previous DHS (2008) found 20.8. DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=TR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 25–49 in Turkey; fieldwork 2013-09 to 2014-01",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "TR2013DHS",
+   "dataId": 221613,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-tr2013dhs-national",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Turkey uses contraception.",
+  "question": "Out of 100 currently married women in Turkey, how many currently use a modern method of contraception (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.4,
+  "why": "47.4% in Turkey, according to the 2013 DHS. The previous DHS (2008) found 46.0%. DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=TR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Currently married or in-union women in Turkey; fieldwork 2013-09 to 2014-01",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "TR2013DHS",
+   "dataId": 838036,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-never-married-tr2013dhs-national",
+  "category": "Marriage",
+  "claim": "Hardly any woman in Turkey stays unmarried.",
+  "question": "Out of 100 women aged 15–49 in Turkey, how many have never married (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 27.5,
+  "why": "27.5% in Turkey, according to the 2013 DHS. The previous DHS (2008) found 31.0%. DHS definition: “Percentage of women never married.”",
+  "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=TR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 interviewed in Turkey; fieldwork 2013-09 to 2014-01",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MSTA_W_NMA",
+   "surveyId": "TR2013DHS",
+   "dataId": 790422,
+   "characteristicId": 10000,
    "fetched": "2026-11-01"
   }
  },
@@ -155,84 +217,115 @@
   }
  },
  {
-  "id": "dhs-child-marriage-tr2013dhs-national",
-  "category": "Marriage",
-  "claim": "Girls in Turkey are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in Turkey, how many were first married by age 18 (2013 DHS)?",
-  "unit": "%",
+  "id": "dhs-tfr-tr2013dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Turkey.",
+  "question": "How many children would the average woman in Turkey have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
   "min": 0,
-  "max": 100,
+  "max": 10,
   "step": 0.1,
-  "actual": 14.7,
-  "why": "14.7% in Turkey, according to the 2013 DHS. The previous DHS (2008) found 14.0%. DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "actual": 2.3,
+  "why": "2.3 children per woman in Turkey, according to the 2013 DHS. The previous DHS (2008) found 2.2. Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
   "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=TR2013DHS&breakdown=national&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=TR2013DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2013",
-  "population": "Women age 20–24 in Turkey; fieldwork 2013-09 to 2014-01",
+  "population": "Women age 15–49 in Turkey; rate for the three years before the survey; fieldwork 2013-09 to 2014-01",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_MBAY_W_B18",
+   "indicatorId": "FE_FRTR_W_TFR",
    "surveyId": "TR2013DHS",
-   "dataId": 787472,
+   "dataId": 278789,
    "characteristicId": 1000,
    "fetched": "2026-11-01"
   }
  },
  {
-  "id": "dhs-marriage-age-tr2013dhs-national",
-  "category": "Marriage",
-  "claim": "Women in Turkey marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Turkey (2013 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
-  "step": 0.1,
-  "actual": 21,
-  "why": "21.0 years in Turkey, according to the 2013 DHS. The previous DHS (2008) found 20.8. DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "id": "dhs-under5-mortality-tr2013dhs-national",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Turkey.",
+  "question": "Out of every 1,000 children born alive in Turkey, how many die before their fifth birthday (under-five mortality, five years before the 2013 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 15,
+  "why": "15 deaths per 1,000 live births in Turkey, according to the 2013 DHS. The previous DHS (2008) found 24. Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
   "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=TR2013DHS&breakdown=national&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=TR2013DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2013",
-  "population": "Women age 25–49 in Turkey; fieldwork 2013-09 to 2014-01",
+  "population": "Live births in Turkey in the five years before the survey; fieldwork 2013-09 to 2014-01",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_AAFM_W_M2B",
+   "indicatorId": "CM_ECMR_C_U5M",
    "surveyId": "TR2013DHS",
-   "dataId": 221613,
+   "dataId": 194165,
    "characteristicId": 1000,
    "fetched": "2026-11-01"
   }
  },
  {
-  "id": "dhs-never-married-tr2013dhs-national",
-  "category": "Marriage",
-  "claim": "Hardly any woman in Turkey stays unmarried.",
-  "question": "Out of 100 women aged 15–49 in Turkey, how many have never married (2013 DHS)?",
-  "unit": "%",
+  "id": "dhs-wfr-tr2013dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Turkey have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Turkey have (wanted fertility rate, 2013 DHS)?",
+  "unit": "children per woman",
   "min": 0,
-  "max": 100,
+  "max": 10,
   "step": 0.1,
-  "actual": 27.5,
-  "why": "27.5% in Turkey, according to the 2013 DHS. The previous DHS (2008) found 31.0%. DHS definition: “Percentage of women never married.”",
+  "actual": 1.9,
+  "why": "1.9 children per woman in Turkey, according to the 2013 DHS. The previous DHS (2008) found 1.6. Actual total fertility rate in the same survey: 2.3. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
   "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MSTA_W_NMA&surveyIds=TR2013DHS&breakdown=national&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=TR2013DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2013",
+  "population": "Women age 15–49 in Turkey; births in the three years before the survey; fieldwork 2013-09 to 2014-01",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "TR2013DHS",
+   "dataId": 376464,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-tr2013dhs-national",
+  "category": "Gender",
+  "claim": "Only men in Turkey think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Turkey, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2013 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.3,
+  "why": "13.3% in Turkey, according to the 2013 DHS. The previous DHS (2008) found 19.9%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Turkey DHS 2013 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR352/FR352.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=TR2013DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2013",
@@ -240,10 +333,10 @@
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_MSTA_W_NMA",
+   "indicatorId": "WE_AWBT_W_AGR",
    "surveyId": "TR2013DHS",
-   "dataId": 790422,
-   "characteristicId": 10000,
+   "dataId": 809926,
+   "characteristicId": 1000,
    "fetched": "2026-11-01"
   }
  }

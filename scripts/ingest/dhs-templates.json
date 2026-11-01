@@ -1,8 +1,8 @@
 {
   "pack": "dhs-marriage-fertility",
-  "title": "Marriage & fertility",
+  "title": "Family & society",
   "subtitle": "DHS surveys · national and regional",
-  "notes": "Each template is reviewed by hand once, then filled for every country's latest DHS survey (national + every region). {place} is 'Region, Country' or the country; {year} is the DHS survey label. Claims must not contain digits. Every number in generated text comes from the DHS Program API. 'definition' is the indicator's official DHS definition, copied verbatim from the API's indicators endpoint; question wording must not go beyond it. {womenAges}/{menAges} come from the survey record (MinAgeWomen–MaxAgeWomen etc.).",
+  "notes": "Each template is reviewed by hand once, then filled for every country's latest DHS survey (national + every region). {place} is 'Region, Country' or the country; {year} is the DHS survey label. Claims must not contain digits. Every number in generated text comes from the DHS Program API. 'definition' is the indicator's official DHS definition, copied verbatim from the API's indicators endpoint; question wording must not go beyond it. {womenAges}/{menAges} come from the survey record (MinAgeWomen–MaxAgeWomen etc.). {ages} is the age range DHS states on the national row (e.g. \"Total 15-49\"), else the survey interview range for that sex. questionRegional/populationRegional override wording for regional rows; regionalPeriodDiffers stops national and regional figures being compared when they cover different periods.",
   "templates": [
     {
       "key": "tfr",
@@ -66,7 +66,8 @@
       "pair": {
         "indicatorId": "PR_IDLC_W_MNA",
         "label": "Women’s average ideal in the same survey"
-      }
+      },
+      "sex": "M"
     },
     {
       "key": "nomore-women",
@@ -98,7 +99,8 @@
       "pair": {
         "indicatorId": "PR_DESL_W_WNM",
         "label": "Currently married women, same survey"
-      }
+      },
+      "sex": "M"
     },
     {
       "key": "teen-births",
@@ -147,6 +149,113 @@
       "max": 100,
       "population": "Women age {womenAges} interviewed in {place}",
       "definition": "Percentage of women never married"
+    },
+    {
+      "key": "polygyny",
+      "indicatorId": "MA_CWIV_W_CWV",
+      "category": "Marriage",
+      "claim": "Polygamy is still everywhere in {place}.",
+      "question": "Out of 100 currently married women in {place}, how many have one or more co-wives ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Currently married or in-union women in {place}",
+      "definition": "Percentage of currently married or in union women whose husband has one or more wives"
+    },
+    {
+      "key": "wife-beating-women",
+      "indicatorId": "WE_AWBT_W_AGR",
+      "category": "Gender",
+      "claim": "Only men in {place} think a husband can ever hit his wife.",
+      "question": "Out of 100 women aged {ages} in {place}, how many agree a husband is justified in hitting or beating his wife for at least one specific reason ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Women age {ages} interviewed in {place}",
+      "definition": "Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason",
+      "pair": {
+        "indicatorId": "WE_AWBT_M_AGR",
+        "label": "Men in the same survey"
+      }
+    },
+    {
+      "key": "wife-beating-men",
+      "indicatorId": "WE_AWBT_M_AGR",
+      "category": "Gender",
+      "sex": "M",
+      "claim": "Most men in {place} think hitting a wife is fine.",
+      "question": "Out of 100 men aged {ages} in {place}, how many agree a husband is justified in hitting or beating his wife for at least one specific reason ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Men age {ages} interviewed in {place}",
+      "definition": "Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason",
+      "pair": {
+        "indicatorId": "WE_AWBT_W_AGR",
+        "label": "Women in the same survey"
+      }
+    },
+    {
+      "key": "modern-contraception",
+      "indicatorId": "FP_CUSM_W_MOD",
+      "category": "Family planning",
+      "claim": "Hardly any married woman in {place} uses contraception.",
+      "question": "Out of 100 currently married women in {place}, how many currently use a modern method of contraception ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Currently married or in-union women in {place}",
+      "definition": "Percentage of currently married or in union women currently using any modern method of contraception"
+    },
+    {
+      "key": "under5-mortality",
+      "indicatorId": "CM_ECMR_C_U5M",
+      "category": "Children",
+      "claim": "Child deaths are a thing of the past in {place}.",
+      "question": "Out of every 1,000 children born alive in {place}, how many die before their fifth birthday (under-five mortality, five years before the {year} DHS)?",
+      "questionRegional": "Out of every 1,000 children born alive in {place}, how many die before their fifth birthday (under-five mortality, ten years before the {year} DHS)?",
+      "unit": "deaths per 1,000 live births",
+      "min": 0,
+      "max": 250,
+      "population": "Live births in {place} in the five years before the survey",
+      "populationRegional": "Live births in {place} in the ten years before the survey",
+      "regionalPeriodDiffers": true,
+      "note": "Regional rates cover ten years and the national rate five, so the two are not compared here.",
+      "definition": "Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex"
+    },
+    {
+      "key": "literacy-women",
+      "indicatorId": "ED_LITR_W_LIT",
+      "category": "Education",
+      "claim": "Most women in {place} can’t read.",
+      "question": "Out of 100 women aged {ages} in {place}, how many are literate ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Women age {ages} interviewed in {place}",
+      "definition": "Percentage of women who are literate",
+      "pair": {
+        "indicatorId": "ED_LITR_M_LIT",
+        "label": "Men in the same survey"
+      }
+    },
+    {
+      "key": "literacy-men",
+      "indicatorId": "ED_LITR_M_LIT",
+      "category": "Education",
+      "sex": "M",
+      "claim": "Nearly every man in {place} can read.",
+      "question": "Out of 100 men aged {ages} in {place}, how many are literate ({year} DHS)?",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "population": "Men age {ages} interviewed in {place}",
+      "definition": "Percentage of men who are literate",
+      "pair": {
+        "indicatorId": "ED_LITR_W_LIT",
+        "label": "Women in the same survey"
+      }
     }
-  ]
+  ],
+  "minSurveyYear": 2010
 }

@@ -1,379 +1,381 @@
 {
   "pack": "dhs-marriage-fertility",
-  "title": "Marriage & fertility",
+  "title": "Family & society",
   "subtitle": "DHS surveys · national and regional",
   "dataKind": "survey",
   "generated": "2026-11-01",
   "minSurveyYear": 2010,
-  "count": 7589,
+  "count": 14596,
+  "templates": 17,
   "citation": "The DHS Program Indicator Data API, The Demographic and Health Surveys (DHS) Program. ICF. Originally funded by the United States Agency for International Development (USAID). Available from api.dhsprogram.com. [Accessed 11-01-2026]",
+  "apiVersion": "8.1",
   "source": "https://api.dhsprogram.com/",
   "files": [
     {
       "code": "AF",
       "country": "Afghanistan",
       "file": "AF.json",
-      "count": 248
+      "count": 493
     },
     {
       "code": "AL",
       "country": "Albania",
       "file": "AL.json",
-      "count": 94
+      "count": 159
     },
     {
       "code": "AM",
       "country": "Armenia",
       "file": "AM.json",
-      "count": 87
+      "count": 130
     },
     {
       "code": "AO",
       "country": "Angola",
       "file": "AO.json",
-      "count": 136
+      "count": 269
     },
     {
       "code": "BD",
       "country": "Bangladesh",
       "file": "BD.json",
-      "count": 56
+      "count": 100
     },
     {
       "code": "BF",
       "country": "Burkina Faso",
       "file": "BF.json",
-      "count": 101
+      "count": 199
     },
     {
       "code": "BJ",
       "country": "Benin",
       "file": "BJ.json",
-      "count": 94
+      "count": 185
     },
     {
       "code": "BU",
       "country": "Burundi",
       "file": "BU.json",
-      "count": 136
+      "count": 269
     },
     {
       "code": "CD",
       "country": "Congo Democratic Republic",
       "file": "CD.json",
-      "count": 191
+      "count": 380
     },
     {
       "code": "CG",
       "country": "Congo",
       "file": "CG.json",
-      "count": 94
+      "count": 185
     },
     {
       "code": "CI",
       "country": "Cote d'Ivoire",
       "file": "CI.json",
-      "count": 108
+      "count": 213
     },
     {
       "code": "CM",
       "country": "Cameroon",
       "file": "CM.json",
-      "count": 93
+      "count": 183
     },
     {
       "code": "CO",
       "country": "Colombia",
       "file": "CO.json",
-      "count": 283
+      "count": 443
     },
     {
       "code": "DR",
       "country": "Dominican Republic",
       "file": "DR.json",
-      "count": 62
+      "count": 122
     },
     {
       "code": "EG",
       "country": "Egypt",
       "file": "EG.json",
-      "count": 32
+      "count": 57
     },
     {
       "code": "ET",
       "country": "Ethiopia",
       "file": "ET.json",
-      "count": 108
+      "count": 213
     },
     {
       "code": "GA",
       "country": "Gabon",
       "file": "GA.json",
-      "count": 86
+      "count": 170
     },
     {
       "code": "GH",
       "country": "Ghana",
       "file": "GH.json",
-      "count": 122
+      "count": 241
     },
     {
       "code": "GM",
       "country": "Gambia",
       "file": "GM.json",
-      "count": 66
+      "count": 129
     },
     {
       "code": "GN",
       "country": "Guinea",
       "file": "GN.json",
-      "count": 66
+      "count": 129
     },
     {
       "code": "GU",
       "country": "Guatemala",
       "file": "GU.json",
-      "count": 220
+      "count": 406
     },
     {
       "code": "HN",
       "country": "Honduras",
       "file": "HN.json",
-      "count": 150
+      "count": 276
     },
     {
       "code": "HT",
       "country": "Haiti",
       "file": "HT.json",
-      "count": 86
+      "count": 170
     },
     {
       "code": "IA",
       "country": "India",
       "file": "IA.json",
-      "count": 268
+      "count": 534
     },
     {
       "code": "ID",
       "country": "Indonesia",
       "file": "ID.json",
-      "count": 247
+      "count": 455
     },
     {
       "code": "JO",
       "country": "Jordan",
       "file": "JO.json",
-      "count": 115
+      "count": 227
     },
     {
       "code": "KE",
       "country": "Kenya",
       "file": "KE.json",
-      "count": 338
+      "count": 674
     },
     {
       "code": "KH",
       "country": "Cambodia",
       "file": "KH.json",
-      "count": 185
+      "count": 361
     },
     {
       "code": "KM",
       "country": "Comoros",
       "file": "KM.json",
-      "count": 31
+      "count": 59
     },
     {
       "code": "KY",
       "country": "Kyrgyz Republic",
       "file": "KY.json",
-      "count": 73
+      "count": 113
     },
     {
       "code": "LB",
       "country": "Liberia",
       "file": "LB.json",
-      "count": 149
+      "count": 296
     },
     {
       "code": "LS",
       "country": "Lesotho",
       "file": "LS.json",
-      "count": 80
+      "count": 157
     },
     {
       "code": "MD",
       "country": "Madagascar",
       "file": "MD.json",
-      "count": 171
+      "count": 339
     },
     {
       "code": "ML",
       "country": "Mali",
       "file": "ML.json",
-      "count": 66
+      "count": 129
     },
     {
       "code": "MM",
       "country": "Myanmar",
       "file": "MM.json",
-      "count": 115
+      "count": 227
     },
     {
       "code": "MR",
       "country": "Mauritania",
       "file": "MR.json",
-      "count": 108
+      "count": 213
     },
     {
       "code": "MV",
       "country": "Maldives",
       "file": "MV.json",
-      "count": 52
+      "count": 101
     },
     {
       "code": "MW",
       "country": "Malawi",
       "file": "MW.json",
-      "count": 255
+      "count": 507
     },
     {
       "code": "MZ",
       "country": "Mozambique",
       "file": "MZ.json",
-      "count": 87
+      "count": 171
     },
     {
       "code": "NG",
       "country": "Nigeria",
       "file": "NG.json",
-      "count": 307
+      "count": 615
     },
     {
       "code": "NI",
       "country": "Niger",
       "file": "NI.json",
-      "count": 65
+      "count": 128
     },
     {
       "code": "NM",
       "country": "Namibia",
       "file": "NM.json",
-      "count": 87
+      "count": 185
     },
     {
       "code": "NP",
       "country": "Nepal",
       "file": "NP.json",
-      "count": 80
+      "count": 157
     },
     {
       "code": "PE",
       "country": "Peru",
       "file": "PE.json",
-      "count": 176
+      "count": 292
     },
     {
       "code": "PG",
       "country": "Papua New Guinea",
       "file": "PG.json",
-      "count": 192
+      "count": 381
     },
     {
       "code": "PH",
       "country": "Philippines",
       "file": "PH.json",
-      "count": 109
+      "count": 181
     },
     {
       "code": "PK",
       "country": "Pakistan",
       "file": "PK.json",
-      "count": 64
+      "count": 127
     },
     {
       "code": "RW",
       "country": "Rwanda",
       "file": "RW.json",
-      "count": 44
+      "count": 86
     },
     {
       "code": "SL",
       "country": "Sierra Leone",
       "file": "SL.json",
-      "count": 157
+      "count": 311
     },
     {
       "code": "SN",
       "country": "Senegal",
       "file": "SN.json",
-      "count": 108
+      "count": 213
     },
     {
       "code": "TD",
       "country": "Chad",
       "file": "TD.json",
-      "count": 145
+      "count": 292
     },
     {
       "code": "TG",
       "country": "Togo",
       "file": "TG.json",
-      "count": 52
+      "count": 101
     },
     {
       "code": "TJ",
       "country": "Tajikistan",
       "file": "TJ.json",
-      "count": 38
+      "count": 68
     },
     {
       "code": "TL",
       "country": "Timor-Leste",
       "file": "TL.json",
-      "count": 101
+      "count": 199
     },
     {
       "code": "TR",
       "country": "Turkey",
       "file": "TR.json",
-      "count": 8
+      "count": 11
     },
     {
       "code": "TZ",
       "country": "Tanzania",
       "file": "TZ.json",
-      "count": 290
+      "count": 577
     },
     {
       "code": "UG",
       "country": "Uganda",
       "file": "UG.json",
-      "count": 150
+      "count": 297
     },
     {
       "code": "YE",
       "country": "Yemen",
       "file": "YE.json",
-      "count": 134
+      "count": 244
     },
     {
       "code": "ZA",
       "country": "South Africa",
       "file": "ZA.json",
-      "count": 63
+      "count": 133
     },
     {
       "code": "ZM",
       "country": "Zambia",
       "file": "ZM.json",
-      "count": 80
+      "count": 157
     },
     {
       "code": "ZW",
       "country": "Zimbabwe",
       "file": "ZW.json",
-      "count": 80
+      "count": 157
     }
   ]
 }

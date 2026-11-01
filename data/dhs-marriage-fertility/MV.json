@@ -1,1179 +1,32 @@
 [
  {
-  "id": "dhs-tfr-mv2016dhs-national",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Maldives.",
-  "question": "How many children would the average woman in Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.1,
-  "why": "2.1 children per woman in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 2.5. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 292044,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-mv2016dhs-male-512001",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Malé, Maldives.",
-  "question": "How many children would the average woman in Malé, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 1.8,
-  "why": "1.8 children per woman in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 1.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Malé, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2183186,
-   "characteristicId": 512001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-mv2016dhs-north-512002",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in North, Maldives.",
-  "question": "How many children would the average woman in North, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.6,
-  "why": "2.6 children per woman in North, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in North, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2183178,
-   "characteristicId": 512002,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-mv2016dhs-north-central-512003",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in North Central, Maldives.",
-  "question": "How many children would the average woman in North Central, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.4,
-  "why": "2.4 children per woman in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in North Central, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2165936,
-   "characteristicId": 512003,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-mv2016dhs-central-512004",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Central, Maldives.",
-  "question": "How many children would the average woman in Central, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.5,
-  "why": "2.5 children per woman in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Central, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2157921,
-   "characteristicId": 512004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-mv2016dhs-south-central-512005",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in South Central, Maldives.",
-  "question": "How many children would the average woman in South Central, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.4,
-  "why": "2.4 children per woman in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in South Central, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2165924,
-   "characteristicId": 512005,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-mv2016dhs-south-512006",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in South, Maldives.",
-  "question": "How many children would the average woman in South, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.4,
-  "why": "2.4 children per woman in South, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in South, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2157934,
-   "characteristicId": 512006,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-national",
-  "category": "Fertility",
-  "claim": "Women in Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 1.9,
-  "why": "1.9 children per woman in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 2.2. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 372140,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-male-512001",
-  "category": "Fertility",
-  "claim": "Women in Malé, Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Malé, Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 1.5,
-  "why": "1.5 children per woman in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 1.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Malé, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3042888,
-   "characteristicId": 512001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-north-512002",
-  "category": "Fertility",
-  "claim": "Women in North, Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North, Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.5,
-  "why": "2.5 children per woman in North, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in North, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3042876,
-   "characteristicId": 512002,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-north-central-512003",
-  "category": "Fertility",
-  "claim": "Women in North Central, Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North Central, Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2,
-  "why": "2.0 children per woman in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in North Central, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3019577,
-   "characteristicId": 512003,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-central-512004",
-  "category": "Fertility",
-  "claim": "Women in Central, Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Central, Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.1,
-  "why": "2.1 children per woman in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Central, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3036484,
-   "characteristicId": 512004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-south-central-512005",
-  "category": "Fertility",
-  "claim": "Women in South Central, Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South Central, Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.1,
-  "why": "2.1 children per woman in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in South Central, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3019571,
-   "characteristicId": 512005,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-mv2016dhs-south-512006",
-  "category": "Fertility",
-  "claim": "Women in South, Maldives have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South, Maldives have (wanted fertility rate, 2016-17 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 1.9,
-  "why": "1.9 children per woman in South, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in South, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3036481,
-   "characteristicId": 512006,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-ideal-women-mv2016dhs-national",
-  "category": "Children",
-  "claim": "Women in Maldives don’t want big families anymore.",
-  "question": "Asked their ideal number of children, what’s the average answer from women in Maldives (2016-17 DHS)?",
-  "unit": "children (ideal)",
-  "min": 0,
-  "max": 15,
-  "step": 0.1,
-  "actual": 2.8,
-  "why": "2.8 children (ideal) in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 3.1. Men’s average ideal in the same survey: 2.9. DHS definition: “Mean ideal number of children for all women.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–49 in Maldives who gave a numeric answer; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_IDLC_W_MNA",
-   "surveyId": "MV2016DHS",
-   "dataId": 51152,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-ideal-men-mv2016dhs-national",
-  "category": "Children",
-  "claim": "Men in Maldives all want huge families.",
-  "question": "Asked their ideal number of children, what’s the average answer from men in Maldives (2016-17 DHS)?",
-  "unit": "children (ideal)",
-  "min": 0,
-  "max": 15,
-  "step": 0.1,
-  "actual": 2.9,
-  "why": "2.9 children (ideal) in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 3.5. Women’s average ideal in the same survey: 2.8. DHS definition: “Mean ideal number of children for all men.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Men age 15–49 in Maldives who gave a numeric answer; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_IDLC_M_MNA",
-   "surveyId": "MV2016DHS",
-   "dataId": 372066,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-national",
-  "category": "Children",
-  "claim": "Married women in Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 42.1,
-  "why": "42.1% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 47.8%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 29.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 372036,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-male-512001",
-  "category": "Children",
-  "claim": "Married women in Malé, Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Malé, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 41,
-  "why": "41.0% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 23.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in Malé, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 3034780,
-   "characteristicId": 512001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-north-512002",
-  "category": "Children",
-  "claim": "Married women in North, Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in North, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 40.3,
-  "why": "40.3% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 28.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in North, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 91792,
-   "characteristicId": 512002,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-north-central-512003",
-  "category": "Children",
-  "claim": "Married women in North Central, Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in North Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 45.6,
-  "why": "45.6% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 31.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in North Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 5101668,
-   "characteristicId": 512003,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-central-512004",
-  "category": "Children",
-  "claim": "Married women in Central, Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 43.4,
-  "why": "43.4% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 35.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 5525998,
-   "characteristicId": 512004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-south-central-512005",
-  "category": "Children",
-  "claim": "Married women in South Central, Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in South Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 41,
-  "why": "41.0% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 31.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in South Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 489375,
-   "characteristicId": 512005,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-mv2016dhs-south-512006",
-  "category": "Children",
-  "claim": "Married women in South, Maldives just keep wanting more kids.",
-  "question": "Out of 100 currently married women in South, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 44.2,
-  "why": "44.2% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 25.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union women in South, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 4674211,
-   "characteristicId": 512006,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-national",
-  "category": "Children",
-  "claim": "Married men in Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 29.4,
-  "why": "29.4% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 38.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 42.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 4831,
-   "characteristicId": 10000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-male-512001",
-  "category": "Children",
-  "claim": "Married men in Malé, Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in Malé, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 23.6,
-  "why": "23.6% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 41.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in Malé, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 3034829,
-   "characteristicId": 512001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-north-512002",
-  "category": "Children",
-  "claim": "Married men in North, Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in North, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 28.3,
-  "why": "28.3% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 40.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in North, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 6590027,
-   "characteristicId": 512002,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-north-central-512003",
-  "category": "Children",
-  "claim": "Married men in North Central, Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in North Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 31.1,
-  "why": "31.1% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 45.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in North Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 1475572,
-   "characteristicId": 512003,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-central-512004",
-  "category": "Children",
-  "claim": "Married men in Central, Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 35,
-  "why": "35.0% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 43.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 3036251,
-   "characteristicId": 512004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-south-central-512005",
-  "category": "Children",
-  "claim": "Married men in South Central, Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in South Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 31.5,
-  "why": "31.5% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 41.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in South Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 7918634,
-   "characteristicId": 512005,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-men-mv2016dhs-south-512006",
-  "category": "Children",
-  "claim": "Married men in South, Maldives never want to stop having kids.",
-  "question": "Out of 100 currently married men in South, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 25.8,
-  "why": "25.8% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 44.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Currently married or in-union men in South, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_M_WNM",
-   "surveyId": "MV2016DHS",
-   "dataId": 3036243,
-   "characteristicId": 512006,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-national",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 1.6,
-  "why": "1.6% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 2.1%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 490393,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-male-512001",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Malé, Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in Malé, Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 1.3,
-  "why": "1.3% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in Malé, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 1391161,
-   "characteristicId": 512001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-north-512002",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in North, Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in North, Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 1.6,
-  "why": "1.6% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in North, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 297633,
-   "characteristicId": 512002,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-north-central-512003",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in North Central, Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in North Central, Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 1.2,
-  "why": "1.2% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in North Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 3413995,
-   "characteristicId": 512003,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-central-512004",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Central, Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in Central, Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 4.7,
-  "why": "4.7% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 5742764,
-   "characteristicId": 512004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-south-central-512005",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in South Central, Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in South Central, Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 3.3,
-  "why": "3.3% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in South Central, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 5104274,
-   "characteristicId": 512005,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-mv2016dhs-south-512006",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in South, Maldives.",
-  "question": "Out of 100 teenage girls (15–19) in South, Maldives, how many have already begun childbearing (2016-17 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 0.7,
-  "why": "0.7% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2016-17",
-  "population": "Women age 15–19 in South, Maldives; fieldwork 2016-03 to 2017-11",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "MV2016DHS",
-   "dataId": 2158043,
-   "characteristicId": 512006,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-child-marriage-mv2016dhs-national",
+  "id": "dhs-child-marriage-mv2016dhs-central-512004",
   "category": "Marriage",
-  "claim": "Girls in Maldives are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in Maldives, how many were first married by age 18 (2016-17 DHS)?",
+  "claim": "Girls in Central, Maldives are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Central, Maldives, how many were first married by age 18 (2016-17 DHS)?",
   "unit": "%",
   "min": 0,
   "max": 100,
   "step": 0.1,
-  "actual": 2.2,
-  "why": "2.2% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 3.9%. Across 6 regions in this survey it ranges from 1.1% (North) to 3.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "actual": 3.4,
+  "why": "3.4% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.2%. Across 6 regions in this survey it ranges from 1.1% (North) to 3.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
   "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MV2016DHS&breakdown=national&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MV2016DHS&breakdown=subnational&f=json"
    }
   ],
   "surveyYear": "2016-17",
-  "population": "Women age 20–24 in Maldives; fieldwork 2016-03 to 2017-11",
+  "population": "Women age 20–24 in Central, Maldives; fieldwork 2016-03 to 2017-11",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
    "surveyId": "MV2016DHS",
-   "dataId": 73722,
-   "characteristicId": 1000,
+   "dataId": 5500668,
+   "characteristicId": 512004,
    "fetched": "2026-11-01"
   }
  },
@@ -1205,6 +58,37 @@
    "surveyId": "MV2016DHS",
    "dataId": 6522879,
    "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-child-marriage-mv2016dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Maldives are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Maldives, how many were first married by age 18 (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 3.9%. Across 6 regions in this survey it ranges from 1.1% (North) to 3.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 20–24 in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "MV2016DHS",
+   "dataId": 73722,
+   "characteristicId": 1000,
    "fetched": "2026-11-01"
   }
  },
@@ -1271,16 +155,16 @@
   }
  },
  {
-  "id": "dhs-child-marriage-mv2016dhs-central-512004",
+  "id": "dhs-child-marriage-mv2016dhs-south-512006",
   "category": "Marriage",
-  "claim": "Girls in Central, Maldives are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in Central, Maldives, how many were first married by age 18 (2016-17 DHS)?",
+  "claim": "Girls in South, Maldives are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in South, Maldives, how many were first married by age 18 (2016-17 DHS)?",
   "unit": "%",
   "min": 0,
   "max": 100,
   "step": 0.1,
-  "actual": 3.4,
-  "why": "3.4% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.2%. Across 6 regions in this survey it ranges from 1.1% (North) to 3.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "actual": 1.8,
+  "why": "1.8% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 2.2%. Across 6 regions in this survey it ranges from 1.1% (North) to 3.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
   "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
   "extraSources": [
@@ -1290,14 +174,14 @@
    }
   ],
   "surveyYear": "2016-17",
-  "population": "Women age 20–24 in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "population": "Women age 20–24 in South, Maldives; fieldwork 2016-03 to 2017-11",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
    "surveyId": "MV2016DHS",
-   "dataId": 5500668,
-   "characteristicId": 512004,
+   "dataId": 6546743,
+   "characteristicId": 512006,
    "fetched": "2026-11-01"
   }
  },
@@ -1333,64 +217,529 @@
   }
  },
  {
-  "id": "dhs-child-marriage-mv2016dhs-south-512006",
-  "category": "Marriage",
-  "claim": "Girls in South, Maldives are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in South, Maldives, how many were first married by age 18 (2016-17 DHS)?",
-  "unit": "%",
+  "id": "dhs-ideal-men-mv2016dhs-national",
+  "category": "Children",
+  "claim": "Men in Maldives all want huge families.",
+  "question": "Asked their ideal number of children, what’s the average answer from men in Maldives (2016-17 DHS)?",
+  "unit": "children (ideal)",
   "min": 0,
-  "max": 100,
+  "max": 15,
   "step": 0.1,
-  "actual": 1.8,
-  "why": "1.8% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 2.2%. Across 6 regions in this survey it ranges from 1.1% (North) to 3.4% (Central). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "actual": 2.9,
+  "why": "2.9 children (ideal) in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 3.5. Women’s average ideal in the same survey: 2.8. DHS definition: “Mean ideal number of children for all men.”",
   "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_M_MNA&surveyIds=MV2016DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2016-17",
-  "population": "Women age 20–24 in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "population": "Men age 15–49 in Maldives who gave a numeric answer; fieldwork 2016-03 to 2017-11",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_MBAY_W_B18",
+   "indicatorId": "PR_IDLC_M_MNA",
    "surveyId": "MV2016DHS",
-   "dataId": 6546743,
+   "dataId": 372066,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-ideal-women-mv2016dhs-national",
+  "category": "Children",
+  "claim": "Women in Maldives don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Maldives (2016-17 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children (ideal) in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 3.1. Men’s average ideal in the same survey: 2.9. DHS definition: “Mean ideal number of children for all women.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Maldives who gave a numeric answer; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_IDLC_W_MNA",
+   "surveyId": "MV2016DHS",
+   "dataId": 51152,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-men-mv2016dhs-central-512004",
+  "category": "Education",
+  "claim": "Nearly every man in Central, Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in Central, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 96.9,
+  "why": "96.9% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 96.3%. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 98.2%. DHS definition: “Percentage of men who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 7721084,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-men-mv2016dhs-male-512001",
+  "category": "Education",
+  "claim": "Nearly every man in Malé, Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in Malé, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 94,
+  "why": "94.0% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 96.3%. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 99.0%. DHS definition: “Percentage of men who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 2220224,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-men-mv2016dhs-national",
+  "category": "Education",
+  "claim": "Nearly every man in Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 96.3,
+  "why": "96.3% in Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 98.9%. DHS definition: “Percentage of men who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 295438,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-men-mv2016dhs-north-512002",
+  "category": "Education",
+  "claim": "Nearly every man in North, Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in North, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 98.6,
+  "why": "98.6% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 96.3%. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 98.3%. DHS definition: “Percentage of men who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 24640,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-men-mv2016dhs-north-central-512003",
+  "category": "Education",
+  "claim": "Nearly every man in North Central, Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in North Central, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 97,
+  "why": "97.0% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 96.3%. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 99.7%. DHS definition: “Percentage of men who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 5596885,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-men-mv2016dhs-south-512006",
+  "category": "Education",
+  "claim": "Nearly every man in South, Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in South, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 96.5,
+  "why": "96.5% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 96.3%. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 98.4%. DHS definition: “Percentage of men who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 3921852,
    "characteristicId": 512006,
    "fetched": "2026-11-01"
   }
  },
  {
-  "id": "dhs-marriage-age-mv2016dhs-national",
-  "category": "Marriage",
-  "claim": "Women in Maldives marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Maldives (2016-17 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
+  "id": "dhs-literacy-men-mv2016dhs-south-central-512005",
+  "category": "Education",
+  "claim": "Nearly every man in South Central, Maldives can read.",
+  "question": "Out of 100 men aged 15–49 in South Central, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
   "step": 0.1,
-  "actual": 20.9,
-  "why": "20.9 years in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 19.0. Across 6 regions in this survey it ranges from 19.6 (Central) to 21.7 (Malé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "actual": 96.6,
+  "why": "96.6% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 96.3%. Across 6 regions in this survey it ranges from 94.0% (Malé) to 98.6% (North). Women in the same survey: 99.5%. DHS definition: “Percentage of men who are literate.”",
   "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MV2016DHS&breakdown=national&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_M_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
    }
   ],
   "surveyYear": "2016-17",
-  "population": "Women age 25–49 in Maldives; fieldwork 2016-03 to 2017-11",
+  "population": "Men age 15–49 interviewed in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_M_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 408773,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-central-512004",
+  "category": "Education",
+  "claim": "Most women in Central, Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in Central, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 98.2,
+  "why": "98.2% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 98.9%. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 96.9%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 5201276,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-male-512001",
+  "category": "Education",
+  "claim": "Most women in Malé, Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in Malé, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 99,
+  "why": "99.0% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 98.9%. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 94.0%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 6967064,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-national",
+  "category": "Education",
+  "claim": "Most women in Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 98.9,
+  "why": "98.9% in Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 96.3%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 683031,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-north-512002",
+  "category": "Education",
+  "claim": "Most women in North, Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in North, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 98.3,
+  "why": "98.3% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 98.9%. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 98.6%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 2220212,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-north-central-512003",
+  "category": "Education",
+  "claim": "Most women in North Central, Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in North Central, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 99.7,
+  "why": "99.7% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 98.9%. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 97.0%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 1615009,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-south-512006",
+  "category": "Education",
+  "claim": "Most women in South, Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in South, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 98.4,
+  "why": "98.4% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 98.9%. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 96.5%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 1539100,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-mv2016dhs-south-central-512005",
+  "category": "Education",
+  "claim": "Most women in South Central, Maldives can’t read.",
+  "question": "Out of 100 women aged 15–49 in South Central, Maldives, how many are literate (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 99.5,
+  "why": "99.5% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 98.9%. Across 6 regions in this survey it ranges from 98.2% (Central) to 99.7% (North Central). Men in the same survey: 96.6%. DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "MV2016DHS",
+   "dataId": 7858177,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mv2016dhs-central-512004",
+  "category": "Marriage",
+  "claim": "Women in Central, Maldives marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Central, Maldives (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.6,
+  "why": "19.6 years in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 20.9. Across 6 regions in this survey it ranges from 19.6 (Central) to 21.7 (Malé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Central, Maldives; fieldwork 2016-03 to 2017-11",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
    "surveyId": "MV2016DHS",
-   "dataId": 217967,
-   "characteristicId": 1000,
+   "dataId": 1719161,
+   "characteristicId": 512004,
    "fetched": "2026-11-01"
   }
  },
@@ -1422,6 +771,37 @@
    "surveyId": "MV2016DHS",
    "dataId": 1743319,
    "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-mv2016dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Maldives marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Maldives (2016-17 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.9,
+  "why": "20.9 years in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 19.0. Across 6 regions in this survey it ranges from 19.6 (Central) to 21.7 (Malé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 25–49 in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "MV2016DHS",
+   "dataId": 217967,
+   "characteristicId": 1000,
    "fetched": "2026-11-01"
   }
  },
@@ -1488,16 +868,16 @@
   }
  },
  {
-  "id": "dhs-marriage-age-mv2016dhs-central-512004",
+  "id": "dhs-marriage-age-mv2016dhs-south-512006",
   "category": "Marriage",
-  "claim": "Women in Central, Maldives marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Central, Maldives (2016-17 DHS)?",
+  "claim": "Women in South, Maldives marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in South, Maldives (2016-17 DHS)?",
   "unit": "years",
   "min": 10,
   "max": 35,
   "step": 0.1,
-  "actual": 19.6,
-  "why": "19.6 years in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 20.9. Across 6 regions in this survey it ranges from 19.6 (Central) to 21.7 (Malé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "actual": 20.5,
+  "why": "20.5 years in South, Maldives, according to the 2016-17 DHS. Maldives overall: 20.9. Across 6 regions in this survey it ranges from 19.6 (Central) to 21.7 (Malé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
   "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
   "extraSources": [
@@ -1507,14 +887,14 @@
    }
   ],
   "surveyYear": "2016-17",
-  "population": "Women age 25–49 in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "population": "Women age 25–49 in South, Maldives; fieldwork 2016-03 to 2017-11",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_AAFM_W_M2B",
    "surveyId": "MV2016DHS",
-   "dataId": 1719161,
-   "characteristicId": 512004,
+   "dataId": 1719163,
+   "characteristicId": 512006,
    "fetched": "2026-11-01"
   }
  },
@@ -1550,33 +930,219 @@
   }
  },
  {
-  "id": "dhs-marriage-age-mv2016dhs-south-512006",
-  "category": "Marriage",
-  "claim": "Women in South, Maldives marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in South, Maldives (2016-17 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
+  "id": "dhs-modern-contraception-mv2016dhs-central-512004",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Central, Maldives uses contraception.",
+  "question": "Out of 100 currently married women in Central, Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
   "step": 0.1,
-  "actual": 20.5,
-  "why": "20.5 years in South, Maldives, according to the 2016-17 DHS. Maldives overall: 20.9. Across 6 regions in this survey it ranges from 19.6 (Central) to 21.7 (Malé). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "actual": 22.1,
+  "why": "22.1% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 14.9%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
   "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=subnational&f=json"
    }
   ],
   "surveyYear": "2016-17",
-  "population": "Women age 25–49 in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "population": "Currently married or in-union women in Central, Maldives; fieldwork 2016-03 to 2017-11",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_AAFM_W_M2B",
+   "indicatorId": "FP_CUSM_W_MOD",
    "surveyId": "MV2016DHS",
-   "dataId": 1719163,
+   "dataId": 6242089,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-mv2016dhs-male-512001",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Malé, Maldives uses contraception.",
+  "question": "Out of 100 currently married women in Malé, Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 15.9,
+  "why": "15.9% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 14.9%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "MV2016DHS",
+   "dataId": 3595031,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-mv2016dhs-national",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Maldives uses contraception.",
+  "question": "Out of 100 currently married women in Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.9,
+  "why": "14.9% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 27.0%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "MV2016DHS",
+   "dataId": 678632,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-mv2016dhs-north-512002",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in North, Maldives uses contraception.",
+  "question": "Out of 100 currently married women in North, Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.2,
+  "why": "11.2% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 14.9%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "MV2016DHS",
+   "dataId": 6644735,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-mv2016dhs-north-central-512003",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in North Central, Maldives uses contraception.",
+  "question": "Out of 100 currently married women in North Central, Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 14.9%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "MV2016DHS",
+   "dataId": 4579109,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-mv2016dhs-south-512006",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in South, Maldives uses contraception.",
+  "question": "Out of 100 currently married women in South, Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.1,
+  "why": "10.1% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 14.9%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "MV2016DHS",
+   "dataId": 593331,
    "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-mv2016dhs-south-central-512005",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in South Central, Maldives uses contraception.",
+  "question": "Out of 100 currently married women in South Central, Maldives, how many currently use a modern method of contraception (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 13.7,
+  "why": "13.7% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 14.9%. Across 6 regions in this survey it ranges from 10.1% (South) to 22.1% (Central). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "MV2016DHS",
+   "dataId": 3436928,
+   "characteristicId": 512005,
    "fetched": "2026-11-01"
   }
  },
@@ -1608,6 +1174,1959 @@
    "surveyId": "MV2016DHS",
    "dataId": 832806,
    "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-central-512004",
+  "category": "Children",
+  "claim": "Married men in Central, Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35,
+  "why": "35.0% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 43.4%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 3036251,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-male-512001",
+  "category": "Children",
+  "claim": "Married men in Malé, Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in Malé, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.6,
+  "why": "23.6% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 41.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 3034829,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-national",
+  "category": "Children",
+  "claim": "Married men in Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 29.4,
+  "why": "29.4% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 38.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 42.1%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 4831,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-north-512002",
+  "category": "Children",
+  "claim": "Married men in North, Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in North, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 28.3,
+  "why": "28.3% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 40.3%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 6590027,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-north-central-512003",
+  "category": "Children",
+  "claim": "Married men in North Central, Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in North Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.1,
+  "why": "31.1% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 45.6%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 1475572,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-south-512006",
+  "category": "Children",
+  "claim": "Married men in South, Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in South, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 25.8,
+  "why": "25.8% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 44.2%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 3036243,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-men-mv2016dhs-south-central-512005",
+  "category": "Children",
+  "claim": "Married men in South Central, Maldives never want to stop having kids.",
+  "question": "Out of 100 currently married men in South Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.5,
+  "why": "31.5% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 29.4%. Across 6 regions in this survey it ranges from 23.6% (Malé) to 35.0% (Central). Currently married women, same survey: 41.0%. DHS definition: “Percentage of currently married or in union men who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_M_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union men in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_M_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 7918634,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-central-512004",
+  "category": "Children",
+  "claim": "Married women in Central, Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 43.4,
+  "why": "43.4% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 35.0%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 5525998,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-male-512001",
+  "category": "Children",
+  "claim": "Married women in Malé, Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Malé, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41,
+  "why": "41.0% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 23.6%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 3034780,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-national",
+  "category": "Children",
+  "claim": "Married women in Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 42.1,
+  "why": "42.1% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 47.8%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 29.4%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 372036,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-north-512002",
+  "category": "Children",
+  "claim": "Married women in North, Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 40.3,
+  "why": "40.3% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 28.3%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 91792,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-north-central-512003",
+  "category": "Children",
+  "claim": "Married women in North Central, Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in North Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 45.6,
+  "why": "45.6% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 31.1%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 5101668,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-south-512006",
+  "category": "Children",
+  "claim": "Married women in South, Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 44.2,
+  "why": "44.2% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 25.8%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 4674211,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-mv2016dhs-south-central-512005",
+  "category": "Children",
+  "claim": "Married women in South Central, Maldives just keep wanting more kids.",
+  "question": "Out of 100 currently married women in South Central, Maldives, how many want no more children or are sterilised (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 41,
+  "why": "41.0% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 42.1%. Across 6 regions in this survey it ranges from 40.3% (North) to 45.6% (North Central). Currently married men, same survey: 31.5%. DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "MV2016DHS",
+   "dataId": 489375,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-central-512004",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Central, Maldives.",
+  "question": "Out of 100 currently married women in Central, Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.2,
+  "why": "2.2% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 4146512,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-male-512001",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Malé, Maldives.",
+  "question": "Out of 100 currently married women in Malé, Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 7352581,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-national",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Maldives.",
+  "question": "Out of 100 currently married women in Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6% in Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 717073,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-north-512002",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in North, Maldives.",
+  "question": "Out of 100 currently married women in North, Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 3452663,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-north-central-512003",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in North Central, Maldives.",
+  "question": "Out of 100 currently married women in North Central, Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.1,
+  "why": "1.1% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 5395447,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-south-512006",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in South, Maldives.",
+  "question": "Out of 100 currently married women in South, Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 1346032,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-mv2016dhs-south-central-512005",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in South Central, Maldives.",
+  "question": "Out of 100 currently married women in South Central, Maldives, how many have one or more co-wives (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 1.1% (North Central) to 2.2% (Central). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Currently married or in-union women in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "MV2016DHS",
+   "dataId": 6885145,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-central-512004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Central, Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in Central, Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.7,
+  "why": "4.7% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 5742764,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-male-512001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Malé, Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in Malé, Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.3,
+  "why": "1.3% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 1391161,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 2.1%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 490393,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-north-512002",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North, Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in North, Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.6,
+  "why": "1.6% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 297633,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-north-central-512003",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in North Central, Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in North Central, Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 1.2,
+  "why": "1.2% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3413995,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-south-512006",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South, Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in South, Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 0.7,
+  "why": "0.7% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2158043,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-mv2016dhs-south-central-512005",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in South Central, Maldives.",
+  "question": "Out of 100 teenage girls (15–19) in South Central, Maldives, how many have already begun childbearing (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.3,
+  "why": "3.3% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.6%. Across 6 regions in this survey it ranges from 0.7% (South) to 4.7% (Central). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–19 in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "MV2016DHS",
+   "dataId": 5104274,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-central-512004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Central, Maldives.",
+  "question": "How many children would the average woman in Central, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Central, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2157921,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-male-512001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Malé, Maldives.",
+  "question": "How many children would the average woman in Malé, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.8,
+  "why": "1.8 children per woman in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 1.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Malé, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2183186,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Maldives.",
+  "question": "How many children would the average woman in Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 2.5. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 292044,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-north-512002",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North, Maldives.",
+  "question": "How many children would the average woman in North, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6 children per woman in North, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.5. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2183178,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-north-central-512003",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in North Central, Maldives.",
+  "question": "How many children would the average woman in North Central, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.0. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North Central, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2165936,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-south-512006",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South, Maldives.",
+  "question": "How many children would the average woman in South, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in South, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 1.9. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2157934,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-mv2016dhs-south-central-512005",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in South Central, Maldives.",
+  "question": "How many children would the average woman in South Central, Maldives have over her lifetime at current birth rates (total fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.4,
+  "why": "2.4 children per woman in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 2.1. Across 6 regions in this survey it ranges from 1.8 (Malé) to 2.6 (North). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South Central, Maldives; rate for the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2165924,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-central-512004",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Central, Maldives.",
+  "question": "Out of every 1,000 children born alive in Central, Maldives, how many die before their fifth birthday (under-five mortality, ten years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 20,
+  "why": "20 deaths per 1,000 live births in Central, Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 15 (North Central) to 24 (Malé). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in Central, Maldives in the ten years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 1188298,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-male-512001",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Malé, Maldives.",
+  "question": "Out of every 1,000 children born alive in Malé, Maldives, how many die before their fifth birthday (under-five mortality, ten years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 24,
+  "why": "24 deaths per 1,000 live births in Malé, Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 15 (North Central) to 24 (Malé). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in Malé, Maldives in the ten years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 2094631,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-national",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Maldives.",
+  "question": "Out of every 1,000 children born alive in Maldives, how many die before their fifth birthday (under-five mortality, five years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 20,
+  "why": "20 deaths per 1,000 live births in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 17. Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in Maldives in the five years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 129121,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-north-512002",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in North, Maldives.",
+  "question": "Out of every 1,000 children born alive in North, Maldives, how many die before their fifth birthday (under-five mortality, ten years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 23,
+  "why": "23 deaths per 1,000 live births in North, Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 15 (North Central) to 24 (Malé). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in North, Maldives in the ten years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 790842,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-north-central-512003",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in North Central, Maldives.",
+  "question": "Out of every 1,000 children born alive in North Central, Maldives, how many die before their fifth birthday (under-five mortality, ten years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 15,
+  "why": "15 deaths per 1,000 live births in North Central, Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 15 (North Central) to 24 (Malé). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in North Central, Maldives in the ten years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 855434,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-south-512006",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in South, Maldives.",
+  "question": "Out of every 1,000 children born alive in South, Maldives, how many die before their fifth birthday (under-five mortality, ten years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 24,
+  "why": "24 deaths per 1,000 live births in South, Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 15 (North Central) to 24 (Malé). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in South, Maldives in the ten years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 2074291,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-mv2016dhs-south-central-512005",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in South Central, Maldives.",
+  "question": "Out of every 1,000 children born alive in South Central, Maldives, how many die before their fifth birthday (under-five mortality, ten years before the 2016-17 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 20,
+  "why": "20 deaths per 1,000 live births in South Central, Maldives, according to the 2016-17 DHS. Across 6 regions in this survey it ranges from 15 (North Central) to 24 (Malé). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Live births in South Central, Maldives in the ten years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "MV2016DHS",
+   "dataId": 1017680,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-central-512004",
+  "category": "Fertility",
+  "claim": "Women in Central, Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Central, Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Central, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3036484,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-male-512001",
+  "category": "Fertility",
+  "claim": "Women in Malé, Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Malé, Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.5,
+  "why": "1.5 children per woman in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 1.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Malé, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3042888,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 2.2. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.1. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 372140,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-north-512002",
+  "category": "Fertility",
+  "claim": "Women in North, Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North, Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in North, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.6. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3042876,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-north-central-512003",
+  "category": "Fertility",
+  "claim": "Women in North Central, Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North Central, Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2,
+  "why": "2.0 children per woman in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in North Central, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3019577,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-south-512006",
+  "category": "Fertility",
+  "claim": "Women in South, Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South, Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 1.9,
+  "why": "1.9 children per woman in South, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3036481,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-mv2016dhs-south-central-512005",
+  "category": "Fertility",
+  "claim": "Women in South Central, Maldives have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South Central, Maldives have (wanted fertility rate, 2016-17 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 1.9. Across 6 regions in this survey it ranges from 1.5 (Malé) to 2.5 (North). Actual total fertility rate in the same survey: 2.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 in South Central, Maldives; births in the three years before the survey; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "MV2016DHS",
+   "dataId": 3019571,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-central-512004",
+  "category": "Gender",
+  "claim": "Most men in Central, Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in Central, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22.5,
+  "why": "22.5% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 18.1%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 31.5%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 5061525,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-male-512001",
+  "category": "Gender",
+  "claim": "Most men in Malé, Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in Malé, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.8,
+  "why": "16.8% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 18.1%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 23.0%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 6975834,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-national",
+  "category": "Gender",
+  "claim": "Most men in Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 14.3%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 22.0%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 790001,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-north-512002",
+  "category": "Gender",
+  "claim": "Most men in North, Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in North, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 16.7,
+  "why": "16.7% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 18.1%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 18.0%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 4383404,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-north-central-512003",
+  "category": "Gender",
+  "claim": "Most men in North Central, Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in North Central, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14.8,
+  "why": "14.8% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 18.1%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 23.6%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2713303,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-south-512006",
+  "category": "Gender",
+  "claim": "Most men in South, Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in South, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.7,
+  "why": "17.7% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 18.1%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 19.3%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 1572720,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-men-mv2016dhs-south-central-512005",
+  "category": "Gender",
+  "claim": "Most men in South Central, Maldives think hitting a wife is fine.",
+  "question": "Out of 100 men aged 15–49 in South Central, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19,
+  "why": "19.0% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 18.1%. Across 6 regions in this survey it ranges from 14.8% (North Central) to 22.5% (Central). Women in the same survey: 18.1%. DHS definition: “Percentage of men who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_M_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Men age 15–49 interviewed in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_M_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 7830566,
+   "characteristicId": 512005,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-central-512004",
+  "category": "Gender",
+  "claim": "Only men in Central, Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Central, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 31.5,
+  "why": "31.5% in Central, Maldives, according to the 2016-17 DHS. Maldives overall: 22.0%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 22.5%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 2697579,
+   "characteristicId": 512004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-male-512001",
+  "category": "Gender",
+  "claim": "Only men in Malé, Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Malé, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23,
+  "why": "23.0% in Malé, Maldives, according to the 2016-17 DHS. Maldives overall: 22.0%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 16.8%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Malé, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 382181,
+   "characteristicId": 512001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-national",
+  "category": "Gender",
+  "claim": "Only men in Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 22,
+  "why": "22.0% in Maldives, according to the 2016-17 DHS. The previous DHS (2009) found 30.8%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 18.1%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 643026,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-north-512002",
+  "category": "Gender",
+  "claim": "Only men in North, Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in North, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18,
+  "why": "18.0% in North, Maldives, according to the 2016-17 DHS. Maldives overall: 22.0%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 16.7%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in North, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 5739233,
+   "characteristicId": 512002,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-north-central-512003",
+  "category": "Gender",
+  "claim": "Only men in North Central, Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in North Central, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 23.6,
+  "why": "23.6% in North Central, Maldives, according to the 2016-17 DHS. Maldives overall: 22.0%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 14.8%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in North Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 7828716,
+   "characteristicId": 512003,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-south-512006",
+  "category": "Gender",
+  "claim": "Only men in South, Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in South, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 19.3,
+  "why": "19.3% in South, Maldives, according to the 2016-17 DHS. Maldives overall: 22.0%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 17.7%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in South, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 1321497,
+   "characteristicId": 512006,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-mv2016dhs-south-central-512005",
+  "category": "Gender",
+  "claim": "Only men in South Central, Maldives think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in South Central, Maldives, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2016-17 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 18.1,
+  "why": "18.1% in South Central, Maldives, according to the 2016-17 DHS. Maldives overall: 22.0%. Across 6 regions in this survey it ranges from 18.0% (North) to 31.5% (Central). Men in the same survey: 19.0%. DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Maldives DHS 2016-17 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR349/FR349.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=MV2016DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2016-17",
+  "population": "Women age 15–49 interviewed in South Central, Maldives; fieldwork 2016-03 to 2017-11",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "MV2016DHS",
+   "dataId": 7487868,
+   "characteristicId": 512005,
    "fetched": "2026-11-01"
   }
  }

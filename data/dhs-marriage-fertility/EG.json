@@ -1,697 +1,15 @@
 [
  {
-  "id": "dhs-tfr-eg2014dhs-national",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Egypt.",
-  "question": "How many children would the average woman in Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 3.5,
-  "why": "3.5 children per woman in Egypt, according to the 2014 DHS. The previous DHS (2008) found 3.0. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 264400,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-eg2014dhs-urban-governorates-403000",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Urban Governorates, Egypt.",
-  "question": "How many children would the average woman in Urban Governorates, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.5,
-  "why": "2.5 children per woman in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Urban Governorates, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2026525,
-   "characteristicId": 403000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-eg2014dhs-lower-egypt-403001",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Lower Egypt, Egypt.",
-  "question": "How many children would the average woman in Lower Egypt, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 3.4,
-  "why": "3.4 children per woman in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Lower Egypt, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2020651,
-   "characteristicId": 403001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-eg2014dhs-upper-egypt-403004",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Upper Egypt, Egypt.",
-  "question": "How many children would the average woman in Upper Egypt, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 3.8,
-  "why": "3.8 children per woman in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Upper Egypt, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 1077492,
-   "characteristicId": 403004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-tfr-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
-  "category": "Fertility",
-  "claim": "Big families are still the norm in Frontier governorates excluding North and South Sinai, Egypt.",
-  "question": "How many children would the average woman in Frontier governorates excluding North and South Sinai, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 3.9,
-  "why": "3.9 children per woman in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Frontier governorates excluding North and South Sinai, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_FRTR_W_TFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2020666,
-   "characteristicId": 403008,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-eg2014dhs-national",
-  "category": "Fertility",
-  "claim": "Women in Egypt have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Egypt have (wanted fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.8,
-  "why": "2.8 children per woman in Egypt, according to the 2014 DHS. The previous DHS (2008) found 2.4. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 366526,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-eg2014dhs-urban-governorates-403000",
-  "category": "Fertility",
-  "claim": "Women in Urban Governorates, Egypt have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Urban Governorates, Egypt have (wanted fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.1,
-  "why": "2.1 children per woman in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Urban Governorates, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2985608,
-   "characteristicId": 403000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-eg2014dhs-lower-egypt-403001",
-  "category": "Fertility",
-  "claim": "Women in Lower Egypt, Egypt have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lower Egypt, Egypt have (wanted fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 2.7,
-  "why": "2.7 children per woman in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Lower Egypt, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2976788,
-   "characteristicId": 403001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-eg2014dhs-upper-egypt-403004",
-  "category": "Fertility",
-  "claim": "Women in Upper Egypt, Egypt have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Upper Egypt, Egypt have (wanted fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 3.1,
-  "why": "3.1 children per woman in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Upper Egypt, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 1077757,
-   "characteristicId": 403004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-wfr-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
-  "category": "Fertility",
-  "claim": "Women in Frontier governorates excluding North and South Sinai, Egypt have exactly as many kids as they want.",
-  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Frontier governorates excluding North and South Sinai, Egypt have (wanted fertility rate, 2014 DHS)?",
-  "unit": "children per woman",
-  "min": 0,
-  "max": 10,
-  "step": 0.1,
-  "actual": 3.4,
-  "why": "3.4 children per woman in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Frontier governorates excluding North and South Sinai, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_WTFR_W_WFR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2976739,
-   "characteristicId": 403008,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-ideal-women-eg2014dhs-national",
-  "category": "Children",
-  "claim": "Women in Egypt don’t want big families anymore.",
-  "question": "Asked their ideal number of children, what’s the average answer from women in Egypt (2014 DHS)?",
-  "unit": "children (ideal)",
-  "min": 0,
-  "max": 15,
-  "step": 0.1,
-  "actual": 3,
-  "why": "3.0 children (ideal) in Egypt, according to the 2014 DHS. The previous DHS (2008) found 2.9. DHS definition: “Mean ideal number of children for all women.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–49 in Egypt who gave a numeric answer; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_IDLC_W_MNA",
-   "surveyId": "EG2014DHS",
-   "dataId": 418594,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-eg2014dhs-national",
-  "category": "Children",
-  "claim": "Married women in Egypt just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Egypt, how many want no more children or are sterilised (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 60.3,
-  "why": "60.3% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 62.9%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Currently married or in-union women in Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "EG2014DHS",
-   "dataId": 758149,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-eg2014dhs-urban-governorates-403000",
-  "category": "Children",
-  "claim": "Married women in Urban Governorates, Egypt just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Urban Governorates, Egypt, how many want no more children or are sterilised (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 64.9,
-  "why": "64.9% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Currently married or in-union women in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "EG2014DHS",
-   "dataId": 2984792,
-   "characteristicId": 403000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-eg2014dhs-lower-egypt-403001",
-  "category": "Children",
-  "claim": "Married women in Lower Egypt, Egypt just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Lower Egypt, Egypt, how many want no more children or are sterilised (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 63.8,
-  "why": "63.8% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Currently married or in-union women in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "EG2014DHS",
-   "dataId": 7072456,
-   "characteristicId": 403001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-eg2014dhs-upper-egypt-403004",
-  "category": "Children",
-  "claim": "Married women in Upper Egypt, Egypt just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Upper Egypt, Egypt, how many want no more children or are sterilised (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 54.3,
-  "why": "54.3% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Currently married or in-union women in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "EG2014DHS",
-   "dataId": 5115241,
-   "characteristicId": 403004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-nomore-women-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
-  "category": "Children",
-  "claim": "Married women in Frontier governorates excluding North and South Sinai, Egypt just keep wanting more kids.",
-  "question": "Out of 100 currently married women in Frontier governorates excluding North and South Sinai, Egypt, how many want no more children or are sterilised (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 54,
-  "why": "54.0% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Currently married or in-union women in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "PR_DESL_W_WNM",
-   "surveyId": "EG2014DHS",
-   "dataId": 1377949,
-   "characteristicId": 403008,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-eg2014dhs-national",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Egypt.",
-  "question": "Out of 100 teenage girls (15–19) in Egypt, how many have already begun childbearing (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 10.9,
-  "why": "10.9% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 9.6%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–19 in Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "EG2014DHS",
-   "dataId": 7549,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-eg2014dhs-urban-governorates-403000",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Urban Governorates, Egypt.",
-  "question": "Out of 100 teenage girls (15–19) in Urban Governorates, Egypt, how many have already begun childbearing (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 3.6,
-  "why": "3.6% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–19 in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "EG2014DHS",
-   "dataId": 2026713,
-   "characteristicId": 403000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-eg2014dhs-lower-egypt-403001",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Lower Egypt, Egypt.",
-  "question": "Out of 100 teenage girls (15–19) in Lower Egypt, Egypt, how many have already begun childbearing (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 12.4,
-  "why": "12.4% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–19 in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "EG2014DHS",
-   "dataId": 6304112,
-   "characteristicId": 403001,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-eg2014dhs-upper-egypt-403004",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Upper Egypt, Egypt.",
-  "question": "Out of 100 teenage girls (15–19) in Upper Egypt, Egypt, how many have already begun childbearing (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 11.6,
-  "why": "11.6% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–19 in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "EG2014DHS",
-   "dataId": 1041889,
-   "characteristicId": 403004,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-teen-births-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
-  "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Frontier governorates excluding North and South Sinai, Egypt.",
-  "question": "Out of 100 teenage girls (15–19) in Frontier governorates excluding North and South Sinai, Egypt, how many have already begun childbearing (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 11,
-  "why": "11.0% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 15–19 in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "FE_TNPG_W_CBR",
-   "surveyId": "EG2014DHS",
-   "dataId": 4150828,
-   "characteristicId": 403008,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-child-marriage-eg2014dhs-national",
+  "id": "dhs-child-marriage-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
   "category": "Marriage",
-  "claim": "Girls in Egypt are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in Egypt, how many were first married by age 18 (2014 DHS)?",
+  "claim": "Girls in Frontier governorates excluding North and South Sinai, Egypt are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Frontier governorates excluding North and South Sinai, Egypt, how many were first married by age 18 (2014 DHS)?",
   "unit": "%",
   "min": 0,
   "max": 100,
   "step": 0.1,
-  "actual": 17.4,
-  "why": "17.4% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 16.6%. Across 4 regions in this survey it ranges from 10.8% (Urban Governorates) to 21.4% (Upper Egypt). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 20–24 in Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_MBAY_W_B18",
-   "surveyId": "EG2014DHS",
-   "dataId": 812823,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-child-marriage-eg2014dhs-urban-governorates-403000",
-  "category": "Marriage",
-  "claim": "Girls in Urban Governorates, Egypt are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in Urban Governorates, Egypt, how many were first married by age 18 (2014 DHS)?",
-  "unit": "%",
-  "min": 0,
-  "max": 100,
-  "step": 0.1,
-  "actual": 10.8,
-  "why": "10.8% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 17.4%. Across 4 regions in this survey it ranges from 10.8% (Urban Governorates) to 21.4% (Upper Egypt). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "actual": 16.7,
+  "why": "16.7% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 17.4%. Across 4 regions in this survey it ranges from 10.8% (Urban Governorates) to 21.4% (Upper Egypt). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
   "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
   "extraSources": [
@@ -701,14 +19,14 @@
    }
   ],
   "surveyYear": "2014",
-  "population": "Women age 20–24 in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "population": "Women age 20–24 in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
    "surveyId": "EG2014DHS",
-   "dataId": 7315792,
-   "characteristicId": 403000,
+   "dataId": 6876639,
+   "characteristicId": 403008,
    "fetched": "2026-11-01"
   }
  },
@@ -744,6 +62,37 @@
   }
  },
  {
+  "id": "dhs-child-marriage-eg2014dhs-national",
+  "category": "Marriage",
+  "claim": "Girls in Egypt are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Egypt, how many were first married by age 18 (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 17.4,
+  "why": "17.4% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 16.6%. Across 4 regions in this survey it ranges from 10.8% (Urban Governorates) to 21.4% (Upper Egypt). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_MBAY_W_B18&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 20–24 in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_MBAY_W_B18",
+   "surveyId": "EG2014DHS",
+   "dataId": 812823,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
   "id": "dhs-child-marriage-eg2014dhs-upper-egypt-403004",
   "category": "Marriage",
   "claim": "Girls in Upper Egypt, Egypt are still married off as children.",
@@ -775,16 +124,16 @@
   }
  },
  {
-  "id": "dhs-child-marriage-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "id": "dhs-child-marriage-eg2014dhs-urban-governorates-403000",
   "category": "Marriage",
-  "claim": "Girls in Frontier governorates excluding North and South Sinai, Egypt are still married off as children.",
-  "question": "Out of 100 women aged 20–24 in Frontier governorates excluding North and South Sinai, Egypt, how many were first married by age 18 (2014 DHS)?",
+  "claim": "Girls in Urban Governorates, Egypt are still married off as children.",
+  "question": "Out of 100 women aged 20–24 in Urban Governorates, Egypt, how many were first married by age 18 (2014 DHS)?",
   "unit": "%",
   "min": 0,
   "max": 100,
   "step": 0.1,
-  "actual": 16.7,
-  "why": "16.7% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 17.4%. Across 4 regions in this survey it ranges from 10.8% (Urban Governorates) to 21.4% (Upper Egypt). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
+  "actual": 10.8,
+  "why": "10.8% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 17.4%. Across 4 regions in this survey it ranges from 10.8% (Urban Governorates) to 21.4% (Upper Egypt). DHS definition: “Percentage of young women age 20-24 who were first married by exact age 18.”",
   "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
   "extraSources": [
@@ -794,138 +143,200 @@
    }
   ],
   "surveyYear": "2014",
-  "population": "Women age 20–24 in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "population": "Women age 20–24 in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
    "indicatorId": "MA_MBAY_W_B18",
    "surveyId": "EG2014DHS",
-   "dataId": 6876639,
-   "characteristicId": 403008,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-marriage-age-eg2014dhs-national",
-  "category": "Marriage",
-  "claim": "Women in Egypt marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Egypt (2014 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
-  "step": 0.1,
-  "actual": 20.8,
-  "why": "20.8 years in Egypt, according to the 2014 DHS. The previous DHS (2008) found 20.6. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=national&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 25–49 in Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_AAFM_W_M2B",
-   "surveyId": "EG2014DHS",
-   "dataId": 215450,
-   "characteristicId": 1000,
-   "fetched": "2026-11-01"
-  }
- },
- {
-  "id": "dhs-marriage-age-eg2014dhs-urban-governorates-403000",
-  "category": "Marriage",
-  "claim": "Women in Urban Governorates, Egypt marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Urban Governorates, Egypt (2014 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
-  "step": 0.1,
-  "actual": 23,
-  "why": "23.0 years in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 20.8. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
-  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
-  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
-  "extraSources": [
-   {
-    "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=subnational&f=json"
-   }
-  ],
-  "surveyYear": "2014",
-  "population": "Women age 25–49 in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
-  "dataKind": "survey",
-  "provenance": {
-   "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_AAFM_W_M2B",
-   "surveyId": "EG2014DHS",
-   "dataId": 1704387,
+   "dataId": 7315792,
    "characteristicId": 403000,
    "fetched": "2026-11-01"
   }
  },
  {
-  "id": "dhs-marriage-age-eg2014dhs-lower-egypt-403001",
-  "category": "Marriage",
-  "claim": "Women in Lower Egypt, Egypt marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Lower Egypt, Egypt (2014 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
+  "id": "dhs-ideal-women-eg2014dhs-national",
+  "category": "Children",
+  "claim": "Women in Egypt don’t want big families anymore.",
+  "question": "Asked their ideal number of children, what’s the average answer from women in Egypt (2014 DHS)?",
+  "unit": "children (ideal)",
+  "min": 0,
+  "max": 15,
   "step": 0.1,
-  "actual": 20.8,
-  "why": "20.8 years in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 20.8. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "actual": 3,
+  "why": "3.0 children (ideal) in Egypt, according to the 2014 DHS. The previous DHS (2008) found 2.9. DHS definition: “Mean ideal number of children for all women.”",
   "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_IDLC_W_MNA&surveyIds=EG2014DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2014",
-  "population": "Women age 25–49 in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "population": "Women age 15–49 in Egypt who gave a numeric answer; fieldwork 2014-04 to 2014-06",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_AAFM_W_M2B",
+   "indicatorId": "PR_IDLC_W_MNA",
    "surveyId": "EG2014DHS",
-   "dataId": 1711625,
+   "dataId": 418594,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Education",
+  "claim": "Most women in Frontier governorates excluding North and South Sinai, Egypt can’t read.",
+  "question": "Out of 100 women aged 15–49 in Frontier governorates excluding North and South Sinai, Egypt, how many are literate (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 74.8,
+  "why": "74.8% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 73.2%. Across 4 regions in this survey it ranges from 65.3% (Upper Egypt) to 85.9% (Urban Governorates). DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "EG2014DHS",
+   "dataId": 2158754,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-eg2014dhs-lower-egypt-403001",
+  "category": "Education",
+  "claim": "Most women in Lower Egypt, Egypt can’t read.",
+  "question": "Out of 100 women aged 15–49 in Lower Egypt, Egypt, how many are literate (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 75.8,
+  "why": "75.8% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 73.2%. Across 4 regions in this survey it ranges from 65.3% (Upper Egypt) to 85.9% (Urban Governorates). DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "EG2014DHS",
+   "dataId": 2158750,
    "characteristicId": 403001,
    "fetched": "2026-11-01"
   }
  },
  {
-  "id": "dhs-marriage-age-eg2014dhs-upper-egypt-403004",
-  "category": "Marriage",
-  "claim": "Women in Upper Egypt, Egypt marry really young.",
-  "question": "What’s the median age at first marriage or union for women aged 25–49 in Upper Egypt, Egypt (2014 DHS)?",
-  "unit": "years",
-  "min": 10,
-  "max": 35,
+  "id": "dhs-literacy-women-eg2014dhs-national",
+  "category": "Education",
+  "claim": "Most women in Egypt can’t read.",
+  "question": "Out of 100 women aged 15–49 in Egypt, how many are literate (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
   "step": 0.1,
-  "actual": 19.9,
-  "why": "19.9 years in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 20.8. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "actual": 73.2,
+  "why": "73.2% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 64.7%. Across 4 regions in this survey it ranges from 65.3% (Upper Egypt) to 85.9% (Urban Governorates). DHS definition: “Percentage of women who are literate.”",
   "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
   "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
   "extraSources": [
    {
     "name": "DHS Program Indicator Data API (exact value)",
-    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=EG2014DHS&breakdown=national&f=json"
    }
   ],
   "surveyYear": "2014",
-  "population": "Women age 25–49 in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "population": "Women age 15–49 interviewed in Egypt; fieldwork 2014-04 to 2014-06",
   "dataKind": "survey",
   "provenance": {
    "source": "DHS Program Indicator Data API",
-   "indicatorId": "MA_AAFM_W_M2B",
+   "indicatorId": "ED_LITR_W_LIT",
    "surveyId": "EG2014DHS",
-   "dataId": 1077597,
+   "dataId": 69616,
+   "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-eg2014dhs-upper-egypt-403004",
+  "category": "Education",
+  "claim": "Most women in Upper Egypt, Egypt can’t read.",
+  "question": "Out of 100 women aged 15–49 in Upper Egypt, Egypt, how many are literate (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 65.3,
+  "why": "65.3% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 73.2%. Across 4 regions in this survey it ranges from 65.3% (Upper Egypt) to 85.9% (Urban Governorates). DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "EG2014DHS",
+   "dataId": 1062356,
    "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-literacy-women-eg2014dhs-urban-governorates-403000",
+  "category": "Education",
+  "claim": "Most women in Urban Governorates, Egypt can’t read.",
+  "question": "Out of 100 women aged 15–49 in Urban Governorates, Egypt, how many are literate (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 85.9,
+  "why": "85.9% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 73.2%. Across 4 regions in this survey it ranges from 65.3% (Upper Egypt) to 85.9% (Urban Governorates). DHS definition: “Percentage of women who are literate.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=ED_LITR_W_LIT&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "ED_LITR_W_LIT",
+   "surveyId": "EG2014DHS",
+   "dataId": 5997922,
+   "characteristicId": 403000,
    "fetched": "2026-11-01"
   }
  },
@@ -961,6 +372,285 @@
   }
  },
  {
+  "id": "dhs-marriage-age-eg2014dhs-lower-egypt-403001",
+  "category": "Marriage",
+  "claim": "Women in Lower Egypt, Egypt marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Lower Egypt, Egypt (2014 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.8,
+  "why": "20.8 years in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 20.8. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 25–49 in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "EG2014DHS",
+   "dataId": 1711625,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-eg2014dhs-national",
+  "category": "Marriage",
+  "claim": "Women in Egypt marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Egypt (2014 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 20.8,
+  "why": "20.8 years in Egypt, according to the 2014 DHS. The previous DHS (2008) found 20.6. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 25–49 in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "EG2014DHS",
+   "dataId": 215450,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-eg2014dhs-upper-egypt-403004",
+  "category": "Marriage",
+  "claim": "Women in Upper Egypt, Egypt marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Upper Egypt, Egypt (2014 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 19.9,
+  "why": "19.9 years in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 20.8. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 25–49 in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "EG2014DHS",
+   "dataId": 1077597,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-marriage-age-eg2014dhs-urban-governorates-403000",
+  "category": "Marriage",
+  "claim": "Women in Urban Governorates, Egypt marry really young.",
+  "question": "What’s the median age at first marriage or union for women aged 25–49 in Urban Governorates, Egypt (2014 DHS)?",
+  "unit": "years",
+  "min": 10,
+  "max": 35,
+  "step": 0.1,
+  "actual": 23,
+  "why": "23.0 years in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 20.8. Across 4 regions in this survey it ranges from 19.9 (Upper Egypt) to 23.0 (Urban Governorates). DHS definition: “Median age at first marriage or union in years among women age 25-49.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_AAFM_W_M2B&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 25–49 in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_AAFM_W_M2B",
+   "surveyId": "EG2014DHS",
+   "dataId": 1704387,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Frontier governorates excluding North and South Sinai, Egypt uses contraception.",
+  "question": "Out of 100 currently married women in Frontier governorates excluding North and South Sinai, Egypt, how many currently use a modern method of contraception (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 53.5,
+  "why": "53.5% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 56.9%. Across 4 regions in this survey it ranges from 48.5% (Upper Egypt) to 62.4% (Lower Egypt). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "EG2014DHS",
+   "dataId": 5006533,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-eg2014dhs-lower-egypt-403001",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Lower Egypt, Egypt uses contraception.",
+  "question": "Out of 100 currently married women in Lower Egypt, Egypt, how many currently use a modern method of contraception (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 62.4,
+  "why": "62.4% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 56.9%. Across 4 regions in this survey it ranges from 48.5% (Upper Egypt) to 62.4% (Lower Egypt). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "EG2014DHS",
+   "dataId": 4981846,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-eg2014dhs-national",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Egypt uses contraception.",
+  "question": "Out of 100 currently married women in Egypt, how many currently use a modern method of contraception (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 56.9,
+  "why": "56.9% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 57.6%. Across 4 regions in this survey it ranges from 48.5% (Upper Egypt) to 62.4% (Lower Egypt). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "EG2014DHS",
+   "dataId": 478404,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-eg2014dhs-upper-egypt-403004",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Upper Egypt, Egypt uses contraception.",
+  "question": "Out of 100 currently married women in Upper Egypt, Egypt, how many currently use a modern method of contraception (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 48.5,
+  "why": "48.5% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 56.9%. Across 4 regions in this survey it ranges from 48.5% (Upper Egypt) to 62.4% (Lower Egypt). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "EG2014DHS",
+   "dataId": 1077090,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-modern-contraception-eg2014dhs-urban-governorates-403000",
+  "category": "Family planning",
+  "claim": "Hardly any married woman in Urban Governorates, Egypt uses contraception.",
+  "question": "Out of 100 currently married women in Urban Governorates, Egypt, how many currently use a modern method of contraception (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.7,
+  "why": "60.7% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 56.9%. Across 4 regions in this survey it ranges from 48.5% (Upper Egypt) to 62.4% (Lower Egypt). DHS definition: “Percentage of currently married or in union women currently using any modern method of contraception.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FP_CUSM_W_MOD&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FP_CUSM_W_MOD",
+   "surveyId": "EG2014DHS",
+   "dataId": 3910947,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
   "id": "dhs-never-married-eg2014dhs-national",
   "category": "Marriage",
   "claim": "Hardly any woman in Egypt stays unmarried.",
@@ -988,6 +678,1091 @@
    "surveyId": "EG2014DHS",
    "dataId": 671238,
    "characteristicId": 10000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Children",
+  "claim": "Married women in Frontier governorates excluding North and South Sinai, Egypt just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Frontier governorates excluding North and South Sinai, Egypt, how many want no more children or are sterilised (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54,
+  "why": "54.0% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "EG2014DHS",
+   "dataId": 1377949,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-eg2014dhs-lower-egypt-403001",
+  "category": "Children",
+  "claim": "Married women in Lower Egypt, Egypt just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Lower Egypt, Egypt, how many want no more children or are sterilised (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 63.8,
+  "why": "63.8% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "EG2014DHS",
+   "dataId": 7072456,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-eg2014dhs-national",
+  "category": "Children",
+  "claim": "Married women in Egypt just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Egypt, how many want no more children or are sterilised (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 60.3,
+  "why": "60.3% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 62.9%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "EG2014DHS",
+   "dataId": 758149,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-eg2014dhs-upper-egypt-403004",
+  "category": "Children",
+  "claim": "Married women in Upper Egypt, Egypt just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Upper Egypt, Egypt, how many want no more children or are sterilised (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 54.3,
+  "why": "54.3% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "EG2014DHS",
+   "dataId": 5115241,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-nomore-women-eg2014dhs-urban-governorates-403000",
+  "category": "Children",
+  "claim": "Married women in Urban Governorates, Egypt just keep wanting more kids.",
+  "question": "Out of 100 currently married women in Urban Governorates, Egypt, how many want no more children or are sterilised (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 64.9,
+  "why": "64.9% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 60.3%. Across 4 regions in this survey it ranges from 54.0% (Frontier governorates excluding North and South Sinai) to 64.9% (Urban Governorates). DHS definition: “Percentage of currently married or in union women who want no more children or are sterilized.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_DESL_W_WNM&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_DESL_W_WNM",
+   "surveyId": "EG2014DHS",
+   "dataId": 2984792,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Frontier governorates excluding North and South Sinai, Egypt.",
+  "question": "Out of 100 currently married women in Frontier governorates excluding North and South Sinai, Egypt, how many have one or more co-wives (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 4.6,
+  "why": "4.6% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 2.6%. Across 4 regions in this survey it ranges from 2.3% (Urban Governorates) to 4.6% (Frontier governorates excluding North and South Sinai). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "EG2014DHS",
+   "dataId": 4339673,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-eg2014dhs-lower-egypt-403001",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Lower Egypt, Egypt.",
+  "question": "Out of 100 currently married women in Lower Egypt, Egypt, how many have one or more co-wives (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 2.6%. Across 4 regions in this survey it ranges from 2.3% (Urban Governorates) to 4.6% (Frontier governorates excluding North and South Sinai). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "EG2014DHS",
+   "dataId": 6793818,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-eg2014dhs-national",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Egypt.",
+  "question": "Out of 100 currently married women in Egypt, how many have one or more co-wives (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.6,
+  "why": "2.6% in Egypt, according to the 2014 DHS. Across 4 regions in this survey it ranges from 2.3% (Urban Governorates) to 4.6% (Frontier governorates excluding North and South Sinai). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "EG2014DHS",
+   "dataId": 752731,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-eg2014dhs-upper-egypt-403004",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Upper Egypt, Egypt.",
+  "question": "Out of 100 currently married women in Upper Egypt, Egypt, how many have one or more co-wives (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.9,
+  "why": "2.9% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 2.6%. Across 4 regions in this survey it ranges from 2.3% (Urban Governorates) to 4.6% (Frontier governorates excluding North and South Sinai). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "EG2014DHS",
+   "dataId": 1061636,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-polygyny-eg2014dhs-urban-governorates-403000",
+  "category": "Marriage",
+  "claim": "Polygamy is still everywhere in Urban Governorates, Egypt.",
+  "question": "Out of 100 currently married women in Urban Governorates, Egypt, how many have one or more co-wives (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 2.3,
+  "why": "2.3% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 2.6%. Across 4 regions in this survey it ranges from 2.3% (Urban Governorates) to 4.6% (Frontier governorates excluding North and South Sinai). DHS definition: “Percentage of currently married or in union women whose husband has one or more wives.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=MA_CWIV_W_CWV&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Currently married or in-union women in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "MA_CWIV_W_CWV",
+   "surveyId": "EG2014DHS",
+   "dataId": 4223513,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Frontier governorates excluding North and South Sinai, Egypt.",
+  "question": "Out of 100 teenage girls (15–19) in Frontier governorates excluding North and South Sinai, Egypt, how many have already begun childbearing (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11,
+  "why": "11.0% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–19 in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "EG2014DHS",
+   "dataId": 4150828,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-eg2014dhs-lower-egypt-403001",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Lower Egypt, Egypt.",
+  "question": "Out of 100 teenage girls (15–19) in Lower Egypt, Egypt, how many have already begun childbearing (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 12.4,
+  "why": "12.4% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–19 in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "EG2014DHS",
+   "dataId": 6304112,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-eg2014dhs-national",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Egypt.",
+  "question": "Out of 100 teenage girls (15–19) in Egypt, how many have already begun childbearing (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 10.9,
+  "why": "10.9% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 9.6%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–19 in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "EG2014DHS",
+   "dataId": 7549,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-eg2014dhs-upper-egypt-403004",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Upper Egypt, Egypt.",
+  "question": "Out of 100 teenage girls (15–19) in Upper Egypt, Egypt, how many have already begun childbearing (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 11.6,
+  "why": "11.6% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–19 in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "EG2014DHS",
+   "dataId": 1041889,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-teen-births-eg2014dhs-urban-governorates-403000",
+  "category": "Fertility",
+  "claim": "Teen motherhood is everywhere in Urban Governorates, Egypt.",
+  "question": "Out of 100 teenage girls (15–19) in Urban Governorates, Egypt, how many have already begun childbearing (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 3.6,
+  "why": "3.6% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 10.9%. Across 4 regions in this survey it ranges from 3.6% (Urban Governorates) to 12.4% (Lower Egypt). DHS definition: “Percentage of teenage women who have begun childbearing.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_TNPG_W_CBR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–19 in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_TNPG_W_CBR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2026713,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Frontier governorates excluding North and South Sinai, Egypt.",
+  "question": "How many children would the average woman in Frontier governorates excluding North and South Sinai, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.9,
+  "why": "3.9 children per woman in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 3.4. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Frontier governorates excluding North and South Sinai, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2020666,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-eg2014dhs-lower-egypt-403001",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Lower Egypt, Egypt.",
+  "question": "How many children would the average woman in Lower Egypt, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 2.7. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Lower Egypt, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2020651,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-eg2014dhs-national",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Egypt.",
+  "question": "How many children would the average woman in Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.5,
+  "why": "3.5 children per woman in Egypt, according to the 2014 DHS. The previous DHS (2008) found 3.0. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 2.8. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 264400,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-eg2014dhs-upper-egypt-403004",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Upper Egypt, Egypt.",
+  "question": "How many children would the average woman in Upper Egypt, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.8,
+  "why": "3.8 children per woman in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 3.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Upper Egypt, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 1077492,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-tfr-eg2014dhs-urban-governorates-403000",
+  "category": "Fertility",
+  "claim": "Big families are still the norm in Urban Governorates, Egypt.",
+  "question": "How many children would the average woman in Urban Governorates, Egypt have over her lifetime at current birth rates (total fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.5,
+  "why": "2.5 children per woman in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 3.5. Across 4 regions in this survey it ranges from 2.5 (Urban Governorates) to 3.9 (Frontier governorates excluding North and South Sinai). Wanted fertility rate in the same survey: 2.1. DHS definition: “Total fertility rate for the three years preceding the survey for age group 15-49 expressed per woman.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=FE_FRTR_W_TFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Urban Governorates, Egypt; rate for the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "FE_FRTR_W_TFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2026525,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Frontier governorates excluding North and South Sinai, Egypt.",
+  "question": "Out of every 1,000 children born alive in Frontier governorates excluding North and South Sinai, Egypt, how many die before their fifth birthday (under-five mortality, ten years before the 2014 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 25,
+  "why": "25 deaths per 1,000 live births in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Across 4 regions in this survey it ranges from 20 (Urban Governorates) to 38 (Upper Egypt). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Live births in Frontier governorates excluding North and South Sinai, Egypt in the ten years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "EG2014DHS",
+   "dataId": 1182368,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-eg2014dhs-lower-egypt-403001",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Lower Egypt, Egypt.",
+  "question": "Out of every 1,000 children born alive in Lower Egypt, Egypt, how many die before their fifth birthday (under-five mortality, ten years before the 2014 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 26,
+  "why": "26 deaths per 1,000 live births in Lower Egypt, Egypt, according to the 2014 DHS. Across 4 regions in this survey it ranges from 20 (Urban Governorates) to 38 (Upper Egypt). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Live births in Lower Egypt, Egypt in the ten years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "EG2014DHS",
+   "dataId": 1089650,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-eg2014dhs-national",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Egypt.",
+  "question": "Out of every 1,000 children born alive in Egypt, how many die before their fifth birthday (under-five mortality, five years before the 2014 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 27,
+  "why": "27 deaths per 1,000 live births in Egypt, according to the 2014 DHS. The previous DHS (2008) found 28. Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Live births in Egypt in the five years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "EG2014DHS",
+   "dataId": 166088,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-eg2014dhs-upper-egypt-403004",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Upper Egypt, Egypt.",
+  "question": "Out of every 1,000 children born alive in Upper Egypt, Egypt, how many die before their fifth birthday (under-five mortality, ten years before the 2014 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 38,
+  "why": "38 deaths per 1,000 live births in Upper Egypt, Egypt, according to the 2014 DHS. Across 4 regions in this survey it ranges from 20 (Urban Governorates) to 38 (Upper Egypt). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Live births in Upper Egypt, Egypt in the ten years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "EG2014DHS",
+   "dataId": 839727,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-under5-mortality-eg2014dhs-urban-governorates-403000",
+  "category": "Children",
+  "claim": "Child deaths are a thing of the past in Urban Governorates, Egypt.",
+  "question": "Out of every 1,000 children born alive in Urban Governorates, Egypt, how many die before their fifth birthday (under-five mortality, ten years before the 2014 DHS)?",
+  "unit": "deaths per 1,000 live births",
+  "min": 0,
+  "max": 250,
+  "step": 1,
+  "actual": 20,
+  "why": "20 deaths per 1,000 live births in Urban Governorates, Egypt, according to the 2014 DHS. Across 4 regions in this survey it ranges from 20 (Urban Governorates) to 38 (Upper Egypt). Regional rates cover ten years and the national rate five, so the two are not compared here. DHS definition: “Probability of dying before the fifth birthday in the five or ten years preceding the survey, per 1,000 live births. Estimates are given for ten year periods for all characteristics, but for five year periods only for the national total, by residence, and by sex.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=CM_ECMR_C_U5M&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Live births in Urban Governorates, Egypt in the ten years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "CM_ECMR_C_U5M",
+   "surveyId": "EG2014DHS",
+   "dataId": 2011577,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Fertility",
+  "claim": "Women in Frontier governorates excluding North and South Sinai, Egypt have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Frontier governorates excluding North and South Sinai, Egypt have (wanted fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.4,
+  "why": "3.4 children per woman in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.9. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Frontier governorates excluding North and South Sinai, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2976739,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-eg2014dhs-lower-egypt-403001",
+  "category": "Fertility",
+  "claim": "Women in Lower Egypt, Egypt have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lower Egypt, Egypt have (wanted fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.7,
+  "why": "2.7 children per woman in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.4. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Lower Egypt, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2976788,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-eg2014dhs-national",
+  "category": "Fertility",
+  "claim": "Women in Egypt have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Egypt have (wanted fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.8,
+  "why": "2.8 children per woman in Egypt, according to the 2014 DHS. The previous DHS (2008) found 2.4. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 366526,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-eg2014dhs-upper-egypt-403004",
+  "category": "Fertility",
+  "claim": "Women in Upper Egypt, Egypt have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Upper Egypt, Egypt have (wanted fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 3.1,
+  "why": "3.1 children per woman in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 3.8. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Upper Egypt, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 1077757,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wfr-eg2014dhs-urban-governorates-403000",
+  "category": "Fertility",
+  "claim": "Women in Urban Governorates, Egypt have exactly as many kids as they want.",
+  "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Urban Governorates, Egypt have (wanted fertility rate, 2014 DHS)?",
+  "unit": "children per woman",
+  "min": 0,
+  "max": 10,
+  "step": 0.1,
+  "actual": 2.1,
+  "why": "2.1 children per woman in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 2.8. Across 4 regions in this survey it ranges from 2.1 (Urban Governorates) to 3.4 (Frontier governorates excluding North and South Sinai). Actual total fertility rate in the same survey: 2.5. DHS definition: “Total wanted fertility rate for the three years preceding the survey for age group 15-49 expressed per woman. Total wanted fertility rate is calculated in the same way as the total fertility rate, but only including wanted births. A birth is considered wanted if the number of living children plus this birth is less than or equal to the ideal number of children.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=PR_WTFR_W_WFR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 in Urban Governorates, Egypt; births in the three years before the survey; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "PR_WTFR_W_WFR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2985608,
+   "characteristicId": 403000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-eg2014dhs-frontier-governorates-excluding-north-and-south-sinai-403008",
+  "category": "Gender",
+  "claim": "Only men in Frontier governorates excluding North and South Sinai, Egypt think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Frontier governorates excluding North and South Sinai, Egypt, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 26.3,
+  "why": "26.3% in Frontier governorates excluding North and South Sinai, Egypt, according to the 2014 DHS. Egypt overall: 35.7%. Across 4 regions in this survey it ranges from 14.0% (Urban Governorates) to 47.4% (Upper Egypt). DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Frontier governorates excluding North and South Sinai, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2693856,
+   "characteristicId": 403008,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-eg2014dhs-lower-egypt-403001",
+  "category": "Gender",
+  "claim": "Only men in Lower Egypt, Egypt think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Lower Egypt, Egypt, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 32.5,
+  "why": "32.5% in Lower Egypt, Egypt, according to the 2014 DHS. Egypt overall: 35.7%. Across 4 regions in this survey it ranges from 14.0% (Urban Governorates) to 47.4% (Upper Egypt). DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Lower Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "EG2014DHS",
+   "dataId": 2693844,
+   "characteristicId": 403001,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-eg2014dhs-national",
+  "category": "Gender",
+  "claim": "Only men in Egypt think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Egypt, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 35.7,
+  "why": "35.7% in Egypt, according to the 2014 DHS. The previous DHS (2008) found 39.3%. Across 4 regions in this survey it ranges from 14.0% (Urban Governorates) to 47.4% (Upper Egypt). DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=EG2014DHS&breakdown=national&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "EG2014DHS",
+   "dataId": 337819,
+   "characteristicId": 1000,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-eg2014dhs-upper-egypt-403004",
+  "category": "Gender",
+  "claim": "Only men in Upper Egypt, Egypt think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Upper Egypt, Egypt, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 47.4,
+  "why": "47.4% in Upper Egypt, Egypt, according to the 2014 DHS. Egypt overall: 35.7%. Across 4 regions in this survey it ranges from 14.0% (Urban Governorates) to 47.4% (Upper Egypt). DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Upper Egypt, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "EG2014DHS",
+   "dataId": 1060446,
+   "characteristicId": 403004,
+   "fetched": "2026-11-01"
+  }
+ },
+ {
+  "id": "dhs-wife-beating-women-eg2014dhs-urban-governorates-403000",
+  "category": "Gender",
+  "claim": "Only men in Urban Governorates, Egypt think a husband can ever hit his wife.",
+  "question": "Out of 100 women aged 15–49 in Urban Governorates, Egypt, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2014 DHS)?",
+  "unit": "%",
+  "min": 0,
+  "max": 100,
+  "step": 0.1,
+  "actual": 14,
+  "why": "14.0% in Urban Governorates, Egypt, according to the 2014 DHS. Egypt overall: 35.7%. Across 4 regions in this survey it ranges from 14.0% (Urban Governorates) to 47.4% (Upper Egypt). DHS definition: “Percentage of women who agree that a husband is justified in hitting or beating his wife for at least one specific reason.”",
+  "sourceName": "Egypt DHS 2014 Final Report (ICF / The DHS Program)",
+  "sourceUrl": "https://www.dhsprogram.com/pubs/pdf/FR306/FR306.pdf",
+  "extraSources": [
+   {
+    "name": "DHS Program Indicator Data API (exact value)",
+    "url": "https://api.dhsprogram.com/rest/dhs/data?indicatorIds=WE_AWBT_W_AGR&surveyIds=EG2014DHS&breakdown=subnational&f=json"
+   }
+  ],
+  "surveyYear": "2014",
+  "population": "Women age 15–49 interviewed in Urban Governorates, Egypt; fieldwork 2014-04 to 2014-06",
+  "dataKind": "survey",
+  "provenance": {
+   "source": "DHS Program Indicator Data API",
+   "indicatorId": "WE_AWBT_W_AGR",
+   "surveyId": "EG2014DHS",
+   "dataId": 6800759,
+   "characteristicId": 403000,
    "fetched": "2026-11-01"
   }
  }
