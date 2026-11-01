@@ -921,6 +921,35 @@ function backToFeed(){
   closeCheck();
 }
 
+// Swipe right anywhere on a check page to go back to the feed, as on a post on X. The page follows the finger.
+// Left alone: vertical scrolls, drags that start on the slider or a video, and touches at the very left edge,
+// where the browser's own back swipe lives (that one fires popstate below).
+var swipe = null;
+function endSwipe(go){
+  swipe = null;
+  checkEl.style.transition = '';
+  checkEl.style.transform = '';
+  if (go) backToFeed();
+}
+checkEl.addEventListener('touchstart', function(e){
+  var t = e.touches[0];
+  swipe = e.touches.length === 1 && t.clientX > 24 && !e.target.closest('input, textarea, video') ? {x: t.clientX, y: t.clientY, dx: 0, on: false} : null;
+}, {passive: true});
+checkEl.addEventListener('touchmove', function(e){
+  if (!swipe) return;
+  var t = e.touches[0], dx = t.clientX - swipe.x, dy = t.clientY - swipe.y;
+  if (!swipe.on) {
+    if (Math.abs(dy) > 10 && Math.abs(dy) >= Math.abs(dx)) { swipe = null; return; } // a scroll, not a swipe
+    if (dx < 12 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    swipe.on = true;
+    checkEl.style.transition = 'none';
+  }
+  swipe.dx = dx;
+  if (!reduceMotion) checkEl.style.transform = 'translateX(' + Math.max(0, dx) + 'px)';
+}, {passive: true});
+checkEl.addEventListener('touchend', function(){ if (swipe) endSwipe(swipe.on && swipe.dx > Math.min(110, window.innerWidth * 0.28)); });
+checkEl.addEventListener('touchcancel', function(){ if (swipe) endSwipe(false); });
+
 window.addEventListener('popstate', function(){
   var id = new URLSearchParams(location.search).get('c');
   if (id) openCheck(id, null);

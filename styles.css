@@ -255,6 +255,7 @@ input[type=range]{width:100%; accent-color:var(--mark-you); margin:14px 0 6px; h
 /* a check's own page */
 .feed[hidden], .tabs[hidden]{display:none;}
 .checkbar{padding:12px 16px; border-bottom:1px solid var(--line);}
+.checkpage{transition:transform .2s ease-out;}
 .back{font-weight:600; font-size:14.5px; text-decoration:none;}
 .back:hover{text-decoration:underline;}
 .status.center{padding:18px 16px; text-align:center;}

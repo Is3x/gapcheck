@@ -286,6 +286,26 @@ try {
   check(await waitFor(`(() => { const bar = document.querySelector('.topbar').getBoundingClientRect(), r = document.getElementById('r${lm}').getBoundingClientRect(); return r.top >= bar.bottom - 1; })()`, 3000), 'its result lands clear of the top bar, which grew with the first check');
   await evaluate(`document.querySelector('[data-action="back"]').click()`);
   check(await waitFor(`location.search === '' && !document.getElementById('feed').hidden && document.getElementById('intro')`), 'Back from a shared link lands on the feed');
+  // Swipe right on a check page goes back to the feed, as on X; a vertical scroll or a drag on the slider doesn't.
+  await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 });
+  const swipeOn = async (x0, y0, x1, y1) => {
+    await send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: x0, y: y0 }] });
+    for (let i = 1; i <= 8; i++) await send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x0 + (x1 - x0) * i / 8, y: y0 + (y1 - y0) * i / 8 }] });
+    await send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await sleep(400);
+  };
+  await evaluate(`document.querySelector('#feed .cc-link').click()`);
+  await waitFor(`!document.getElementById('check').hidden && document.querySelector('#check [data-action="lock"]')`);
+  await swipeOn(200, 600, 210, 300);
+  check(await evaluate(`!document.getElementById('check').hidden`), 'a vertical scroll on a check page stays on it');
+  const sl = await evaluate(`(() => { const s = document.querySelector('#check input[type=range]'); s.scrollIntoView({block: 'center'}); const r = s.getBoundingClientRect(); return {x: r.left + 20, y: r.top + r.height / 2}; })()`);
+  await swipeOn(sl.x, sl.y, sl.x + 200, sl.y);
+  check(await evaluate(`!document.getElementById('check').hidden`), 'dragging the slider on a check page stays on it');
+  await evaluate('window.scrollTo(0, 0)');
+  await swipeOn(80, 300, 330, 310);
+  check(await waitFor(`location.search === '' && !document.getElementById('feed').hidden && document.getElementById('check').hidden`, 3000), 'swiping right on a check page goes back to the feed');
+  await send('Emulation.setTouchEmulationEnabled', { enabled: false });
+
   await send('Page.navigate', { url: BASE + '?c=no-such-check' });
   check(await waitFor(`/isn’t in Gapcheck anymore/.test(document.getElementById('check').textContent)`), 'a link to a check that no longer exists says so');
   check(errors.length === 0, 'no console errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
