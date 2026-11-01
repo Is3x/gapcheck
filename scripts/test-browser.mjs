@@ -5,6 +5,7 @@
 // Usage: node scripts/test-browser.mjs [--shots <dir>] [--base <url>]    (CHROME_PATH overrides the browser)
 //   --base http://127.0.0.1:8788/  tests an already-running site instead (e.g. `npm run dev:api` or production);
 //   when that page declares a backend, the live crowd, reactions and "Request this" are tested too.
+//   --no-writes  never send backend writes (use with production).
 import http from 'node:http';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -17,6 +18,9 @@ const shotsArg = process.argv.indexOf('--shots');
 const SHOTS = shotsArg > -1 ? process.argv[shotsArg + 1] : null;
 const baseArg = process.argv.indexOf('--base');
 const EXTERNAL_BASE = baseArg > -1 ? process.argv[baseArg + 1].replace(/\/?$/, '/') : null;
+// --no-writes: answer POSTs to /api/ in the browser instead of sending them, so testing production never
+// puts test guesses, reactions or requests into the real database. Reads still hit the real backend.
+const NO_WRITES = process.argv.includes('--no-writes');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function findChrome() {
@@ -87,6 +91,7 @@ ws.addEventListener('message', ev => {
   if (m.method === 'Fetch.requestPaused') {
     const { requestId, request } = m.params;
     if (failNext && request.url.includes(failNext)) send('Fetch.fulfillRequest', { requestId, responseCode: 500, body: Buffer.from('boom').toString('base64') });
+    else if (NO_WRITES && request.method === 'POST' && /\/api\//.test(request.url)) send('Fetch.fulfillRequest', { requestId, responseCode: 201, responseHeaders: [{ name: 'Content-Type', value: 'application/json' }], body: Buffer.from('{"ok":true}').toString('base64') });
     else send('Fetch.continueRequest', { requestId });
   }
 });

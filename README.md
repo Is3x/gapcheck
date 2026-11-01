@@ -106,7 +106,7 @@ npx serve .
 
 ## Deploy
 
-The site is hosted on Cloudflare Pages (project `gapcheck`, `https://gapcheck.pages.dev`). One-time setup: `npx wrangler login`. Then:
+The site is hosted on Cloudflare Pages: project `gapcheck`, live at **https://gapcheck-a63.pages.dev**. (Cloudflare added the `-a63` suffix because `gapcheck.pages.dev` already belonged to an unrelated site also called "GapCheck"; a custom domain would remove the suffix.) One-time setup: `npx wrangler login`. Then:
 
 ```sh
 npm run deploy           # runs npm test, sets up the database if needed, packages dist/, publishes

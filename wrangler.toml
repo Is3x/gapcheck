@@ -8,5 +8,5 @@ compatibility_date = "2025-09-01"
 binding = "DB"
 database_name = "gapcheck"
 # Filled in by scripts/deploy.mjs the first time it creates the database (the id isn't a secret).
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "58526b69-10b3-4239-9f28-686c0da60ccd"
 migrations_dir = "migrations"

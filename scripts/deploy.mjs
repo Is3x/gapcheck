@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Packages the site into dist/ and publishes it to Cloudflare Pages (project "gapcheck") with its backend:
+// Packages the site into dist/ and publishes it to Cloudflare Pages (project "gapcheck", served at
+// https://gapcheck-a63.pages.dev; the plain gapcheck.pages.dev belongs to someone else) with its backend:
 // the Pages Functions in functions/ and the D1 database in wrangler.toml. There is no build step: site files
 // are copied as-is; the only change is a <meta name="gapcheck-api"> tag in dist/index.html that tells the app
 // a backend exists. Tests, scripts and docs are never uploaded.
@@ -81,14 +82,20 @@ if (LOCAL) {
   const mig = wrangler(['d1', 'migrations', 'apply', DB_NAME, '--remote']);
   if (mig.status !== 0) fail(2, 'migrations failed:\n' + (mig.stderr || mig.stdout));
 
-  const list = wrangler(['pages', 'project', 'list']);
-  if (list.status !== 0) fail(2, 'could not list Pages projects:\n' + (list.stderr || list.stdout));
-  if (!new RegExp('\\b' + PROJECT + '\\b').test(list.stdout)) {
+  const projectDomain = () => {
+    const l = wrangler(['pages', 'project', 'list']);
+    if (l.status !== 0) fail(2, 'could not list Pages projects:\n' + (l.stderr || l.stdout));
+    const row = l.stdout.split('\n').find(line => new RegExp('[│|]\\s*' + PROJECT + '\\s*[│|]').test(line));
+    return row ? (/([a-z0-9-]+\.pages\.dev)/.exec(row) || [])[1] || '' : null;
+  };
+  // Cloudflare may assign a suffixed subdomain (gapcheck.pages.dev belonged to someone else), so always read it.
+  if (projectDomain() === null) {
     console.log('deploy: creating Pages project "' + PROJECT + '"');
     const create = wrangler(['pages', 'project', 'create', PROJECT, '--production-branch', 'main']);
     if (create.status !== 0) fail(2, 'could not create the Pages project:\n' + (create.stderr || create.stdout));
   }
   const dep = spawnSync('npx', WRANGLER.concat(['pages', 'deploy', 'dist', '--project-name', PROJECT, '--branch', 'main', '--commit-dirty=true']), { cwd: ROOT, stdio: 'inherit' });
   if (dep.status !== 0) fail(2, 'wrangler pages deploy failed');
-  console.log('deploy: done. Production URL: https://' + PROJECT + '.pages.dev');
+  const domain = projectDomain();
+  console.log('deploy: done. Production URL: ' + (domain ? 'https://' + domain : '(see the Cloudflare dashboard)'));
 }
