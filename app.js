@@ -32,8 +32,16 @@ function verdictFor(e){
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 function withUnit(v, q){ return fmt(v, q.step) + (q.unit === '%' ? '%' : ' ' + q.unit); }
 function scrollToEl(el){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'}); }
+// Data files are cached by browsers (see _headers), so every request carries the app version from this
+// script's own ?v= tag: a deploy that changes data or the search index is picked up straight away.
+var VERSION = (function(){
+  var s = document.querySelector('script[src*="app.js"]');
+  var m = s && /[?&]v=([^&]+)/.exec(s.getAttribute('src'));
+  return m ? m[1] : '';
+})();
+function versioned(url){ return VERSION ? url + (url.indexOf('?') === -1 ? '?' : '&') + 'v=' + VERSION : url; }
 function getJSON(url){
-  return fetch(url).then(function(res){
+  return fetch(versioned(url)).then(function(res){
     if (!res.ok) throw new Error(url + ': HTTP ' + res.status);
     return res.json();
   });
@@ -139,7 +147,7 @@ function ask(){
   btn.disabled = true;
   btn.textContent = 'Checking…';
   var gen = feedGen, k = ++askSeq;
-  GapSearch.load('data/search-index.json').then(function(index){
+  GapSearch.load(versioned('data/search-index.json')).then(function(index){
     var r = GapSearch.match(index, text);
     return Promise.all(r.results.map(fetchQuestion)).then(function(qs){ return {r: r, qs: qs.filter(Boolean)}; });
   }).then(function(out){
@@ -706,7 +714,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Survey data generated ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.7 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.8 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +

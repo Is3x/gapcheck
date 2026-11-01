@@ -23,13 +23,16 @@ const syn = read('scripts/search-synonyms.json');
 const templates = read('scripts/ingest/dhs-templates.json').templates;
 const problems = [];
 
-// Topics: hand-written synonyms plus words from the template's claim and category.
-const STOP = new Set('a an and are as at be been but by can do does for from has have how in is it its just like many most much no not now of on or our out so than that the their them they this to too up very was were what when who why will with you your all any some there here into over get got'.split(' '));
+// Topics: the hand-written synonyms plus the category name only. Words lifted from claims were too noisy:
+// "Young people are done with having kids" made the lone word "people" match "are all people originally
+// from Africa". Generic words below can still appear inside phrases ("young people") but never alone.
+const STOP = new Set(('a an and are as at be been but by can do does for from has have how in is it its just like many most much no not now of on or our out so than that the their them they this to too up very was were what when who why will with you your all any some there here into over get got ' +
+  'people person everyone everybody everywhere anyone someone nobody somebody things thing really actually originally basically literally always never still anymore around here').split(' '));
 const topicWords = {};
 const addWords = (key, words) => { (topicWords[key] = topicWords[key] || new Set()); words.map(norm).filter(w => w && !STOP.has(w)).forEach(w => topicWords[key].add(w)); };
 for (const t of templates) {
   if (!syn.topics[t.key]) problems.push('no search synonyms for template ' + t.key);
-  addWords(t.key, (syn.topics[t.key] || []).concat(norm(t.category), norm(t.claim.replace(/\{\w+\}/g, ' ')).split(' ')));
+  addWords(t.key, (syn.topics[t.key] || []).concat(norm(t.category)));
 }
 
 const entries = [];
@@ -40,7 +43,7 @@ packs.forEach((pack, packIndex) => {
     for (const q of read(pack.file)) {
       const key = 'featured:' + q.id;
       if (!syn.topics[key]) problems.push('no search synonyms for featured question ' + q.id);
-      addWords(key, (syn.topics[key] || []).concat(norm(q.category), norm(q.claim).split(' ')));
+      addWords(key, (syn.topics[key] || []).concat(norm(q.category)));
       const country = syn.featuredPlaces[q.id] || '';
       const region = (syn.featuredRegions || {})[q.id] || '';
       if (country) countries.add(country);

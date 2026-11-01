@@ -36,6 +36,20 @@ test('ask: no match returns nothing rather than a guess', () => {
   assert.deepEqual(r.results, []);
 });
 
+// Regression: generic words lifted from a claim ("Young people are done with having kids") once made
+// "are all people originally from africa" match a question about wanting children.
+for (const q of ['are all people originally from africa', 'everybody comes from africa', 'people are people', 'everyone is like this now']) {
+  test('ask: generic words alone never count as a topic: ' + q, () => {
+    const r = ask(q);
+    assert.deepEqual(r.topics, [], 'matched topics ' + r.topics.join(','));
+    assert.equal(r.mode, 'none');
+  });
+}
+
+test('ask: the featured claim still finds itself through its own phrases', () => {
+  assert.deepEqual(ids(ask('Young people are done with having kids')), ['us-young-adults-want-children']);
+});
+
 test('ask: a region alone offers checks about that region', () => {
   const r = ask('Lagos');
   assert.equal(r.mode, 'place');

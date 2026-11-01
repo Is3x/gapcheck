@@ -88,7 +88,7 @@ wrangler.toml                  Cloudflare project + database binding
 
 ## Run locally
 
-Asset links in `index.html` carry the version (`app.js?v=0.7.0`) so browsers fetch new code after an update; bump it with `package.json` (a test checks they match).
+Asset links in `index.html` carry the version (`app.js?v=0.8.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
 
 
 `app.js` loads `data/packs.json`, `questions.json` and the pack files with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:
