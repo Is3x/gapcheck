@@ -170,11 +170,77 @@ function revealHtml(q, n){
     '<div class="why"><p>' + esc(q.why) + '</p></div>' +
     '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a>' + extras + '</p>' +
     '<div class="actions">' +
-      '<button class="act" data-action="share" data-n="' + n + '">Share this check</button>' +
+      '<button class="act" data-action="img" data-n="' + n + '">Share as image</button>' +
+      (GapShare.videoSupported() ? '<button class="act" data-action="vid" data-n="' + n + '">Share as video</button>' : '') +
+      '<button class="act" data-action="share" data-n="' + n + '">Share text</button>' +
       '<a class="act" href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">Open source ↗</a>' +
       '<span class="note" id="note' + n + '" role="status"></span>' +
-    '</div>'
+    '</div>' +
+    '<div class="mediaout" id="mo' + n + '"></div>'
   });
+}
+
+// Everything share.js needs to draw a check, already formatted the way the feed shows it.
+function cardFor(n){
+  var q = items[n], a = answers[n], v = verdictFor(a.err), diff = Math.abs(a.guess - q.actual);
+  var diffTxt = (q.unit === '%') ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit;
+  return {
+    claim: q.claim, question: q.question, unit: q.unit, min: q.min, max: q.max,
+    shape: isWaffle(q) ? 'waffle' : isIcons(q) ? 'icons' : 'bar',
+    guess: a.guess, actual: q.actual, crowd: q.crowd,
+    guessTxt: fmt(a.guess, q.step), actualTxt: fmt(q.actual, q.step), crowdTxt: q.crowd != null ? fmt(q.crowd, q.step) : '',
+    verdict: v.t, diff: diff === 0 ? 'Exactly right.' : diffTxt + ' off.', good: v.good,
+    source: q.sourceName, kind: q.dataKind === 'estimate' ? 'Official estimate' : 'Survey data'
+  };
+}
+
+function checkText(n){
+  var q = items[n], a = answers[n];
+  return 'Chat, is this real? “' + q.claim + '” I guessed ' + withUnit(a.guess, q) + '; the data says ' + withUnit(q.actual, q) + ' (' + q.sourceName + '). Guess first, then see the numbers — Gapcheck.';
+}
+
+var mediaFiles = {}; // thread number -> {url, file}
+function makeMedia(n, kind){
+  var btn = feed.querySelector('[data-action="' + kind + '"][data-n="' + n + '"]'), note = document.getElementById('note' + n);
+  if (btn.disabled) return;
+  btn.disabled = true;
+  var card = cardFor(n), job;
+  if (kind === 'img') {
+    note.textContent = 'Making image…';
+    job = GapShare.image(card).then(function(blob){ return {blob: blob, ext: 'png'}; });
+  } else {
+    job = GapShare.video(card, function(p){ note.textContent = 'Recording video… ' + Math.round(p * 100) + '% (keep this tab open)'; });
+  }
+  job.then(function(out){
+    // The video's poster is its finished last frame, so the preview isn't a half-drawn first frame.
+    return (kind === 'vid' ? GapShare.frame(card, 1920, GapShare.DURATION) : Promise.resolve('')).then(function(poster){
+      note.textContent = '';
+      showMedia(n, out.blob, 'gapcheck-' + items[n].id + '.' + out.ext, kind, poster);
+    });
+  }, function(err){
+    note.textContent = 'Couldn’t make the ' + (kind === 'img' ? 'image' : 'video') + ': ' + (err && err.message || err);
+  }).then(function(){ btn.disabled = false; });
+}
+
+function showMedia(n, blob, filename, kind, poster){
+  if (mediaFiles[n]) URL.revokeObjectURL(mediaFiles[n].url);
+  var url = URL.createObjectURL(blob);
+  var file = typeof File === 'function' ? new File([blob], filename, {type: blob.type}) : null;
+  mediaFiles[n] = {url: url, file: file};
+  var canShare = !!(file && navigator.canShare && navigator.canShare({files: [file]}));
+  document.getElementById('mo' + n).innerHTML =
+    (kind === 'img'
+      ? '<img src="' + url + '" alt="Shareable image of this check: ' + esc(items[n].claim) + '">'
+      : '<video src="' + url + '"' + (poster ? ' poster="' + poster + '"' : '') + ' controls muted loop playsinline aria-label="Short video of this check: ' + esc(items[n].claim) + '"></video>') +
+    '<div class="row">' +
+      (canShare ? '<button data-action="sharefile" data-n="' + n + '">Share</button>' : '') +
+      '<a class="btnlink" href="' + url + '" download="' + esc(filename) + '">Download</a>' +
+    '</div>';
+}
+
+function shareFile(n){
+  var m = mediaFiles[n];
+  if (m && m.file) navigator.share({files: [m.file], text: checkText(n)}).catch(function(){});
 }
 
 function scoreLine(avg){
@@ -368,8 +434,7 @@ function copyText(text, note, onFail){
 }
 
 function shareCard(n){
-  var q = items[n], a = answers[n];
-  var text = 'Chat, is this real? “' + q.claim + '” I guessed ' + withUnit(a.guess, q) + '; the data says ' + withUnit(q.actual, q) + ' (' + q.sourceName + '). Guess first, then see the numbers — Gapcheck.';
+  var text = checkText(n);
   var note = document.getElementById('note' + n);
   if (navigator.share) {
     navigator.share({text: text}).catch(function(){});
@@ -411,6 +476,8 @@ function onAction(e){
   if (action === 'lock') lock(n);
   else if (action === 'start') nextUnchecked();
   else if (action === 'share') shareCard(n);
+  else if (action === 'img' || action === 'vid') makeMedia(n, action);
+  else if (action === 'sharefile') shareFile(n);
   else if (action === 'copy') copyScore(t.getAttribute('data-k'));
   else if (action === 'tab') showTab(t.getAttribute('data-tab'));
   else if (action === 'retry') loadMore();
@@ -422,7 +489,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Survey data generated ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.4 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.5 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +
