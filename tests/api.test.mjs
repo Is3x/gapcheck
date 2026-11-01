@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
-import { resetRangesForTests, resetRateLimitForTests, MIN_CROWD } from '../lib/api.mjs';
+import { resetRangesForTests, resetRateLimitForTests, setClockForTests, MIN_CROWD } from '../lib/api.mjs';
 import { onRequest as guess } from '../functions/api/guess.js';
 import { onRequest as crowd } from '../functions/api/crowd.js';
 import { onRequest as react } from '../functions/api/react.js';
@@ -115,8 +115,10 @@ test('request: stores cleaned text only, enforces length', async () => {
   assert.equal((await call(request, env, 'POST', '/api/request', { text: 'x'.repeat(281) })).status, 400);
 });
 
-test('rate limit: too many writes from one client get 429 with Retry-After', async () => {
+test('rate limit: too many writes from one client get 429 with Retry-After', async (t) => {
   const { env } = fresh();
+  setClockForTests(() => 1_800_000_000_000); // one fixed minute for the whole test
+  t.after(() => setClockForTests(null));
   let last;
   for (let i = 0; i < 61; i++) last = await call(react, env, 'POST', '/api/react', { id: Q, kind: 'expected' }, { 'CF-Connecting-IP': '203.0.113.9' });
   assert.equal(last.status, 429);
@@ -142,4 +144,16 @@ test('health: 200 when the database answers', async () => {
   const r = await call(health, env, 'GET', '/api/health');
   assert.equal(r.status, 200);
   assert.deepEqual(r.body, { ok: true });
+});
+
+test('rate limit: the allowance resets each minute (the boundary that used to flake the test above)', async (t) => {
+  const { env } = fresh();
+  let clock = 1_800_000_000_000;
+  setClockForTests(() => clock);
+  t.after(() => setClockForTests(null));
+  const hit = () => call(react, env, 'POST', '/api/react', { id: Q, kind: 'expected' }, { 'CF-Connecting-IP': '198.51.100.7' });
+  for (let i = 0; i < 60; i++) await hit();
+  assert.equal((await hit()).status, 429, '61st write in the same minute is refused');
+  clock += 60_000;
+  assert.equal((await hit()).status, 200, 'a new minute starts a fresh allowance');
 });
