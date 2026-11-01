@@ -1,0 +1,158 @@
+#!/usr/bin/env node
+// End-to-end test in headless Chrome over the DevTools protocol (no dependencies): serves the site,
+// plays through the feed, checks images, video, tabs, score cards and the load-failure screen.
+// Exit codes: 0 pass, 1 a check failed, 2 couldn't run (no Chrome found, or Chrome didn't start).
+// Usage: node scripts/test-browser.mjs [--shots <dir>]    (CHROME_PATH overrides the browser)
+import http from 'node:http';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { spawn, execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const shotsArg = process.argv.indexOf('--shots');
+const SHOTS = shotsArg > -1 ? process.argv[shotsArg + 1] : null;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function findChrome() {
+  const candidates = [process.env.CHROME_PATH, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/Applications/Chromium.app/Contents/MacOS/Chromium', '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable',
+    '/usr/bin/chromium', '/usr/bin/chromium-browser'].filter(Boolean);
+  for (const c of candidates) if (fs.existsSync(c)) return c;
+  for (const name of ['google-chrome', 'chromium', 'chromium-browser']) {
+    try { return execFileSync('which', [name], { encoding: 'utf8' }).trim(); } catch {}
+  }
+  return null;
+}
+
+// Minimal static server for the repo.
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml' };
+const server = http.createServer((req, res) => {
+  const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  const file = path.join(ROOT, p === '/' ? 'index.html' : p);
+  if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end('not found'); return; }
+  res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
+  fs.createReadStream(file).pipe(res);
+});
+await new Promise(r => server.listen(0, '127.0.0.1', r));
+const BASE = 'http://127.0.0.1:' + server.address().port + '/';
+
+const chromePath = findChrome();
+if (!chromePath) { console.error('test-browser: no Chrome/Chromium found (set CHROME_PATH)'); server.close(); process.exit(2); }
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'gapcheck-chrome-'));
+const port = 9300 + Math.floor(Math.random() * 600);
+const chrome = spawn(chromePath, ['--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
+  ...(process.env.CI ? ['--no-sandbox'] : []), `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`, 'about:blank'], { stdio: 'ignore' });
+
+let failures = 0;
+const check = (ok, msg) => { console.log((ok ? 'ok    ' : 'FAIL  ') + msg); if (!ok) failures++; };
+function cleanup() { try { chrome.kill(); } catch {} server.close(); try { fs.rmSync(profile, { recursive: true, force: true }); } catch {} }
+
+let targets;
+for (let i = 0; i < 75 && !(targets && targets.some(t => t.type === 'page')); i++) {
+  try { targets = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json(); } catch {}
+  await sleep(200);
+}
+if (!targets || !targets.some(t => t.type === 'page')) { console.error('test-browser: Chrome did not start'); cleanup(); process.exit(2); }
+
+const ws = new WebSocket(targets.find(t => t.type === 'page').webSocketDebuggerUrl);
+await new Promise(r => ws.addEventListener('open', r, { once: true }));
+let seq = 0; const pending = new Map(); let errors = []; let failNext = null;
+ws.addEventListener('message', ev => {
+  const m = JSON.parse(ev.data);
+  if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); }
+  if (m.method === 'Runtime.exceptionThrown') errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);
+  if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error' && !(failNext && (m.params.entry.url || '').includes(failNext))) errors.push(m.params.entry.text + ' ' + (m.params.entry.url || ''));
+  if (m.method === 'Fetch.requestPaused') {
+    const { requestId, request } = m.params;
+    if (failNext && request.url.includes(failNext)) send('Fetch.fulfillRequest', { requestId, responseCode: 500, body: Buffer.from('boom').toString('base64') });
+    else send('Fetch.continueRequest', { requestId });
+  }
+});
+const send = (method, params = {}) => new Promise((res, rej) => { const id = ++seq; pending.set(id, m => m.error ? rej(new Error(method + ': ' + m.error.message)) : res(m.result)); ws.send(JSON.stringify({ id, method, params })); });
+const evaluate = async expr => { const r = await send('Runtime.evaluate', { expression: expr, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
+const waitFor = async (cond, ms = 15000) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if (await evaluate(`!!(${cond})`)) return true; await sleep(100); } return false; };
+async function shot(name) {
+  if (!SHOTS) return;
+  fs.mkdirSync(SHOTS, { recursive: true });
+  const { data } = await send('Page.captureScreenshot', { format: 'png' });
+  fs.writeFileSync(path.join(SHOTS, name + '.png'), Buffer.from(data, 'base64'));
+}
+async function answer(n) {
+  for (let i = 0; i < 40 && !(await evaluate(`!!document.getElementById('lock${n}')`)); i++) { await evaluate('window.scrollTo(0, document.body.scrollHeight)'); await sleep(250); }
+  return evaluate(`(() => { const s = document.getElementById('slider${n}'); if (!s) return false; s.value = String(Number(s.min) + (Number(s.max) - Number(s.min)) * 0.41); s.dispatchEvent(new Event('input', {bubbles:true})); document.getElementById('lock${n}').click(); return true; })()`);
+}
+
+try {
+  await send('Runtime.enable'); await send('Log.enable'); await send('Page.enable');
+  await send('Fetch.enable', { patterns: [{ urlPattern: '*' }] });
+  // Keep test downloads (Share as image) inside the temporary profile, never the user's Downloads folder.
+  const downloads = path.join(profile, 'downloads');
+  fs.mkdirSync(downloads, { recursive: true });
+  try { await send('Browser.setDownloadBehavior', { behavior: 'allow', downloadPath: downloads }); }
+  catch { await send('Page.setDownloadBehavior', { behavior: 'allow', downloadPath: downloads }); }
+  globalThis.DOWNLOADS = downloads;
+
+  for (const [width, scheme] of [[390, 'light'], [1280, 'dark']]) {
+    console.log(`\n== ${width}px ${scheme}`);
+    errors = [];
+    await send('Emulation.setDeviceMetricsOverride', { width, height: 900, deviceScaleFactor: 1, mobile: width < 600 });
+    await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: scheme }, { name: 'prefers-reduced-motion', value: 'reduce' }] });
+    await send('Page.navigate', { url: BASE });
+    check(await waitFor(`document.getElementById('lock0')`), 'feed loads its first thread');
+    await evaluate('localStorage.clear()');
+    check(await evaluate(`document.querySelectorAll('.tab').length >= 3`), 'pack tabs render');
+    check(await evaluate(`/A reality check in [\\d,]+ guesses/.test(document.getElementById('intro').textContent)`), 'intro counts the question bank');
+    check(await evaluate(`document.querySelector('.brand span').textContent === 'Chat, is this real?'`), 'masthead mantra intact');
+    check(await evaluate(`document.querySelectorAll('.claimcard .cc-q').length > 0`), 'The Feed posts lead with a claim card');
+    await shot(`feed-${width}-${scheme}`);
+
+    for (let n = 0; n < 12; n++) check(await answer(n), `answered thread ${n}`);
+    check(await evaluate(`/^12 checked · avg [\\d.]+ off$/.test(document.getElementById('tally').textContent)`), 'tally shows 12 checked with a running average');
+    check(await evaluate(`!!document.getElementById('m10') && /^Chat, is this real\\? I averaged/.test(document.getElementById('shareTxt10').textContent)`), 'score card at 10 with mantra-first share text');
+    check(await evaluate(`localStorage.getItem('gapcheck-best') !== null`), 'best score saved');
+    check(await waitFor(`[0, 4, 6].every(n => { const i = document.querySelector('#res' + n + '.isimg img'); return i && i.complete && i.naturalWidth === 1080; })`), 'result images render in the feed');
+    check(await waitFor(`images[0] && images[0].file && images[0].file.size > 10000`), 'shareable card prepared on lock');
+    await evaluate(`document.querySelector('[data-action="img"][data-n="0"]').click()`);
+    check(await waitFor(`/^Saved gapcheck-.+\\.png$/.test(document.getElementById('note0').textContent)`, 3000), 'Share as image saves a PNG when there is no share sheet');
+    let landed = false;
+    for (let i = 0; i < 30 && !landed; i++) { landed = fs.readdirSync(globalThis.DOWNLOADS).some(f => /^gapcheck-.+\.png$/.test(f)); if (!landed) await sleep(100); }
+    check(landed, 'the PNG lands in the test’s own download folder');
+    if (width === 390) {
+      if (await evaluate('GapShare.videoSupported()')) {
+        await evaluate(`document.querySelector('[data-action="vid"][data-n="1"]').click()`);
+        check(await waitFor(`document.querySelector('#mo1 video')`, 30000), 'video records and previews');
+        check(await evaluate(`fetch(document.querySelector('#mo1 video').src).then(r => r.blob()).then(b => b.size > 20000 && /^video\\//.test(b.type))`), 'video file is a real video');
+      } else console.log('skip  video (MediaRecorder unavailable here)');
+    }
+    // Switch tabs while the For you feed is still loading (scrolling to the bottom triggers a load):
+    // nothing from the old tab may leak into the new one.
+    const n = await evaluate('items.length');
+    await evaluate(`window.scrollTo(0, document.body.scrollHeight); document.querySelector('[data-tab="dhs-marriage-fertility"]').click()`);
+    check(await waitFor(`[...document.querySelectorAll('#feed article[id^="q"]')].length > 0`), 'generated pack tab loads threads');
+    await sleep(1500);
+    check(await evaluate(`[...document.querySelectorAll('#feed article[id^="q"]')].every(a => items[Number(a.id.slice(1))].id.startsWith('dhs-'))`), 'no threads from the previous tab leak in after a mid-load tab switch');
+    const firstNew = await evaluate(`Number(document.querySelector('#feed article[id^="q"]').id.slice(1))`);
+    check(firstNew >= n, 'generated pack tab starts with its own threads');
+    check(await answer(firstNew) && await waitFor(`document.getElementById('r${firstNew}')`), 'a DHS question can be answered');
+    check(await evaluate(`/Survey data/.test(document.getElementById('r${firstNew}').textContent)`), 'checks are labelled with their data kind');
+    check(!(await evaluate('document.documentElement.scrollWidth > document.documentElement.clientWidth')), 'no horizontal overflow');
+    await shot(`end-${width}-${scheme}`);
+    check(errors.length === 0, 'no console errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
+  }
+
+  console.log('\n== load failure');
+  failNext = 'data/packs.json';
+  await send('Page.navigate', { url: BASE });
+  check(await waitFor(`/didn’t load/.test(document.body.textContent) && /HTTP 500/.test(document.body.textContent)`), 'a failed fetch shows the error screen with the HTTP status');
+  failNext = null;
+} catch (e) {
+  console.error('test-browser crashed: ' + e.message);
+  failures++;
+}
+
+ws.close();
+cleanup();
+console.log('\n' + (failures ? failures + ' check(s) failed' : 'all browser checks passed'));
+process.exit(failures ? 1 : 0);

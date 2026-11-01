@@ -1,12 +1,15 @@
 {
   "name": "gapcheck",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "private": true,
   "description": "Guess-then-reveal quiz that measures the gap between what people believe and what surveys find.",
   "scripts": {
+    "test": "node --test && node scripts/validate.js",
+    "test:browser": "node scripts/test-browser.mjs",
     "validate": "node scripts/validate.js",
     "ingest:dhs": "node scripts/ingest/dhs.mjs",
-    "recheck:dhs": "node scripts/recheck-dhs.mjs"
+    "recheck:dhs": "node scripts/recheck-dhs.mjs",
+    "check:links": "node scripts/check-links.mjs"
   },
   "engines": {
     "node": ">=18"

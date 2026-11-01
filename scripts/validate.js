@@ -11,6 +11,8 @@ var REQUIRED_STRINGS = ['id', 'category', 'claim', 'question', 'unit', 'why', 's
 var REQUIRED_NUMBERS = ['min', 'max', 'step', 'actual'];
 var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote', 'extraSources', 'provenance']);
 var DATA_KINDS = ['survey', 'estimate'];
+var TEXT_FIELDS = ['category', 'claim', 'question', 'unit', 'why', 'sourceName', 'population', 'crowdNote'];
+var THIS_YEAR = new Date().getFullYear();
 
 var errors = [];
 function fail(where, msg){ errors.push(where + ': ' + msg); }
@@ -28,6 +30,7 @@ function checkUrl(where, label, value){
 
 // Which files to check: explicit arguments, or questions.json + every pack in data/packs.json.
 var files = process.argv.slice(2);
+var generatedFiles = []; // files written by an ingest script: their questions must carry provenance
 if (files.length === 0) {
   var packs = readJSON(path.join(ROOT, 'data', 'packs.json'));
   packs.forEach(function(p){
@@ -43,6 +46,7 @@ if (files.length === 0) {
       files.push(fpath);
     });
     if (sum !== m.count) fail(p.manifest, 'files hold ' + sum + ' questions, manifest count says ' + m.count);
+    generatedFiles = generatedFiles.concat((m.files || []).map(function(f){ return path.join(path.dirname(mpath), f.file); }));
     if (typeof m.citation !== 'string' || !m.citation.trim()) fail(p.manifest, 'missing source citation');
   });
 }
@@ -52,11 +56,12 @@ files.forEach(function(file){
   var rel = path.relative(ROOT, file);
   var data = readJSON(file);
   if (!Array.isArray(data) || data.length === 0) { fail(rel, 'must contain a non-empty JSON array'); return; }
-  data.forEach(function(q, i){ checkQuestion(q, rel + ' #' + i + (q && typeof q.id === 'string' ? ' (' + q.id + ')' : ''), rel + ' #' + i); });
+  var generated = generatedFiles.indexOf(file) !== -1;
+  data.forEach(function(q, i){ checkQuestion(q, rel + ' #' + i + (q && typeof q.id === 'string' ? ' (' + q.id + ')' : ''), rel + ' #' + i, generated); });
   total += data.length;
 });
 
-function checkQuestion(q, where, at){
+function checkQuestion(q, where, at, generated){
   if (q === null || typeof q !== 'object' || Array.isArray(q)) { fail(where, 'not an object'); return; }
 
   REQUIRED_STRINGS.forEach(function(k){
@@ -79,6 +84,18 @@ function checkQuestion(q, where, at){
   if (typeof q.claim === 'string' && /\d/.test(q.claim)) fail(where, 'claim must not contain digits; figures belong in sourced fields');
   if (typeof q.dataKind === 'string' && DATA_KINDS.indexOf(q.dataKind) === -1) fail(where, 'dataKind must be one of ' + DATA_KINDS.join(', '));
   if (q.provenance !== undefined && (q.provenance === null || typeof q.provenance !== 'object' || Array.isArray(q.provenance))) fail(where, 'provenance must be an object');
+  if (generated && (!q.provenance || typeof q.provenance.source !== 'string')) fail(where, 'generated questions must record provenance.source');
+
+  // Template and encoding bugs that would otherwise ship as visible text.
+  TEXT_FIELDS.forEach(function(k){
+    var v = q[k];
+    if (typeof v !== 'string') return;
+    if (/\{\w+\}/.test(v)) fail(where, k + ' has an unfilled placeholder: ' + v.match(/\{\w+\}/)[0]);
+    if (/\b(undefined|NaN|null)\b|\[object Object\]/.test(v)) fail(where, k + ' contains "' + v.match(/\b(undefined|NaN|null)\b|\[object Object\]/)[0] + '"');
+    if (/Ã.|â€|\uFFFD/.test(v)) fail(where, k + ' looks mis-encoded (mojibake)');
+    if (v !== v.trim() || /  /.test(v)) fail(where, k + ' has stray whitespace');
+  });
+  if (typeof q.claim === 'string' && q.claim.length > 160) fail(where, 'claim is ' + q.claim.length + ' characters; keep it under 160 so it reads as a post');
 
   if (isNum(q.min) && isNum(q.max) && q.min >= q.max) fail(where, 'min must be less than max');
   if (isNum(q.step) && q.step <= 0) fail(where, 'step must be positive');
@@ -122,6 +139,9 @@ function checkQuestion(q, where, at){
 
   if (typeof q.surveyYear === 'string' && !/^\d{4}(-\d{2})?$/.test(q.surveyYear)) {
     fail(where, 'surveyYear must look like "2023" or "2023-24"');
+  } else if (typeof q.surveyYear === 'string') {
+    var y = Number(q.surveyYear.slice(0, 4));
+    if (y < 1950 || y > THIS_YEAR) fail(where, 'surveyYear ' + q.surveyYear + ' is implausible');
   }
 }
 
