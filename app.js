@@ -110,11 +110,19 @@ function introPost(){
   });
 }
 
+// The Feed's posts lead with a picture: the claim as a bold quote card, coloured by topic.
+var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C'};
+function claimCard(q){
+  return '<div class="claimcard" style="--cc:' + (CARD_COLOURS[q.category] || '#1B2823') + '">' +
+    '<span class="cc-mark" aria-hidden="true">“</span>' +
+    '<p class="cc-q">' + esc(q.claim) + '</p>' +
+    '<div class="cc-foot"><span>#' + esc(q.category) + '</span><span>Chat, is this real?</span></div>' +
+  '</div>';
+}
+
 function threadHtml(q, n){
   var start = q.min + Math.round((q.max - q.min) / 2 / q.step) * q.step;
-  var claim = post({who:'feed', id:'q' + n, cls:'has-reply', content:
-    '<p class="claim">' + esc(q.claim) + '</p><p class="hashtag">#' + esc(q.category) + '</p>'
-  });
+  var claim = post({who:'feed', id:'q' + n, cls:'has-reply', content: claimCard(q)});
   var ask = post({who:'gc', id:'ask' + n, cls:'reply', meta:'replying to The Feed', content:
     '<p class="ask">' + esc(q.question) + '</p>' +
     '<div class="media">' +
@@ -165,7 +173,8 @@ function revealHtml(q, n){
   return post({who:'gc', id:'r' + n, cls:'reply', badge:'✓ Checked',
     meta:'#' + esc(q.category) + ' · ' + (q.dataKind === 'estimate' ? 'Official estimate' : 'Survey data'), focusable:true, content:
     '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + (diff === 0 ? 'Exactly right.' : diffTxt + ' off.') + '</em></div>' +
-    '<div class="media">' + compare + '</div>' +
+    // The drawn chart shows first; prepareImages() swaps in the result image once it's rendered.
+    '<div class="media resultimg" id="res' + n + '">' + compare + '</div>' +
     (q.crowd != null ? '<p class="small muted crowdnote">' + esc(q.crowdNote) + '</p>' : '') +
     '<div class="why"><p>' + esc(q.why) + '</p></div>' +
     '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a>' + extras + '</p>' +
@@ -199,39 +208,81 @@ function checkText(n){
   return 'Chat, is this real? “' + q.claim + '” I guessed ' + withUnit(a.guess, q) + '; the data says ' + withUnit(q.actual, q) + ' (' + q.sourceName + '). Guess first, then see the numbers — Gapcheck.';
 }
 
-var mediaFiles = {}; // thread number -> {url, file}
-function makeMedia(n, kind){
-  var btn = feed.querySelector('[data-action="' + kind + '"][data-n="' + n + '"]'), note = document.getElementById('note' + n);
+function resultAlt(n){
+  var q = items[n], a = answers[n], v = verdictFor(a.err);
+  return 'Result image. You: ' + withUnit(a.guess, q) + (q.crowd != null ? '. Crowd: ' + withUnit(q.crowd, q) : '') +
+    '. Reality: ' + withUnit(q.actual, q) + '. ' + v.t + ' Source: ' + q.sourceName + '.';
+}
+
+// On lock: render the result image for the feed, and the full shareable card ahead of time so that
+// "Share as image" can open the share sheet inside the tap (Safari refuses if the share follows async work).
+var images = {}; // thread number -> {ready: Promise<File>, file: File once ready}
+function prepareImages(n){
+  var card = cardFor(n), q = items[n];
+  GapShare.image(card, true).then(function(blob){
+    var box = document.getElementById('res' + n);
+    if (!box) return;
+    box.innerHTML = '<img src="' + URL.createObjectURL(blob) + '" width="1080" height="' + GapShare.compactHeight(card) + '" alt="' + esc(resultAlt(n)) + '">';
+    box.classList.add('isimg');
+  }).catch(function(){}); // the drawn chart stays if the canvas can't render
+  var entry = images[n] = {file: null};
+  entry.ready = GapShare.image(card).then(function(blob){
+    entry.file = new File([blob], 'gapcheck-' + q.id + '.png', {type: 'image/png'});
+    return entry.file;
+  });
+}
+
+function downloadFile(file, note){
+  var url = URL.createObjectURL(file), a = document.createElement('a');
+  a.href = url; a.download = file.name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 10000);
+  note.textContent = 'Saved ' + file.name;
+}
+
+function shareImage(n){
+  var entry = images[n], note = document.getElementById('note' + n);
+  if (!entry) return;
+  if (!entry.file) {
+    note.textContent = 'Preparing image…';
+    entry.ready.then(function(){ note.textContent = 'Image ready — tap “Share as image” again.'; },
+      function(err){ note.textContent = 'Couldn’t make the image: ' + (err && err.message || err); });
+    return;
+  }
+  if (navigator.canShare && navigator.canShare({files: [entry.file]})) {
+    navigator.share({files: [entry.file], text: checkText(n)}).catch(function(err){
+      if (err && err.name === 'NotAllowedError') downloadFile(entry.file, note);
+    });
+  } else {
+    downloadFile(entry.file, note);
+  }
+}
+
+var mediaFiles = {}; // thread number -> {url, file} for recorded videos
+function makeMedia(n){
+  var btn = feed.querySelector('[data-action="vid"][data-n="' + n + '"]'), note = document.getElementById('note' + n);
   if (btn.disabled) return;
   btn.disabled = true;
-  var card = cardFor(n), job;
-  if (kind === 'img') {
-    note.textContent = 'Making image…';
-    job = GapShare.image(card).then(function(blob){ return {blob: blob, ext: 'png'}; });
-  } else {
-    job = GapShare.video(card, function(p){ note.textContent = 'Recording video… ' + Math.round(p * 100) + '% (keep this tab open)'; });
-  }
-  job.then(function(out){
+  var card = cardFor(n);
+  GapShare.video(card, function(p){ note.textContent = 'Recording video… ' + Math.round(p * 100) + '% (keep this tab open)'; }).then(function(out){
     // The video's poster is its finished last frame, so the preview isn't a half-drawn first frame.
-    return (kind === 'vid' ? GapShare.frame(card, 1920, GapShare.DURATION) : Promise.resolve('')).then(function(poster){
+    return GapShare.frame(card, 1920, GapShare.DURATION).then(function(poster){
       note.textContent = '';
-      showMedia(n, out.blob, 'gapcheck-' + items[n].id + '.' + out.ext, kind, poster);
+      showMedia(n, out.blob, 'gapcheck-' + items[n].id + '.' + out.ext, poster);
     });
   }, function(err){
-    note.textContent = 'Couldn’t make the ' + (kind === 'img' ? 'image' : 'video') + ': ' + (err && err.message || err);
+    note.textContent = 'Couldn’t make the video: ' + (err && err.message || err);
   }).then(function(){ btn.disabled = false; });
 }
 
-function showMedia(n, blob, filename, kind, poster){
+function showMedia(n, blob, filename, poster){
   if (mediaFiles[n]) URL.revokeObjectURL(mediaFiles[n].url);
   var url = URL.createObjectURL(blob);
   var file = typeof File === 'function' ? new File([blob], filename, {type: blob.type}) : null;
   mediaFiles[n] = {url: url, file: file};
   var canShare = !!(file && navigator.canShare && navigator.canShare({files: [file]}));
   document.getElementById('mo' + n).innerHTML =
-    (kind === 'img'
-      ? '<img src="' + url + '" alt="Shareable image of this check: ' + esc(items[n].claim) + '">'
-      : '<video src="' + url + '"' + (poster ? ' poster="' + poster + '"' : '') + ' controls muted loop playsinline aria-label="Short video of this check: ' + esc(items[n].claim) + '"></video>') +
+    '<video src="' + url + '"' + (poster ? ' poster="' + poster + '"' : '') + ' controls muted loop playsinline aria-label="Short video of this check: ' + esc(items[n].claim) + '"></video>' +
     '<div class="row">' +
       (canShare ? '<button data-action="sharefile" data-n="' + n + '">Share</button>' : '') +
       '<a class="btnlink" href="' + url + '" download="' + esc(filename) + '">Download</a>' +
@@ -406,6 +457,7 @@ function lock(n){
   var ask = document.getElementById('ask' + n);
   ask.classList.add('has-reply');
   ask.insertAdjacentHTML('afterend', revealHtml(q, n));
+  prepareImages(n);
   if (checked % MILESTONE === 0) document.getElementById('r' + n).insertAdjacentHTML('afterend', milestoneHtml());
   updateProgress();
   var r = document.getElementById('r' + n);
@@ -476,7 +528,8 @@ function onAction(e){
   if (action === 'lock') lock(n);
   else if (action === 'start') nextUnchecked();
   else if (action === 'share') shareCard(n);
-  else if (action === 'img' || action === 'vid') makeMedia(n, action);
+  else if (action === 'img') shareImage(n);
+  else if (action === 'vid') makeMedia(n);
   else if (action === 'sharefile') shareFile(n);
   else if (action === 'copy') copyScore(t.getAttribute('data-k'));
   else if (action === 'tab') showTab(t.getAttribute('data-tab'));
@@ -489,7 +542,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Survey data generated ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.5 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.6 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +

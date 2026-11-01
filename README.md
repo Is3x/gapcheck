@@ -10,18 +10,20 @@ It's a static site: plain HTML, CSS and vanilla JS, with no framework, no build 
 
 The app is a single scrolling feed, laid out like a social timeline. Each question is a thread of three posts:
 
-1. **The Feed** posts a viral take (the `claim`). "The Feed" is a fictional account, labelled "not a real account" on every post, standing in for the online narrative. It never names or imitates a real person or platform.
+The feed is image-led, like a real timeline: every thread opens with a picture, and every check leads with one.
+
+1. **The Feed** posts a viral take (the `claim`) as a picture: a bold quote card, coloured by topic, with the hashtag and "Chat, is this real?". "The Feed" is a fictional account, labelled "not a real account" on every post, standing in for the online narrative. It never names or imitates a real person or platform.
 2. **Gapcheck** replies with the survey question and a slider. A generated visual (a 100-dot grid for percentages, a row of ten figures for fertility rates) fills in as you drag.
-3. When you lock in your guess, **Gapcheck** posts the check: your guess, the crowd's average guess where the source measured one, and the reality, side by side, followed by the explanation, source links and a share button.
+3. When you lock in your guess, **Gapcheck** posts the check, led by a result image (your guess, the crowd's average guess where the source measured one, and the reality, side by side), followed by the verdict, explanation, source links and share buttons. The image is rendered on the spot from the data; until it's ready (or if the browser can't draw it) the same comparison shows as an SVG chart.
 
 The feed is endless. Tabs along the top pick where posts come from: **For you** (the Featured posts first, then generated ones), **Featured** (the hand-written questions) or a generated pack such as **Marriage & fertility**. More threads load as you scroll, each from a randomly chosen country so one country doesn't dominate. The top bar shows how many you've checked and your running average, and every ten checks a score card appears with a share line. Each check is labelled **Survey data** or **Official estimate** (see `dataKind`).
 
 Every check can be shared as media, made from the data in the browser by `share.js`:
 
-- **Share as image:** a 1080×1350 PNG (Instagram/X feed size) with the masthead and mantra, The Feed's claim, the question, the You / Crowd / Reality visual, the verdict, and the source with its *Survey data* / *Official estimate* label.
+- **Share as image:** a 1080×1350 PNG, rendered when you lock in so the tap goes straight to the share sheet (or downloads on desktop), (Instagram/X feed size) with the masthead and mantra, The Feed's claim, the question, the You / Crowd / Reality visual, the verdict, and the source with its *Survey data* / *Official estimate* label.
 - **Share as video:** an 8.5-second 1080×1920 vertical clip (TikTok, Reels, Shorts). The claim is on screen from the first frame (platforms use it as the thumbnail), then the question, then your guess fills in, then reality fills in, then the verdict and source. It's recorded in real time with `MediaRecorder`: MP4 where the browser supports it (Chrome, Edge, Safari), WebM otherwise, and the button is hidden where recording isn't possible. Keep the tab visible while it records. Numbers only appear once their visual has finished filling, so no frame shows a figure that isn't the data.
 
-The result appears under the check with **Share** (the phone's share sheet, where the browser supports sharing files) and **Download**. Nothing is uploaded anywhere.
+A recorded video appears under the check with **Share** (the phone's share sheet, where the browser supports sharing files) and **Download**. Nothing is uploaded anywhere.
 
 All visuals, in the feed and in shared media, are drawn by the app from the data (SVG and canvas), so there are no images to license or source. Chart colours are separate from text colours (`--mark-*` tokens in `styles.css`) and were picked to stay distinguishable for colour-blind readers in both light and dark mode; if you change them, keep "you" and "reality" far apart in hue and test them.
 

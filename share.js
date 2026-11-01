@@ -6,7 +6,7 @@ var GapShare = (function(){
   var C = {bg:'#FAFAF7', fg:'#1B2823', muted:'#5C6B64', line:'#DCE1DB', truthText:'#1F6B47', gapText:'#C04A33', gapSoft:'#F6E4DF',
            you:'#C2410C', truth:'#0B8A6B', crowd:'#8A968F', empty:'#E4E9E3'};
   var DISPLAY = "Fraunces, Georgia, serif", BODY = "'Public Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";
-  var W = 1080, PAD = 72, VIDEO_H = 1920, IMAGE_H = 1350, DUR = 8.5, FPS = 30;
+  var W = 1080, PAD = 72, VIDEO_H = 1920, IMAGE_H = 1350, COMPACT_H = 900, DUR = 8.5, FPS = 30;
   // Timeline (seconds): claim (already visible on frame 0, which platforms use as the thumbnail), question,
   // your guess fills, crowd + reality fill, verdict + source.
   var T = {claim:[-1, 0], question:[0.9, 1.5], you:[2.4, 3.6], crowd:[3.8, 4.2], truth:[4.2, 5.8], verdict:[6.0, 6.6], foot:[6.6, 7.2]};
@@ -50,16 +50,19 @@ var GapShare = (function(){
   }
 
   // Measure once per card and canvas height; draw() reuses it for every frame.
-  function layout(ctx, card, H){
+  // compact: the result only (no claim or question), used as the image in the feed under the claim it answers.
+  function layout(ctx, card, H, compact){
     var tall = H > 1500, inner = W - 2 * PAD, gap = tall ? 56 : 30;
-    var L = {card:card, H:H, tall:tall};
+    var L = {card:card, H:H, tall:tall, compact:!!compact};
     var y = PAD;
     L.headY = y; y += 74; L.ruleY = y; y += tall ? 72 : 44;
-    L.pillY = y; y += 64;
-    L.claim = fit(ctx, card.claim, inner, '600 {s}px ' + DISPLAY, tall ? 80 : 62, 40, tall ? 5 : 4);
-    L.claimY = y; y += L.claim.lines.length * L.claim.size * 1.14 + gap * 0.6;
-    L.question = fit(ctx, card.question, inner, '400 {s}px ' + BODY, tall ? 40 : 32, 24, tall ? 5 : 4);
-    L.questionY = y; y += L.question.lines.length * L.question.size * 1.38 + gap;
+    if (!compact) {
+      L.pillY = y; y += 64;
+      L.claim = fit(ctx, card.claim, inner, '600 {s}px ' + DISPLAY, tall ? 80 : 62, 40, tall ? 5 : 4);
+      L.claimY = y; y += L.claim.lines.length * L.claim.size * 1.14 + gap * 0.6;
+      L.question = fit(ctx, card.question, inner, '400 {s}px ' + BODY, tall ? 40 : 32, 24, tall ? 5 : 4);
+      L.questionY = y; y += L.question.lines.length * L.question.size * 1.38 + gap;
+    }
 
     // Reserve the bottom for verdict + source, give the visual what's left.
     L.foot = fit(ctx, 'Source: ' + card.source + ' · ' + card.kind, inner, '500 {s}px ' + BODY, tall ? 28 : 23, 18, 3);
@@ -71,6 +74,7 @@ var GapShare = (function(){
     var verdictH = L.verdictLines.length * L.verdictSize * 1.2;
     L.footY = H - PAD - footH;
     L.verdictY = L.footY - verdictH - gap * 0.8;
+    if (compact) { L.footY = H; L.verdictY = H - PAD + gap; } // the post's text carries verdict + source
     L.visY = y;
     L.visH = Math.max(160, L.verdictY - gap - y);
     return L;
@@ -132,29 +136,31 @@ var GapShare = (function(){
     ctx.fillText('CHAT, IS THIS REAL?', W - PAD, L.headY + 44); ctx.textAlign = 'left'; spacing(ctx, '0px');
     ctx.fillStyle = C.fg; ctx.fillRect(PAD, L.ruleY, inner, 3);
 
-    // The Feed's claim
-    a = phase(t, T.claim); ctx.globalAlpha = a;
-    ctx.font = '700 22px ' + BODY; spacing(ctx, '2px');
-    var pill = 'THE FEED · VIRAL TAKE · NOT A REAL ACCOUNT', pw = ctx.measureText(pill).width + 32;
-    ctx.fillStyle = C.gapSoft; roundRect(ctx, PAD, L.pillY - 30, pw, 42, 6); ctx.fill();
-    ctx.fillStyle = C.gapText; ctx.fillText(pill, PAD + 16, L.pillY); spacing(ctx, '0px');
-    ctx.fillStyle = C.fg; ctx.font = '600 ' + L.claim.size + 'px ' + DISPLAY;
-    for (i = 0; i < L.claim.lines.length; i++) ctx.fillText(L.claim.lines[i], PAD, L.claimY + L.claim.size * (0.95 + i * 1.14));
+    if (!L.compact) {
+      // The Feed's claim
+      a = phase(t, T.claim); ctx.globalAlpha = a;
+      ctx.font = '700 22px ' + BODY; spacing(ctx, '2px');
+      var pill = 'THE FEED · VIRAL TAKE · NOT A REAL ACCOUNT', pw = ctx.measureText(pill).width + 32;
+      ctx.fillStyle = C.gapSoft; roundRect(ctx, PAD, L.pillY - 30, pw, 42, 6); ctx.fill();
+      ctx.fillStyle = C.gapText; ctx.fillText(pill, PAD + 16, L.pillY); spacing(ctx, '0px');
+      ctx.fillStyle = C.fg; ctx.font = '600 ' + L.claim.size + 'px ' + DISPLAY;
+      for (i = 0; i < L.claim.lines.length; i++) ctx.fillText(L.claim.lines[i], PAD, L.claimY + L.claim.size * (0.95 + i * 1.14));
 
-    // Gapcheck's question
-    ctx.globalAlpha = phase(t, T.question);
-    ctx.fillStyle = C.fg; ctx.font = '400 ' + L.question.size + 'px ' + BODY;
-    for (i = 0; i < L.question.lines.length; i++) ctx.fillText(L.question.lines[i], PAD, L.questionY + L.question.size * (1 + i * 1.38));
-    ctx.globalAlpha = 1;
+      // Gapcheck's question
+      ctx.globalAlpha = phase(t, T.question);
+      ctx.fillStyle = C.fg; ctx.font = '400 ' + L.question.size + 'px ' + BODY;
+      for (i = 0; i < L.question.lines.length; i++) ctx.fillText(L.question.lines[i], PAD, L.questionY + L.question.size * (1 + i * 1.38));
+      ctx.globalAlpha = 1;
+    }
 
     // You / Crowd / Reality
     var series = [{name:'You', v:card.guess, txt:card.guessTxt, color:C.you, p:phase(t, T.you)}];
     if (card.crowd != null) series.push({name:'Crowd', v:card.crowd, txt:card.crowdTxt, color:C.crowd, p:phase(t, T.crowd)});
     series.push({name:'Reality', v:card.actual, txt:card.actualTxt, color:C.truth, p:phase(t, T.truth)});
-    var labelSize = L.tall ? 26 : 22;
+    var labelSize = L.compact ? 38 : L.tall ? 26 : 22;
     if (card.shape === 'waffle') {
-      var n = series.length, colGap = 40, numSize = L.tall ? 76 : 60;
-      var size = Math.min((inner - (n - 1) * colGap) / n, L.visH - labelSize - 30 - numSize - 24, L.tall ? 300 : 270);
+      var n = series.length, colGap = 40, numSize = L.compact ? 104 : L.tall ? 76 : 60;
+      var size = Math.min((inner - (n - 1) * colGap) / n, L.visH - labelSize - 30 - numSize - 24, L.compact ? 360 : L.tall ? 300 : 270);
       var total = n * size + (n - 1) * colGap, x0 = PAD + (inner - total) / 2;
       var top = L.visY + Math.max(0, (L.visH - (labelSize + 22 + size + numSize + 14)) / 2); // centre the block in its space
       var gy = top + labelSize + 22;
@@ -165,8 +171,8 @@ var GapShare = (function(){
         number(ctx, x, gy + size + numSize + 10, s.txt, card.unit, numSize, s.p >= 1 ? 1 : 0, 'left');
       });
     } else {
-      var rows = series.length, numW = L.tall ? 190 : 170, lblW = L.tall ? 230 : 200;
-      var trackW = inner - lblW - numW - 24, rowH = Math.min(L.visH / rows, L.tall ? 170 : 130);
+      var rows = series.length, numW = L.compact ? 170 : L.tall ? 190 : 170, lblW = L.compact ? 250 : L.tall ? 230 : 200;
+      var trackW = inner - lblW - numW - 24, rowH = Math.min(L.visH / rows, L.compact ? 200 : L.tall ? 170 : 130);
       var rtop = L.visY + Math.max(0, (L.visH - rows * rowH - 40) / 2);
       series.forEach(function(s, k){
         var cy = rtop + k * rowH + rowH / 2;
@@ -177,11 +183,13 @@ var GapShare = (function(){
         } else {
           drawBar(ctx, PAD + lblW, cy - 14, trackW, 28, (s.v - card.min) / (card.max - card.min), s.color, s.p);
         }
-        number(ctx, W - PAD, cy + (L.tall ? 24 : 20), s.txt, '', L.tall ? 64 : 52, s.p >= 1 ? 1 : 0, 'right');
+        number(ctx, W - PAD, cy + (L.compact ? 32 : L.tall ? 24 : 20), s.txt, '', L.compact ? 88 : L.tall ? 64 : 52, s.p >= 1 ? 1 : 0, 'right');
       });
-      ctx.font = '500 ' + (L.tall ? 26 : 22) + 'px ' + BODY; ctx.fillStyle = C.muted;
+      ctx.font = '500 ' + (L.compact ? 32 : L.tall ? 26 : 22) + 'px ' + BODY; ctx.fillStyle = C.muted;
       ctx.fillText(card.unit + (card.shape === 'bar' ? ' · scale ' + card.min + '–' + card.max : ''), PAD + lblW, rtop + rows * rowH + (L.tall ? 10 : 4));
     }
+
+    if (L.compact) return;
 
     // verdict
     ctx.globalAlpha = phase(t, T.verdict);
@@ -207,10 +215,14 @@ var GapShare = (function(){
     return c;
   }
 
-  function image(card){
+  // Rows of figures or bars need less height than dot grids.
+  function compactHeight(card){ return card.shape === 'waffle' ? COMPACT_H : 640; }
+
+  // Full shareable card (1080×1350), or with compact = true the result-only image (1080×900) shown in the feed.
+  function image(card, compact){
     return fontsReady().then(function(){
-      var c = canvasFor(IMAGE_H), ctx = c.getContext('2d');
-      draw(ctx, layout(ctx, card, IMAGE_H), Infinity);
+      var H = compact ? compactHeight(card) : IMAGE_H, c = canvasFor(H), ctx = c.getContext('2d');
+      draw(ctx, layout(ctx, card, H, compact), Infinity);
       return new Promise(function(resolve, reject){
         c.toBlob(function(b){ if (b) resolve(b); else reject(new Error('Couldn’t encode the image')); }, 'image/png');
       });
@@ -262,5 +274,5 @@ var GapShare = (function(){
     });
   }
 
-  return {image: image, video: video, videoSupported: function(){ return !!videoType(); }, frame: frame, DURATION: DUR};
+  return {image: image, compactHeight: compactHeight, video: video, videoSupported: function(){ return !!videoType(); }, frame: frame, DURATION: DUR};
 })();
