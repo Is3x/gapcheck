@@ -1,66 +1,5 @@
 'use strict';
-var QUESTIONS = [
-  {
-    cat:"Marriage", unit:"%", min:0, max:100, step:1, actual:69,
-    q:"Out of 100 never-married Americans aged 18–34, how many say they want to get married someday?",
-    why:"The “nobody wants marriage anymore” narrative runs far ahead of what young people report. Only 8% say they don’t want to marry; the rest are unsure. Men and women answer this one about equally.",
-    src:"Pew Research Center, 2024", url:"https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/"
-  },
-  {
-    cat:"Marriage", unit:"%", min:0, max:100, step:1, actual:8,
-    q:"And how many of those same never-married young Americans say they do NOT want to get married — ever?",
-    why:"Eight in a hundred. The viral “I’m never marrying” take is loud online, but as a settled position it describes a small minority. 23% say they’re not sure, which is a different thing.",
-    src:"Pew Research Center, 2024", url:"https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/"
-  },
-  {
-    cat:"Children", unit:"%", min:0, max:100, step:1, actual:51,
-    q:"Out of 100 American young adults (18–34) who don’t have children, how many say they want children someday?",
-    why:"A real shift is here: a slim majority still want kids, 30% are unsure, and 18% say no. Softer than marriage — but “want someday” still beats “don’t want” by almost three to one.",
-    src:"Pew Research Center, 2024", url:"https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/"
-  },
-  {
-    cat:"Children", unit:"%", min:0, max:100, step:1, actual:45,
-    q:"Among young American women (18–34) without children, how many say they want to be mothers someday?",
-    why:"45% of young women say yes, against 57% of young men — a 12-point gender gap, and the clearest data point behind the online discourse. Note what it isn’t: most of the rest are unsure, not opposed.",
-    src:"Pew Research Center, 2024", url:"https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/"
-  },
-  {
-    cat:"Nigeria", unit:"children per woman", min:0, max:10, step:0.1, actual:4.8,
-    q:"How many children does the average Nigerian woman have over her lifetime (total fertility rate)?",
-    why:"4.8 — down from 5.3 in 2018 and about 6 in 1990, yet still among the highest in the world. Both popular stories are wrong: Nigerians are not “done with children”, and the “seven kids each” stereotype is a generation out of date.",
-    src:"Nigeria DHS 2023–24 (NPC / The DHS Program)", url:"https://dhsprogram.com/"
-  },
-  {
-    cat:"Nigeria", unit:"children per woman", min:0, max:10, step:0.1, actual:7.5,
-    q:"Yobe has Nigeria’s highest fertility rate. How many children per woman?",
-    why:"7.5 in Yobe against 2.9 in Rivers and 3.2 in Abuja — the spread inside Nigeria alone is wider than the gap between most continents. Any single national story about “what Nigerians do” hides more than it shows.",
-    src:"Nigeria DHS 2023–24 (NPC / The DHS Program)", url:"https://dhsprogram.com/"
-  },
-  {
-    cat:"Perception", unit:"%", min:0, max:100, step:1, actual:12, crowd:24, crowdNote:"Average guess across the 10 countries surveyed: 24%",
-    q:"Across 10 major countries surveyed, what share of the population are actually immigrants (born abroad)?",
-    why:"Reality: 12%. The public’s average guess: 24% — double. This is the pattern this whole app exists for: on emotionally charged topics, perception reliably overshoots the data, everywhere.",
-    src:"Ipsos, Perils of Perception, 2023", url:"https://www.ipsos.com/en/perils/perils-perception-prejudice-and-conspiracy-theories"
-  },
-  {
-    cat:"Wealth", unit:"%", min:0, max:100, step:1, actual:13, crowd:38, crowdNote:"Average guess across the 10 countries surveyed: 38%",
-    q:"What share of total household wealth is held by the richest 1% (10-country figure, World Inequality Database)?",
-    why:"Inequality is real — and still overestimated by nearly three times. People guessed 38%; the data says 13%. Strong feelings and accurate numbers are different instruments.",
-    src:"Ipsos / World Inequality Database, 2023", url:"https://www.ipsos.com/en/perils/perils-perception-prejudice-and-conspiracy-theories"
-  },
-  {
-    cat:"Marriage", unit:"%", min:0, max:100, step:1, actual:61,
-    q:"Out of 100 American 12th-grade girls, how many say they want to get married someday?",
-    why:"61% — and this is where the real change lives: in 1993 it was 83%, and today’s boys (74%) now out-want the girls. A genuine 22-point generational shift, which is still a majority saying yes.",
-    src:"Pew Research Center / Monitoring the Future, 2025", url:"https://www.pewresearch.org/short-reads/2025/11/14/12th-grade-girls-are-less-likely-than-boys-to-say-they-want-to-get-married-someday/"
-  },
-  {
-    cat:"Marriage", unit:"%", min:0, max:100, step:1, actual:73,
-    q:"How many never-married US young adults say they feel little or no pressure from their parents to get married?",
-    why:"73% feel essentially no parental pressure. The image of a generation fleeing forced expectations is mostly backwards: for most, the choice is genuinely their own — which makes the choices they do report more meaningful, not less.",
-    src:"Pew Research Center, 2024", url:"https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/"
-  }
-];
+var QUESTIONS = []; // loaded from questions.json
 
 var app = document.getElementById('app');
 var prog = document.getElementById('prog');
@@ -107,8 +46,8 @@ function question(){
   setProgress();
   var start = (q.min + q.max) / 2;
   app.innerHTML =
-    '<div class="eyebrow">Question ' + (idx+1) + ' of ' + QUESTIONS.length + ' · <span class="tag">' + esc(q.cat) + '</span></div>' +
-    '<h2>' + esc(q.q) + '</h2>' +
+    '<div class="eyebrow">Question ' + (idx+1) + ' of ' + QUESTIONS.length + ' · <span class="tag">' + esc(q.category) + '</span></div>' +
+    '<h2>' + esc(q.question) + '</h2>' +
     '<div class="guessbox">' +
       '<div class="bigval"><span id="val">' + fmt(start, q.step) + '</span><small>' + esc(q.unit) + '</small></div>' +
       '<div class="small muted">Drag to your gut answer, then lock it in.</div>' +
@@ -136,8 +75,8 @@ function reveal(guess){
   var crowdMark = (q.crowd != null) ? '<div class="mark crowd" style="left:' + pct(q.crowd, q) + '%"></div>' : '';
   var crowdNote = (q.crowd != null) ? '<p class="small muted" style="margin-top:8px">▪ ' + esc(q.crowdNote) + ' (dotted mark)</p>' : '';
   app.innerHTML =
-    '<div class="eyebrow">Question ' + (idx+1) + ' of ' + QUESTIONS.length + ' · <span class="tag">' + esc(q.cat) + '</span></div>' +
-    '<h2>' + esc(q.q) + '</h2>' +
+    '<div class="eyebrow">Question ' + (idx+1) + ' of ' + QUESTIONS.length + ' · <span class="tag">' + esc(q.category) + '</span></div>' +
+    '<h2>' + esc(q.question) + '</h2>' +
     '<div class="guessbox">' +
       '<div class="scale">' +
         '<div class="lane"><span class="lbl you" style="left:' + gp + '%">You: ' + fmt(guess, q.step) + '</span></div>' +
@@ -151,7 +90,7 @@ function reveal(guess){
       '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + (diff === 0 ? 'Exactly right.' : diffTxt + ' off.') + '</em></div>' +
       crowdNote +
       '<div class="why"><p style="margin:0">' + esc(q.why) + '</p></div>' +
-      '<p class="src">Source: <a href="' + q.url + '" target="_blank" rel="noopener">' + esc(q.src) + '</a></p>' +
+      '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a></p>' +
       '<div class="row"><button id="next">' + (idx + 1 < QUESTIONS.length ? 'Next question' : 'See my perception score') + '</button></div>' +
     '</div>';
   document.getElementById('next').addEventListener('click', function(){
@@ -182,7 +121,7 @@ function results(){
   var rows = '';
   for (var j = 0; j < QUESTIONS.length; j++) {
     var e = answers[j].err;
-    rows += '<li><span class="d ' + (e <= 8 ? 'good' : 'bad') + '">' + e.toFixed(1) + ' off</span><span class="q">' + esc(QUESTIONS[j].q) + '</span></li>';
+    rows += '<li><span class="d ' + (e <= 8 ? 'good' : 'bad') + '">' + e.toFixed(1) + ' off</span><span class="q">' + esc(QUESTIONS[j].question) + '</span></li>';
   }
   var share = 'Chat, is this real? I averaged ' + avgTxt + ' points off reality on Gapcheck — ' + QUESTIONS.length + ' guesses about marriage, children, wealth and migration vs. the actual survey data. Guess first, then see the numbers.';
   app.innerHTML =
@@ -221,4 +160,21 @@ function renderFoot(){
     '</ul>';
 }
 
-intro();
+function loadFailed(err){
+  prog.hidden = true;
+  app.innerHTML =
+    '<div class="eyebrow">Something went wrong</div>' +
+    '<h2>The question bank didn’t load.</h2>' +
+    '<p>Gapcheck reads its questions from questions.json. If you opened index.html straight from disk, serve the folder over HTTP instead (see the README).</p>' +
+    '<p class="small muted">' + esc(String(err && err.message || err)) + '</p>';
+  renderFoot();
+}
+
+fetch('questions.json').then(function(res){
+  if (!res.ok) throw new Error('questions.json: HTTP ' + res.status);
+  return res.json();
+}).then(function(data){
+  if (!Array.isArray(data) || data.length === 0) throw new Error('questions.json: expected a non-empty array');
+  QUESTIONS = data;
+  intro();
+}).catch(loadFailed);
