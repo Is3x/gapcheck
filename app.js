@@ -74,6 +74,12 @@ function reveal(guess){
   var diffTxt = (q.unit === '%') ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit;
   var crowdMark = (q.crowd != null) ? '<div class="mark crowd" style="left:' + pct(q.crowd, q) + '%"></div>' : '';
   var crowdNote = (q.crowd != null) ? '<p class="small muted" style="margin-top:8px">▪ ' + esc(q.crowdNote) + ' (dotted mark)</p>' : '';
+  var extras = '';
+  if (q.extraSources) {
+    extras = ' · Also: ' + q.extraSources.map(function(s){
+      return '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>';
+    }).join(' · ');
+  }
   app.innerHTML =
     '<div class="eyebrow">Question ' + (idx+1) + ' of ' + QUESTIONS.length + ' · <span class="tag">' + esc(q.category) + '</span></div>' +
     '<h2>' + esc(q.question) + '</h2>' +
@@ -90,7 +96,7 @@ function reveal(guess){
       '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + (diff === 0 ? 'Exactly right.' : diffTxt + ' off.') + '</em></div>' +
       crowdNote +
       '<div class="why"><p style="margin:0">' + esc(q.why) + '</p></div>' +
-      '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a></p>' +
+      '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a>' + extras + '</p>' +
       '<div class="row"><button id="next">' + (idx + 1 < QUESTIONS.length ? 'Next question' : 'See my perception score') + '</button></div>' +
     '</div>';
   document.getElementById('next').addEventListener('click', function(){

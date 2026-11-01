@@ -71,6 +71,12 @@
     "why": "4.8 — down from 5.3 in 2018 and 6.0 in 1990, yet still more than double the world average of 2.25 (UN World Population Prospects 2024). Both popular stories are wrong: Nigerians are not “done with children”, and the “seven kids each” stereotype outruns the record — the national survey series peaked at 6.0, back in 1990.",
     "sourceName": "Nigeria DHS 2024 Final Report (NPC/ICF), Table 5.1 & Fig. 5.1",
     "sourceUrl": "https://dhsprogram.com/pubs/pdf/FR395/FR395.pdf",
+    "extraSources": [
+      {
+        "name": "UN DESA, World Population Prospects 2024: Summary of Results",
+        "url": "https://desapublications.un.org/file/20847/download"
+      }
+    ],
     "surveyYear": "2023-24",
     "population": "Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024"
   },
@@ -86,6 +92,12 @@
     "why": "7.5 in Yobe against 2.9 in Rivers and 3.2 in Abuja. Rivers sits barely above the world average of 2.25 (UN World Population Prospects 2024) while Yobe more than triples it — any single national story about “what Nigerians do” hides more than it shows.",
     "sourceName": "Nigeria DHS 2024 Final Report (NPC/ICF), Table 5.2",
     "sourceUrl": "https://dhsprogram.com/pubs/pdf/FR395/FR395.pdf",
+    "extraSources": [
+      {
+        "name": "UN DESA, World Population Prospects 2024: Summary of Results",
+        "url": "https://desapublications.un.org/file/20847/download"
+      }
+    ],
     "surveyYear": "2023-24",
     "population": "Yobe State, Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024"
   },
@@ -133,6 +145,12 @@
     "why": "73% — 36% “not much” and 37% “none at all”. The image of a generation fleeing forced expectations is mostly backwards: for most, the choice is genuinely their own, which makes the choices they do report more meaningful, not less.",
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
+    "extraSources": [
+      {
+        "name": "Pew Research Center, survey topline (question CMARRY2)",
+        "url": "https://www.pewresearch.org/social-trends/wp-content/uploads/sites/3/2024/01/ST_2024.01.25_Parents-Young-Adults_Topline-Adult-Children.pdf"
+      }
+    ],
     "surveyYear": "2023",
     "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
   }

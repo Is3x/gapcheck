@@ -52,7 +52,7 @@ npx serve .
 npm run validate
 ```
 
-This needs Node 18 or later and installs no dependencies. The script checks that required fields are present and typed correctly, that `actual` (and `crowd`, if present) falls within `[min, max]`, that source URLs are well-formed http(s), and that there are no duplicate ids or unknown fields. It exits `0` when everything passes, `1` if any check fails (every problem is listed), and `2` if the file can't be read or parsed.
+This needs Node 18 or later and installs no dependencies. The script checks that required fields are present and typed correctly, that `actual` (and `crowd`, if present) falls within `[min, max]`, that source URLs (including any in `extraSources`) are well-formed http(s), and that there are no duplicate ids or unknown fields. It exits `0` when everything passes, `1` if any check fails (every problem is listed), and `2` if the file can't be read or parsed.
 
 ## Add a question
 
@@ -90,6 +90,7 @@ This needs Node 18 or later and installs no dependencies. The script checks that
    | `why` | yes | Context shown after the reveal. |
    | `sourceName` | yes | Publisher and publication year, as shown to users. |
    | `sourceUrl` | yes | A direct link to the report or page that contains the figure, not a homepage. |
+   | `extraSources` | no | Array of `{ "name", "url" }` for any other source the `why` text relies on (e.g. a world average from a second dataset, or a topline with a breakdown the main source doesn't print). Shown as "Also:" links after the main source. |
    | `surveyYear` | yes | Fieldwork year: `"2023"` or `"2023-24"`. This may differ from the publication year in `sourceName`. |
    | `population` | yes | Who was surveyed: country, ages, any sample restrictions. |
 

@@ -8,7 +8,7 @@ var path = require('path');
 var file = process.argv[2] || path.join(__dirname, '..', 'questions.json');
 var REQUIRED_STRINGS = ['id', 'category', 'question', 'unit', 'why', 'sourceName', 'sourceUrl', 'surveyYear', 'population'];
 var REQUIRED_NUMBERS = ['min', 'max', 'step', 'actual'];
-var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote']);
+var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote', 'extraSources']);
 
 var data;
 try {
@@ -21,6 +21,12 @@ try {
 var errors = [];
 function fail(where, msg){ errors.push(where + ': ' + msg); }
 function isNum(v){ return typeof v === 'number' && isFinite(v); }
+function checkUrl(where, label, value){
+  var u = null;
+  try { u = new URL(value); } catch (e) { fail(where, label + ' is not a valid URL'); return; }
+  if (u.protocol !== 'https:' && u.protocol !== 'http:') fail(where, label + ' must be http(s)');
+  else if (!/\.[a-z]{2,}$/i.test(u.hostname)) fail(where, label + ' hostname looks wrong: ' + u.hostname);
+}
 
 if (!Array.isArray(data) || data.length === 0) {
   console.error('validate: ' + file + ' must contain a non-empty JSON array');
@@ -64,11 +70,23 @@ data.forEach(function(q, i){
   }
   if (hasNote && (typeof q.crowdNote !== 'string' || q.crowdNote.trim() === '')) fail(where, 'crowdNote must be a non-empty string');
 
-  if (typeof q.sourceUrl === 'string') {
-    var u = null;
-    try { u = new URL(q.sourceUrl); } catch (e) { fail(where, 'sourceUrl is not a valid URL'); }
-    if (u && u.protocol !== 'https:' && u.protocol !== 'http:') fail(where, 'sourceUrl must be http(s)');
-    else if (u && !/\.[a-z]{2,}$/i.test(u.hostname)) fail(where, 'sourceUrl hostname looks wrong: ' + u.hostname);
+  if (typeof q.sourceUrl === 'string') checkUrl(where, 'sourceUrl', q.sourceUrl);
+
+  if (q.extraSources !== undefined) {
+    if (!Array.isArray(q.extraSources) || q.extraSources.length === 0) {
+      fail(where, 'extraSources must be a non-empty array when present');
+    } else {
+      q.extraSources.forEach(function(s, j){
+        var label = 'extraSources[' + j + ']';
+        if (s === null || typeof s !== 'object' || Array.isArray(s)) { fail(where, label + ' is not an object'); return; }
+        if (typeof s.name !== 'string' || s.name.trim() === '') fail(where, label + ' missing or empty "name"');
+        if (typeof s.url !== 'string') fail(where, label + ' missing "url"');
+        else checkUrl(where, label + '.url', s.url);
+        Object.keys(s).forEach(function(k){
+          if (k !== 'name' && k !== 'url') fail(where, label + ' has unknown field "' + k + '"');
+        });
+      });
+    }
   }
 
   if (typeof q.surveyYear === 'string' && !/^\d{4}(-\d{2})?$/.test(q.surveyYear)) {
