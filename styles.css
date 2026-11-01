@@ -213,16 +213,50 @@ input[type=range]{width:100%; accent-color:var(--mark-you); margin:14px 0 6px; h
 .act.save[aria-pressed="true"]{color:var(--truth);}
 .act.save[aria-pressed="true"] svg{fill:currentColor;}
 
-/* The Feed's claim as a picture */
+/* Each check leads with a card: The Feed's claim as a quote, or the question when there's no claim.
+   In the feed the whole card links to the check's page; the hashtags sit above that link as their own buttons. */
 .claimcard{
   position:relative; margin-top:10px; aspect-ratio:4/3; padding:26px 24px 18px;
   display:flex; flex-direction:column; justify-content:space-between; gap:14px;
   background:var(--cc); color:#FAFAF7; border-radius:16px; overflow:hidden;
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);
 }
+.claimcard.linked{transition:filter .15s ease;}
+.claimcard.linked:hover{filter:brightness(1.08);}
+.cc-link{color:inherit; text-decoration:none;}
+.cc-link::after{content:""; position:absolute; inset:0; border-radius:16px;}
+.cc-link:focus-visible{outline:none;}
+.cc-link:focus-visible::after{outline:3px solid #FAFAF7; outline-offset:-6px;}
 .cc-mark{position:absolute; top:14px; right:18px; font-family:var(--display); font-size:140px; line-height:.75; height:.42em; overflow:hidden; opacity:.14; pointer-events:none;}
-.cc-q{position:relative; margin:auto 0; font-family:var(--display); font-weight:600; font-size:clamp(25px,6.6vw,40px); line-height:1.12; text-wrap:balance;}
-.cc-foot{position:relative; display:flex; justify-content:space-between; gap:12px; font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; opacity:.86;}
+.cc-q{margin:auto 0; font-family:var(--display); font-weight:600; font-size:clamp(25px,6.6vw,40px); line-height:1.12; text-wrap:balance;}
+.cc-q.cc-ask{font-size:clamp(20px,5.2vw,29px); line-height:1.2;}
+.cc-foot{position:relative; z-index:1; display:flex; justify-content:space-between; gap:12px; font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; opacity:.86; pointer-events:none;}
+.cc-foot .cc-tag{pointer-events:auto;}
+/* the compact guess in the feed */
+.media.guess{padding:10px 16px 14px;}
+.media.guess input[type=range]{margin-top:4px;}
+.media.guess .rangeends{margin-bottom:8px;}
+.grow{display:flex; align-items:center; justify-content:space-between; gap:10px 16px; flex-wrap:wrap;}
+.gval{font-family:var(--display); font-weight:600; font-size:30px; line-height:1; font-variant-numeric:tabular-nums;}
+.gval small{font-family:var(--body); font-size:14px; font-weight:500; color:var(--muted); margin-left:4px;}
+/* the feed's result: You and Reality on the question's whole scale */
+.gapstrip{margin:12px 0 4px;}
+.gs-legend{display:flex; flex-wrap:wrap; gap:4px 18px; font-size:14px; font-weight:600; font-variant-numeric:tabular-nums; margin-bottom:12px;}
+.gs-legend span{display:inline-flex; align-items:center;}
+.gs-legend .sw{margin-right:6px;}
+.gs-line{position:relative; height:16px; margin:0 8px;}
+.gs-line::before{content:""; position:absolute; left:0; right:0; top:7px; height:2px; background:var(--line); border-radius:1px;}
+.gs-band{position:absolute; top:4px; height:8px; background:var(--mark-empty); border-radius:4px;}
+.gs-dot{position:absolute; top:1px; width:14px; height:14px; margin-left:-7px; border-radius:50%; box-shadow:0 0 0 2px var(--bg);}
+.gs-dot.you{background:var(--mark-you);} .gs-dot.truth{background:var(--mark-truth);}
+.gapstrip .rangeends{margin:6px 0 0;}
+.act.more{color:var(--truth);}
+/* a check's own page */
+.feed[hidden], .tabs[hidden]{display:none;}
+.checkbar{padding:12px 16px; border-bottom:1px solid var(--line);}
+.back{font-weight:600; font-size:14.5px; text-decoration:none;}
+.back:hover{text-decoration:underline;}
+.status.center{padding:18px 16px; text-align:center;}
 /* Gapcheck's check leads with the result image once it's rendered */
 .resultimg.isimg{padding:0; overflow:hidden;}
 .resultimg img{display:block; width:100%; height:auto;}

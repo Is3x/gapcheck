@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-tca",
   "category": "Fertility",
-  "claim": "Nobody in Turks and Caicos Islands is having kids anymore.",
   "question": "How many children would the average woman in Turks and Caicos Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-tca",
   "category": "Safety",
-  "claim": "Turks and Caicos Islands is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Turks and Caicos Islands (2022)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-tca",
   "category": "Health",
-  "claim": "People in Turks and Caicos Islands don’t live long.",
   "question": "How many years can a baby born in Turks and Caicos Islands in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-tca",
   "category": "Migration",
-  "claim": "Turks and Caicos Islands is full of people born somewhere else now.",
   "question": "What share of people living in Turks and Caicos Islands were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-tca",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Turks and Caicos Islands.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Turks and Caicos Islands (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-urban-tca",
   "category": "Cities",
-  "claim": "Most people in Turks and Caicos Islands still live in villages.",
   "question": "Out of 100 people in Turks and Caicos Islands, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

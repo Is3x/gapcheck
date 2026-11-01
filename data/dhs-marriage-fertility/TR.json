@@ -2,7 +2,6 @@
  {
   "id": "dhs-child-marriage-tr2013dhs-national",
   "category": "Marriage",
-  "claim": "Girls in Turkey are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Turkey, how many were first married by age 18 (2013 DHS)?",
   "unit": "%",
   "min": 0,
@@ -36,7 +35,6 @@
  {
   "id": "dhs-ideal-women-tr2013dhs-national",
   "category": "Children",
-  "claim": "Women in Turkey don’t want big families anymore.",
   "question": "Asked their ideal number of children, what’s the average answer from women in Turkey (2013 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -70,7 +68,6 @@
  {
   "id": "dhs-marriage-age-tr2013dhs-national",
   "category": "Marriage",
-  "claim": "Women in Turkey marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Turkey (2013 DHS)?",
   "unit": "years",
   "min": 10,
@@ -104,7 +101,6 @@
  {
   "id": "dhs-modern-contraception-tr2013dhs-national",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Turkey uses contraception.",
   "question": "Out of 100 currently married women in Turkey, how many currently use a modern method of contraception (2013 DHS)?",
   "unit": "%",
   "min": 0,
@@ -138,7 +134,6 @@
  {
   "id": "dhs-never-married-tr2013dhs-national",
   "category": "Marriage",
-  "claim": "Hardly any woman in Turkey stays unmarried.",
   "question": "Out of 100 women aged 15–49 in Turkey, how many have never married (2013 DHS)?",
   "unit": "%",
   "min": 0,
@@ -172,7 +167,6 @@
  {
   "id": "dhs-nomore-women-tr2013dhs-national",
   "category": "Children",
-  "claim": "Married women in Turkey just keep wanting more kids.",
   "question": "Out of 100 currently married women in Turkey, how many want no more children or are sterilised (2013 DHS)?",
   "unit": "%",
   "min": 0,
@@ -206,7 +200,6 @@
  {
   "id": "dhs-teen-births-tr2013dhs-national",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Turkey.",
   "question": "Out of 100 teenage girls (15–19) in Turkey, how many have already begun childbearing (2013 DHS)?",
   "unit": "%",
   "min": 0,
@@ -240,7 +233,6 @@
  {
   "id": "dhs-tfr-tr2013dhs-national",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Turkey.",
   "question": "How many children would the average woman in Turkey have over her lifetime at current birth rates (total fertility rate, 2013 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -274,7 +266,6 @@
  {
   "id": "dhs-under5-mortality-tr2013dhs-national",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Turkey.",
   "question": "Out of every 1,000 children born alive in Turkey, how many die before their fifth birthday (under-five mortality, five years before the 2013 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -308,7 +299,6 @@
  {
   "id": "dhs-wfr-tr2013dhs-national",
   "category": "Fertility",
-  "claim": "Women in Turkey have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Turkey have (wanted fertility rate, 2013 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -342,7 +332,6 @@
  {
   "id": "dhs-wife-beating-women-tr2013dhs-national",
   "category": "Gender",
-  "claim": "Only men in Turkey think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Turkey, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2013 DHS)?",
   "unit": "%",
   "min": 0,

@@ -41,6 +41,8 @@ const failures = [
   ['missing required field', q => { const c = { ...q }; delete c.population; return [c]; }, /missing or empty string field "population"/],
   ['actual outside range', () => withChange({ actual: 140 }), /outside \[0, 100\]/],
   ['digit in claim', () => withChange({ claim: 'Only 3 in 10 want marriage' }), /claim must not contain digits/],
+  ['hand-written question without a claim', q => { const c = { ...q }; delete c.claim; return [c]; }, /hand-written questions need a claim/],
+  ['generated question with a claim', () => withChange({ provenance: { source: 'DHS Program Indicator Data API' } }), /generated questions must not carry a claim/],
   ['bad dataKind', () => withChange({ dataKind: 'vibes' }), /dataKind must be one of/],
   ['non-http source', () => withChange({ sourceUrl: 'javascript:alert(1)' }), /must be http\(s\)/],
   ['unfilled placeholder', () => withChange({ question: 'How many in {place}?' }), /unfilled placeholder: \{place\}/],

@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-vgb",
   "category": "Fertility",
-  "claim": "Nobody in British Virgin Islands is having kids anymore.",
   "question": "How many children would the average woman in British Virgin Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-internet-vgb",
   "category": "Technology",
-  "claim": "Everyone in British Virgin Islands is online now.",
   "question": "Out of 100 people in British Virgin Islands, how many used the internet in the last three months (2017)?",
   "unit": "%",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-vgb",
   "category": "Health",
-  "claim": "People in British Virgin Islands don’t live long.",
   "question": "How many years can a baby born in British Virgin Islands in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-vgb",
   "category": "Migration",
-  "claim": "British Virgin Islands is full of people born somewhere else now.",
   "question": "What share of people living in British Virgin Islands were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-vgb",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in British Virgin Islands.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in British Virgin Islands (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-urban-vgb",
   "category": "Cities",
-  "claim": "Most people in British Virgin Islands still live in villages.",
   "question": "Out of 100 people in British Virgin Islands, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

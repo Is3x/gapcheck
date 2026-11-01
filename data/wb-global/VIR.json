@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-vir",
   "category": "Fertility",
-  "claim": "Nobody in US Virgin Islands is having kids anymore.",
   "question": "How many children would the average woman in US Virgin Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-internet-vir",
   "category": "Technology",
-  "claim": "Everyone in US Virgin Islands is online now.",
   "question": "Out of 100 people in US Virgin Islands, how many used the internet in the last three months (2017)?",
   "unit": "%",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-vir",
   "category": "Health",
-  "claim": "People in US Virgin Islands don’t live long.",
   "question": "How many years can a baby born in US Virgin Islands in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-vir",
   "category": "Migration",
-  "claim": "US Virgin Islands is full of people born somewhere else now.",
   "question": "What share of people living in US Virgin Islands were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-vir",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in US Virgin Islands.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in US Virgin Islands (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-unemployment-vir",
   "category": "Work",
-  "claim": "Nobody in US Virgin Islands can find a job.",
   "question": "Out of 100 people in US Virgin Islands’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-urban-vir",
   "category": "Cities",
-  "claim": "Most people in US Virgin Islands still live in villages.",
   "question": "Out of 100 people in US Virgin Islands, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-women-work-vir",
   "category": "Work",
-  "claim": "Women in US Virgin Islands don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in US Virgin Islands, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

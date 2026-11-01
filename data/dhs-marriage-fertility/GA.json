@@ -2,7 +2,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Marriage",
-  "claim": "Girls in Estuaire (excluding Libreville), Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Estuaire (excluding Libreville), Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -36,7 +35,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-haut-ogooue-407007",
   "category": "Marriage",
-  "claim": "Girls in Haut-Ogooué, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Haut-Ogooué, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -70,7 +68,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-libreville-407015",
   "category": "Marriage",
-  "claim": "Girls in Libreville, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Libreville, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -104,7 +101,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-moyen-ogooue-407010",
   "category": "Marriage",
-  "claim": "Girls in Moyen-Ogooué, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Moyen-Ogooué, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -138,7 +134,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-national",
   "category": "Marriage",
-  "claim": "Girls in Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -172,7 +167,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-ngounie-407013",
   "category": "Marriage",
-  "claim": "Girls in Ngounié, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Ngounié, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -206,7 +200,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-nyanga-407014",
   "category": "Marriage",
-  "claim": "Girls in Nyanga, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Nyanga, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -240,7 +233,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-ogooue-ivindo-407003",
   "category": "Marriage",
-  "claim": "Girls in Ogooué Ivindo, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Ogooué Ivindo, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -274,7 +266,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-ogooue-lolo-407006",
   "category": "Marriage",
-  "claim": "Girls in Ogooué-Lolo, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Ogooué-Lolo, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -308,7 +299,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Marriage",
-  "claim": "Girls in Ogooué-Maritime (excluding Port-Gentil), Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -342,7 +332,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-port-gentil-407016",
   "category": "Marriage",
-  "claim": "Girls in Port-Gentil, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Port-Gentil, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -376,7 +365,6 @@
  {
   "id": "dhs-child-marriage-ga2019dhs-woleu-ntem-407004",
   "category": "Marriage",
-  "claim": "Girls in Woleu Ntem, Gabon are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Woleu Ntem, Gabon, how many were first married by age 18 (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -410,7 +398,6 @@
  {
   "id": "dhs-ideal-men-ga2019dhs-national",
   "category": "Children",
-  "claim": "Men in Gabon all want huge families.",
   "question": "Asked their ideal number of children, what’s the average answer from men in Gabon (2019-21 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -444,7 +431,6 @@
  {
   "id": "dhs-ideal-women-ga2019dhs-national",
   "category": "Children",
-  "claim": "Women in Gabon don’t want big families anymore.",
   "question": "Asked their ideal number of children, what’s the average answer from women in Gabon (2019-21 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -478,7 +464,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Education",
-  "claim": "Nearly every man in Estuaire (excluding Libreville), Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Estuaire (excluding Libreville), Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -512,7 +497,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-haut-ogooue-407007",
   "category": "Education",
-  "claim": "Nearly every man in Haut-Ogooué, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Haut-Ogooué, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -546,7 +530,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-libreville-407015",
   "category": "Education",
-  "claim": "Nearly every man in Libreville, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Libreville, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -580,7 +563,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-moyen-ogooue-407010",
   "category": "Education",
-  "claim": "Nearly every man in Moyen-Ogooué, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Moyen-Ogooué, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -614,7 +596,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-national",
   "category": "Education",
-  "claim": "Nearly every man in Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -648,7 +629,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-ngounie-407013",
   "category": "Education",
-  "claim": "Nearly every man in Ngounié, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Ngounié, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -682,7 +662,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-nyanga-407014",
   "category": "Education",
-  "claim": "Nearly every man in Nyanga, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Nyanga, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -716,7 +695,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-ogooue-ivindo-407003",
   "category": "Education",
-  "claim": "Nearly every man in Ogooué Ivindo, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Ogooué Ivindo, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -750,7 +728,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-ogooue-lolo-407006",
   "category": "Education",
-  "claim": "Nearly every man in Ogooué-Lolo, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Ogooué-Lolo, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -784,7 +761,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Education",
-  "claim": "Nearly every man in Ogooué-Maritime (excluding Port-Gentil), Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -818,7 +794,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-port-gentil-407016",
   "category": "Education",
-  "claim": "Nearly every man in Port-Gentil, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Port-Gentil, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -852,7 +827,6 @@
  {
   "id": "dhs-literacy-men-ga2019dhs-woleu-ntem-407004",
   "category": "Education",
-  "claim": "Nearly every man in Woleu Ntem, Gabon can read.",
   "question": "Out of 100 men aged 15–49 in Woleu Ntem, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -886,7 +860,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Education",
-  "claim": "Most women in Estuaire (excluding Libreville), Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Estuaire (excluding Libreville), Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -920,7 +893,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-haut-ogooue-407007",
   "category": "Education",
-  "claim": "Most women in Haut-Ogooué, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Haut-Ogooué, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -954,7 +926,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-libreville-407015",
   "category": "Education",
-  "claim": "Most women in Libreville, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Libreville, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -988,7 +959,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-moyen-ogooue-407010",
   "category": "Education",
-  "claim": "Most women in Moyen-Ogooué, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Moyen-Ogooué, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1022,7 +992,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-national",
   "category": "Education",
-  "claim": "Most women in Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1056,7 +1025,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-ngounie-407013",
   "category": "Education",
-  "claim": "Most women in Ngounié, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Ngounié, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1090,7 +1058,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-nyanga-407014",
   "category": "Education",
-  "claim": "Most women in Nyanga, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Nyanga, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1124,7 +1091,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-ogooue-ivindo-407003",
   "category": "Education",
-  "claim": "Most women in Ogooué Ivindo, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Ogooué Ivindo, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1158,7 +1124,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-ogooue-lolo-407006",
   "category": "Education",
-  "claim": "Most women in Ogooué-Lolo, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Ogooué-Lolo, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1192,7 +1157,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Education",
-  "claim": "Most women in Ogooué-Maritime (excluding Port-Gentil), Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1226,7 +1190,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-port-gentil-407016",
   "category": "Education",
-  "claim": "Most women in Port-Gentil, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Port-Gentil, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1260,7 +1223,6 @@
  {
   "id": "dhs-literacy-women-ga2019dhs-woleu-ntem-407004",
   "category": "Education",
-  "claim": "Most women in Woleu Ntem, Gabon can’t read.",
   "question": "Out of 100 women aged 15–49 in Woleu Ntem, Gabon, how many are literate (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1294,7 +1256,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-estuaire-excluding-libreville-407009",
   "category": "Marriage",
-  "claim": "Women in Estuaire (excluding Libreville), Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Estuaire (excluding Libreville), Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1328,7 +1289,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-haut-ogooue-407007",
   "category": "Marriage",
-  "claim": "Women in Haut-Ogooué, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Haut-Ogooué, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1362,7 +1322,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-libreville-port-gentil-407001",
   "category": "Marriage",
-  "claim": "Women in Libreville,Port-Gentil, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Libreville,Port-Gentil, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1396,7 +1355,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-moyen-ogooue-407010",
   "category": "Marriage",
-  "claim": "Women in Moyen-Ogooué, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Moyen-Ogooué, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1430,7 +1388,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-national",
   "category": "Marriage",
-  "claim": "Women in Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1464,7 +1421,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-ngounie-407013",
   "category": "Marriage",
-  "claim": "Women in Ngounié, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Ngounié, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1498,7 +1454,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-nyanga-407014",
   "category": "Marriage",
-  "claim": "Women in Nyanga, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Nyanga, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1532,7 +1487,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-ogooue-ivindo-407003",
   "category": "Marriage",
-  "claim": "Women in Ogooué Ivindo, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Ogooué Ivindo, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1566,7 +1520,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-ogooue-lolo-407006",
   "category": "Marriage",
-  "claim": "Women in Ogooué-Lolo, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Ogooué-Lolo, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1600,7 +1553,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Marriage",
-  "claim": "Women in Ogooué-Maritime (excluding Port-Gentil), Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1634,7 +1586,6 @@
  {
   "id": "dhs-marriage-age-ga2012dhs-woleu-ntem-407004",
   "category": "Marriage",
-  "claim": "Women in Woleu Ntem, Gabon marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Woleu Ntem, Gabon (2012 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1668,7 +1619,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Estuaire (excluding Libreville), Gabon uses contraception.",
   "question": "Out of 100 currently married women in Estuaire (excluding Libreville), Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1702,7 +1652,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-haut-ogooue-407007",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Haut-Ogooué, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Haut-Ogooué, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1736,7 +1685,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-libreville-407015",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Libreville, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Libreville, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1770,7 +1718,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-moyen-ogooue-407010",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Moyen-Ogooué, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Moyen-Ogooué, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1804,7 +1751,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-national",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Gabon uses contraception.",
   "question": "Out of 100 currently married women in Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1838,7 +1784,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-ngounie-407013",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Ngounié, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Ngounié, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1872,7 +1817,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-nyanga-407014",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Nyanga, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Nyanga, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1906,7 +1850,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-ogooue-ivindo-407003",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Ogooué Ivindo, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Ogooué Ivindo, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1940,7 +1883,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-ogooue-lolo-407006",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Ogooué-Lolo, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Ogooué-Lolo, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1974,7 +1916,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Ogooué-Maritime (excluding Port-Gentil), Gabon uses contraception.",
   "question": "Out of 100 currently married women in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2008,7 +1949,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-port-gentil-407016",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Port-Gentil, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Port-Gentil, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2042,7 +1982,6 @@
  {
   "id": "dhs-modern-contraception-ga2019dhs-woleu-ntem-407004",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Woleu Ntem, Gabon uses contraception.",
   "question": "Out of 100 currently married women in Woleu Ntem, Gabon, how many currently use a modern method of contraception (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2076,7 +2015,6 @@
  {
   "id": "dhs-never-married-ga2019dhs-national",
   "category": "Marriage",
-  "claim": "Hardly any woman in Gabon stays unmarried.",
   "question": "Out of 100 women aged 15–64 in Gabon, how many have never married (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2110,7 +2048,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Children",
-  "claim": "Married men in Estuaire (excluding Libreville), Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Estuaire (excluding Libreville), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2144,7 +2081,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-haut-ogooue-407007",
   "category": "Children",
-  "claim": "Married men in Haut-Ogooué, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Haut-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2178,7 +2114,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-libreville-407015",
   "category": "Children",
-  "claim": "Married men in Libreville, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Libreville, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2212,7 +2147,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-moyen-ogooue-407010",
   "category": "Children",
-  "claim": "Married men in Moyen-Ogooué, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Moyen-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2246,7 +2180,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-national",
   "category": "Children",
-  "claim": "Married men in Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2280,7 +2213,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-ngounie-407013",
   "category": "Children",
-  "claim": "Married men in Ngounié, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Ngounié, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2314,7 +2246,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-nyanga-407014",
   "category": "Children",
-  "claim": "Married men in Nyanga, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Nyanga, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2348,7 +2279,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-ogooue-ivindo-407003",
   "category": "Children",
-  "claim": "Married men in Ogooué Ivindo, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Ogooué Ivindo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2382,7 +2312,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-ogooue-lolo-407006",
   "category": "Children",
-  "claim": "Married men in Ogooué-Lolo, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Ogooué-Lolo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2416,7 +2345,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Children",
-  "claim": "Married men in Ogooué-Maritime (excluding Port-Gentil), Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2450,7 +2378,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-port-gentil-407016",
   "category": "Children",
-  "claim": "Married men in Port-Gentil, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Port-Gentil, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2484,7 +2411,6 @@
  {
   "id": "dhs-nomore-men-ga2019dhs-woleu-ntem-407004",
   "category": "Children",
-  "claim": "Married men in Woleu Ntem, Gabon never want to stop having kids.",
   "question": "Out of 100 currently married men in Woleu Ntem, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2518,7 +2444,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Children",
-  "claim": "Married women in Estuaire (excluding Libreville), Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Estuaire (excluding Libreville), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2552,7 +2477,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-haut-ogooue-407007",
   "category": "Children",
-  "claim": "Married women in Haut-Ogooué, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Haut-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2586,7 +2510,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-libreville-407015",
   "category": "Children",
-  "claim": "Married women in Libreville, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Libreville, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2620,7 +2543,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-moyen-ogooue-407010",
   "category": "Children",
-  "claim": "Married women in Moyen-Ogooué, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Moyen-Ogooué, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2654,7 +2576,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-national",
   "category": "Children",
-  "claim": "Married women in Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2688,7 +2609,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-ngounie-407013",
   "category": "Children",
-  "claim": "Married women in Ngounié, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Ngounié, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2722,7 +2642,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-nyanga-407014",
   "category": "Children",
-  "claim": "Married women in Nyanga, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Nyanga, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2756,7 +2675,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-ogooue-ivindo-407003",
   "category": "Children",
-  "claim": "Married women in Ogooué Ivindo, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Ogooué Ivindo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2790,7 +2708,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-ogooue-lolo-407006",
   "category": "Children",
-  "claim": "Married women in Ogooué-Lolo, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Ogooué-Lolo, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2824,7 +2741,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Children",
-  "claim": "Married women in Ogooué-Maritime (excluding Port-Gentil), Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2858,7 +2774,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-port-gentil-407016",
   "category": "Children",
-  "claim": "Married women in Port-Gentil, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Port-Gentil, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2892,7 +2807,6 @@
  {
   "id": "dhs-nomore-women-ga2019dhs-woleu-ntem-407004",
   "category": "Children",
-  "claim": "Married women in Woleu Ntem, Gabon just keep wanting more kids.",
   "question": "Out of 100 currently married women in Woleu Ntem, Gabon, how many want no more children or are sterilised (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2926,7 +2840,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Estuaire (excluding Libreville), Gabon.",
   "question": "Out of 100 currently married women in Estuaire (excluding Libreville), Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2960,7 +2873,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-haut-ogooue-407007",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Haut-Ogooué, Gabon.",
   "question": "Out of 100 currently married women in Haut-Ogooué, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2994,7 +2906,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-libreville-407015",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Libreville, Gabon.",
   "question": "Out of 100 currently married women in Libreville, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3028,7 +2939,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-moyen-ogooue-407010",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Moyen-Ogooué, Gabon.",
   "question": "Out of 100 currently married women in Moyen-Ogooué, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3062,7 +2972,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-national",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Gabon.",
   "question": "Out of 100 currently married women in Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3096,7 +3005,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-ngounie-407013",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Ngounié, Gabon.",
   "question": "Out of 100 currently married women in Ngounié, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3130,7 +3038,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-nyanga-407014",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Nyanga, Gabon.",
   "question": "Out of 100 currently married women in Nyanga, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3164,7 +3071,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-ogooue-ivindo-407003",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Ogooué Ivindo, Gabon.",
   "question": "Out of 100 currently married women in Ogooué Ivindo, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3198,7 +3104,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-ogooue-lolo-407006",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Ogooué-Lolo, Gabon.",
   "question": "Out of 100 currently married women in Ogooué-Lolo, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3232,7 +3137,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Ogooué-Maritime (excluding Port-Gentil), Gabon.",
   "question": "Out of 100 currently married women in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3266,7 +3170,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-port-gentil-407016",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Port-Gentil, Gabon.",
   "question": "Out of 100 currently married women in Port-Gentil, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3300,7 +3203,6 @@
  {
   "id": "dhs-polygyny-ga2019dhs-woleu-ntem-407004",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Woleu Ntem, Gabon.",
   "question": "Out of 100 currently married women in Woleu Ntem, Gabon, how many have one or more co-wives (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3334,7 +3236,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Estuaire (excluding Libreville), Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Estuaire (excluding Libreville), Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3368,7 +3269,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-haut-ogooue-407007",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Haut-Ogooué, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Haut-Ogooué, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3402,7 +3302,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-libreville-407015",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Libreville, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Libreville, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3436,7 +3335,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-moyen-ogooue-407010",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Moyen-Ogooué, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Moyen-Ogooué, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3470,7 +3368,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-national",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3504,7 +3401,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-ngounie-407013",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Ngounié, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Ngounié, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3538,7 +3434,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-nyanga-407014",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Nyanga, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Nyanga, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3572,7 +3467,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-ogooue-ivindo-407003",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Ogooué Ivindo, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Ogooué Ivindo, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3606,7 +3500,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-ogooue-lolo-407006",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Ogooué-Lolo, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Ogooué-Lolo, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3640,7 +3533,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Ogooué-Maritime (excluding Port-Gentil), Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3674,7 +3566,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-port-gentil-407016",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Port-Gentil, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Port-Gentil, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3708,7 +3599,6 @@
  {
   "id": "dhs-teen-births-ga2019dhs-woleu-ntem-407004",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Woleu Ntem, Gabon.",
   "question": "Out of 100 teenage girls (15–19) in Woleu Ntem, Gabon, how many have already begun childbearing (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3742,7 +3632,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Estuaire (excluding Libreville), Gabon.",
   "question": "How many children would the average woman in Estuaire (excluding Libreville), Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3776,7 +3665,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-haut-ogooue-407007",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Haut-Ogooué, Gabon.",
   "question": "How many children would the average woman in Haut-Ogooué, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3810,7 +3698,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-libreville-407015",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Libreville, Gabon.",
   "question": "How many children would the average woman in Libreville, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3844,7 +3731,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-moyen-ogooue-407010",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Moyen-Ogooué, Gabon.",
   "question": "How many children would the average woman in Moyen-Ogooué, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3878,7 +3764,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-national",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Gabon.",
   "question": "How many children would the average woman in Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3912,7 +3797,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-ngounie-407013",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Ngounié, Gabon.",
   "question": "How many children would the average woman in Ngounié, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3946,7 +3830,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-nyanga-407014",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Nyanga, Gabon.",
   "question": "How many children would the average woman in Nyanga, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3980,7 +3863,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-ogooue-ivindo-407003",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Ogooué Ivindo, Gabon.",
   "question": "How many children would the average woman in Ogooué Ivindo, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4014,7 +3896,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-ogooue-lolo-407006",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Ogooué-Lolo, Gabon.",
   "question": "How many children would the average woman in Ogooué-Lolo, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4048,7 +3929,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Ogooué-Maritime (excluding Port-Gentil), Gabon.",
   "question": "How many children would the average woman in Ogooué-Maritime (excluding Port-Gentil), Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4082,7 +3962,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-port-gentil-407016",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Port-Gentil, Gabon.",
   "question": "How many children would the average woman in Port-Gentil, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4116,7 +3995,6 @@
  {
   "id": "dhs-tfr-ga2019dhs-woleu-ntem-407004",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Woleu Ntem, Gabon.",
   "question": "How many children would the average woman in Woleu Ntem, Gabon have over her lifetime at current birth rates (total fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4150,7 +4028,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Estuaire (excluding Libreville), Gabon.",
   "question": "Out of every 1,000 children born alive in Estuaire (excluding Libreville), Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4184,7 +4061,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-haut-ogooue-407007",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Haut-Ogooué, Gabon.",
   "question": "Out of every 1,000 children born alive in Haut-Ogooué, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4218,7 +4094,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-libreville-407015",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Libreville, Gabon.",
   "question": "Out of every 1,000 children born alive in Libreville, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4252,7 +4127,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-moyen-ogooue-407010",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Moyen-Ogooué, Gabon.",
   "question": "Out of every 1,000 children born alive in Moyen-Ogooué, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4286,7 +4160,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-national",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Gabon.",
   "question": "Out of every 1,000 children born alive in Gabon, how many die before their fifth birthday (under-five mortality, five years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4320,7 +4193,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-ngounie-407013",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Ngounié, Gabon.",
   "question": "Out of every 1,000 children born alive in Ngounié, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4354,7 +4226,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-nyanga-407014",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Nyanga, Gabon.",
   "question": "Out of every 1,000 children born alive in Nyanga, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4388,7 +4259,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-ogooue-ivindo-407003",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Ogooué Ivindo, Gabon.",
   "question": "Out of every 1,000 children born alive in Ogooué Ivindo, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4422,7 +4292,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-ogooue-lolo-407006",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Ogooué-Lolo, Gabon.",
   "question": "Out of every 1,000 children born alive in Ogooué-Lolo, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4456,7 +4325,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Ogooué-Maritime (excluding Port-Gentil), Gabon.",
   "question": "Out of every 1,000 children born alive in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4490,7 +4358,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-port-gentil-407016",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Port-Gentil, Gabon.",
   "question": "Out of every 1,000 children born alive in Port-Gentil, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4524,7 +4391,6 @@
  {
   "id": "dhs-under5-mortality-ga2019dhs-woleu-ntem-407004",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Woleu Ntem, Gabon.",
   "question": "Out of every 1,000 children born alive in Woleu Ntem, Gabon, how many die before their fifth birthday (under-five mortality, ten years before the 2019-21 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4558,7 +4424,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Fertility",
-  "claim": "Women in Estuaire (excluding Libreville), Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Estuaire (excluding Libreville), Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4592,7 +4457,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-haut-ogooue-407007",
   "category": "Fertility",
-  "claim": "Women in Haut-Ogooué, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Haut-Ogooué, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4626,7 +4490,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-libreville-407015",
   "category": "Fertility",
-  "claim": "Women in Libreville, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Libreville, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4660,7 +4523,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-moyen-ogooue-407010",
   "category": "Fertility",
-  "claim": "Women in Moyen-Ogooué, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Moyen-Ogooué, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4694,7 +4556,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-national",
   "category": "Fertility",
-  "claim": "Women in Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4728,7 +4589,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-ngounie-407013",
   "category": "Fertility",
-  "claim": "Women in Ngounié, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ngounié, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4762,7 +4622,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-nyanga-407014",
   "category": "Fertility",
-  "claim": "Women in Nyanga, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Nyanga, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4796,7 +4655,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-ogooue-ivindo-407003",
   "category": "Fertility",
-  "claim": "Women in Ogooué Ivindo, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ogooué Ivindo, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4830,7 +4688,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-ogooue-lolo-407006",
   "category": "Fertility",
-  "claim": "Women in Ogooué-Lolo, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ogooué-Lolo, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4864,7 +4721,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Fertility",
-  "claim": "Women in Ogooué-Maritime (excluding Port-Gentil), Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ogooué-Maritime (excluding Port-Gentil), Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4898,7 +4754,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-port-gentil-407016",
   "category": "Fertility",
-  "claim": "Women in Port-Gentil, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Port-Gentil, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4932,7 +4787,6 @@
  {
   "id": "dhs-wfr-ga2019dhs-woleu-ntem-407004",
   "category": "Fertility",
-  "claim": "Women in Woleu Ntem, Gabon have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Woleu Ntem, Gabon have (wanted fertility rate, 2019-21 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4966,7 +4820,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Gender",
-  "claim": "Most men in Estuaire (excluding Libreville), Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Estuaire (excluding Libreville), Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5000,7 +4853,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-haut-ogooue-407007",
   "category": "Gender",
-  "claim": "Most men in Haut-Ogooué, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Haut-Ogooué, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5034,7 +4886,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-libreville-407015",
   "category": "Gender",
-  "claim": "Most men in Libreville, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Libreville, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5068,7 +4919,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-moyen-ogooue-407010",
   "category": "Gender",
-  "claim": "Most men in Moyen-Ogooué, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Moyen-Ogooué, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5102,7 +4952,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-national",
   "category": "Gender",
-  "claim": "Most men in Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5136,7 +4985,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-ngounie-407013",
   "category": "Gender",
-  "claim": "Most men in Ngounié, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Ngounié, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5170,7 +5018,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-nyanga-407014",
   "category": "Gender",
-  "claim": "Most men in Nyanga, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Nyanga, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5204,7 +5051,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-ogooue-ivindo-407003",
   "category": "Gender",
-  "claim": "Most men in Ogooué Ivindo, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Ogooué Ivindo, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5238,7 +5084,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-ogooue-lolo-407006",
   "category": "Gender",
-  "claim": "Most men in Ogooué-Lolo, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Ogooué-Lolo, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5272,7 +5117,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Gender",
-  "claim": "Most men in Ogooué-Maritime (excluding Port-Gentil), Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5306,7 +5150,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-port-gentil-407016",
   "category": "Gender",
-  "claim": "Most men in Port-Gentil, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Port-Gentil, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5340,7 +5183,6 @@
  {
   "id": "dhs-wife-beating-men-ga2019dhs-woleu-ntem-407004",
   "category": "Gender",
-  "claim": "Most men in Woleu Ntem, Gabon think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Woleu Ntem, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5374,7 +5216,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-estuaire-excluding-libreville-407009",
   "category": "Gender",
-  "claim": "Only men in Estuaire (excluding Libreville), Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Estuaire (excluding Libreville), Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5408,7 +5249,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-haut-ogooue-407007",
   "category": "Gender",
-  "claim": "Only men in Haut-Ogooué, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Haut-Ogooué, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5442,7 +5282,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-libreville-407015",
   "category": "Gender",
-  "claim": "Only men in Libreville, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Libreville, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5476,7 +5315,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-moyen-ogooue-407010",
   "category": "Gender",
-  "claim": "Only men in Moyen-Ogooué, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Moyen-Ogooué, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5510,7 +5348,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-national",
   "category": "Gender",
-  "claim": "Only men in Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5544,7 +5381,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-ngounie-407013",
   "category": "Gender",
-  "claim": "Only men in Ngounié, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Ngounié, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5578,7 +5414,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-nyanga-407014",
   "category": "Gender",
-  "claim": "Only men in Nyanga, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Nyanga, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5612,7 +5447,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-ogooue-ivindo-407003",
   "category": "Gender",
-  "claim": "Only men in Ogooué Ivindo, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Ogooué Ivindo, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5646,7 +5480,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-ogooue-lolo-407006",
   "category": "Gender",
-  "claim": "Only men in Ogooué-Lolo, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Ogooué-Lolo, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5680,7 +5513,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-ogooue-maritime-excluding-port-gentil-407011",
   "category": "Gender",
-  "claim": "Only men in Ogooué-Maritime (excluding Port-Gentil), Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Ogooué-Maritime (excluding Port-Gentil), Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5714,7 +5546,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-port-gentil-407016",
   "category": "Gender",
-  "claim": "Only men in Port-Gentil, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Port-Gentil, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5748,7 +5579,6 @@
  {
   "id": "dhs-wife-beating-women-ga2019dhs-woleu-ntem-407004",
   "category": "Gender",
-  "claim": "Only men in Woleu Ntem, Gabon think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–64 in Woleu Ntem, Gabon, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2019-21 DHS)?",
   "unit": "%",
   "min": 0,

@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-cuw",
   "category": "Fertility",
-  "claim": "Nobody in Curacao is having kids anymore.",
   "question": "How many children would the average woman in Curacao have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -34,7 +33,6 @@
  {
   "id": "wb-internet-cuw",
   "category": "Technology",
-  "claim": "Everyone in Curacao is online now.",
   "question": "Out of 100 people in Curacao, how many used the internet in the last three months (2017)?",
   "unit": "%",
   "min": 0,
@@ -67,7 +65,6 @@
  {
   "id": "wb-life-expectancy-cuw",
   "category": "Health",
-  "claim": "People in Curacao don’t live long.",
   "question": "How many years can a baby born in Curacao in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -100,7 +97,6 @@
  {
   "id": "wb-migrants-cuw",
   "category": "Migration",
-  "claim": "Curacao is full of people born somewhere else now.",
   "question": "What share of people living in Curacao were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -132,7 +128,6 @@
  {
   "id": "wb-teen-births-cuw",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Curacao.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Curacao (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -165,7 +160,6 @@
  {
   "id": "wb-urban-cuw",
   "category": "Cities",
-  "claim": "Most people in Curacao still live in villages.",
   "question": "Out of 100 people in Curacao, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

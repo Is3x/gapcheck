@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-pri",
   "category": "Fertility",
-  "claim": "Nobody in Puerto Rico is having kids anymore.",
   "question": "How many children would the average woman in Puerto Rico have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-pri",
   "category": "Safety",
-  "claim": "Puerto Rico is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Puerto Rico (2023)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-internet-pri",
   "category": "Technology",
-  "claim": "Everyone in Puerto Rico is online now.",
   "question": "Out of 100 people in Puerto Rico, how many used the internet in the last three months (2022)?",
   "unit": "%",
   "min": 0,
@@ -101,7 +98,6 @@
  {
   "id": "wb-life-expectancy-pri",
   "category": "Health",
-  "claim": "People in Puerto Rico don’t live long.",
   "question": "How many years can a baby born in Puerto Rico in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -134,7 +130,6 @@
  {
   "id": "wb-migrants-pri",
   "category": "Migration",
-  "claim": "Puerto Rico is full of people born somewhere else now.",
   "question": "What share of people living in Puerto Rico were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-teen-births-pri",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Puerto Rico.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Puerto Rico (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-unemployment-pri",
   "category": "Work",
-  "claim": "Nobody in Puerto Rico can find a job.",
   "question": "Out of 100 people in Puerto Rico’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-urban-pri",
   "category": "Cities",
-  "claim": "Most people in Puerto Rico still live in villages.",
   "question": "Out of 100 people in Puerto Rico, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -265,7 +257,6 @@
  {
   "id": "wb-women-work-pri",
   "category": "Work",
-  "claim": "Women in Puerto Rico don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Puerto Rico, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

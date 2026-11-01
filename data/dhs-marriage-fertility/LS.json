@@ -2,7 +2,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-berea-423003",
   "category": "Marriage",
-  "claim": "Girls in Berea, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Berea, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -36,7 +35,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-butha-buthe-423001",
   "category": "Marriage",
-  "claim": "Girls in Butha-Buthe, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Butha-Buthe, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -70,7 +68,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-leribe-423002",
   "category": "Marriage",
-  "claim": "Girls in Leribe, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Leribe, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -104,7 +101,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-mafeteng-423005",
   "category": "Marriage",
-  "claim": "Girls in Mafeteng, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Mafeteng, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -138,7 +134,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-maseru-423004",
   "category": "Marriage",
-  "claim": "Girls in Maseru, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Maseru, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -172,7 +167,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-mohale-s-hoek-423006",
   "category": "Marriage",
-  "claim": "Girls in Mohale's Hoek, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Mohale's Hoek, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -206,7 +200,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-mokhotlong-423009",
   "category": "Marriage",
-  "claim": "Girls in Mokhotlong, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Mokhotlong, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -240,7 +233,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-national",
   "category": "Marriage",
-  "claim": "Girls in Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -274,7 +266,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-qasha-s-nek-423008",
   "category": "Marriage",
-  "claim": "Girls in Qasha's Nek, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Qasha's Nek, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -308,7 +299,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-quthing-423007",
   "category": "Marriage",
-  "claim": "Girls in Quthing, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Quthing, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -342,7 +332,6 @@
  {
   "id": "dhs-child-marriage-ls2023dhs-thaba-tseka-423010",
   "category": "Marriage",
-  "claim": "Girls in Thaba-Tseka, Lesotho are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Thaba-Tseka, Lesotho, how many were first married by age 18 (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -376,7 +365,6 @@
  {
   "id": "dhs-ideal-men-ls2023dhs-national",
   "category": "Children",
-  "claim": "Men in Lesotho all want huge families.",
   "question": "Asked their ideal number of children, what’s the average answer from men in Lesotho (2023-24 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -410,7 +398,6 @@
  {
   "id": "dhs-ideal-women-ls2023dhs-national",
   "category": "Children",
-  "claim": "Women in Lesotho don’t want big families anymore.",
   "question": "Asked their ideal number of children, what’s the average answer from women in Lesotho (2023-24 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -444,7 +431,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-berea-423003",
   "category": "Education",
-  "claim": "Nearly every man in Berea, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Berea, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -478,7 +464,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-butha-buthe-423001",
   "category": "Education",
-  "claim": "Nearly every man in Butha-Buthe, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Butha-Buthe, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -512,7 +497,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-leribe-423002",
   "category": "Education",
-  "claim": "Nearly every man in Leribe, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Leribe, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -546,7 +530,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-mafeteng-423005",
   "category": "Education",
-  "claim": "Nearly every man in Mafeteng, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Mafeteng, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -580,7 +563,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-maseru-423004",
   "category": "Education",
-  "claim": "Nearly every man in Maseru, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Maseru, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -614,7 +596,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-mohale-s-hoek-423006",
   "category": "Education",
-  "claim": "Nearly every man in Mohale's Hoek, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Mohale's Hoek, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -648,7 +629,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-mokhotlong-423009",
   "category": "Education",
-  "claim": "Nearly every man in Mokhotlong, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Mokhotlong, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -682,7 +662,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-national",
   "category": "Education",
-  "claim": "Nearly every man in Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -716,7 +695,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-qasha-s-nek-423008",
   "category": "Education",
-  "claim": "Nearly every man in Qasha's Nek, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Qasha's Nek, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -750,7 +728,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-quthing-423007",
   "category": "Education",
-  "claim": "Nearly every man in Quthing, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Quthing, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -784,7 +761,6 @@
  {
   "id": "dhs-literacy-men-ls2023dhs-thaba-tseka-423010",
   "category": "Education",
-  "claim": "Nearly every man in Thaba-Tseka, Lesotho can read.",
   "question": "Out of 100 men aged 15–49 in Thaba-Tseka, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -818,7 +794,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-berea-423003",
   "category": "Education",
-  "claim": "Most women in Berea, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Berea, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -852,7 +827,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-butha-buthe-423001",
   "category": "Education",
-  "claim": "Most women in Butha-Buthe, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Butha-Buthe, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -886,7 +860,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-leribe-423002",
   "category": "Education",
-  "claim": "Most women in Leribe, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Leribe, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -920,7 +893,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-mafeteng-423005",
   "category": "Education",
-  "claim": "Most women in Mafeteng, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Mafeteng, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -954,7 +926,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-maseru-423004",
   "category": "Education",
-  "claim": "Most women in Maseru, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Maseru, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -988,7 +959,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-mohale-s-hoek-423006",
   "category": "Education",
-  "claim": "Most women in Mohale's Hoek, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Mohale's Hoek, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1022,7 +992,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-mokhotlong-423009",
   "category": "Education",
-  "claim": "Most women in Mokhotlong, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Mokhotlong, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1056,7 +1025,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-national",
   "category": "Education",
-  "claim": "Most women in Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1090,7 +1058,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-qasha-s-nek-423008",
   "category": "Education",
-  "claim": "Most women in Qasha's Nek, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Qasha's Nek, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1124,7 +1091,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-quthing-423007",
   "category": "Education",
-  "claim": "Most women in Quthing, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Quthing, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1158,7 +1124,6 @@
  {
   "id": "dhs-literacy-women-ls2023dhs-thaba-tseka-423010",
   "category": "Education",
-  "claim": "Most women in Thaba-Tseka, Lesotho can’t read.",
   "question": "Out of 100 women aged 15–49 in Thaba-Tseka, Lesotho, how many are literate (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1192,7 +1157,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-berea-423003",
   "category": "Marriage",
-  "claim": "Women in Berea, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Berea, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1226,7 +1190,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-butha-buthe-423001",
   "category": "Marriage",
-  "claim": "Women in Butha-Buthe, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Butha-Buthe, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1260,7 +1223,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-leribe-423002",
   "category": "Marriage",
-  "claim": "Women in Leribe, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Leribe, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1294,7 +1256,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-mafeteng-423005",
   "category": "Marriage",
-  "claim": "Women in Mafeteng, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Mafeteng, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1328,7 +1289,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-maseru-423004",
   "category": "Marriage",
-  "claim": "Women in Maseru, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Maseru, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1362,7 +1322,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-mohale-s-hoek-423006",
   "category": "Marriage",
-  "claim": "Women in Mohale's Hoek, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Mohale's Hoek, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1396,7 +1355,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-mokhotlong-423009",
   "category": "Marriage",
-  "claim": "Women in Mokhotlong, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Mokhotlong, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1430,7 +1388,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-national",
   "category": "Marriage",
-  "claim": "Women in Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1464,7 +1421,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-qasha-s-nek-423008",
   "category": "Marriage",
-  "claim": "Women in Qasha's Nek, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Qasha's Nek, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1498,7 +1454,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-quthing-423007",
   "category": "Marriage",
-  "claim": "Women in Quthing, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Quthing, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1532,7 +1487,6 @@
  {
   "id": "dhs-marriage-age-ls2023dhs-thaba-tseka-423010",
   "category": "Marriage",
-  "claim": "Women in Thaba-Tseka, Lesotho marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Thaba-Tseka, Lesotho (2023-24 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1566,7 +1520,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-berea-423003",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Berea, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Berea, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1600,7 +1553,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-butha-buthe-423001",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Butha-Buthe, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Butha-Buthe, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1634,7 +1586,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-leribe-423002",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Leribe, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Leribe, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1668,7 +1619,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-mafeteng-423005",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Mafeteng, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Mafeteng, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1702,7 +1652,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-maseru-423004",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Maseru, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Maseru, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1736,7 +1685,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-mohale-s-hoek-423006",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Mohale's Hoek, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Mohale's Hoek, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1770,7 +1718,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-mokhotlong-423009",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Mokhotlong, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Mokhotlong, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1804,7 +1751,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-national",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1838,7 +1784,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-qasha-s-nek-423008",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Qasha's Nek, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Qasha's Nek, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1872,7 +1817,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-quthing-423007",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Quthing, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Quthing, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1906,7 +1850,6 @@
  {
   "id": "dhs-modern-contraception-ls2023dhs-thaba-tseka-423010",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Thaba-Tseka, Lesotho uses contraception.",
   "question": "Out of 100 currently married women in Thaba-Tseka, Lesotho, how many currently use a modern method of contraception (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1940,7 +1883,6 @@
  {
   "id": "dhs-never-married-ls2023dhs-national",
   "category": "Marriage",
-  "claim": "Hardly any woman in Lesotho stays unmarried.",
   "question": "Out of 100 women aged 15–49 in Lesotho, how many have never married (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1974,7 +1916,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-berea-423003",
   "category": "Children",
-  "claim": "Married men in Berea, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Berea, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2008,7 +1949,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-butha-buthe-423001",
   "category": "Children",
-  "claim": "Married men in Butha-Buthe, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Butha-Buthe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2042,7 +1982,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-leribe-423002",
   "category": "Children",
-  "claim": "Married men in Leribe, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Leribe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2076,7 +2015,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-mafeteng-423005",
   "category": "Children",
-  "claim": "Married men in Mafeteng, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Mafeteng, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2110,7 +2048,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-maseru-423004",
   "category": "Children",
-  "claim": "Married men in Maseru, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Maseru, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2144,7 +2081,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-mohale-s-hoek-423006",
   "category": "Children",
-  "claim": "Married men in Mohale's Hoek, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Mohale's Hoek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2178,7 +2114,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-mokhotlong-423009",
   "category": "Children",
-  "claim": "Married men in Mokhotlong, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Mokhotlong, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2212,7 +2147,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-national",
   "category": "Children",
-  "claim": "Married men in Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2246,7 +2180,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-qasha-s-nek-423008",
   "category": "Children",
-  "claim": "Married men in Qasha's Nek, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Qasha's Nek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2280,7 +2213,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-quthing-423007",
   "category": "Children",
-  "claim": "Married men in Quthing, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Quthing, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2314,7 +2246,6 @@
  {
   "id": "dhs-nomore-men-ls2023dhs-thaba-tseka-423010",
   "category": "Children",
-  "claim": "Married men in Thaba-Tseka, Lesotho never want to stop having kids.",
   "question": "Out of 100 currently married men in Thaba-Tseka, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2348,7 +2279,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-berea-423003",
   "category": "Children",
-  "claim": "Married women in Berea, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Berea, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2382,7 +2312,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-butha-buthe-423001",
   "category": "Children",
-  "claim": "Married women in Butha-Buthe, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Butha-Buthe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2416,7 +2345,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-leribe-423002",
   "category": "Children",
-  "claim": "Married women in Leribe, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Leribe, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2450,7 +2378,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-mafeteng-423005",
   "category": "Children",
-  "claim": "Married women in Mafeteng, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Mafeteng, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2484,7 +2411,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-maseru-423004",
   "category": "Children",
-  "claim": "Married women in Maseru, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Maseru, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2518,7 +2444,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-mohale-s-hoek-423006",
   "category": "Children",
-  "claim": "Married women in Mohale's Hoek, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Mohale's Hoek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2552,7 +2477,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-mokhotlong-423009",
   "category": "Children",
-  "claim": "Married women in Mokhotlong, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Mokhotlong, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2586,7 +2510,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-national",
   "category": "Children",
-  "claim": "Married women in Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2620,7 +2543,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-qasha-s-nek-423008",
   "category": "Children",
-  "claim": "Married women in Qasha's Nek, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Qasha's Nek, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2654,7 +2576,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-quthing-423007",
   "category": "Children",
-  "claim": "Married women in Quthing, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Quthing, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2688,7 +2609,6 @@
  {
   "id": "dhs-nomore-women-ls2023dhs-thaba-tseka-423010",
   "category": "Children",
-  "claim": "Married women in Thaba-Tseka, Lesotho just keep wanting more kids.",
   "question": "Out of 100 currently married women in Thaba-Tseka, Lesotho, how many want no more children or are sterilised (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2722,7 +2642,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-berea-423003",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Berea, Lesotho.",
   "question": "Out of 100 currently married women in Berea, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2756,7 +2675,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-butha-buthe-423001",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Butha-Buthe, Lesotho.",
   "question": "Out of 100 currently married women in Butha-Buthe, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2790,7 +2708,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-leribe-423002",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Leribe, Lesotho.",
   "question": "Out of 100 currently married women in Leribe, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2824,7 +2741,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-mafeteng-423005",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Mafeteng, Lesotho.",
   "question": "Out of 100 currently married women in Mafeteng, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2858,7 +2774,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-maseru-423004",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Maseru, Lesotho.",
   "question": "Out of 100 currently married women in Maseru, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2892,7 +2807,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-mohale-s-hoek-423006",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Mohale's Hoek, Lesotho.",
   "question": "Out of 100 currently married women in Mohale's Hoek, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2926,7 +2840,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-mokhotlong-423009",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Mokhotlong, Lesotho.",
   "question": "Out of 100 currently married women in Mokhotlong, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2960,7 +2873,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-national",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Lesotho.",
   "question": "Out of 100 currently married women in Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2994,7 +2906,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-qasha-s-nek-423008",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Qasha's Nek, Lesotho.",
   "question": "Out of 100 currently married women in Qasha's Nek, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3028,7 +2939,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-quthing-423007",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Quthing, Lesotho.",
   "question": "Out of 100 currently married women in Quthing, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3062,7 +2972,6 @@
  {
   "id": "dhs-polygyny-ls2014dhs-thaba-tseka-423010",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Thaba-Tseka, Lesotho.",
   "question": "Out of 100 currently married women in Thaba-Tseka, Lesotho, how many have one or more co-wives (2014 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3096,7 +3005,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-berea-423003",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Berea, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Berea, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3130,7 +3038,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-butha-buthe-423001",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Butha-Buthe, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Butha-Buthe, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3164,7 +3071,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-leribe-423002",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Leribe, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Leribe, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3198,7 +3104,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-mafeteng-423005",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Mafeteng, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Mafeteng, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3232,7 +3137,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-maseru-423004",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Maseru, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Maseru, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3266,7 +3170,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-mohale-s-hoek-423006",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Mohale's Hoek, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Mohale's Hoek, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3300,7 +3203,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-mokhotlong-423009",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Mokhotlong, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Mokhotlong, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3334,7 +3236,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-national",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3368,7 +3269,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-qasha-s-nek-423008",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Qasha's Nek, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Qasha's Nek, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3402,7 +3302,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-quthing-423007",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Quthing, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Quthing, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3436,7 +3335,6 @@
  {
   "id": "dhs-teen-births-ls2023dhs-thaba-tseka-423010",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Thaba-Tseka, Lesotho.",
   "question": "Out of 100 teenage girls (15–19) in Thaba-Tseka, Lesotho, how many have already begun childbearing (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3470,7 +3368,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-berea-423003",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Berea, Lesotho.",
   "question": "How many children would the average woman in Berea, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3504,7 +3401,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-butha-buthe-423001",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Butha-Buthe, Lesotho.",
   "question": "How many children would the average woman in Butha-Buthe, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3538,7 +3434,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-leribe-423002",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Leribe, Lesotho.",
   "question": "How many children would the average woman in Leribe, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3572,7 +3467,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-mafeteng-423005",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Mafeteng, Lesotho.",
   "question": "How many children would the average woman in Mafeteng, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3606,7 +3500,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-maseru-423004",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Maseru, Lesotho.",
   "question": "How many children would the average woman in Maseru, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3640,7 +3533,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-mohale-s-hoek-423006",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Mohale's Hoek, Lesotho.",
   "question": "How many children would the average woman in Mohale's Hoek, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3674,7 +3566,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-mokhotlong-423009",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Mokhotlong, Lesotho.",
   "question": "How many children would the average woman in Mokhotlong, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3708,7 +3599,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-national",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Lesotho.",
   "question": "How many children would the average woman in Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3742,7 +3632,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-qasha-s-nek-423008",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Qasha's Nek, Lesotho.",
   "question": "How many children would the average woman in Qasha's Nek, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3776,7 +3665,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-quthing-423007",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Quthing, Lesotho.",
   "question": "How many children would the average woman in Quthing, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3810,7 +3698,6 @@
  {
   "id": "dhs-tfr-ls2023dhs-thaba-tseka-423010",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Thaba-Tseka, Lesotho.",
   "question": "How many children would the average woman in Thaba-Tseka, Lesotho have over her lifetime at current birth rates (total fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -3844,7 +3731,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-berea-423003",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Berea, Lesotho.",
   "question": "Out of every 1,000 children born alive in Berea, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -3878,7 +3764,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-butha-buthe-423001",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Butha-Buthe, Lesotho.",
   "question": "Out of every 1,000 children born alive in Butha-Buthe, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -3912,7 +3797,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-leribe-423002",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Leribe, Lesotho.",
   "question": "Out of every 1,000 children born alive in Leribe, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -3946,7 +3830,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-mafeteng-423005",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Mafeteng, Lesotho.",
   "question": "Out of every 1,000 children born alive in Mafeteng, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -3980,7 +3863,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-maseru-423004",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Maseru, Lesotho.",
   "question": "Out of every 1,000 children born alive in Maseru, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4014,7 +3896,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-mohale-s-hoek-423006",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Mohale's Hoek, Lesotho.",
   "question": "Out of every 1,000 children born alive in Mohale's Hoek, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4048,7 +3929,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-mokhotlong-423009",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Mokhotlong, Lesotho.",
   "question": "Out of every 1,000 children born alive in Mokhotlong, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4082,7 +3962,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-national",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Lesotho.",
   "question": "Out of every 1,000 children born alive in Lesotho, how many die before their fifth birthday (under-five mortality, five years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4116,7 +3995,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-qasha-s-nek-423008",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Qasha's Nek, Lesotho.",
   "question": "Out of every 1,000 children born alive in Qasha's Nek, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4150,7 +4028,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-quthing-423007",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Quthing, Lesotho.",
   "question": "Out of every 1,000 children born alive in Quthing, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4184,7 +4061,6 @@
  {
   "id": "dhs-under5-mortality-ls2023dhs-thaba-tseka-423010",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Thaba-Tseka, Lesotho.",
   "question": "Out of every 1,000 children born alive in Thaba-Tseka, Lesotho, how many die before their fifth birthday (under-five mortality, ten years before the 2023-24 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4218,7 +4094,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-berea-423003",
   "category": "Fertility",
-  "claim": "Women in Berea, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Berea, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4252,7 +4127,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-butha-buthe-423001",
   "category": "Fertility",
-  "claim": "Women in Butha-Buthe, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Butha-Buthe, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4286,7 +4160,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-leribe-423002",
   "category": "Fertility",
-  "claim": "Women in Leribe, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Leribe, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4320,7 +4193,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-mafeteng-423005",
   "category": "Fertility",
-  "claim": "Women in Mafeteng, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mafeteng, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4354,7 +4226,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-maseru-423004",
   "category": "Fertility",
-  "claim": "Women in Maseru, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Maseru, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4388,7 +4259,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-mohale-s-hoek-423006",
   "category": "Fertility",
-  "claim": "Women in Mohale's Hoek, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mohale's Hoek, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4422,7 +4292,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-mokhotlong-423009",
   "category": "Fertility",
-  "claim": "Women in Mokhotlong, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mokhotlong, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4456,7 +4325,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-national",
   "category": "Fertility",
-  "claim": "Women in Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4490,7 +4358,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-qasha-s-nek-423008",
   "category": "Fertility",
-  "claim": "Women in Qasha's Nek, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Qasha's Nek, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4524,7 +4391,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-quthing-423007",
   "category": "Fertility",
-  "claim": "Women in Quthing, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Quthing, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4558,7 +4424,6 @@
  {
   "id": "dhs-wfr-ls2023dhs-thaba-tseka-423010",
   "category": "Fertility",
-  "claim": "Women in Thaba-Tseka, Lesotho have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Thaba-Tseka, Lesotho have (wanted fertility rate, 2023-24 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4592,7 +4457,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-berea-423003",
   "category": "Gender",
-  "claim": "Most men in Berea, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Berea, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4626,7 +4490,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-butha-buthe-423001",
   "category": "Gender",
-  "claim": "Most men in Butha-Buthe, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Butha-Buthe, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4660,7 +4523,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-leribe-423002",
   "category": "Gender",
-  "claim": "Most men in Leribe, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Leribe, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4694,7 +4556,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-mafeteng-423005",
   "category": "Gender",
-  "claim": "Most men in Mafeteng, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Mafeteng, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4728,7 +4589,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-maseru-423004",
   "category": "Gender",
-  "claim": "Most men in Maseru, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Maseru, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4762,7 +4622,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-mohale-s-hoek-423006",
   "category": "Gender",
-  "claim": "Most men in Mohale's Hoek, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Mohale's Hoek, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4796,7 +4655,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-mokhotlong-423009",
   "category": "Gender",
-  "claim": "Most men in Mokhotlong, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Mokhotlong, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4830,7 +4688,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-national",
   "category": "Gender",
-  "claim": "Most men in Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4864,7 +4721,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-qasha-s-nek-423008",
   "category": "Gender",
-  "claim": "Most men in Qasha's Nek, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Qasha's Nek, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4898,7 +4754,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-quthing-423007",
   "category": "Gender",
-  "claim": "Most men in Quthing, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Quthing, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4932,7 +4787,6 @@
  {
   "id": "dhs-wife-beating-men-ls2023dhs-thaba-tseka-423010",
   "category": "Gender",
-  "claim": "Most men in Thaba-Tseka, Lesotho think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Thaba-Tseka, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4966,7 +4820,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-berea-423003",
   "category": "Gender",
-  "claim": "Only men in Berea, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Berea, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5000,7 +4853,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-butha-buthe-423001",
   "category": "Gender",
-  "claim": "Only men in Butha-Buthe, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Butha-Buthe, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5034,7 +4886,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-leribe-423002",
   "category": "Gender",
-  "claim": "Only men in Leribe, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Leribe, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5068,7 +4919,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-mafeteng-423005",
   "category": "Gender",
-  "claim": "Only men in Mafeteng, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Mafeteng, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5102,7 +4952,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-maseru-423004",
   "category": "Gender",
-  "claim": "Only men in Maseru, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Maseru, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5136,7 +4985,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-mohale-s-hoek-423006",
   "category": "Gender",
-  "claim": "Only men in Mohale's Hoek, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Mohale's Hoek, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5170,7 +5018,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-mokhotlong-423009",
   "category": "Gender",
-  "claim": "Only men in Mokhotlong, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Mokhotlong, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5204,7 +5051,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-national",
   "category": "Gender",
-  "claim": "Only men in Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5238,7 +5084,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-qasha-s-nek-423008",
   "category": "Gender",
-  "claim": "Only men in Qasha's Nek, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Qasha's Nek, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5272,7 +5117,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-quthing-423007",
   "category": "Gender",
-  "claim": "Only men in Quthing, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Quthing, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5306,7 +5150,6 @@
  {
   "id": "dhs-wife-beating-women-ls2023dhs-thaba-tseka-423010",
   "category": "Gender",
-  "claim": "Only men in Thaba-Tseka, Lesotho think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Thaba-Tseka, Lesotho, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2023-24 DHS)?",
   "unit": "%",
   "min": 0,

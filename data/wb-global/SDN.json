@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-sdn",
   "category": "Fertility",
-  "claim": "Nobody in Sudan is having kids anymore.",
   "question": "How many children would the average woman in Sudan have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-internet-sdn",
   "category": "Technology",
-  "claim": "Everyone in Sudan is online now.",
   "question": "Out of 100 people in Sudan, how many used the internet in the last three months (2017)?",
   "unit": "%",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-sdn",
   "category": "Health",
-  "claim": "People in Sudan don’t live long.",
   "question": "How many years can a baby born in Sudan in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-sdn",
   "category": "Migration",
-  "claim": "Sudan is full of people born somewhere else now.",
   "question": "What share of people living in Sudan were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-sdn",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Sudan.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Sudan (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-unemployment-sdn",
   "category": "Work",
-  "claim": "Nobody in Sudan can find a job.",
   "question": "Out of 100 people in Sudan’s labour force, how many are unemployed and looking for work (2022, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-urban-sdn",
   "category": "Cities",
-  "claim": "Most people in Sudan still live in villages.",
   "question": "Out of 100 people in Sudan, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-women-parliament-sdn",
   "category": "Politics",
-  "claim": "Sudan’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Sudan’s national parliament (single or lower chamber), how many are held by women (2018)?",
   "unit": "%",
   "min": 0,
@@ -265,7 +257,6 @@
  {
   "id": "wb-women-work-sdn",
   "category": "Work",
-  "claim": "Women in Sudan don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Sudan, how many are in the labour force, working or looking for work (2022, ILO estimate)?",
   "unit": "%",
   "min": 0,

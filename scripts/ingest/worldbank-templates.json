@@ -7,7 +7,6 @@
   "templates": [
     {
       "key": "wb-migrants", "code": "SM.POP.TOTL.ZS", "category": "Migration", "dataKind": "estimate",
-      "claim": "{place} is full of people born somewhere else now.",
       "question": "What share of people living in {place} were born in another country (international migrant stock, {year})?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Total population of {place} at mid-year {year}",
@@ -16,7 +15,6 @@
     },
     {
       "key": "wb-fertility", "code": "SP.DYN.TFRT.IN", "category": "Fertility", "dataKind": "estimate",
-      "claim": "Nobody in {place} is having kids anymore.",
       "question": "How many children would the average woman in {place} have over her lifetime at {year} birth rates (total fertility rate)?",
       "unit": "children per woman", "min": 0, "max": 10,
       "population": "Women in {place}; birth rates for {year}",
@@ -25,7 +23,6 @@
     },
     {
       "key": "wb-teen-births", "code": "SP.ADO.TFRT", "category": "Fertility", "dataKind": "estimate",
-      "claim": "Teen pregnancy is out of control in {place}.",
       "question": "How many babies are born each year per 1,000 women aged 15–19 in {place} ({year})?",
       "unit": "births per 1,000 women aged 15–19", "min": 0, "max": 250,
       "population": "Women aged 15–19 in {place}, {year}",
@@ -34,7 +31,6 @@
     },
     {
       "key": "wb-women-work", "code": "SL.TLF.CACT.FE.ZS", "category": "Work", "dataKind": "estimate",
-      "claim": "Women in {place} don’t work outside the home.",
       "question": "Out of 100 women aged 15 and over in {place}, how many are in the labour force, working or looking for work ({year}, ILO estimate)?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Women aged 15 and over in {place}, {year}",
@@ -43,7 +39,6 @@
     },
     {
       "key": "wb-women-parliament", "code": "SG.GEN.PARL.ZS", "category": "Politics", "dataKind": "record",
-      "claim": "{place}’s parliament is still a men’s club.",
       "question": "Out of 100 seats in {place}’s national parliament (single or lower chamber), how many are held by women ({year})?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Seats in the single or lower chamber of {place}’s national parliament, {year}",
@@ -52,7 +47,6 @@
     },
     {
       "key": "wb-homicide", "code": "VC.IHR.PSRC.P5", "category": "Safety", "dataKind": "record",
-      "claim": "{place} is one of the most violent places on earth.",
       "question": "How many intentional homicides are recorded each year per 100,000 people in {place} ({year})?",
       "unit": "homicides per 100,000 people", "min": 0, "max": 150,
       "population": "Total population of {place}, {year}",
@@ -61,7 +55,6 @@
     },
     {
       "key": "wb-poverty", "code": "SI.POV.DDAY", "category": "Wealth", "dataKind": "survey",
-      "claim": "Almost everyone in {place} lives in extreme poverty.",
       "question": "Out of 100 people in {place}, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living ({year})?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Population of {place}, from household surveys, {year}",
@@ -70,7 +63,6 @@
     },
     {
       "key": "wb-inequality", "code": "SI.POV.GINI", "category": "Wealth", "dataKind": "survey",
-      "claim": "{place} is one of the most unequal places on earth.",
       "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is {place}’s Gini index ({year})?",
       "unit": "Gini index", "min": 15, "max": 70,
       "population": "Households in {place}, from household surveys, {year}",
@@ -79,7 +71,6 @@
     },
     {
       "key": "wb-life-expectancy", "code": "SP.DYN.LE00.IN", "category": "Health", "dataKind": "estimate",
-      "claim": "People in {place} don’t live long.",
       "question": "How many years can a baby born in {place} in {year} expect to live (life expectancy at birth)?",
       "unit": "years", "min": 30, "max": 90,
       "population": "Babies born in {place} in {year}",
@@ -88,7 +79,6 @@
     },
     {
       "key": "wb-unemployment", "code": "SL.UEM.TOTL.ZS", "category": "Work", "dataKind": "estimate",
-      "claim": "Nobody in {place} can find a job.",
       "question": "Out of 100 people in {place}’s labour force, how many are unemployed and looking for work ({year}, ILO estimate)?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Labour force of {place}, {year}",
@@ -97,7 +87,6 @@
     },
     {
       "key": "wb-internet", "code": "IT.NET.USER.ZS", "category": "Technology", "dataKind": "estimate",
-      "claim": "Everyone in {place} is online now.",
       "question": "Out of 100 people in {place}, how many used the internet in the last three months ({year})?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Total population of {place}, {year}",
@@ -106,7 +95,6 @@
     },
     {
       "key": "wb-urban", "code": "SP.URB.TOTL.IN.ZS", "category": "Cities", "dataKind": "estimate",
-      "claim": "Most people in {place} still live in villages.",
       "question": "Out of 100 people in {place}, how many live in urban areas ({year})?",
       "unit": "%", "min": 0, "max": 100,
       "population": "Total population of {place}, {year}; urban areas as each country defines them",

@@ -2,7 +2,6 @@
  {
   "id": "dhs-child-marriage-rw2025dhs-east-442005",
   "category": "Marriage",
-  "claim": "Girls in East, Rwanda are still married off as children.",
   "question": "Out of 100 women aged 20–24 in East, Rwanda, how many were first married by age 18 (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -36,7 +35,6 @@
  {
   "id": "dhs-child-marriage-rw2025dhs-kigali-442001",
   "category": "Marriage",
-  "claim": "Girls in Kigali, Rwanda are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Kigali, Rwanda, how many were first married by age 18 (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -70,7 +68,6 @@
  {
   "id": "dhs-child-marriage-rw2025dhs-national",
   "category": "Marriage",
-  "claim": "Girls in Rwanda are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Rwanda, how many were first married by age 18 (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -104,7 +101,6 @@
  {
   "id": "dhs-child-marriage-rw2025dhs-north-442004",
   "category": "Marriage",
-  "claim": "Girls in North, Rwanda are still married off as children.",
   "question": "Out of 100 women aged 20–24 in North, Rwanda, how many were first married by age 18 (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -138,7 +134,6 @@
  {
   "id": "dhs-child-marriage-rw2025dhs-south-442002",
   "category": "Marriage",
-  "claim": "Girls in South, Rwanda are still married off as children.",
   "question": "Out of 100 women aged 20–24 in South, Rwanda, how many were first married by age 18 (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -172,7 +167,6 @@
  {
   "id": "dhs-child-marriage-rw2025dhs-west-442003",
   "category": "Marriage",
-  "claim": "Girls in West, Rwanda are still married off as children.",
   "question": "Out of 100 women aged 20–24 in West, Rwanda, how many were first married by age 18 (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -206,7 +200,6 @@
  {
   "id": "dhs-ideal-men-rw2025dhs-national",
   "category": "Children",
-  "claim": "Men in Rwanda all want huge families.",
   "question": "Asked their ideal number of children, what’s the average answer from men in Rwanda (2025 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -240,7 +233,6 @@
  {
   "id": "dhs-ideal-women-rw2025dhs-national",
   "category": "Children",
-  "claim": "Women in Rwanda don’t want big families anymore.",
   "question": "Asked their ideal number of children, what’s the average answer from women in Rwanda (2025 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -274,7 +266,6 @@
  {
   "id": "dhs-literacy-men-rw2025dhs-east-442005",
   "category": "Education",
-  "claim": "Nearly every man in East, Rwanda can read.",
   "question": "Out of 100 men aged 15–49 in East, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -308,7 +299,6 @@
  {
   "id": "dhs-literacy-men-rw2025dhs-kigali-442001",
   "category": "Education",
-  "claim": "Nearly every man in Kigali, Rwanda can read.",
   "question": "Out of 100 men aged 15–49 in Kigali, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -342,7 +332,6 @@
  {
   "id": "dhs-literacy-men-rw2025dhs-national",
   "category": "Education",
-  "claim": "Nearly every man in Rwanda can read.",
   "question": "Out of 100 men aged 15–49 in Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -376,7 +365,6 @@
  {
   "id": "dhs-literacy-men-rw2025dhs-north-442004",
   "category": "Education",
-  "claim": "Nearly every man in North, Rwanda can read.",
   "question": "Out of 100 men aged 15–49 in North, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -410,7 +398,6 @@
  {
   "id": "dhs-literacy-men-rw2025dhs-south-442002",
   "category": "Education",
-  "claim": "Nearly every man in South, Rwanda can read.",
   "question": "Out of 100 men aged 15–49 in South, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -444,7 +431,6 @@
  {
   "id": "dhs-literacy-men-rw2025dhs-west-442003",
   "category": "Education",
-  "claim": "Nearly every man in West, Rwanda can read.",
   "question": "Out of 100 men aged 15–49 in West, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -478,7 +464,6 @@
  {
   "id": "dhs-literacy-women-rw2025dhs-east-442005",
   "category": "Education",
-  "claim": "Most women in East, Rwanda can’t read.",
   "question": "Out of 100 women aged 15–49 in East, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -512,7 +497,6 @@
  {
   "id": "dhs-literacy-women-rw2025dhs-kigali-442001",
   "category": "Education",
-  "claim": "Most women in Kigali, Rwanda can’t read.",
   "question": "Out of 100 women aged 15–49 in Kigali, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -546,7 +530,6 @@
  {
   "id": "dhs-literacy-women-rw2025dhs-national",
   "category": "Education",
-  "claim": "Most women in Rwanda can’t read.",
   "question": "Out of 100 women aged 15–49 in Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -580,7 +563,6 @@
  {
   "id": "dhs-literacy-women-rw2025dhs-north-442004",
   "category": "Education",
-  "claim": "Most women in North, Rwanda can’t read.",
   "question": "Out of 100 women aged 15–49 in North, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -614,7 +596,6 @@
  {
   "id": "dhs-literacy-women-rw2025dhs-south-442002",
   "category": "Education",
-  "claim": "Most women in South, Rwanda can’t read.",
   "question": "Out of 100 women aged 15–49 in South, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -648,7 +629,6 @@
  {
   "id": "dhs-literacy-women-rw2025dhs-west-442003",
   "category": "Education",
-  "claim": "Most women in West, Rwanda can’t read.",
   "question": "Out of 100 women aged 15–49 in West, Rwanda, how many are literate (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -682,7 +662,6 @@
  {
   "id": "dhs-marriage-age-rw2025dhs-east-442005",
   "category": "Marriage",
-  "claim": "Women in East, Rwanda marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in East, Rwanda (2025 DHS)?",
   "unit": "years",
   "min": 10,
@@ -716,7 +695,6 @@
  {
   "id": "dhs-marriage-age-rw2025dhs-national",
   "category": "Marriage",
-  "claim": "Women in Rwanda marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Rwanda (2025 DHS)?",
   "unit": "years",
   "min": 10,
@@ -750,7 +728,6 @@
  {
   "id": "dhs-marriage-age-rw2025dhs-north-442004",
   "category": "Marriage",
-  "claim": "Women in North, Rwanda marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in North, Rwanda (2025 DHS)?",
   "unit": "years",
   "min": 10,
@@ -784,7 +761,6 @@
  {
   "id": "dhs-marriage-age-rw2025dhs-south-442002",
   "category": "Marriage",
-  "claim": "Women in South, Rwanda marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in South, Rwanda (2025 DHS)?",
   "unit": "years",
   "min": 10,
@@ -818,7 +794,6 @@
  {
   "id": "dhs-marriage-age-rw2025dhs-west-442003",
   "category": "Marriage",
-  "claim": "Women in West, Rwanda marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in West, Rwanda (2025 DHS)?",
   "unit": "years",
   "min": 10,
@@ -852,7 +827,6 @@
  {
   "id": "dhs-modern-contraception-rw2025dhs-east-442005",
   "category": "Family planning",
-  "claim": "Hardly any married woman in East, Rwanda uses contraception.",
   "question": "Out of 100 currently married women in East, Rwanda, how many currently use a modern method of contraception (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -886,7 +860,6 @@
  {
   "id": "dhs-modern-contraception-rw2025dhs-kigali-442001",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Kigali, Rwanda uses contraception.",
   "question": "Out of 100 currently married women in Kigali, Rwanda, how many currently use a modern method of contraception (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -920,7 +893,6 @@
  {
   "id": "dhs-modern-contraception-rw2025dhs-national",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Rwanda uses contraception.",
   "question": "Out of 100 currently married women in Rwanda, how many currently use a modern method of contraception (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -954,7 +926,6 @@
  {
   "id": "dhs-modern-contraception-rw2025dhs-north-442004",
   "category": "Family planning",
-  "claim": "Hardly any married woman in North, Rwanda uses contraception.",
   "question": "Out of 100 currently married women in North, Rwanda, how many currently use a modern method of contraception (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -988,7 +959,6 @@
  {
   "id": "dhs-modern-contraception-rw2025dhs-south-442002",
   "category": "Family planning",
-  "claim": "Hardly any married woman in South, Rwanda uses contraception.",
   "question": "Out of 100 currently married women in South, Rwanda, how many currently use a modern method of contraception (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1022,7 +992,6 @@
  {
   "id": "dhs-modern-contraception-rw2025dhs-west-442003",
   "category": "Family planning",
-  "claim": "Hardly any married woman in West, Rwanda uses contraception.",
   "question": "Out of 100 currently married women in West, Rwanda, how many currently use a modern method of contraception (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1056,7 +1025,6 @@
  {
   "id": "dhs-never-married-rw2025dhs-national",
   "category": "Marriage",
-  "claim": "Hardly any woman in Rwanda stays unmarried.",
   "question": "Out of 100 women aged 15–49 in Rwanda, how many have never married (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1090,7 +1058,6 @@
  {
   "id": "dhs-nomore-men-rw2025dhs-east-442005",
   "category": "Children",
-  "claim": "Married men in East, Rwanda never want to stop having kids.",
   "question": "Out of 100 currently married men in East, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1124,7 +1091,6 @@
  {
   "id": "dhs-nomore-men-rw2025dhs-kigali-442001",
   "category": "Children",
-  "claim": "Married men in Kigali, Rwanda never want to stop having kids.",
   "question": "Out of 100 currently married men in Kigali, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1158,7 +1124,6 @@
  {
   "id": "dhs-nomore-men-rw2025dhs-national",
   "category": "Children",
-  "claim": "Married men in Rwanda never want to stop having kids.",
   "question": "Out of 100 currently married men in Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1192,7 +1157,6 @@
  {
   "id": "dhs-nomore-men-rw2025dhs-north-442004",
   "category": "Children",
-  "claim": "Married men in North, Rwanda never want to stop having kids.",
   "question": "Out of 100 currently married men in North, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1226,7 +1190,6 @@
  {
   "id": "dhs-nomore-men-rw2025dhs-south-442002",
   "category": "Children",
-  "claim": "Married men in South, Rwanda never want to stop having kids.",
   "question": "Out of 100 currently married men in South, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1260,7 +1223,6 @@
  {
   "id": "dhs-nomore-men-rw2025dhs-west-442003",
   "category": "Children",
-  "claim": "Married men in West, Rwanda never want to stop having kids.",
   "question": "Out of 100 currently married men in West, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1294,7 +1256,6 @@
  {
   "id": "dhs-nomore-women-rw2025dhs-east-442005",
   "category": "Children",
-  "claim": "Married women in East, Rwanda just keep wanting more kids.",
   "question": "Out of 100 currently married women in East, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1328,7 +1289,6 @@
  {
   "id": "dhs-nomore-women-rw2025dhs-kigali-442001",
   "category": "Children",
-  "claim": "Married women in Kigali, Rwanda just keep wanting more kids.",
   "question": "Out of 100 currently married women in Kigali, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1362,7 +1322,6 @@
  {
   "id": "dhs-nomore-women-rw2025dhs-national",
   "category": "Children",
-  "claim": "Married women in Rwanda just keep wanting more kids.",
   "question": "Out of 100 currently married women in Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1396,7 +1355,6 @@
  {
   "id": "dhs-nomore-women-rw2025dhs-north-442004",
   "category": "Children",
-  "claim": "Married women in North, Rwanda just keep wanting more kids.",
   "question": "Out of 100 currently married women in North, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1430,7 +1388,6 @@
  {
   "id": "dhs-nomore-women-rw2025dhs-south-442002",
   "category": "Children",
-  "claim": "Married women in South, Rwanda just keep wanting more kids.",
   "question": "Out of 100 currently married women in South, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1464,7 +1421,6 @@
  {
   "id": "dhs-nomore-women-rw2025dhs-west-442003",
   "category": "Children",
-  "claim": "Married women in West, Rwanda just keep wanting more kids.",
   "question": "Out of 100 currently married women in West, Rwanda, how many want no more children or are sterilised (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1498,7 +1454,6 @@
  {
   "id": "dhs-polygyny-rw2025dhs-east-442005",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in East, Rwanda.",
   "question": "Out of 100 currently married women in East, Rwanda, how many have one or more co-wives (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1532,7 +1487,6 @@
  {
   "id": "dhs-polygyny-rw2025dhs-kigali-442001",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Kigali, Rwanda.",
   "question": "Out of 100 currently married women in Kigali, Rwanda, how many have one or more co-wives (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1566,7 +1520,6 @@
  {
   "id": "dhs-polygyny-rw2025dhs-national",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Rwanda.",
   "question": "Out of 100 currently married women in Rwanda, how many have one or more co-wives (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1600,7 +1553,6 @@
  {
   "id": "dhs-polygyny-rw2025dhs-north-442004",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in North, Rwanda.",
   "question": "Out of 100 currently married women in North, Rwanda, how many have one or more co-wives (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1634,7 +1586,6 @@
  {
   "id": "dhs-polygyny-rw2025dhs-south-442002",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in South, Rwanda.",
   "question": "Out of 100 currently married women in South, Rwanda, how many have one or more co-wives (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1668,7 +1619,6 @@
  {
   "id": "dhs-polygyny-rw2025dhs-west-442003",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in West, Rwanda.",
   "question": "Out of 100 currently married women in West, Rwanda, how many have one or more co-wives (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1702,7 +1652,6 @@
  {
   "id": "dhs-teen-births-rw2025dhs-east-442005",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in East, Rwanda.",
   "question": "Out of 100 teenage girls (15–19) in East, Rwanda, how many have already begun childbearing (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1736,7 +1685,6 @@
  {
   "id": "dhs-teen-births-rw2025dhs-kigali-442001",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Kigali, Rwanda.",
   "question": "Out of 100 teenage girls (15–19) in Kigali, Rwanda, how many have already begun childbearing (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1770,7 +1718,6 @@
  {
   "id": "dhs-teen-births-rw2025dhs-national",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Rwanda.",
   "question": "Out of 100 teenage girls (15–19) in Rwanda, how many have already begun childbearing (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1804,7 +1751,6 @@
  {
   "id": "dhs-teen-births-rw2025dhs-north-442004",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in North, Rwanda.",
   "question": "Out of 100 teenage girls (15–19) in North, Rwanda, how many have already begun childbearing (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1838,7 +1784,6 @@
  {
   "id": "dhs-teen-births-rw2025dhs-south-442002",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in South, Rwanda.",
   "question": "Out of 100 teenage girls (15–19) in South, Rwanda, how many have already begun childbearing (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1872,7 +1817,6 @@
  {
   "id": "dhs-teen-births-rw2025dhs-west-442003",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in West, Rwanda.",
   "question": "Out of 100 teenage girls (15–19) in West, Rwanda, how many have already begun childbearing (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1906,7 +1850,6 @@
  {
   "id": "dhs-tfr-rw2025dhs-east-442005",
   "category": "Fertility",
-  "claim": "Big families are still the norm in East, Rwanda.",
   "question": "How many children would the average woman in East, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -1940,7 +1883,6 @@
  {
   "id": "dhs-tfr-rw2025dhs-kigali-442001",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Kigali, Rwanda.",
   "question": "How many children would the average woman in Kigali, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -1974,7 +1916,6 @@
  {
   "id": "dhs-tfr-rw2025dhs-national",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Rwanda.",
   "question": "How many children would the average woman in Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2008,7 +1949,6 @@
  {
   "id": "dhs-tfr-rw2025dhs-north-442004",
   "category": "Fertility",
-  "claim": "Big families are still the norm in North, Rwanda.",
   "question": "How many children would the average woman in North, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2042,7 +1982,6 @@
  {
   "id": "dhs-tfr-rw2025dhs-south-442002",
   "category": "Fertility",
-  "claim": "Big families are still the norm in South, Rwanda.",
   "question": "How many children would the average woman in South, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2076,7 +2015,6 @@
  {
   "id": "dhs-tfr-rw2025dhs-west-442003",
   "category": "Fertility",
-  "claim": "Big families are still the norm in West, Rwanda.",
   "question": "How many children would the average woman in West, Rwanda have over her lifetime at current birth rates (total fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2110,7 +2048,6 @@
  {
   "id": "dhs-under5-mortality-rw2025dhs-east-442005",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in East, Rwanda.",
   "question": "Out of every 1,000 children born alive in East, Rwanda, how many die before their fifth birthday (under-five mortality, ten years before the 2025 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -2144,7 +2081,6 @@
  {
   "id": "dhs-under5-mortality-rw2025dhs-kigali-442001",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Kigali, Rwanda.",
   "question": "Out of every 1,000 children born alive in Kigali, Rwanda, how many die before their fifth birthday (under-five mortality, ten years before the 2025 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -2178,7 +2114,6 @@
  {
   "id": "dhs-under5-mortality-rw2025dhs-national",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Rwanda.",
   "question": "Out of every 1,000 children born alive in Rwanda, how many die before their fifth birthday (under-five mortality, five years before the 2025 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -2212,7 +2147,6 @@
  {
   "id": "dhs-under5-mortality-rw2025dhs-north-442004",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in North, Rwanda.",
   "question": "Out of every 1,000 children born alive in North, Rwanda, how many die before their fifth birthday (under-five mortality, ten years before the 2025 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -2246,7 +2180,6 @@
  {
   "id": "dhs-under5-mortality-rw2025dhs-south-442002",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in South, Rwanda.",
   "question": "Out of every 1,000 children born alive in South, Rwanda, how many die before their fifth birthday (under-five mortality, ten years before the 2025 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -2280,7 +2213,6 @@
  {
   "id": "dhs-under5-mortality-rw2025dhs-west-442003",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in West, Rwanda.",
   "question": "Out of every 1,000 children born alive in West, Rwanda, how many die before their fifth birthday (under-five mortality, ten years before the 2025 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -2314,7 +2246,6 @@
  {
   "id": "dhs-wfr-rw2025dhs-east-442005",
   "category": "Fertility",
-  "claim": "Women in East, Rwanda have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in East, Rwanda have (wanted fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2348,7 +2279,6 @@
  {
   "id": "dhs-wfr-rw2025dhs-kigali-442001",
   "category": "Fertility",
-  "claim": "Women in Kigali, Rwanda have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Kigali, Rwanda have (wanted fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2382,7 +2312,6 @@
  {
   "id": "dhs-wfr-rw2025dhs-national",
   "category": "Fertility",
-  "claim": "Women in Rwanda have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Rwanda have (wanted fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2416,7 +2345,6 @@
  {
   "id": "dhs-wfr-rw2025dhs-north-442004",
   "category": "Fertility",
-  "claim": "Women in North, Rwanda have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in North, Rwanda have (wanted fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2450,7 +2378,6 @@
  {
   "id": "dhs-wfr-rw2025dhs-south-442002",
   "category": "Fertility",
-  "claim": "Women in South, Rwanda have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in South, Rwanda have (wanted fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2484,7 +2411,6 @@
  {
   "id": "dhs-wfr-rw2025dhs-west-442003",
   "category": "Fertility",
-  "claim": "Women in West, Rwanda have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in West, Rwanda have (wanted fertility rate, 2025 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -2518,7 +2444,6 @@
  {
   "id": "dhs-wife-beating-men-rw2025dhs-east-442005",
   "category": "Gender",
-  "claim": "Most men in East, Rwanda think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in East, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2552,7 +2477,6 @@
  {
   "id": "dhs-wife-beating-men-rw2025dhs-kigali-442001",
   "category": "Gender",
-  "claim": "Most men in Kigali, Rwanda think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Kigali, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2586,7 +2510,6 @@
  {
   "id": "dhs-wife-beating-men-rw2025dhs-national",
   "category": "Gender",
-  "claim": "Most men in Rwanda think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2620,7 +2543,6 @@
  {
   "id": "dhs-wife-beating-men-rw2025dhs-north-442004",
   "category": "Gender",
-  "claim": "Most men in North, Rwanda think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in North, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2654,7 +2576,6 @@
  {
   "id": "dhs-wife-beating-men-rw2025dhs-south-442002",
   "category": "Gender",
-  "claim": "Most men in South, Rwanda think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in South, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2688,7 +2609,6 @@
  {
   "id": "dhs-wife-beating-men-rw2025dhs-west-442003",
   "category": "Gender",
-  "claim": "Most men in West, Rwanda think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in West, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2722,7 +2642,6 @@
  {
   "id": "dhs-wife-beating-women-rw2025dhs-east-442005",
   "category": "Gender",
-  "claim": "Only men in East, Rwanda think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in East, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2756,7 +2675,6 @@
  {
   "id": "dhs-wife-beating-women-rw2025dhs-kigali-442001",
   "category": "Gender",
-  "claim": "Only men in Kigali, Rwanda think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Kigali, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2790,7 +2708,6 @@
  {
   "id": "dhs-wife-beating-women-rw2025dhs-national",
   "category": "Gender",
-  "claim": "Only men in Rwanda think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2824,7 +2741,6 @@
  {
   "id": "dhs-wife-beating-women-rw2025dhs-north-442004",
   "category": "Gender",
-  "claim": "Only men in North, Rwanda think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in North, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2858,7 +2774,6 @@
  {
   "id": "dhs-wife-beating-women-rw2025dhs-south-442002",
   "category": "Gender",
-  "claim": "Only men in South, Rwanda think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in South, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2892,7 +2807,6 @@
  {
   "id": "dhs-wife-beating-women-rw2025dhs-west-442003",
   "category": "Gender",
-  "claim": "Only men in West, Rwanda think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in West, Rwanda, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2025 DHS)?",
   "unit": "%",
   "min": 0,

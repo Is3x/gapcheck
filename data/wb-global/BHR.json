@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-bhr",
   "category": "Fertility",
-  "claim": "Nobody in Bahrain is having kids anymore.",
   "question": "How many children would the average woman in Bahrain have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-bhr",
   "category": "Safety",
-  "claim": "Bahrain is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Bahrain (2022)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-internet-bhr",
   "category": "Technology",
-  "claim": "Everyone in Bahrain is online now.",
   "question": "Out of 100 people in Bahrain, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-life-expectancy-bhr",
   "category": "Health",
-  "claim": "People in Bahrain don’t live long.",
   "question": "How many years can a baby born in Bahrain in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -133,7 +129,6 @@
  {
   "id": "wb-migrants-bhr",
   "category": "Migration",
-  "claim": "Bahrain is full of people born somewhere else now.",
   "question": "What share of people living in Bahrain were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -165,7 +160,6 @@
  {
   "id": "wb-teen-births-bhr",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Bahrain.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Bahrain (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -198,7 +192,6 @@
  {
   "id": "wb-unemployment-bhr",
   "category": "Work",
-  "claim": "Nobody in Bahrain can find a job.",
   "question": "Out of 100 people in Bahrain’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -231,7 +224,6 @@
  {
   "id": "wb-urban-bhr",
   "category": "Cities",
-  "claim": "Most people in Bahrain still live in villages.",
   "question": "Out of 100 people in Bahrain, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-women-parliament-bhr",
   "category": "Politics",
-  "claim": "Bahrain’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Bahrain’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -295,7 +286,6 @@
  {
   "id": "wb-women-work-bhr",
   "category": "Work",
-  "claim": "Women in Bahrain don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Bahrain, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

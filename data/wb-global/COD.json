@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-cod",
   "category": "Fertility",
-  "claim": "Nobody in Congo Democratic Republic is having kids anymore.",
   "question": "How many children would the average woman in Congo Democratic Republic have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-inequality-cod",
   "category": "Wealth",
-  "claim": "Congo Democratic Republic is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Congo Democratic Republic’s Gini index (2020)?",
   "unit": "Gini index",
   "min": 15,
@@ -67,7 +65,6 @@
  {
   "id": "wb-internet-cod",
   "category": "Technology",
-  "claim": "Everyone in Congo Democratic Republic is online now.",
   "question": "Out of 100 people in Congo Democratic Republic, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-life-expectancy-cod",
   "category": "Health",
-  "claim": "People in Congo Democratic Republic don’t live long.",
   "question": "How many years can a baby born in Congo Democratic Republic in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -133,7 +129,6 @@
  {
   "id": "wb-migrants-cod",
   "category": "Migration",
-  "claim": "Congo Democratic Republic is full of people born somewhere else now.",
   "question": "What share of people living in Congo Democratic Republic were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -165,7 +160,6 @@
  {
   "id": "wb-poverty-cod",
   "category": "Wealth",
-  "claim": "Almost everyone in Congo Democratic Republic lives in extreme poverty.",
   "question": "Out of 100 people in Congo Democratic Republic, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2020)?",
   "unit": "%",
   "min": 0,
@@ -197,7 +191,6 @@
  {
   "id": "wb-teen-births-cod",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Congo Democratic Republic.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Congo Democratic Republic (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-unemployment-cod",
   "category": "Work",
-  "claim": "Nobody in Congo Democratic Republic can find a job.",
   "question": "Out of 100 people in Congo Democratic Republic’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-urban-cod",
   "category": "Cities",
-  "claim": "Most people in Congo Democratic Republic still live in villages.",
   "question": "Out of 100 people in Congo Democratic Republic, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-women-parliament-cod",
   "category": "Politics",
-  "claim": "Congo Democratic Republic’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Congo Democratic Republic’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -328,7 +318,6 @@
  {
   "id": "wb-women-work-cod",
   "category": "Work",
-  "claim": "Women in Congo Democratic Republic don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Congo Democratic Republic, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

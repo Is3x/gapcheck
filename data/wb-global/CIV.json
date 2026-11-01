@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-civ",
   "category": "Fertility",
-  "claim": "Nobody in Cote d'Ivoire is having kids anymore.",
   "question": "How many children would the average woman in Cote d'Ivoire have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-inequality-civ",
   "category": "Wealth",
-  "claim": "Cote d'Ivoire is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Cote d'Ivoire’s Gini index (2021)?",
   "unit": "Gini index",
   "min": 15,
@@ -67,7 +65,6 @@
  {
   "id": "wb-internet-civ",
   "category": "Technology",
-  "claim": "Everyone in Cote d'Ivoire is online now.",
   "question": "Out of 100 people in Cote d'Ivoire, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-life-expectancy-civ",
   "category": "Health",
-  "claim": "People in Cote d'Ivoire don’t live long.",
   "question": "How many years can a baby born in Cote d'Ivoire in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -133,7 +129,6 @@
  {
   "id": "wb-migrants-civ",
   "category": "Migration",
-  "claim": "Cote d'Ivoire is full of people born somewhere else now.",
   "question": "What share of people living in Cote d'Ivoire were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -165,7 +160,6 @@
  {
   "id": "wb-poverty-civ",
   "category": "Wealth",
-  "claim": "Almost everyone in Cote d'Ivoire lives in extreme poverty.",
   "question": "Out of 100 people in Cote d'Ivoire, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
   "unit": "%",
   "min": 0,
@@ -197,7 +191,6 @@
  {
   "id": "wb-teen-births-civ",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Cote d'Ivoire.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Cote d'Ivoire (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-unemployment-civ",
   "category": "Work",
-  "claim": "Nobody in Cote d'Ivoire can find a job.",
   "question": "Out of 100 people in Cote d'Ivoire’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-urban-civ",
   "category": "Cities",
-  "claim": "Most people in Cote d'Ivoire still live in villages.",
   "question": "Out of 100 people in Cote d'Ivoire, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-women-parliament-civ",
   "category": "Politics",
-  "claim": "Cote d'Ivoire’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Cote d'Ivoire’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -329,7 +319,6 @@
  {
   "id": "wb-women-work-civ",
   "category": "Work",
-  "claim": "Women in Cote d'Ivoire don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Cote d'Ivoire, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

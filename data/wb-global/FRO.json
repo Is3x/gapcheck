@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-fro",
   "category": "Fertility",
-  "claim": "Nobody in Faroe Islands is having kids anymore.",
   "question": "How many children would the average woman in Faroe Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-internet-fro",
   "category": "Technology",
-  "claim": "Everyone in Faroe Islands is online now.",
   "question": "Out of 100 people in Faroe Islands, how many used the internet in the last three months (2017)?",
   "unit": "%",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-fro",
   "category": "Health",
-  "claim": "People in Faroe Islands don’t live long.",
   "question": "How many years can a baby born in Faroe Islands in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-fro",
   "category": "Migration",
-  "claim": "Faroe Islands is full of people born somewhere else now.",
   "question": "What share of people living in Faroe Islands were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-fro",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Faroe Islands.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Faroe Islands (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-urban-fro",
   "category": "Cities",
-  "claim": "Most people in Faroe Islands still live in villages.",
   "question": "Out of 100 people in Faroe Islands, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

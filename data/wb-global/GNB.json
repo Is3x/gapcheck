@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-gnb",
   "category": "Fertility",
-  "claim": "Nobody in Guinea-Bissau is having kids anymore.",
   "question": "How many children would the average woman in Guinea-Bissau have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-gnb",
   "category": "Safety",
-  "claim": "Guinea-Bissau is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Guinea-Bissau (2017)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-inequality-gnb",
   "category": "Wealth",
-  "claim": "Guinea-Bissau is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Guinea-Bissau’s Gini index (2021)?",
   "unit": "Gini index",
   "min": 15,
@@ -100,7 +97,6 @@
  {
   "id": "wb-internet-gnb",
   "category": "Technology",
-  "claim": "Everyone in Guinea-Bissau is online now.",
   "question": "Out of 100 people in Guinea-Bissau, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-life-expectancy-gnb",
   "category": "Health",
-  "claim": "People in Guinea-Bissau don’t live long.",
   "question": "How many years can a baby born in Guinea-Bissau in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -166,7 +161,6 @@
  {
   "id": "wb-migrants-gnb",
   "category": "Migration",
-  "claim": "Guinea-Bissau is full of people born somewhere else now.",
   "question": "What share of people living in Guinea-Bissau were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -198,7 +192,6 @@
  {
   "id": "wb-poverty-gnb",
   "category": "Wealth",
-  "claim": "Almost everyone in Guinea-Bissau lives in extreme poverty.",
   "question": "Out of 100 people in Guinea-Bissau, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
   "unit": "%",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-teen-births-gnb",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Guinea-Bissau.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Guinea-Bissau (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-unemployment-gnb",
   "category": "Work",
-  "claim": "Nobody in Guinea-Bissau can find a job.",
   "question": "Out of 100 people in Guinea-Bissau’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-urban-gnb",
   "category": "Cities",
-  "claim": "Most people in Guinea-Bissau still live in villages.",
   "question": "Out of 100 people in Guinea-Bissau, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -329,7 +319,6 @@
  {
   "id": "wb-women-parliament-gnb",
   "category": "Politics",
-  "claim": "Guinea-Bissau’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Guinea-Bissau’s national parliament (single or lower chamber), how many are held by women (2024)?",
   "unit": "%",
   "min": 0,
@@ -362,7 +351,6 @@
  {
   "id": "wb-women-work-gnb",
   "category": "Work",
-  "claim": "Women in Guinea-Bissau don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Guinea-Bissau, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

@@ -131,7 +131,12 @@ try {
     check(await evaluate(`document.querySelectorAll('.tab').length >= 3`), 'pack tabs render');
     check(await evaluate(`/A reality check in [\\d,]+ guesses/.test(document.getElementById('intro').textContent)`), 'intro counts the question bank');
     check(await evaluate(`document.querySelector('.brand span').textContent === 'Chat, is this real?'`), 'masthead mantra intact');
-    check(await evaluate(`document.querySelectorAll('.claimcard .cc-q').length > 0`), 'The Feed posts lead with a claim card');
+    check(await evaluate(`document.querySelectorAll('.claimcard .cc-q').length > 0`), 'every check leads with a card');
+    check(await evaluate(`!document.querySelector('#feed .preview, #feed .resultimg')`), 'the feed is compact: no big guess picture or full breakdown');
+    // The whole card opens the check's page, but its hashtags (drawn above the link) stay their own buttons.
+    check(await evaluate(`(() => { const t = document.querySelector('#q0 .cc-tag'); t.scrollIntoView({block: 'center'}); const b = t.getBoundingClientRect();
+      const c = document.querySelector('#q0 .claimcard').getBoundingClientRect();
+      return document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2) === t && !!document.elementFromPoint(c.left + 12, b.top - 24).closest('.cc-link'); })()`), 'card hashtags stay clickable above the card link');
     await shot(`feed-${width}-${scheme}`);
 
     // Ask Gapcheck: a pasted take gets the matching verified check, and pasted HTML stays text.
@@ -153,13 +158,23 @@ try {
     check(await evaluate(`/^12 checked · avg [\\d.]+ off$/.test(document.getElementById('tally').textContent)`), 'tally shows 12 checked with a running average');
     check(await evaluate(`!!document.getElementById('m10') && /^Chat, is this real\\? I averaged/.test(document.getElementById('shareTxt10').textContent)`), 'score card at 10 with mantra-first share text');
     check(await evaluate(`localStorage.getItem('gapcheck-best') !== null`), 'best score saved');
-    check(await waitFor(`[0, 4, 6].every(n => { const i = document.querySelector('#res' + n + '.isimg img'); return i && i.complete && i.naturalWidth === 1080; })`), 'result images render in the feed');
-    check(await waitFor(`images[0] && images[0].file && images[0].file.size > 10000`), 'shareable card prepared on lock');
+    check(await evaluate(`[0, 4, 6].every(n => { const r = document.getElementById('r' + n), a = r && r.querySelector('a[data-action="open"]');
+      return r.querySelector('.gapstrip [role="img"]') && a && a.getAttribute('href') === '?c=' + encodeURIComponent(items[n].id); })`), 'answered checks show a compact result linking to their own page');
+    // Open thread 0's own page from its card: the full breakdown, with nothing counted twice.
+    const feedY = await evaluate(`document.getElementById('q0').scrollIntoView(); Math.round(scrollY)`);
+    await evaluate(`document.querySelector('#q0 .cc-link').click()`);
+    check(await waitFor(`location.search === '?c=' + encodeURIComponent(items[0].id) && !document.getElementById('check').hidden && document.getElementById('feed').hidden && document.getElementById('tabs').hidden && document.querySelector('#check [data-action="lock"]')`), 'tapping a card opens that check on its own page, with its own link');
+    const m = await evaluate(`Number(document.querySelector('#check article[id^="q"]').id.slice(1))`);
+    check(await evaluate(`items[${m}].id === items[0].id && !!document.getElementById('r${m}') && document.getElementById('slider${m}').disabled`), 'a check answered in the feed shows as answered on its page');
+    check(await waitFor(`(() => { const i = document.querySelector('#res${m}.isimg img'); return i && i.complete && i.naturalWidth === 1080; })()`), 'the check page shows the result image');
+    check(await evaluate(`/^12 checked/.test(document.getElementById('tally').textContent)`), 'opening an answered check doesn’t count it again');
+    check(await waitFor(`images[${m}] && images[${m}].file && images[${m}].file.size > 10000`), 'shareable card prepared on the check page');
+    check(await evaluate(`(() => { const t = checkText(${m}); return /^Chat, is this real\\? “/.test(t) && t.endsWith('?c=' + encodeURIComponent(items[${m}].id)); })()`), 'share text starts with the mantra and ends with the check’s link');
     if (hasApi) {
-      check(await waitFor(`/Gapcheck player|first Gapcheck player/.test((document.getElementById('gc0') || {}).textContent || '')`, 8000), 'backend: the crowd line appears under a check');
-      check(await evaluate(`!/guessed .+ on average/.test(document.getElementById('gc0').textContent) || /Players, not a survey/.test(document.getElementById('gc0').textContent)`), 'backend: a crowd average is always labelled as players, not a survey');
+      check(await waitFor(`/Gapcheck player|first Gapcheck player/.test((document.getElementById('gc${m}') || {}).textContent || '')`, 8000), 'backend: the crowd line appears under a check');
+      check(await evaluate(`!/guessed .+ on average/.test(document.getElementById('gc${m}').textContent) || /Players, not a survey/.test(document.getElementById('gc${m}').textContent)`), 'backend: a crowd average is always labelled as players, not a survey');
       // Reactions toggle like a like button: tap, tap again to undo, tap another to switch.
-      const btn = k => `document.querySelector('[data-action="react"][data-n="0"][data-kind="${k}"]')`;
+      const btn = k => `document.querySelector('[data-action="react"][data-n="${m}"][data-kind="${k}"]')`;
       const pressed = k => evaluate(btn(k) + ".getAttribute('aria-pressed') === 'true'");
       const count = k => evaluate('Number(' + btn(k) + ".querySelector('.rc').textContent || 0)");
       const before = await count('surprised');
@@ -170,20 +185,32 @@ try {
       await evaluate(btn('surprised') + '.click()'); await evaluate(btn('doubt') + '.click()');
       check(!(await pressed('surprised')) && await pressed('doubt'), 'backend: tapping another switches the reaction');
       await sleep(1500);
-      check(await evaluate(`JSON.parse(localStorage.getItem('gapcheck-reactions') || '{}')[items[0].id] === 'doubt'`), 'backend: the final choice is saved once, after the taps settle');
+      check(await evaluate(`JSON.parse(localStorage.getItem('gapcheck-reactions') || '{}')[items[${m}].id] === 'doubt'`), 'backend: the final choice is saved once, after the taps settle');
     }
-    await evaluate(`document.querySelector('[data-action="img"][data-n="0"]').click()`);
-    check(await waitFor(`/^Saved gapcheck-.+\\.png$/.test(document.getElementById('note0').textContent)`, 3000), 'Share as image saves a PNG when there is no share sheet');
+    await evaluate(`document.querySelector('[data-action="img"][data-n="${m}"]').click()`);
+    check(await waitFor(`/^Saved gapcheck-.+\\.png$/.test(document.getElementById('note${m}').textContent)`, 3000), 'Share as image saves a PNG when there is no share sheet');
     let landed = false;
     for (let i = 0; i < 30 && !landed; i++) { landed = fs.readdirSync(globalThis.DOWNLOADS).some(f => /^gapcheck-.+\.png$/.test(f)); if (!landed) await sleep(100); }
     check(landed, 'the PNG lands in the test’s own download folder');
     if (width === 390) {
       if (await evaluate('GapShare.videoSupported()')) {
-        await evaluate(`document.querySelector('[data-action="vid"][data-n="1"]').click()`);
-        check(await waitFor(`document.querySelector('#mo1 video')`, 30000), 'video records and previews');
-        check(await evaluate(`fetch(document.querySelector('#mo1 video').src).then(r => r.blob()).then(b => b.size > 20000 && /^video\\//.test(b.type))`), 'video file is a real video');
+        await evaluate(`document.querySelector('[data-action="vid"][data-n="${m}"]').click()`);
+        check(await waitFor(`document.querySelector('#mo${m} video')`, 30000), 'video records and previews');
+        check(await evaluate(`fetch(document.querySelector('#mo${m} video').src).then(r => r.blob()).then(b => b.size > 20000 && /^video\\//.test(b.type))`), 'video file is a real video');
       } else console.log('skip  video (MediaRecorder unavailable here)');
     }
+    await evaluate(`document.querySelector('[data-action="back"]').click()`);
+    check(await waitFor(`location.search === '' && !document.getElementById('feed').hidden && document.getElementById('check').hidden && !document.getElementById('tabs').hidden`), 'Back returns to the feed');
+    check(Math.abs(await evaluate('Math.round(scrollY)') - feedY) <= 2, 'the feed is where it was left');
+    // Answer an unanswered check on its own page: the feed shows it answered on return, counted once.
+    const u = await evaluate(`items.findIndex((q, i) => !answers[i] && document.querySelector('#feed #q' + i + ' .cc-link'))`);
+    await evaluate(`document.querySelector('#q${u} .cc-link').click()`);
+    await waitFor(`!document.getElementById('check').hidden && document.querySelector('#check [data-action="lock"]')`);
+    const m2 = await evaluate(`Number(document.querySelector('#check article[id^="q"]').id.slice(1))`);
+    check(await answer(m2) && await waitFor(`document.getElementById('res${m2}')`), 'a check can be answered on its own page');
+    await evaluate('history.back()');
+    check(await waitFor(`!document.getElementById('feed').hidden && document.getElementById('r${u}') && document.getElementById('slider${u}').disabled`), 'answering on the page marks it answered in the feed');
+    check(await evaluate(`/^13 checked/.test(document.getElementById('tally').textContent)`), 'and counts it once');
     // Switch tabs while the For you feed is still loading (scrolling to the bottom triggers a load):
     // nothing from the old tab may leak into the new one.
     const n = await evaluate('items.length');
@@ -238,6 +265,21 @@ try {
     check(csp.length === 0, 'no Content-Security-Policy violations' + (csp.length ? ': ' + csp.join(' | ') : ''));
     check(errors.length === 0, 'no console errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
   }
+
+  // A shared link opens straight onto that check; Back from there lands on the feed.
+  console.log('\n== check links');
+  errors = [];
+  const linkId = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'dhs-marriage-fertility', 'KE.json'), 'utf8'))[0].id;
+  await send('Page.navigate', { url: BASE + '?c=' + encodeURIComponent(linkId) });
+  check(await waitFor(`!document.getElementById('check').hidden && document.querySelector('#check [data-action="lock"]') && items[Number(document.querySelector('#check article[id^="q"]').id.slice(1))].id === '${linkId}'`), 'a check’s link opens that check');
+  check(await evaluate(`!items[Number(document.querySelector('#check article[id^="q"]').id.slice(1))].claim && !document.querySelector('#check .cc-mark') && /Out of|How many/.test(document.querySelector('#check .cc-q').textContent) && !/The Feed/.test(document.getElementById('check').textContent)`), 'a generated check leads with its question, not a made-up take');
+  const lm = await evaluate(`Number(document.querySelector('#check article[id^="q"]').id.slice(1))`);
+  check(await answer(lm) && await waitFor(`document.getElementById('res${lm}')`), 'it can be answered there, with the full breakdown');
+  await evaluate(`document.querySelector('[data-action="back"]').click()`);
+  check(await waitFor(`location.search === '' && !document.getElementById('feed').hidden && document.getElementById('intro')`), 'Back from a shared link lands on the feed');
+  await send('Page.navigate', { url: BASE + '?c=no-such-check' });
+  check(await waitFor(`/isn’t in Gapcheck anymore/.test(document.getElementById('check').textContent)`), 'a link to a check that no longer exists says so');
+  check(errors.length === 0, 'no console errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
 
   console.log('\n== load failure');
   failNext = 'data/packs.json';

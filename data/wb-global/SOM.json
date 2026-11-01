@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-som",
   "category": "Fertility",
-  "claim": "Nobody in Somalia is having kids anymore.",
   "question": "How many children would the average woman in Somalia have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-internet-som",
   "category": "Technology",
-  "claim": "Everyone in Somalia is online now.",
   "question": "Out of 100 people in Somalia, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-som",
   "category": "Health",
-  "claim": "People in Somalia don’t live long.",
   "question": "How many years can a baby born in Somalia in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-som",
   "category": "Migration",
-  "claim": "Somalia is full of people born somewhere else now.",
   "question": "What share of people living in Somalia were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-som",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Somalia.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Somalia (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-unemployment-som",
   "category": "Work",
-  "claim": "Nobody in Somalia can find a job.",
   "question": "Out of 100 people in Somalia’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-urban-som",
   "category": "Cities",
-  "claim": "Most people in Somalia still live in villages.",
   "question": "Out of 100 people in Somalia, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-women-parliament-som",
   "category": "Politics",
-  "claim": "Somalia’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Somalia’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -265,7 +257,6 @@
  {
   "id": "wb-women-work-som",
   "category": "Work",
-  "claim": "Women in Somalia don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Somalia, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

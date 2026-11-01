@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-hkg",
   "category": "Fertility",
-  "claim": "Nobody in Hong Kong is having kids anymore.",
   "question": "How many children would the average woman in Hong Kong have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-hkg",
   "category": "Safety",
-  "claim": "Hong Kong is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Hong Kong (2023)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-internet-hkg",
   "category": "Technology",
-  "claim": "Everyone in Hong Kong is online now.",
   "question": "Out of 100 people in Hong Kong, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -101,7 +98,6 @@
  {
   "id": "wb-life-expectancy-hkg",
   "category": "Health",
-  "claim": "People in Hong Kong don’t live long.",
   "question": "How many years can a baby born in Hong Kong in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -134,7 +130,6 @@
  {
   "id": "wb-migrants-hkg",
   "category": "Migration",
-  "claim": "Hong Kong is full of people born somewhere else now.",
   "question": "What share of people living in Hong Kong were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-teen-births-hkg",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Hong Kong.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Hong Kong (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-unemployment-hkg",
   "category": "Work",
-  "claim": "Nobody in Hong Kong can find a job.",
   "question": "Out of 100 people in Hong Kong’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-urban-hkg",
   "category": "Cities",
-  "claim": "Most people in Hong Kong still live in villages.",
   "question": "Out of 100 people in Hong Kong, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -264,7 +256,6 @@
  {
   "id": "wb-women-work-hkg",
   "category": "Work",
-  "claim": "Women in Hong Kong don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Hong Kong, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

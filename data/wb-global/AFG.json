@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-afg",
   "category": "Fertility",
-  "claim": "Nobody in Afghanistan is having kids anymore.",
   "question": "How many children would the average woman in Afghanistan have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-afg",
   "category": "Safety",
-  "claim": "Afghanistan is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Afghanistan (2021)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-internet-afg",
   "category": "Technology",
-  "claim": "Everyone in Afghanistan is online now.",
   "question": "Out of 100 people in Afghanistan, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -101,7 +98,6 @@
  {
   "id": "wb-life-expectancy-afg",
   "category": "Health",
-  "claim": "People in Afghanistan don’t live long.",
   "question": "How many years can a baby born in Afghanistan in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -134,7 +130,6 @@
  {
   "id": "wb-migrants-afg",
   "category": "Migration",
-  "claim": "Afghanistan is full of people born somewhere else now.",
   "question": "What share of people living in Afghanistan were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-teen-births-afg",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Afghanistan.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Afghanistan (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-unemployment-afg",
   "category": "Work",
-  "claim": "Nobody in Afghanistan can find a job.",
   "question": "Out of 100 people in Afghanistan’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-urban-afg",
   "category": "Cities",
-  "claim": "Most people in Afghanistan still live in villages.",
   "question": "Out of 100 people in Afghanistan, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -265,7 +257,6 @@
  {
   "id": "wb-women-parliament-afg",
   "category": "Politics",
-  "claim": "Afghanistan’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Afghanistan’s national parliament (single or lower chamber), how many are held by women (2021)?",
   "unit": "%",
   "min": 0,
@@ -298,7 +289,6 @@
  {
   "id": "wb-women-work-afg",
   "category": "Work",
-  "claim": "Women in Afghanistan don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Afghanistan, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

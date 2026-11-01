@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-cpv",
   "category": "Fertility",
-  "claim": "Nobody in Cabo Verde is having kids anymore.",
   "question": "How many children would the average woman in Cabo Verde have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-cpv",
   "category": "Safety",
-  "claim": "Cabo Verde is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Cabo Verde (2020)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-inequality-cpv",
   "category": "Wealth",
-  "claim": "Cabo Verde is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Cabo Verde’s Gini index (2015)?",
   "unit": "Gini index",
   "min": 15,
@@ -100,7 +97,6 @@
  {
   "id": "wb-internet-cpv",
   "category": "Technology",
-  "claim": "Everyone in Cabo Verde is online now.",
   "question": "Out of 100 people in Cabo Verde, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-life-expectancy-cpv",
   "category": "Health",
-  "claim": "People in Cabo Verde don’t live long.",
   "question": "How many years can a baby born in Cabo Verde in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -166,7 +161,6 @@
  {
   "id": "wb-migrants-cpv",
   "category": "Migration",
-  "claim": "Cabo Verde is full of people born somewhere else now.",
   "question": "What share of people living in Cabo Verde were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -198,7 +192,6 @@
  {
   "id": "wb-poverty-cpv",
   "category": "Wealth",
-  "claim": "Almost everyone in Cabo Verde lives in extreme poverty.",
   "question": "Out of 100 people in Cabo Verde, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2015)?",
   "unit": "%",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-teen-births-cpv",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Cabo Verde.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Cabo Verde (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-unemployment-cpv",
   "category": "Work",
-  "claim": "Nobody in Cabo Verde can find a job.",
   "question": "Out of 100 people in Cabo Verde’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-urban-cpv",
   "category": "Cities",
-  "claim": "Most people in Cabo Verde still live in villages.",
   "question": "Out of 100 people in Cabo Verde, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -329,7 +319,6 @@
  {
   "id": "wb-women-parliament-cpv",
   "category": "Politics",
-  "claim": "Cabo Verde’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Cabo Verde’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -362,7 +351,6 @@
  {
   "id": "wb-women-work-cpv",
   "category": "Work",
-  "claim": "Women in Cabo Verde don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Cabo Verde, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

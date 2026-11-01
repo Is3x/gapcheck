@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-sxm",
   "category": "Fertility",
-  "claim": "Nobody in Sint Maarten is having kids anymore.",
   "question": "How many children would the average woman in Sint Maarten have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-life-expectancy-sxm",
   "category": "Health",
-  "claim": "People in Sint Maarten don’t live long.",
   "question": "How many years can a baby born in Sint Maarten in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -68,7 +66,6 @@
  {
   "id": "wb-migrants-sxm",
   "category": "Migration",
-  "claim": "Sint Maarten is full of people born somewhere else now.",
   "question": "What share of people living in Sint Maarten were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-teen-births-sxm",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Sint Maarten.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Sint Maarten (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-urban-sxm",
   "category": "Cities",
-  "claim": "Most people in Sint Maarten still live in villages.",
   "question": "Out of 100 people in Sint Maarten, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

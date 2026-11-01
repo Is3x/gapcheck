@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-sgp",
   "category": "Fertility",
-  "claim": "Nobody in Singapore is having kids anymore.",
   "question": "How many children would the average woman in Singapore have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-sgp",
   "category": "Safety",
-  "claim": "Singapore is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Singapore (2023)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-internet-sgp",
   "category": "Technology",
-  "claim": "Everyone in Singapore is online now.",
   "question": "Out of 100 people in Singapore, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -101,7 +98,6 @@
  {
   "id": "wb-life-expectancy-sgp",
   "category": "Health",
-  "claim": "People in Singapore don’t live long.",
   "question": "How many years can a baby born in Singapore in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -134,7 +130,6 @@
  {
   "id": "wb-migrants-sgp",
   "category": "Migration",
-  "claim": "Singapore is full of people born somewhere else now.",
   "question": "What share of people living in Singapore were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-teen-births-sgp",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Singapore.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Singapore (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-unemployment-sgp",
   "category": "Work",
-  "claim": "Nobody in Singapore can find a job.",
   "question": "Out of 100 people in Singapore’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-urban-sgp",
   "category": "Cities",
-  "claim": "Most people in Singapore still live in villages.",
   "question": "Out of 100 people in Singapore, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -264,7 +256,6 @@
  {
   "id": "wb-women-parliament-sgp",
   "category": "Politics",
-  "claim": "Singapore’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Singapore’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -297,7 +288,6 @@
  {
   "id": "wb-women-work-sgp",
   "category": "Work",
-  "claim": "Women in Singapore don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Singapore, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

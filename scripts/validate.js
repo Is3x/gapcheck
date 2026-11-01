@@ -7,9 +7,9 @@ var fs = require('fs');
 var path = require('path');
 
 var ROOT = path.join(__dirname, '..');
-var REQUIRED_STRINGS = ['id', 'category', 'claim', 'question', 'unit', 'why', 'sourceName', 'sourceUrl', 'surveyYear', 'population', 'dataKind'];
+var REQUIRED_STRINGS = ['id', 'category', 'question', 'unit', 'why', 'sourceName', 'sourceUrl', 'surveyYear', 'population', 'dataKind'];
 var REQUIRED_NUMBERS = ['min', 'max', 'step', 'actual'];
-var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['crowd', 'crowdNote', 'extraSources', 'provenance', 'actualExact']);
+var KNOWN = REQUIRED_STRINGS.concat(REQUIRED_NUMBERS, ['claim', 'crowd', 'crowdNote', 'extraSources', 'provenance', 'actualExact']);
 var DATA_KINDS = ['survey', 'estimate', 'record'];
 var TEXT_FIELDS = ['category', 'claim', 'question', 'unit', 'why', 'sourceName', 'population', 'crowdNote'];
 var THIS_YEAR = new Date().getFullYear();
@@ -80,7 +80,11 @@ function checkQuestion(q, where, at, generated){
     else seen[q.id] = at;
   }
 
-  // Claims are the fictional "The Feed" voice: no figures, so no number can appear without a source.
+  // A claim is a take people actually make, posted by the fictional "The Feed". A person writes it for a
+  // hand-picked question; a script can't know anyone says it, so generated questions (with provenance) carry none.
+  if (q.provenance === undefined && (typeof q.claim !== 'string' || q.claim.trim() === '')) fail(where, 'hand-written questions need a claim: the take people actually make');
+  if (q.provenance !== undefined && q.claim !== undefined) fail(where, 'generated questions must not carry a claim: a template can’t know anyone makes that take');
+  // Claims carry no figures, so no number can appear without a source.
   if (typeof q.claim === 'string' && /\d/.test(q.claim)) fail(where, 'claim must not contain digits; figures belong in sourced fields');
   if (typeof q.dataKind === 'string' && DATA_KINDS.indexOf(q.dataKind) === -1) fail(where, 'dataKind must be one of ' + DATA_KINDS.join(', '));
   if (q.provenance !== undefined && (q.provenance === null || typeof q.provenance !== 'object' || Array.isArray(q.provenance))) fail(where, 'provenance must be an object');

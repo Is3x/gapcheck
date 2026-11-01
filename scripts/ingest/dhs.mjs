@@ -106,14 +106,12 @@ async function main() {
         if (t.note) why.push(t.note);
         why.push('DHS definition: “' + t.definition.replace(/\.$/, '') + '.”');
 
-        let claim, q;
+        let q;
         try {
           const apiUrl = API + 'data?' + new URLSearchParams({ indicatorIds: t.indicatorId, surveyIds: row.SurveyId, breakdown: isNat ? 'national' : 'subnational', f: 'json' });
-          claim = fill(t.claim, { ...vars, place: region && /\d/.test(region) ? country : place });
           q = {
             id: ['dhs', slug(t.key), row.SurveyId.toLowerCase(), isNat ? 'national' : slug(region) + '-' + row.CharacteristicId].join('-'),
             category: t.category,
-            claim,
             question: fill(question, vars),
             unit: t.unit,
             min: t.min,
@@ -130,7 +128,6 @@ async function main() {
             provenance: { source: 'DHS Program Indicator Data API', indicatorId: t.indicatorId, template: t.key, surveyId: row.SurveyId, dataId: row.DataId, characteristicId: row.CharacteristicId, country, region, fetched: today },
           };
         } catch (e) { problem(t.key + ' ' + row.SurveyId + ': ' + e.message); continue; }
-        if (/\d/.test(claim)) { problem(q.id + ': claim contains a digit: ' + claim); continue; }
         questions.push(q);
       }
     }

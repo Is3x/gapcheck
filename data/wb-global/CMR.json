@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-cmr",
   "category": "Fertility",
-  "claim": "Nobody in Cameroon is having kids anymore.",
   "question": "How many children would the average woman in Cameroon have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-cmr",
   "category": "Safety",
-  "claim": "Cameroon is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Cameroon (2022)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-inequality-cmr",
   "category": "Wealth",
-  "claim": "Cameroon is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Cameroon’s Gini index (2021)?",
   "unit": "Gini index",
   "min": 15,
@@ -100,7 +97,6 @@
  {
   "id": "wb-internet-cmr",
   "category": "Technology",
-  "claim": "Everyone in Cameroon is online now.",
   "question": "Out of 100 people in Cameroon, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-life-expectancy-cmr",
   "category": "Health",
-  "claim": "People in Cameroon don’t live long.",
   "question": "How many years can a baby born in Cameroon in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -166,7 +161,6 @@
  {
   "id": "wb-migrants-cmr",
   "category": "Migration",
-  "claim": "Cameroon is full of people born somewhere else now.",
   "question": "What share of people living in Cameroon were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -198,7 +192,6 @@
  {
   "id": "wb-poverty-cmr",
   "category": "Wealth",
-  "claim": "Almost everyone in Cameroon lives in extreme poverty.",
   "question": "Out of 100 people in Cameroon, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
   "unit": "%",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-teen-births-cmr",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Cameroon.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Cameroon (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-unemployment-cmr",
   "category": "Work",
-  "claim": "Nobody in Cameroon can find a job.",
   "question": "Out of 100 people in Cameroon’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-urban-cmr",
   "category": "Cities",
-  "claim": "Most people in Cameroon still live in villages.",
   "question": "Out of 100 people in Cameroon, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -329,7 +319,6 @@
  {
   "id": "wb-women-parliament-cmr",
   "category": "Politics",
-  "claim": "Cameroon’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Cameroon’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -362,7 +351,6 @@
  {
   "id": "wb-women-work-cmr",
   "category": "Work",
-  "claim": "Women in Cameroon don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Cameroon, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

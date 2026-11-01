@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-png",
   "category": "Fertility",
-  "claim": "Nobody in Papua New Guinea is having kids anymore.",
   "question": "How many children would the average woman in Papua New Guinea have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-internet-png",
   "category": "Technology",
-  "claim": "Everyone in Papua New Guinea is online now.",
   "question": "Out of 100 people in Papua New Guinea, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-png",
   "category": "Health",
-  "claim": "People in Papua New Guinea don’t live long.",
   "question": "How many years can a baby born in Papua New Guinea in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-png",
   "category": "Migration",
-  "claim": "Papua New Guinea is full of people born somewhere else now.",
   "question": "What share of people living in Papua New Guinea were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-png",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Papua New Guinea.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Papua New Guinea (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-unemployment-png",
   "category": "Work",
-  "claim": "Nobody in Papua New Guinea can find a job.",
   "question": "Out of 100 people in Papua New Guinea’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-urban-png",
   "category": "Cities",
-  "claim": "Most people in Papua New Guinea still live in villages.",
   "question": "Out of 100 people in Papua New Guinea, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-women-parliament-png",
   "category": "Politics",
-  "claim": "Papua New Guinea’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Papua New Guinea’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -265,7 +257,6 @@
  {
   "id": "wb-women-work-png",
   "category": "Work",
-  "claim": "Women in Papua New Guinea don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Papua New Guinea, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

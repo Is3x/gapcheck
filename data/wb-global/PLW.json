@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-plw",
   "category": "Fertility",
-  "claim": "Nobody in Palau is having kids anymore.",
   "question": "How many children would the average woman in Palau have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-plw",
   "category": "Safety",
-  "claim": "Palau is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Palau (2018)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-internet-plw",
   "category": "Technology",
-  "claim": "Everyone in Palau is online now.",
   "question": "Out of 100 people in Palau, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -101,7 +98,6 @@
  {
   "id": "wb-life-expectancy-plw",
   "category": "Health",
-  "claim": "People in Palau don’t live long.",
   "question": "How many years can a baby born in Palau in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -134,7 +130,6 @@
  {
   "id": "wb-migrants-plw",
   "category": "Migration",
-  "claim": "Palau is full of people born somewhere else now.",
   "question": "What share of people living in Palau were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-teen-births-plw",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Palau.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Palau (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -199,7 +193,6 @@
  {
   "id": "wb-urban-plw",
   "category": "Cities",
-  "claim": "Most people in Palau still live in villages.",
   "question": "Out of 100 people in Palau, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -232,7 +225,6 @@
  {
   "id": "wb-women-parliament-plw",
   "category": "Politics",
-  "claim": "Palau’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Palau’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,

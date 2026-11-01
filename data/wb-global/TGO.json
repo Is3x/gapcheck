@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-tgo",
   "category": "Fertility",
-  "claim": "Nobody in Togo is having kids anymore.",
   "question": "How many children would the average woman in Togo have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-inequality-tgo",
   "category": "Wealth",
-  "claim": "Togo is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Togo’s Gini index (2021)?",
   "unit": "Gini index",
   "min": 15,
@@ -67,7 +65,6 @@
  {
   "id": "wb-internet-tgo",
   "category": "Technology",
-  "claim": "Everyone in Togo is online now.",
   "question": "Out of 100 people in Togo, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-life-expectancy-tgo",
   "category": "Health",
-  "claim": "People in Togo don’t live long.",
   "question": "How many years can a baby born in Togo in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -133,7 +129,6 @@
  {
   "id": "wb-migrants-tgo",
   "category": "Migration",
-  "claim": "Togo is full of people born somewhere else now.",
   "question": "What share of people living in Togo were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -165,7 +160,6 @@
  {
   "id": "wb-poverty-tgo",
   "category": "Wealth",
-  "claim": "Almost everyone in Togo lives in extreme poverty.",
   "question": "Out of 100 people in Togo, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
   "unit": "%",
   "min": 0,
@@ -197,7 +191,6 @@
  {
   "id": "wb-teen-births-tgo",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Togo.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Togo (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-unemployment-tgo",
   "category": "Work",
-  "claim": "Nobody in Togo can find a job.",
   "question": "Out of 100 people in Togo’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-urban-tgo",
   "category": "Cities",
-  "claim": "Most people in Togo still live in villages.",
   "question": "Out of 100 people in Togo, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-women-parliament-tgo",
   "category": "Politics",
-  "claim": "Togo’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Togo’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -329,7 +319,6 @@
  {
   "id": "wb-women-work-tgo",
   "category": "Work",
-  "claim": "Women in Togo don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Togo, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

@@ -2,7 +2,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-alibori-387009",
   "category": "Marriage",
-  "claim": "Girls in Alibori, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Alibori, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -36,7 +35,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-atacora-387002",
   "category": "Marriage",
-  "claim": "Girls in Atacora, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Atacora, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -70,7 +68,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-atlantique-387005",
   "category": "Marriage",
-  "claim": "Girls in Atlantique, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Atlantique, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -104,7 +101,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-borgou-387008",
   "category": "Marriage",
-  "claim": "Girls in Borgou, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Borgou, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -138,7 +134,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-collines-387018",
   "category": "Marriage",
-  "claim": "Girls in Collines, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Collines, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -172,7 +167,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-couffo-387012",
   "category": "Marriage",
-  "claim": "Girls in Couffo, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Couffo, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -206,7 +200,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-donga-387003",
   "category": "Marriage",
-  "claim": "Girls in Donga, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Donga, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -240,7 +233,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-littoral-cotonou-387006",
   "category": "Marriage",
-  "claim": "Girls in Littoral (Cotonou), Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Littoral (Cotonou), Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -274,7 +266,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-mono-387011",
   "category": "Marriage",
-  "claim": "Girls in Mono, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Mono, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -308,7 +299,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-national",
   "category": "Marriage",
-  "claim": "Girls in Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -342,7 +332,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-oueme-387014",
   "category": "Marriage",
-  "claim": "Girls in Ouémé, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Ouémé, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -376,7 +365,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-plateau-387015",
   "category": "Marriage",
-  "claim": "Girls in Plateau, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Plateau, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -410,7 +398,6 @@
  {
   "id": "dhs-child-marriage-bj2017dhs-zou-387017",
   "category": "Marriage",
-  "claim": "Girls in Zou, Benin are still married off as children.",
   "question": "Out of 100 women aged 20–24 in Zou, Benin, how many were first married by age 18 (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -444,7 +431,6 @@
  {
   "id": "dhs-ideal-men-bj2017dhs-national",
   "category": "Children",
-  "claim": "Men in Benin all want huge families.",
   "question": "Asked their ideal number of children, what’s the average answer from men in Benin (2017-18 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -478,7 +464,6 @@
  {
   "id": "dhs-ideal-women-bj2017dhs-national",
   "category": "Children",
-  "claim": "Women in Benin don’t want big families anymore.",
   "question": "Asked their ideal number of children, what’s the average answer from women in Benin (2017-18 DHS)?",
   "unit": "children (ideal)",
   "min": 0,
@@ -512,7 +497,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-alibori-387009",
   "category": "Education",
-  "claim": "Nearly every man in Alibori, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Alibori, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -546,7 +530,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-atacora-387002",
   "category": "Education",
-  "claim": "Nearly every man in Atacora, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Atacora, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -580,7 +563,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-atlantique-387005",
   "category": "Education",
-  "claim": "Nearly every man in Atlantique, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Atlantique, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -614,7 +596,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-borgou-387008",
   "category": "Education",
-  "claim": "Nearly every man in Borgou, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Borgou, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -648,7 +629,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-collines-387018",
   "category": "Education",
-  "claim": "Nearly every man in Collines, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Collines, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -682,7 +662,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-couffo-387012",
   "category": "Education",
-  "claim": "Nearly every man in Couffo, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Couffo, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -716,7 +695,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-donga-387003",
   "category": "Education",
-  "claim": "Nearly every man in Donga, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Donga, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -750,7 +728,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-littoral-cotonou-387006",
   "category": "Education",
-  "claim": "Nearly every man in Littoral (Cotonou), Benin can read.",
   "question": "Out of 100 men aged 15–49 in Littoral (Cotonou), Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -784,7 +761,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-mono-387011",
   "category": "Education",
-  "claim": "Nearly every man in Mono, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Mono, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -818,7 +794,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-national",
   "category": "Education",
-  "claim": "Nearly every man in Benin can read.",
   "question": "Out of 100 men aged 15–49 in Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -852,7 +827,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-oueme-387014",
   "category": "Education",
-  "claim": "Nearly every man in Ouémé, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Ouémé, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -886,7 +860,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-plateau-387015",
   "category": "Education",
-  "claim": "Nearly every man in Plateau, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Plateau, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -920,7 +893,6 @@
  {
   "id": "dhs-literacy-men-bj2017dhs-zou-387017",
   "category": "Education",
-  "claim": "Nearly every man in Zou, Benin can read.",
   "question": "Out of 100 men aged 15–49 in Zou, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -954,7 +926,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-alibori-387009",
   "category": "Education",
-  "claim": "Most women in Alibori, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Alibori, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -988,7 +959,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-atacora-387002",
   "category": "Education",
-  "claim": "Most women in Atacora, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Atacora, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1022,7 +992,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-atlantique-387005",
   "category": "Education",
-  "claim": "Most women in Atlantique, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Atlantique, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1056,7 +1025,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-borgou-387008",
   "category": "Education",
-  "claim": "Most women in Borgou, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Borgou, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1090,7 +1058,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-collines-387018",
   "category": "Education",
-  "claim": "Most women in Collines, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Collines, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1124,7 +1091,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-couffo-387012",
   "category": "Education",
-  "claim": "Most women in Couffo, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Couffo, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1158,7 +1124,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-donga-387003",
   "category": "Education",
-  "claim": "Most women in Donga, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Donga, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1192,7 +1157,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-littoral-cotonou-387006",
   "category": "Education",
-  "claim": "Most women in Littoral (Cotonou), Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Littoral (Cotonou), Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1226,7 +1190,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-mono-387011",
   "category": "Education",
-  "claim": "Most women in Mono, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Mono, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1260,7 +1223,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-national",
   "category": "Education",
-  "claim": "Most women in Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1294,7 +1256,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-oueme-387014",
   "category": "Education",
-  "claim": "Most women in Ouémé, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Ouémé, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1328,7 +1289,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-plateau-387015",
   "category": "Education",
-  "claim": "Most women in Plateau, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Plateau, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1362,7 +1322,6 @@
  {
   "id": "dhs-literacy-women-bj2017dhs-zou-387017",
   "category": "Education",
-  "claim": "Most women in Zou, Benin can’t read.",
   "question": "Out of 100 women aged 15–49 in Zou, Benin, how many are literate (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1396,7 +1355,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-alibori-387009",
   "category": "Marriage",
-  "claim": "Women in Alibori, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Alibori, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1430,7 +1388,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-atacora-387002",
   "category": "Marriage",
-  "claim": "Women in Atacora, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Atacora, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1464,7 +1421,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-atlantique-387005",
   "category": "Marriage",
-  "claim": "Women in Atlantique, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Atlantique, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1498,7 +1454,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-borgou-387008",
   "category": "Marriage",
-  "claim": "Women in Borgou, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Borgou, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1532,7 +1487,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-collines-387018",
   "category": "Marriage",
-  "claim": "Women in Collines, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Collines, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1566,7 +1520,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-couffo-387012",
   "category": "Marriage",
-  "claim": "Women in Couffo, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Couffo, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1600,7 +1553,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-donga-387003",
   "category": "Marriage",
-  "claim": "Women in Donga, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Donga, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1634,7 +1586,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-littoral-cotonou-387006",
   "category": "Marriage",
-  "claim": "Women in Littoral (Cotonou), Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Littoral (Cotonou), Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1668,7 +1619,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-mono-387011",
   "category": "Marriage",
-  "claim": "Women in Mono, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Mono, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1702,7 +1652,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-national",
   "category": "Marriage",
-  "claim": "Women in Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1736,7 +1685,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-oueme-387014",
   "category": "Marriage",
-  "claim": "Women in Ouémé, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Ouémé, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1770,7 +1718,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-plateau-387015",
   "category": "Marriage",
-  "claim": "Women in Plateau, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Plateau, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1804,7 +1751,6 @@
  {
   "id": "dhs-marriage-age-bj2017dhs-zou-387017",
   "category": "Marriage",
-  "claim": "Women in Zou, Benin marry really young.",
   "question": "What’s the median age at first marriage or union for women aged 25–49 in Zou, Benin (2017-18 DHS)?",
   "unit": "years",
   "min": 10,
@@ -1838,7 +1784,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-alibori-387009",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Alibori, Benin uses contraception.",
   "question": "Out of 100 currently married women in Alibori, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1872,7 +1817,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-atacora-387002",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Atacora, Benin uses contraception.",
   "question": "Out of 100 currently married women in Atacora, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1906,7 +1850,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-atlantique-387005",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Atlantique, Benin uses contraception.",
   "question": "Out of 100 currently married women in Atlantique, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1940,7 +1883,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-borgou-387008",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Borgou, Benin uses contraception.",
   "question": "Out of 100 currently married women in Borgou, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -1974,7 +1916,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-collines-387018",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Collines, Benin uses contraception.",
   "question": "Out of 100 currently married women in Collines, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2008,7 +1949,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-couffo-387012",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Couffo, Benin uses contraception.",
   "question": "Out of 100 currently married women in Couffo, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2042,7 +1982,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-donga-387003",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Donga, Benin uses contraception.",
   "question": "Out of 100 currently married women in Donga, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2076,7 +2015,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-littoral-cotonou-387006",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Littoral (Cotonou), Benin uses contraception.",
   "question": "Out of 100 currently married women in Littoral (Cotonou), Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2110,7 +2048,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-mono-387011",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Mono, Benin uses contraception.",
   "question": "Out of 100 currently married women in Mono, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2144,7 +2081,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-national",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Benin uses contraception.",
   "question": "Out of 100 currently married women in Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2178,7 +2114,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-oueme-387014",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Ouémé, Benin uses contraception.",
   "question": "Out of 100 currently married women in Ouémé, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2212,7 +2147,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-plateau-387015",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Plateau, Benin uses contraception.",
   "question": "Out of 100 currently married women in Plateau, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2246,7 +2180,6 @@
  {
   "id": "dhs-modern-contraception-bj2017dhs-zou-387017",
   "category": "Family planning",
-  "claim": "Hardly any married woman in Zou, Benin uses contraception.",
   "question": "Out of 100 currently married women in Zou, Benin, how many currently use a modern method of contraception (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2280,7 +2213,6 @@
  {
   "id": "dhs-never-married-bj2017dhs-national",
   "category": "Marriage",
-  "claim": "Hardly any woman in Benin stays unmarried.",
   "question": "Out of 100 women aged 15–49 in Benin, how many have never married (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2314,7 +2246,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-alibori-387009",
   "category": "Children",
-  "claim": "Married men in Alibori, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Alibori, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2348,7 +2279,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-atacora-387002",
   "category": "Children",
-  "claim": "Married men in Atacora, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Atacora, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2382,7 +2312,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-atlantique-387005",
   "category": "Children",
-  "claim": "Married men in Atlantique, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Atlantique, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2416,7 +2345,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-borgou-387008",
   "category": "Children",
-  "claim": "Married men in Borgou, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Borgou, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2450,7 +2378,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-collines-387018",
   "category": "Children",
-  "claim": "Married men in Collines, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Collines, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2484,7 +2411,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-couffo-387012",
   "category": "Children",
-  "claim": "Married men in Couffo, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Couffo, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2518,7 +2444,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-donga-387003",
   "category": "Children",
-  "claim": "Married men in Donga, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Donga, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2552,7 +2477,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-littoral-cotonou-387006",
   "category": "Children",
-  "claim": "Married men in Littoral (Cotonou), Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Littoral (Cotonou), Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2586,7 +2510,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-mono-387011",
   "category": "Children",
-  "claim": "Married men in Mono, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Mono, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2620,7 +2543,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-national",
   "category": "Children",
-  "claim": "Married men in Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2654,7 +2576,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-oueme-387014",
   "category": "Children",
-  "claim": "Married men in Ouémé, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Ouémé, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2688,7 +2609,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-plateau-387015",
   "category": "Children",
-  "claim": "Married men in Plateau, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Plateau, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2722,7 +2642,6 @@
  {
   "id": "dhs-nomore-men-bj2017dhs-zou-387017",
   "category": "Children",
-  "claim": "Married men in Zou, Benin never want to stop having kids.",
   "question": "Out of 100 currently married men in Zou, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2756,7 +2675,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-alibori-387009",
   "category": "Children",
-  "claim": "Married women in Alibori, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Alibori, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2790,7 +2708,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-atacora-387002",
   "category": "Children",
-  "claim": "Married women in Atacora, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Atacora, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2824,7 +2741,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-atlantique-387005",
   "category": "Children",
-  "claim": "Married women in Atlantique, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Atlantique, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2858,7 +2774,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-borgou-387008",
   "category": "Children",
-  "claim": "Married women in Borgou, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Borgou, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2892,7 +2807,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-collines-387018",
   "category": "Children",
-  "claim": "Married women in Collines, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Collines, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2926,7 +2840,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-couffo-387012",
   "category": "Children",
-  "claim": "Married women in Couffo, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Couffo, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2960,7 +2873,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-donga-387003",
   "category": "Children",
-  "claim": "Married women in Donga, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Donga, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -2994,7 +2906,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-littoral-cotonou-387006",
   "category": "Children",
-  "claim": "Married women in Littoral (Cotonou), Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Littoral (Cotonou), Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3028,7 +2939,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-mono-387011",
   "category": "Children",
-  "claim": "Married women in Mono, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Mono, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3062,7 +2972,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-national",
   "category": "Children",
-  "claim": "Married women in Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3096,7 +3005,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-oueme-387014",
   "category": "Children",
-  "claim": "Married women in Ouémé, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Ouémé, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3130,7 +3038,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-plateau-387015",
   "category": "Children",
-  "claim": "Married women in Plateau, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Plateau, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3164,7 +3071,6 @@
  {
   "id": "dhs-nomore-women-bj2017dhs-zou-387017",
   "category": "Children",
-  "claim": "Married women in Zou, Benin just keep wanting more kids.",
   "question": "Out of 100 currently married women in Zou, Benin, how many want no more children or are sterilised (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3198,7 +3104,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-alibori-387009",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Alibori, Benin.",
   "question": "Out of 100 currently married women in Alibori, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3232,7 +3137,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-atacora-387002",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Atacora, Benin.",
   "question": "Out of 100 currently married women in Atacora, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3266,7 +3170,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-atlantique-387005",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Atlantique, Benin.",
   "question": "Out of 100 currently married women in Atlantique, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3300,7 +3203,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-borgou-387008",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Borgou, Benin.",
   "question": "Out of 100 currently married women in Borgou, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3334,7 +3236,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-collines-387018",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Collines, Benin.",
   "question": "Out of 100 currently married women in Collines, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3368,7 +3269,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-couffo-387012",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Couffo, Benin.",
   "question": "Out of 100 currently married women in Couffo, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3402,7 +3302,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-donga-387003",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Donga, Benin.",
   "question": "Out of 100 currently married women in Donga, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3436,7 +3335,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-littoral-cotonou-387006",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Littoral (Cotonou), Benin.",
   "question": "Out of 100 currently married women in Littoral (Cotonou), Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3470,7 +3368,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-mono-387011",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Mono, Benin.",
   "question": "Out of 100 currently married women in Mono, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3504,7 +3401,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-national",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Benin.",
   "question": "Out of 100 currently married women in Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3538,7 +3434,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-oueme-387014",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Ouémé, Benin.",
   "question": "Out of 100 currently married women in Ouémé, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3572,7 +3467,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-plateau-387015",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Plateau, Benin.",
   "question": "Out of 100 currently married women in Plateau, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3606,7 +3500,6 @@
  {
   "id": "dhs-polygyny-bj2017dhs-zou-387017",
   "category": "Marriage",
-  "claim": "Polygamy is still everywhere in Zou, Benin.",
   "question": "Out of 100 currently married women in Zou, Benin, how many have one or more co-wives (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3640,7 +3533,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-alibori-387009",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Alibori, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Alibori, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3674,7 +3566,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-atacora-387002",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Atacora, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Atacora, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3708,7 +3599,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-atlantique-387005",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Atlantique, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Atlantique, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3742,7 +3632,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-borgou-387008",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Borgou, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Borgou, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3776,7 +3665,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-collines-387018",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Collines, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Collines, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3810,7 +3698,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-couffo-387012",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Couffo, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Couffo, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3844,7 +3731,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-donga-387003",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Donga, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Donga, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3878,7 +3764,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-littoral-cotonou-387006",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Littoral (Cotonou), Benin.",
   "question": "Out of 100 teenage girls (15–19) in Littoral (Cotonou), Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3912,7 +3797,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-mono-387011",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Mono, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Mono, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3946,7 +3830,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-national",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Benin.",
   "question": "Out of 100 teenage girls (15–19) in Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -3980,7 +3863,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-oueme-387014",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Ouémé, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Ouémé, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4014,7 +3896,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-plateau-387015",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Plateau, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Plateau, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4048,7 +3929,6 @@
  {
   "id": "dhs-teen-births-bj2017dhs-zou-387017",
   "category": "Fertility",
-  "claim": "Teen motherhood is everywhere in Zou, Benin.",
   "question": "Out of 100 teenage girls (15–19) in Zou, Benin, how many have already begun childbearing (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -4082,7 +3962,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-alibori-387009",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Alibori, Benin.",
   "question": "How many children would the average woman in Alibori, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4116,7 +3995,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-atacora-387002",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Atacora, Benin.",
   "question": "How many children would the average woman in Atacora, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4150,7 +4028,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-atlantique-387005",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Atlantique, Benin.",
   "question": "How many children would the average woman in Atlantique, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4184,7 +4061,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-borgou-387008",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Borgou, Benin.",
   "question": "How many children would the average woman in Borgou, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4218,7 +4094,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-collines-387018",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Collines, Benin.",
   "question": "How many children would the average woman in Collines, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4252,7 +4127,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-couffo-387012",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Couffo, Benin.",
   "question": "How many children would the average woman in Couffo, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4286,7 +4160,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-donga-387003",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Donga, Benin.",
   "question": "How many children would the average woman in Donga, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4320,7 +4193,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-littoral-cotonou-387006",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Littoral (Cotonou), Benin.",
   "question": "How many children would the average woman in Littoral (Cotonou), Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4354,7 +4226,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-mono-387011",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Mono, Benin.",
   "question": "How many children would the average woman in Mono, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4388,7 +4259,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-national",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Benin.",
   "question": "How many children would the average woman in Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4422,7 +4292,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-oueme-387014",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Ouémé, Benin.",
   "question": "How many children would the average woman in Ouémé, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4456,7 +4325,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-plateau-387015",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Plateau, Benin.",
   "question": "How many children would the average woman in Plateau, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4490,7 +4358,6 @@
  {
   "id": "dhs-tfr-bj2017dhs-zou-387017",
   "category": "Fertility",
-  "claim": "Big families are still the norm in Zou, Benin.",
   "question": "How many children would the average woman in Zou, Benin have over her lifetime at current birth rates (total fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -4524,7 +4391,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-alibori-387009",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Alibori, Benin.",
   "question": "Out of every 1,000 children born alive in Alibori, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4558,7 +4424,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-atacora-387002",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Atacora, Benin.",
   "question": "Out of every 1,000 children born alive in Atacora, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4592,7 +4457,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-atlantique-387005",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Atlantique, Benin.",
   "question": "Out of every 1,000 children born alive in Atlantique, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4626,7 +4490,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-borgou-387008",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Borgou, Benin.",
   "question": "Out of every 1,000 children born alive in Borgou, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4660,7 +4523,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-collines-387018",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Collines, Benin.",
   "question": "Out of every 1,000 children born alive in Collines, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4694,7 +4556,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-couffo-387012",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Couffo, Benin.",
   "question": "Out of every 1,000 children born alive in Couffo, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4728,7 +4589,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-donga-387003",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Donga, Benin.",
   "question": "Out of every 1,000 children born alive in Donga, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4762,7 +4622,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-littoral-cotonou-387006",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Littoral (Cotonou), Benin.",
   "question": "Out of every 1,000 children born alive in Littoral (Cotonou), Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4796,7 +4655,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-mono-387011",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Mono, Benin.",
   "question": "Out of every 1,000 children born alive in Mono, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4830,7 +4688,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-national",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Benin.",
   "question": "Out of every 1,000 children born alive in Benin, how many die before their fifth birthday (under-five mortality, five years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4864,7 +4721,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-oueme-387014",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Ouémé, Benin.",
   "question": "Out of every 1,000 children born alive in Ouémé, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4898,7 +4754,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-plateau-387015",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Plateau, Benin.",
   "question": "Out of every 1,000 children born alive in Plateau, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4932,7 +4787,6 @@
  {
   "id": "dhs-under5-mortality-bj2017dhs-zou-387017",
   "category": "Children",
-  "claim": "Child deaths are a thing of the past in Zou, Benin.",
   "question": "Out of every 1,000 children born alive in Zou, Benin, how many die before their fifth birthday (under-five mortality, ten years before the 2017-18 DHS)?",
   "unit": "deaths per 1,000 live births",
   "min": 0,
@@ -4966,7 +4820,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-alibori-387009",
   "category": "Fertility",
-  "claim": "Women in Alibori, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Alibori, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5000,7 +4853,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-atacora-387002",
   "category": "Fertility",
-  "claim": "Women in Atacora, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Atacora, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5034,7 +4886,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-atlantique-387005",
   "category": "Fertility",
-  "claim": "Women in Atlantique, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Atlantique, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5068,7 +4919,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-borgou-387008",
   "category": "Fertility",
-  "claim": "Women in Borgou, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Borgou, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5102,7 +4952,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-collines-387018",
   "category": "Fertility",
-  "claim": "Women in Collines, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Collines, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5136,7 +4985,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-couffo-387012",
   "category": "Fertility",
-  "claim": "Women in Couffo, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Couffo, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5170,7 +5018,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-donga-387003",
   "category": "Fertility",
-  "claim": "Women in Donga, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Donga, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5204,7 +5051,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-littoral-cotonou-387006",
   "category": "Fertility",
-  "claim": "Women in Littoral (Cotonou), Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Littoral (Cotonou), Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5238,7 +5084,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-mono-387011",
   "category": "Fertility",
-  "claim": "Women in Mono, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Mono, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5272,7 +5117,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-national",
   "category": "Fertility",
-  "claim": "Women in Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5306,7 +5150,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-oueme-387014",
   "category": "Fertility",
-  "claim": "Women in Ouémé, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Ouémé, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5340,7 +5183,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-plateau-387015",
   "category": "Fertility",
-  "claim": "Women in Plateau, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Plateau, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5374,7 +5216,6 @@
  {
   "id": "dhs-wfr-bj2017dhs-zou-387017",
   "category": "Fertility",
-  "claim": "Women in Zou, Benin have exactly as many kids as they want.",
   "question": "Counting only births that don’t take a woman past her own ideal family size, how many children would the average woman in Zou, Benin have (wanted fertility rate, 2017-18 DHS)?",
   "unit": "children per woman",
   "min": 0,
@@ -5408,7 +5249,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-alibori-387009",
   "category": "Gender",
-  "claim": "Most men in Alibori, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Alibori, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5442,7 +5282,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-atacora-387002",
   "category": "Gender",
-  "claim": "Most men in Atacora, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Atacora, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5476,7 +5315,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-atlantique-387005",
   "category": "Gender",
-  "claim": "Most men in Atlantique, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Atlantique, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5510,7 +5348,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-borgou-387008",
   "category": "Gender",
-  "claim": "Most men in Borgou, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Borgou, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5544,7 +5381,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-collines-387018",
   "category": "Gender",
-  "claim": "Most men in Collines, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Collines, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5578,7 +5414,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-couffo-387012",
   "category": "Gender",
-  "claim": "Most men in Couffo, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Couffo, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5612,7 +5447,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-donga-387003",
   "category": "Gender",
-  "claim": "Most men in Donga, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Donga, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5646,7 +5480,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-littoral-cotonou-387006",
   "category": "Gender",
-  "claim": "Most men in Littoral (Cotonou), Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Littoral (Cotonou), Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5680,7 +5513,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-mono-387011",
   "category": "Gender",
-  "claim": "Most men in Mono, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Mono, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5714,7 +5546,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-national",
   "category": "Gender",
-  "claim": "Most men in Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5748,7 +5579,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-oueme-387014",
   "category": "Gender",
-  "claim": "Most men in Ouémé, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Ouémé, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5782,7 +5612,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-plateau-387015",
   "category": "Gender",
-  "claim": "Most men in Plateau, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Plateau, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5816,7 +5645,6 @@
  {
   "id": "dhs-wife-beating-men-bj2017dhs-zou-387017",
   "category": "Gender",
-  "claim": "Most men in Zou, Benin think hitting a wife is fine.",
   "question": "Out of 100 men aged 15–49 in Zou, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5850,7 +5678,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-alibori-387009",
   "category": "Gender",
-  "claim": "Only men in Alibori, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Alibori, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5884,7 +5711,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-atacora-387002",
   "category": "Gender",
-  "claim": "Only men in Atacora, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Atacora, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5918,7 +5744,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-atlantique-387005",
   "category": "Gender",
-  "claim": "Only men in Atlantique, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Atlantique, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5952,7 +5777,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-borgou-387008",
   "category": "Gender",
-  "claim": "Only men in Borgou, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Borgou, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -5986,7 +5810,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-collines-387018",
   "category": "Gender",
-  "claim": "Only men in Collines, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Collines, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6020,7 +5843,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-couffo-387012",
   "category": "Gender",
-  "claim": "Only men in Couffo, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Couffo, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6054,7 +5876,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-donga-387003",
   "category": "Gender",
-  "claim": "Only men in Donga, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Donga, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6088,7 +5909,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-littoral-cotonou-387006",
   "category": "Gender",
-  "claim": "Only men in Littoral (Cotonou), Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Littoral (Cotonou), Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6122,7 +5942,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-mono-387011",
   "category": "Gender",
-  "claim": "Only men in Mono, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Mono, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6156,7 +5975,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-national",
   "category": "Gender",
-  "claim": "Only men in Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6190,7 +6008,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-oueme-387014",
   "category": "Gender",
-  "claim": "Only men in Ouémé, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Ouémé, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6224,7 +6041,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-plateau-387015",
   "category": "Gender",
-  "claim": "Only men in Plateau, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Plateau, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,
@@ -6258,7 +6074,6 @@
  {
   "id": "dhs-wife-beating-women-bj2017dhs-zou-387017",
   "category": "Gender",
-  "claim": "Only men in Zou, Benin think a husband can ever hit his wife.",
   "question": "Out of 100 women aged 15–49 in Zou, Benin, how many agree a husband is justified in hitting or beating his wife for at least one specific reason (2017-18 DHS)?",
   "unit": "%",
   "min": 0,

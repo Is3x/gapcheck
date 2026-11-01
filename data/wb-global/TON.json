@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-ton",
   "category": "Fertility",
-  "claim": "Nobody in Tonga is having kids anymore.",
   "question": "How many children would the average woman in Tonga have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -34,7 +33,6 @@
  {
   "id": "wb-homicide-ton",
   "category": "Safety",
-  "claim": "Tonga is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Tonga (2019)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -67,7 +65,6 @@
  {
   "id": "wb-inequality-ton",
   "category": "Wealth",
-  "claim": "Tonga is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Tonga’s Gini index (2021)?",
   "unit": "Gini index",
   "min": 15,
@@ -99,7 +96,6 @@
  {
   "id": "wb-internet-ton",
   "category": "Technology",
-  "claim": "Everyone in Tonga is online now.",
   "question": "Out of 100 people in Tonga, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -132,7 +128,6 @@
  {
   "id": "wb-life-expectancy-ton",
   "category": "Health",
-  "claim": "People in Tonga don’t live long.",
   "question": "How many years can a baby born in Tonga in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -165,7 +160,6 @@
  {
   "id": "wb-migrants-ton",
   "category": "Migration",
-  "claim": "Tonga is full of people born somewhere else now.",
   "question": "What share of people living in Tonga were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -197,7 +191,6 @@
  {
   "id": "wb-poverty-ton",
   "category": "Wealth",
-  "claim": "Almost everyone in Tonga lives in extreme poverty.",
   "question": "Out of 100 people in Tonga, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
   "unit": "%",
   "min": 0,
@@ -229,7 +222,6 @@
  {
   "id": "wb-teen-births-ton",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Tonga.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Tonga (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -262,7 +254,6 @@
  {
   "id": "wb-unemployment-ton",
   "category": "Work",
-  "claim": "Nobody in Tonga can find a job.",
   "question": "Out of 100 people in Tonga’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -295,7 +286,6 @@
  {
   "id": "wb-urban-ton",
   "category": "Cities",
-  "claim": "Most people in Tonga still live in villages.",
   "question": "Out of 100 people in Tonga, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -328,7 +318,6 @@
  {
   "id": "wb-women-parliament-ton",
   "category": "Politics",
-  "claim": "Tonga’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Tonga’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -361,7 +350,6 @@
  {
   "id": "wb-women-work-ton",
   "category": "Work",
-  "claim": "Women in Tonga don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Tonga, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

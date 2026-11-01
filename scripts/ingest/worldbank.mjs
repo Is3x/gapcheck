@@ -90,7 +90,6 @@ async function main() {
         q = {
           id: [t.key, iso3.toLowerCase()].join('-'),
           category: t.category,
-          claim: fill(t.claim, vars),
           question: fill(t.question, vars),
           unit: t.unit,
           min: t.min,
@@ -108,7 +107,6 @@ async function main() {
         };
         if (hasMoreDecimals(exact)) q.actualExact = exact;
       } catch (e) { problem(t.key + ' ' + iso3 + ': ' + e.message); continue; }
-      if (/\d/.test(q.claim)) { problem(q.id + ': claim contains a digit: ' + q.claim); continue; }
       questions.push(q);
       made++;
     }

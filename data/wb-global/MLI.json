@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-mli",
   "category": "Fertility",
-  "claim": "Nobody in Mali is having kids anymore.",
   "question": "How many children would the average woman in Mali have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-inequality-mli",
   "category": "Wealth",
-  "claim": "Mali is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Mali’s Gini index (2021)?",
   "unit": "Gini index",
   "min": 15,
@@ -67,7 +65,6 @@
  {
   "id": "wb-internet-mli",
   "category": "Technology",
-  "claim": "Everyone in Mali is online now.",
   "question": "Out of 100 people in Mali, how many used the internet in the last three months (2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-life-expectancy-mli",
   "category": "Health",
-  "claim": "People in Mali don’t live long.",
   "question": "How many years can a baby born in Mali in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -133,7 +129,6 @@
  {
   "id": "wb-migrants-mli",
   "category": "Migration",
-  "claim": "Mali is full of people born somewhere else now.",
   "question": "What share of people living in Mali were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -165,7 +160,6 @@
  {
   "id": "wb-poverty-mli",
   "category": "Wealth",
-  "claim": "Almost everyone in Mali lives in extreme poverty.",
   "question": "Out of 100 people in Mali, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2021)?",
   "unit": "%",
   "min": 0,
@@ -197,7 +191,6 @@
  {
   "id": "wb-teen-births-mli",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Mali.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Mali (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -230,7 +223,6 @@
  {
   "id": "wb-unemployment-mli",
   "category": "Work",
-  "claim": "Nobody in Mali can find a job.",
   "question": "Out of 100 people in Mali’s labour force, how many are unemployed and looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,
@@ -263,7 +255,6 @@
  {
   "id": "wb-urban-mli",
   "category": "Cities",
-  "claim": "Most people in Mali still live in villages.",
   "question": "Out of 100 people in Mali, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
@@ -296,7 +287,6 @@
  {
   "id": "wb-women-parliament-mli",
   "category": "Politics",
-  "claim": "Mali’s parliament is still a men’s club.",
   "question": "Out of 100 seats in Mali’s national parliament (single or lower chamber), how many are held by women (2025)?",
   "unit": "%",
   "min": 0,
@@ -329,7 +319,6 @@
  {
   "id": "wb-women-work-mli",
   "category": "Work",
-  "claim": "Women in Mali don’t work outside the home.",
   "question": "Out of 100 women aged 15 and over in Mali, how many are in the labour force, working or looking for work (2025, ILO estimate)?",
   "unit": "%",
   "min": 0,

@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-asm",
   "category": "Fertility",
-  "claim": "Nobody in American Samoa is having kids anymore.",
   "question": "How many children would the average woman in American Samoa have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-asm",
   "category": "Safety",
-  "claim": "American Samoa is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in American Samoa (2018)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-life-expectancy-asm",
   "category": "Health",
-  "claim": "People in American Samoa don’t live long.",
   "question": "How many years can a baby born in American Samoa in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -101,7 +98,6 @@
  {
   "id": "wb-migrants-asm",
   "category": "Migration",
-  "claim": "American Samoa is full of people born somewhere else now.",
   "question": "What share of people living in American Samoa were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-teen-births-asm",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in American Samoa.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in American Samoa (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -166,7 +161,6 @@
  {
   "id": "wb-urban-asm",
   "category": "Cities",
-  "claim": "Most people in American Samoa still live in villages.",
   "question": "Out of 100 people in American Samoa, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

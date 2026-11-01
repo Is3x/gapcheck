@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-mnp",
   "category": "Fertility",
-  "claim": "Nobody in Northern Mariana Islands is having kids anymore.",
   "question": "How many children would the average woman in Northern Mariana Islands have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-life-expectancy-mnp",
   "category": "Health",
-  "claim": "People in Northern Mariana Islands don’t live long.",
   "question": "How many years can a baby born in Northern Mariana Islands in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -68,7 +66,6 @@
  {
   "id": "wb-migrants-mnp",
   "category": "Migration",
-  "claim": "Northern Mariana Islands is full of people born somewhere else now.",
   "question": "What share of people living in Northern Mariana Islands were born in another country (international migrant stock, 2024)?",
   "unit": "%",
   "min": 0,
@@ -100,7 +97,6 @@
  {
   "id": "wb-teen-births-mnp",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Northern Mariana Islands.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Northern Mariana Islands (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-urban-mnp",
   "category": "Cities",
-  "claim": "Most people in Northern Mariana Islands still live in villages.",
   "question": "Out of 100 people in Northern Mariana Islands, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,

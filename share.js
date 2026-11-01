@@ -3,12 +3,12 @@
 // Everything is drawn from the card the app passes in: no external images, nothing to license.
 // Numbers only appear once their visual has finished filling, so no frame shows a figure that isn't the data.
 var GapShare = (function(){
-  var C = {bg:'#FAFAF7', fg:'#1B2823', muted:'#5C6B64', line:'#DCE1DB', truthText:'#1F6B47', gapText:'#C04A33', gapSoft:'#F6E4DF',
+  var C = {bg:'#FAFAF7', fg:'#1B2823', muted:'#5C6B64', line:'#DCE1DB', truthText:'#1F6B47', truthSoft:'#E3EFE7', gapText:'#C04A33', gapSoft:'#F6E4DF',
            you:'#C2410C', truth:'#0B8A6B', crowd:'#8A968F', empty:'#E4E9E3', axis:'#9AA39D', gapBand:'#B9B3A8'};
   var DISPLAY = "Fraunces, Georgia, serif", BODY = "'Public Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";
   var W = 1080, PAD = 72, VIDEO_H = 1920, IMAGE_H = 1350, COMPACT_H = 680, DUR = 8.5, FPS = 30;
   // Timeline (seconds): claim (already visible on frame 0, which platforms use as the thumbnail), question,
-  // your guess fills, crowd + reality fill, verdict + source.
+  // your guess fills, crowd + reality fill, verdict + source. A check without a claim leads with its question instead.
   var T = {claim:[-1, 0], question:[0.9, 1.5], you:[2.4, 3.6], crowd:[3.8, 4.2], truth:[4.2, 5.8], verdict:[6.0, 6.6], foot:[6.6, 7.2]};
 
   function fontsReady(){
@@ -58,10 +58,16 @@ var GapShare = (function(){
     L.headY = y; y += 74; L.ruleY = y; y += tall ? 72 : 44;
     if (!compact) {
       L.pillY = y; y += 64;
-      L.claim = fit(ctx, card.claim, inner, '600 {s}px ' + DISPLAY, tall ? 80 : 62, 40, tall ? 5 : 4);
-      L.claimY = y; y += L.claim.lines.length * L.claim.size * 1.14 + gap * 0.6;
-      L.question = fit(ctx, card.question, inner, '400 {s}px ' + BODY, tall ? 40 : 32, 24, tall ? 5 : 4);
-      L.questionY = y; y += L.question.lines.length * L.question.size * 1.38 + gap;
+      if (card.claim) {
+        L.claim = fit(ctx, card.claim, inner, '600 {s}px ' + DISPLAY, tall ? 80 : 62, 40, tall ? 5 : 4);
+        L.claimY = y; y += L.claim.lines.length * L.claim.size * 1.14 + gap * 0.6;
+        L.qFont = '400 {s}px ' + BODY; L.qLead = 1.38;
+        L.question = fit(ctx, card.question, inner, L.qFont, tall ? 40 : 32, 24, tall ? 5 : 4);
+      } else {
+        L.qFont = '600 {s}px ' + DISPLAY; L.qLead = 1.18;
+        L.question = fit(ctx, card.question, inner, L.qFont, tall ? 64 : 48, 30, tall ? 7 : 6);
+      }
+      L.questionY = y; y += L.question.lines.length * L.question.size * L.qLead + gap;
     }
 
     // Reserve the bottom for verdict + source, give the visual what's left.
@@ -174,19 +180,21 @@ var GapShare = (function(){
     ctx.fillStyle = C.fg; ctx.fillRect(PAD, L.ruleY, inner, 3);
 
     if (!L.compact) {
-      // The Feed's claim
+      // The Feed's claim, or for a check without one, its hashtag and place
       a = phase(t, T.claim); ctx.globalAlpha = a;
       ctx.font = '700 22px ' + BODY; spacing(ctx, '2px');
-      var pill = 'THE FEED · VIRAL TAKE · NOT A REAL ACCOUNT', pw = ctx.measureText(pill).width + 32;
-      ctx.fillStyle = C.gapSoft; roundRect(ctx, PAD, L.pillY - 30, pw, 42, 6); ctx.fill();
-      ctx.fillStyle = C.gapText; ctx.fillText(pill, PAD + 16, L.pillY); spacing(ctx, '0px');
-      ctx.fillStyle = C.fg; ctx.font = '600 ' + L.claim.size + 'px ' + DISPLAY;
-      for (i = 0; i < L.claim.lines.length; i++) ctx.fillText(L.claim.lines[i], PAD, L.claimY + L.claim.size * (0.95 + i * 1.14));
+      var pill = card.claim ? 'THE FEED · VIRAL TAKE · NOT A REAL ACCOUNT' : card.tag.toUpperCase(), pw = ctx.measureText(pill).width + 32;
+      ctx.fillStyle = card.claim ? C.gapSoft : C.truthSoft; roundRect(ctx, PAD, L.pillY - 30, pw, 42, 6); ctx.fill();
+      ctx.fillStyle = card.claim ? C.gapText : C.truthText; ctx.fillText(pill, PAD + 16, L.pillY); spacing(ctx, '0px');
+      if (L.claim) {
+        ctx.fillStyle = C.fg; ctx.font = '600 ' + L.claim.size + 'px ' + DISPLAY;
+        for (i = 0; i < L.claim.lines.length; i++) ctx.fillText(L.claim.lines[i], PAD, L.claimY + L.claim.size * (0.95 + i * 1.14));
+      }
 
-      // Gapcheck's question
-      ctx.globalAlpha = phase(t, T.question);
-      ctx.fillStyle = C.fg; ctx.font = '400 ' + L.question.size + 'px ' + BODY;
-      for (i = 0; i < L.question.lines.length; i++) ctx.fillText(L.question.lines[i], PAD, L.questionY + L.question.size * (1 + i * 1.38));
+      // Gapcheck's question (the headline, on screen from the first frame, when there's no claim)
+      ctx.globalAlpha = L.claim ? phase(t, T.question) : a;
+      ctx.fillStyle = C.fg; ctx.font = L.qFont.replace('{s}', L.question.size);
+      for (i = 0; i < L.question.lines.length; i++) ctx.fillText(L.question.lines[i], PAD, L.questionY + L.question.size * (1 + i * L.qLead));
       ctx.globalAlpha = 1;
     }
 

@@ -2,6 +2,7 @@
 var PACKS = []; // from data/packs.json; Featured has .questions, generated packs have .manifest and load country files lazily
 
 var feed = document.getElementById('feed');
+var checkEl = document.getElementById('check'); // a single check's own page (?c=<id>)
 var tabsEl = document.getElementById('tabs');
 var prog = document.getElementById('prog');
 var progFill = document.getElementById('progFill');
@@ -9,6 +10,7 @@ var tally = document.getElementById('tally');
 var foot = document.getElementById('foot');
 var items = [];   // questions shown this session, by thread number
 var answers = []; // by thread number: {guess, err}
+var answeredById = {}; // question id -> {guess, err}: a check answered anywhere shows as answered everywhere
 var seen = {};    // question ids already shown this session (across tabs)
 var checked = 0, errSum = 0;
 var tab = 'foryou', loading = false, exhausted = false;
@@ -33,6 +35,10 @@ function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/
 var KIND_LABELS = {survey: 'Survey data', estimate: 'Official estimate', record: 'Official records'};
 function kindLabel(q){ return KIND_LABELS[q.dataKind] || 'Survey data'; }
 function withUnit(v, q){ return fmt(v, q.step) + (q.unit === '%' ? '%' : ' ' + q.unit); }
+function diffText(q, a){
+  var diff = Math.abs(a.guess - q.actual);
+  return diff === 0 ? 'Exactly right.' : (q.unit === '%' ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit) + ' off.';
+}
 function scrollToEl(el){ el.scrollIntoView({behavior: reduceMotion ? 'auto' : 'smooth', block: 'start'}); }
 // Data files are cached by browsers (see _headers), so every request carries the app version from this
 // script's own ?v= tag: a deploy that changes data or the search index is picked up straight away.
@@ -201,15 +207,19 @@ function introPost(){
   });
 }
 
-// The Feed's posts lead with a picture: the claim as a bold quote card, coloured by topic.
-// Each passes 7:1 contrast with the card text (#FAFAF7). tests/release.test.mjs checks every category in the data has one.
+// Every check leads with a picture: a card coloured by topic. Each colour passes 7:1 contrast with the card text
+// (#FAFAF7); tests/release.test.mjs checks every category in the data has one.
 var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C', Gender:'#5E3A6E', 'Family planning':'#6A4A12', Education:'#22577A', Nigeria:'#1B2823',
   Migration:'#33415C', Work:'#5C3D1E', Politics:'#6B2D45', Safety:'#3A3D44', Wealth:'#28503A', Health:'#1C5560', Technology:'#363C78', Cities:'#4A4E33'};
-function claimCard(q){
-  var place = q.provenance && q.provenance.country;
-  return '<div class="claimcard" style="--cc:' + (CARD_COLOURS[q.category] || '#1B2823') + '">' +
-    '<span class="cc-mark" aria-hidden="true">“</span>' +
-    '<p class="cc-q">' + esc(q.claim) + '</p>' +
+// A hand-picked check shows the take The Feed posts, as a quote. A generated check has no take (a template can't
+// know anyone makes it), so its card asks the question. In the feed the card links to the check's own page.
+function leadCard(q, link){
+  var place = q.provenance && q.provenance.country, text = esc(q.claim || q.question);
+  // The link's text is the card's own text; CSS stretches its hit area over the whole card, under the hashtags.
+  if (link) text = '<a class="cc-link" href="' + checkUrl(q.id) + '" data-action="open" data-id="' + esc(q.id) + '">' + text + '</a>';
+  return '<div class="claimcard' + (link ? ' linked' : '') + '" style="--cc:' + (CARD_COLOURS[q.category] || '#1B2823') + '">' +
+    (q.claim ? '<span class="cc-mark" aria-hidden="true">“</span>' : '') +
+    '<p class="cc-q' + (q.claim ? '' : ' cc-ask') + '">' + text + '</p>' +
     '<div class="cc-foot"><span class="cc-tags">' + tagButton('cat:' + q.category, 'cc-tag') + (place ? tagButton('place:' + place, 'cc-tag') : '') + '</span><span>Chat, is this real?</span></div>' +
   '</div>';
 }
@@ -261,7 +271,7 @@ function toggleSave(id){
   var list = savedIds(), i = list.indexOf(id), on = i === -1;
   if (on) list.unshift(id); else list.splice(i, 1);
   try { localStorage.setItem('gapcheck-saved', JSON.stringify(list.slice(0, 1000))); } catch(e){}
-  feed.querySelectorAll('[data-action="save"]').forEach(function(b){
+  document.querySelectorAll('[data-action="save"]').forEach(function(b){
     if (b.getAttribute('data-id') !== id) return;
     b.setAttribute('aria-pressed', String(on));
     b.querySelector('span').textContent = on ? 'Saved' : 'Save';
@@ -270,19 +280,23 @@ function toggleSave(id){
   if (savedTab) savedTab.textContent = 'Saved' + (list.length ? ' · ' + list.length : '');
 }
 
-// Saved checks are looked up through the search index (which knows each question's pack and file), so a save
-// from any tab or pack resolves. Saved items ignore "already seen": seeing them again is the point.
+// Saved items ignore "already seen": seeing them again is the point. One that's no longer in the bank is skipped.
 function nextFromSaved(){
   if (!savedQueue.length) return Promise.resolve(null);
+  return findQuestion(savedQueue.shift()).then(function(q){ return q || nextFromSaved(); });
+}
+
+// Any question by id: already shown, Featured, or through the search index (which knows each one's pack and file).
+function findQuestion(id){
+  for (var i = items.length - 1; i >= 0; i--) if (items[i].id === id) return Promise.resolve(items[i]);
+  var f = featured(), hit = f && f.questions.filter(function(q){ return q.id === id; })[0];
+  if (hit) return Promise.resolve(hit);
   return GapSearch.load(versioned('data/search-index.json')).then(function(index){
-    function take(){
-      if (!savedQueue.length) return Promise.resolve(null);
-      var id = savedQueue.shift(), e = null;
-      for (var i = 0; i < index.entries.length; i++) if (index.entries[i][0] === id) { e = index.entries[i]; break; }
-      if (!e) return take(); // a saved question that no longer exists in the bank
-      return fetchQuestion({id: e[0], pack: index.packs[e[1]].id, file: e[2]}).then(function(q){ return q || take(); });
+    for (var i = 0; i < index.entries.length; i++) {
+      var e = index.entries[i];
+      if (e[0] === id) return fetchQuestion({id: id, pack: index.packs[e[1]].id, file: e[2]});
     }
-    return take();
+    return null;
   });
 }
 
@@ -300,30 +314,67 @@ function nextFromTag(){
   });
 }
 
-function threadHtml(q, n){
-  var start = q.min + Math.round((q.max - q.min) / 2 / q.step) * q.step;
-  var claim = post({who:'feed', id:'q' + n, cls:'has-reply', content: claimCard(q) + saveBar(q)});
-  var ask = post({who:'gc', id:'ask' + n, cls:'reply', meta:'replying to The Feed', content:
-    '<p class="ask">' + esc(q.question) + '</p>' +
-    '<div class="media">' +
-      '<div class="gtop' + (isWaffle(q) ? '' : ' wide') + '">' +
-        '<div class="bigval"><span id="val' + n + '">' + fmt(start, q.step) + '</span><small>' + esc(q.unit) + '</small></div>' +
-        '<div class="preview" id="prev' + n + '">' + figure(q, start, 'you', describe(q, start, 'Your guess')) + '</div>' +
-      '</div>' +
-      '<div class="small muted">Drag to your gut answer, then lock it in.</div>' +
-      '<input type="range" id="slider' + n + '" data-n="' + n + '" min="' + q.min + '" max="' + q.max + '" step="' + q.step + '" value="' + start + '" aria-label="Your guess">' +
-      '<div class="rangeends"><span>' + q.min + '</span><span>' + q.max + '</span></div>' +
-      '<button id="lock' + n + '" data-action="lock" data-n="' + n + '">Lock in my guess</button>' +
-    '</div>'
+// A thread in the feed is compact: the card, the question and a slider; once locked in, a one-line result.
+// full = the check's own page: the guess with its picture, and the whole breakdown after locking in.
+function threadHtml(q, n, full){
+  if (answeredById[q.id]) answers[n] = answeredById[q.id];
+  var done = !!answers[n], result = done ? (full ? revealHtml(q, n) : compactResultHtml(q, n)) : '';
+  if (q.claim) {
+    return post({who:'feed', id:'q' + n, cls:'has-reply', content: leadCard(q, !full) + saveBar(q)}) +
+      post({who:'gc', id:'ask' + n, cls:'reply' + (done ? ' has-reply' : ''), meta:'replying to The Feed', content:
+        '<p class="ask">' + esc(q.question) + '</p>' + guessHtml(q, n, full)}) + result;
+  }
+  return post({who:'gc', id:'q' + n, cls: done ? 'has-reply' : '', meta: esc(kindLabel(q)), content: leadCard(q, !full) + guessHtml(q, n, full) + saveBar(q)}) + result;
+}
+
+function guessHtml(q, n, full){
+  var a = answers[n], v = a ? a.guess : q.min + Math.round((q.max - q.min) / 2 / q.step) * q.step, off = a ? ' disabled' : '';
+  var slider = '<input type="range" id="slider' + n + '" data-n="' + n + '" min="' + q.min + '" max="' + q.max + '" step="' + q.step + '" value="' + v + '" aria-label="Your guess"' + off + '>' +
+    '<div class="rangeends"><span>' + q.min + '</span><span>' + q.max + '</span></div>';
+  var lockBtn = '<button id="lock' + n + '" data-action="lock" data-n="' + n + '"' + off + '>' + (a ? 'Locked in' : 'Lock in my guess') + '</button>';
+  if (!full) {
+    return '<div class="media guess">' + slider +
+      '<div class="grow"><div class="gval"><span id="val' + n + '">' + fmt(v, q.step) + '</span><small>' + esc(q.unit) + '</small></div>' + lockBtn + '</div></div>';
+  }
+  return '<div class="media">' +
+    '<div class="gtop' + (isWaffle(q) ? '' : ' wide') + '">' +
+      '<div class="bigval"><span id="val' + n + '">' + fmt(v, q.step) + '</span><small>' + esc(q.unit) + '</small></div>' +
+      '<div class="preview" id="prev' + n + '">' + figure(q, v, 'you', describe(q, v, 'Your guess')) + '</div>' +
+    '</div>' +
+    '<div class="small muted">Drag to your gut answer, then lock it in.</div>' + slider + lockBtn +
+  '</div>';
+}
+
+// The feed's result: verdict, the gap on the question's whole scale, and the source. The rest is on the check's page.
+function compactResultHtml(q, n){
+  var a = answers[n], v = verdictFor(a.err);
+  return post({who:'gc', id:'r' + n, cls:'reply', badge:'✓ Checked', meta: esc(kindLabel(q)), focusable:true, content:
+    '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + diffText(q, a) + '</em></div>' +
+    gapStrip(q, a.guess) +
+    (q.actualExact !== undefined ? '<p class="small muted">Shown to one decimal; the exact published value is ' + esc(String(q.actualExact)) + '.</p>' : '') +
+    '<p class="src">Source: <a href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">' + esc(q.sourceName) + '</a></p>' +
+    '<div class="actions"><a class="act more" href="' + checkUrl(q.id) + '" data-action="open" data-id="' + esc(q.id) + '">Full breakdown →</a></div>'
   });
-  return claim + ask;
+}
+
+// You and Reality as dots on the question's full scale (never a cropped window), with the gap between them.
+function gapStrip(q, guess){
+  var x = function(v){ return Math.max(0, Math.min(100, pct(v, q))).toFixed(2); };
+  var g = Number(x(guess)), t = Number(x(q.actual));
+  var label = describe(q, guess, 'Your guess') + '. ' + describe(q, q.actual, 'Reality') + '.';
+  return '<div class="gapstrip">' +
+    '<div class="gs-legend"><span><i class="sw you"></i>You ' + esc(withUnit(guess, q)) + '</span><span><i class="sw truth"></i>Reality ' + esc(withUnit(q.actual, q)) + '</span></div>' +
+    '<div class="gs-line" role="img" aria-label="' + esc(label) + '">' +
+      '<span class="gs-band" style="left:' + Math.min(g, t) + '%;width:' + Math.abs(g - t).toFixed(2) + '%"></span>' +
+      '<span class="gs-dot you" style="left:' + g + '%"></span><span class="gs-dot truth" style="left:' + t + '%"></span>' +
+    '</div>' +
+    '<div class="rangeends"><span>' + q.min + '</span><span>' + q.max + '</span></div>' +
+  '</div>';
 }
 
 function revealHtml(q, n){
   var a = answers[n];
   var v = verdictFor(a.err);
-  var diff = Math.abs(a.guess - q.actual);
-  var diffTxt = (q.unit === '%') ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit;
   var series = [{name:'You', v:a.guess, cls:'you'}];
   if (q.crowd != null) series.push({name:'Crowd', v:q.crowd, cls:'crowd'});
   series.push({name:'Reality', v:q.actual, cls:'truth', anim:!reduceMotion});
@@ -352,7 +403,7 @@ function revealHtml(q, n){
 
   return post({who:'gc', id:'r' + n, cls:'reply', badge:'✓ Checked',
     meta:'#' + esc(q.category) + ' · ' + kindLabel(q), focusable:true, content:
-    '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + (diff === 0 ? 'Exactly right.' : diffTxt + ' off.') + '</em></div>' +
+    '<div class="verdict' + (v.good ? ' good' : '') + '">' + v.t + ' <em>' + diffText(q, a) + '</em></div>' +
     // The drawn chart shows first; prepareImages() swaps in the result image once it's rendered.
     '<div class="media resultimg" id="res' + n + '">' + compare + '</div>' +
     (q.crowd != null ? '<p class="small muted crowdnote">' + esc(q.crowdNote) + '</p>' : '') +
@@ -405,12 +456,17 @@ function crowdLine(q, c){
   return 'Gapcheck players guessed ' + withUnit(c.avg, {unit: q.unit, step: q.step < 1 ? q.step / 10 : 0.1}) + ' on average, from ' + c.n.toLocaleString('en-US') + ' guesses. Players, not a survey.';
 }
 
+var guessSent = {}; // question id -> promise, so the crowd count is read after this device's guess is in
+function sendGuess(q, value){
+  if (!API) return;
+  guessSent[q.id] = sentBefore('gapcheck-guessed', q.id) ? Promise.resolve() : api('/guess', {id: q.id, value: value}).catch(function(){});
+}
+
 function syncCrowd(n){
   if (!API) return;
-  var q = items[n], a = answers[n];
+  var q = items[n];
   showReactions(n);
-  var send = sentBefore('gapcheck-guessed', q.id) ? Promise.resolve() : api('/guess', {id: q.id, value: a.guess}).catch(function(){});
-  send.then(function(){ return api('/crowd?id=' + encodeURIComponent(q.id)); }).then(function(c){
+  (guessSent[q.id] || Promise.resolve()).then(function(){ return api('/crowd?id=' + encodeURIComponent(q.id)); }).then(function(c){
     var line = document.getElementById('gc' + n);
     if (line) line.textContent = crowdLine(q, c);
     // Server counts already include this device's saved reaction; showReactions adjusts for unsaved changes.
@@ -440,7 +496,7 @@ function showReactions(n){
   if (!(n in reactionNow)) reactionNow[n] = saved;
   var now = reactionNow[n], base = reactionBase[n] || {};
   REACTS.forEach(function(r){
-    var btn = feed.querySelector('[data-action="react"][data-n="' + n + '"][data-kind="' + r.kind + '"]');
+    var btn = document.querySelector('[data-action="react"][data-n="' + n + '"][data-kind="' + r.kind + '"]');
     if (!btn) return;
     var count = (base[r.kind] || 0) - (saved === r.kind && reactionBase[n] ? 1 : 0) + (now === r.kind ? 1 : 0);
     btn.setAttribute('aria-pressed', String(now === r.kind));
@@ -483,21 +539,20 @@ function requestTake(k, btn){
 
 // Everything share.js needs to draw a check, already formatted the way the feed shows it.
 function cardFor(n){
-  var q = items[n], a = answers[n], v = verdictFor(a.err), diff = Math.abs(a.guess - q.actual);
-  var diffTxt = (q.unit === '%') ? fmt(diff, q.step) + ' percentage points' : fmt(diff, q.step) + ' ' + q.unit;
+  var q = items[n], a = answers[n], v = verdictFor(a.err), place = q.provenance && q.provenance.country;
   return {
-    claim: q.claim, question: q.question, unit: q.unit, min: q.min, max: q.max,
+    claim: q.claim || null, question: q.question, tag: tagLabel('cat:' + q.category) + (place ? ' · ' + place : ''), unit: q.unit, min: q.min, max: q.max,
     shape: isWaffle(q) ? 'waffle' : isIcons(q) ? 'icons' : 'bar',
     guess: a.guess, actual: q.actual, crowd: q.crowd,
     guessTxt: fmt(a.guess, q.step), actualTxt: fmt(q.actual, q.step), crowdTxt: q.crowd != null ? fmt(q.crowd, q.step) : '',
-    verdict: v.t, diff: diff === 0 ? 'Exactly right.' : diffTxt + ' off.', good: v.good,
+    verdict: v.t, diff: diffText(q, a), good: v.good,
     source: q.sourceName, kind: kindLabel(q)
   };
 }
 
 function checkText(n){
   var q = items[n], a = answers[n];
-  return 'Chat, is this real? “' + q.claim + '” I guessed ' + withUnit(a.guess, q) + '; the data says ' + withUnit(q.actual, q) + ' (' + q.sourceName + '). Guess first, then see the numbers — Gapcheck.';
+  return 'Chat, is this real? ' + (q.claim ? '“' + q.claim + '”' : q.question) + ' I guessed ' + withUnit(a.guess, q) + '; the data says ' + withUnit(q.actual, q) + ' (' + q.sourceName + '). Guess first, then see the numbers: ' + checkLink(q.id);
 }
 
 function resultAlt(n){
@@ -552,7 +607,7 @@ function shareImage(n){
 
 var mediaFiles = {}; // thread number -> {url, file} for recorded videos
 function makeMedia(n){
-  var btn = feed.querySelector('[data-action="vid"][data-n="' + n + '"]'), note = document.getElementById('note' + n);
+  var btn = document.querySelector('[data-action="vid"][data-n="' + n + '"]'), note = document.getElementById('note' + n);
   if (btn.disabled) return;
   btn.disabled = true;
   var card = cardFor(n);
@@ -574,7 +629,7 @@ function showMedia(n, blob, filename, poster){
   mediaFiles[n] = {url: url, file: file};
   var canShare = !!(file && navigator.canShare && navigator.canShare({files: [file]}));
   document.getElementById('mo' + n).innerHTML =
-    '<video src="' + url + '"' + (poster ? ' poster="' + poster + '"' : '') + ' controls muted loop playsinline aria-label="Short video of this check: ' + esc(items[n].claim) + '"></video>' +
+    '<video src="' + url + '"' + (poster ? ' poster="' + poster + '"' : '') + ' controls muted loop playsinline aria-label="Short video of this check: ' + esc(items[n].claim || items[n].question) + '"></video>' +
     '<div class="row">' +
       (canShare ? '<button data-action="sharefile" data-n="' + n + '">Share</button>' : '') +
       '<a class="btnlink" href="' + url + '" download="' + esc(filename) + '">Download</a>' +
@@ -594,7 +649,7 @@ function scoreLine(avg){
 }
 
 function shareText(avgTxt, count){
-  return 'Chat, is this real? I averaged ' + avgTxt + ' points off reality on Gapcheck — ' + count + ' guesses about marriage, children, fertility and migration vs. the actual survey data. Guess first, then see the numbers.';
+  return 'Chat, is this real? I averaged ' + avgTxt + ' points off reality on Gapcheck — ' + count + ' guesses about marriage, children, fertility and migration vs. the actual survey data. Guess first, then see the numbers: ' + location.origin + location.pathname;
 }
 
 // A score card every MILESTONE checks; also records the device best.
@@ -711,7 +766,7 @@ function loadMore(){
 function endHtml(){
   var other = generated()[0];
   if (tab === 'saved') return post({who:'gc', content: '<p class="status">' +
-    (savedIds().length ? 'That’s everything you’ve saved.' : 'Nothing saved yet. Tap <strong>Save</strong> under any viral take to keep it here.') + '</p>'});
+    (savedIds().length ? 'That’s everything you’ve saved.' : 'Nothing saved yet. Tap <strong>Save</strong> on any check to keep it here.') + '</p>'});
   return post({who:'gc', content:
     '<p class="status">You’ve checked every post in this tab.</p>' +
     (tab === 'featured' && other ? '<div class="row" style="margin-top:4px"><button class="ghost" data-action="tab" data-tab="' + esc(other.id) + '">Keep going: ' + esc(other.title) + '</button></div>' : '')
@@ -719,6 +774,7 @@ function endHtml(){
 }
 
 function nearBottom(){
+  if (view !== 'feed') return false; // the feed is hidden behind a check page
   var s = document.getElementById('sentinel');
   return s && s.getBoundingClientRect().top < window.innerHeight + 900;
 }
@@ -753,27 +809,110 @@ function showTab(id){
 // ---- actions ----
 function lock(n){
   if (answers[n]) return;
-  var q = items[n];
-  var slider = document.getElementById('slider' + n);
-  var guess = Number(slider.value);
-  answers[n] = {guess: guess, err: normErr(guess, q)};
+  var q = items[n], guess = Number(document.getElementById('slider' + n).value);
+  var a = answers[n] = answeredById[q.id] = {guess: guess, err: normErr(guess, q)};
   checked++;
-  errSum += answers[n].err;
-  slider.disabled = true;
-  var btn = document.getElementById('lock' + n);
-  btn.disabled = true;
-  btn.textContent = 'Locked in';
-  var ask = document.getElementById('ask' + n);
-  ask.classList.add('has-reply');
-  ask.insertAdjacentHTML('afterend', revealHtml(q, n));
-  prepareImages(n);
-  syncCrowd(n);
+  errSum += a.err;
+  sendGuess(q, guess);
+  showResult(n);
   if (checked % MILESTONE === 0) document.getElementById('r' + n).insertAdjacentHTML('afterend', milestoneHtml());
   updateProgress();
+  syncAnswers();
   var r = document.getElementById('r' + n);
   r.focus({preventScroll: true});
   scrollToEl(r);
 }
+
+function isFull(n){ return checkEl.contains(document.getElementById('q' + n)); }
+
+// Lock a thread's slider at the answer and add its result: compact in the feed, the whole breakdown on a check page.
+function showResult(n){
+  var q = items[n], a = answers[n], full = isFull(n);
+  var slider = document.getElementById('slider' + n), btn = document.getElementById('lock' + n), prev = document.getElementById('prev' + n);
+  slider.value = a.guess;
+  slider.disabled = true;
+  document.getElementById('val' + n).textContent = fmt(a.guess, q.step);
+  if (prev) prev.innerHTML = figure(q, a.guess, 'you', describe(q, a.guess, 'Your guess'));
+  btn.disabled = true;
+  btn.textContent = 'Locked in';
+  var last = document.getElementById('ask' + n) || document.getElementById('q' + n);
+  last.classList.add('has-reply');
+  last.insertAdjacentHTML('afterend', full ? revealHtml(q, n) : compactResultHtml(q, n));
+  if (full) afterReveal(n);
+}
+function afterReveal(n){ prepareImages(n); syncCrowd(n); }
+
+// A check answered on its own page (or twice in one feed) shows as answered in every thread still on screen.
+function syncAnswers(){
+  for (var n = 0; n < items.length; n++) {
+    if (answers[n] || !answeredById[items[n].id] || !document.getElementById('lock' + n)) continue;
+    answers[n] = answeredById[items[n].id];
+    showResult(n);
+  }
+}
+
+// ---- check pages: every check has its own address (?c=<id>) to open, share and come back to ----
+var view = 'feed', feedScroll = 0, checkGen = 0;
+function checkUrl(id){ return '?c=' + encodeURIComponent(id); }
+function checkLink(id){ return location.origin + location.pathname + checkUrl(id); }
+function checkBar(){ return '<div class="checkbar"><a class="back" href="' + esc(location.pathname) + '" data-action="back">← Back to the feed</a></div>'; }
+
+// how: 'push' (opened from the feed), 'replace' (arrived on the link), or null (browser back/forward).
+function openCheck(id, how){
+  if (how === 'push') history.pushState({c: id, fromFeed: true}, '', checkUrl(id));
+  else if (how === 'replace') history.replaceState({c: id}, '', checkUrl(id));
+  if (view === 'feed') feedScroll = window.scrollY;
+  view = 'check';
+  var gen = ++checkGen;
+  feed.hidden = true;
+  tabsEl.hidden = true;
+  checkEl.hidden = false;
+  checkEl.innerHTML = checkBar() + '<p class="status muted center">Loading this check…</p>';
+  window.scrollTo(0, 0);
+  findQuestion(id).then(function(q){
+    if (gen !== checkGen) return;
+    if (!q) {
+      checkEl.innerHTML = checkBar() + post({who:'gc', content:'<p class="status">This check isn’t in Gapcheck anymore.</p>' +
+        '<p class="small muted">It may have been replaced when its source published new figures. Every other check is in the feed.</p>'});
+      return;
+    }
+    var n = items.length;
+    items.push(q);
+    checkEl.innerHTML = checkBar() + threadHtml(q, n, true);
+    document.title = (q.claim || q.question) + ' · Gapcheck';
+    if (answers[n]) afterReveal(n);
+  }, function(err){
+    if (gen !== checkGen) return;
+    checkEl.innerHTML = checkBar() + post({who:'gc', content:'<p class="status">Couldn’t load this check.</p>' +
+      '<p class="small muted">' + esc(String(err && err.message || err)) + '</p>' +
+      '<div class="row" style="margin-top:4px"><button class="ghost" data-action="open" data-id="' + esc(id) + '">Try again</button></div>'});
+  });
+}
+
+function closeCheck(){
+  view = 'feed';
+  checkGen++;
+  checkEl.hidden = true;
+  checkEl.innerHTML = '';
+  feed.hidden = false;
+  tabsEl.hidden = false;
+  document.title = 'Gapcheck';
+  syncAnswers();
+  window.scrollTo(0, feedScroll);
+  if (nearBottom()) loadMore();
+}
+
+function backToFeed(){
+  if (history.state && history.state.fromFeed) { history.back(); return; } // popstate closes the page
+  history.replaceState(null, '', location.pathname);
+  closeCheck();
+}
+
+window.addEventListener('popstate', function(){
+  var id = new URLSearchParams(location.search).get('c');
+  if (id) openCheck(id, null);
+  else if (view === 'check') closeCheck();
+});
 
 function nextUnchecked(){
   for (var n = 0; n < items.length; n++) {
@@ -823,19 +962,28 @@ function copyScore(k){
   });
 }
 
-feed.addEventListener('input', function(e){
+function onSlide(e){
   var t = e.target;
   if (t.type !== 'range' || t.getAttribute('data-n') === null) return;
-  var n = Number(t.getAttribute('data-n')), q = items[n], v = Number(t.value);
+  var n = Number(t.getAttribute('data-n')), q = items[n], v = Number(t.value), prev = document.getElementById('prev' + n);
   document.getElementById('val' + n).textContent = fmt(v, q.step);
-  document.getElementById('prev' + n).innerHTML = figure(q, v, 'you', describe(q, v, 'Your guess'));
-});
+  if (prev) prev.innerHTML = figure(q, v, 'you', describe(q, v, 'Your guess'));
+}
+feed.addEventListener('input', onSlide);
+checkEl.addEventListener('input', onSlide);
 
 function onAction(e){
   var t = e.target.closest('[data-action]');
   if (!t) return;
   var action = t.getAttribute('data-action'), n = Number(t.getAttribute('data-n'));
+  // Links still open in a new tab with a modifier key or middle click; a plain click stays in the app.
+  if (t.tagName === 'A' && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button)) return;
+  if (t.tagName === 'A') e.preventDefault();
+  // A hashtag or tab on a check page goes back to the feed first.
+  if (view === 'check' && (action === 'tag' || action === 'tab')) { history.pushState(null, '', location.pathname); closeCheck(); }
   if (action === 'lock') lock(n);
+  else if (action === 'open') openCheck(t.getAttribute('data-id'), view === 'feed' ? 'push' : null);
+  else if (action === 'back') backToFeed();
   else if (action === 'start') nextUnchecked();
   else if (action === 'share') shareCard(n);
   else if (action === 'img') shareImage(n);
@@ -850,6 +998,7 @@ function onAction(e){
   else if (action === 'request') requestTake(Number(t.getAttribute('data-k')), t);
 }
 feed.addEventListener('click', onAction);
+checkEl.addEventListener('click', onAction);
 feed.addEventListener('change', function(e){
   if (e.target.id !== 'placePick' || !EXPLORE) return;
   var v = e.target.value.trim().toLowerCase();
@@ -867,7 +1016,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Data fetched ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.11 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.12 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +
@@ -911,4 +1060,7 @@ getJSON('data/packs.json').then(function(list){
   renderFoot();
   showTab('foryou');
   updateProgress();
+  // Arrived on a check's link: show that check; the feed is ready behind it.
+  var id = new URLSearchParams(location.search).get('c');
+  if (id) openCheck(id, 'replace');
 }).catch(loadFailed);

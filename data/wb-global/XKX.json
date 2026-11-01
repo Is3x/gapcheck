@@ -2,7 +2,6 @@
  {
   "id": "wb-fertility-xkx",
   "category": "Fertility",
-  "claim": "Nobody in Kosovo is having kids anymore.",
   "question": "How many children would the average woman in Kosovo have over her lifetime at 2024 birth rates (total fertility rate)?",
   "unit": "children per woman",
   "min": 0,
@@ -35,7 +34,6 @@
  {
   "id": "wb-homicide-xkx",
   "category": "Safety",
-  "claim": "Kosovo is one of the most violent places on earth.",
   "question": "How many intentional homicides are recorded each year per 100,000 people in Kosovo (2021)?",
   "unit": "homicides per 100,000 people",
   "min": 0,
@@ -68,7 +66,6 @@
  {
   "id": "wb-inequality-xkx",
   "category": "Wealth",
-  "claim": "Kosovo is one of the most unequal places on earth.",
   "question": "On a scale where 0 means everyone has the same income and 100 means one person has it all, what is Kosovo’s Gini index (2022)?",
   "unit": "Gini index",
   "min": 15,
@@ -100,7 +97,6 @@
  {
   "id": "wb-internet-xkx",
   "category": "Technology",
-  "claim": "Everyone in Kosovo is online now.",
   "question": "Out of 100 people in Kosovo, how many used the internet in the last three months (2018)?",
   "unit": "%",
   "min": 0,
@@ -133,7 +129,6 @@
  {
   "id": "wb-life-expectancy-xkx",
   "category": "Health",
-  "claim": "People in Kosovo don’t live long.",
   "question": "How many years can a baby born in Kosovo in 2024 expect to live (life expectancy at birth)?",
   "unit": "years",
   "min": 30,
@@ -166,7 +161,6 @@
  {
   "id": "wb-poverty-xkx",
   "category": "Wealth",
-  "claim": "Almost everyone in Kosovo lives in extreme poverty.",
   "question": "Out of 100 people in Kosovo, how many live on less than $3.00 a day, in 2021 prices adjusted for the cost of living (2022)?",
   "unit": "%",
   "min": 0,
@@ -198,7 +192,6 @@
  {
   "id": "wb-teen-births-xkx",
   "category": "Fertility",
-  "claim": "Teen pregnancy is out of control in Kosovo.",
   "question": "How many babies are born each year per 1,000 women aged 15–19 in Kosovo (2024)?",
   "unit": "births per 1,000 women aged 15–19",
   "min": 0,
@@ -231,7 +224,6 @@
  {
   "id": "wb-urban-xkx",
   "category": "Cities",
-  "claim": "Most people in Kosovo still live in villages.",
   "question": "Out of 100 people in Kosovo, how many live in urban areas (2025)?",
   "unit": "%",
   "min": 0,
