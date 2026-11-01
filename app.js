@@ -799,7 +799,7 @@ function showTab(id){
   loading = false; // any in-flight load belongs to the previous tab and will discard itself
   renderTabs();
   if (tab === 'saved') savedQueue = savedIds().slice();
-  feed.innerHTML = (tab === 'foryou' ? composeHtml() + exploreHtml() + introPost() : tab.indexOf('tag:') === 0 ? tagHeader() :
+  feed.innerHTML = (tab === 'foryou' ? exploreHtml() + composeHtml() + introPost() : tab.indexOf('tag:') === 0 ? tagHeader() :
       tab === 'saved' ? post({who:'gc', id:'taghead', content:'<h2 class="tag-title">Saved</h2><p class="muted" style="margin:0">Checks you saved, newest first. They’re kept on this device only.</p>'}) : '') +
     '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
   window.scrollTo(0, 0);
