@@ -42,6 +42,10 @@ At the top of the **For you** feed, people can paste a viral take they've seen (
 
 Under each check (on the deployed site), 😮 Surprised · 🤷 Expected · 🤨 Doubt it work like a like button: tap to react, tap again to undo, tap another to switch. Counts update immediately; the change is sent once, a second after the last tap, and the device remembers its reaction so it shows on return.
 
+### Saved
+
+Each claim card has a **Save** button, like X's bookmarks. Saved checks appear on the **Saved** tab (with a count), newest first, including ones already answered. The list is kept in `localStorage` (`gapcheck-saved`, up to 1,000 ids) on that device only: nothing is sent to the server, and clearing site data clears it. Saved ids are resolved through `data/search-index.json`, so a check removed from the data quietly drops out.
+
 All visuals, in the feed and in shared media, are drawn by the app from the data (SVG and canvas), so there are no images to license or source. Chart colours are separate from text colours (`--mark-*` tokens in `styles.css`) and were picked to stay distinguishable for colour-blind readers in both light and dark mode; if you change them, keep "you" and "reality" far apart in hue and test them.
 
 ## Data integrity rules
@@ -99,7 +103,7 @@ wrangler.toml                  Cloudflare project + database binding
 
 ## Run locally
 
-Asset links in `index.html` carry the version (`app.js?v=0.10.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
+Asset links in `index.html` carry the version (`app.js?v=0.11.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
 
 
 `app.js` loads `data/packs.json`, `questions.json` and the pack files with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:

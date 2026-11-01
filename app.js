@@ -245,6 +245,47 @@ function tagHeader(){
   });
 }
 
+// ---- Saved (bookmarks): kept on this device only, newest first ----
+var BOOKMARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a.5.5 0 0 1 .5.5v16.2a.3.3 0 0 1-.48.24L12 16.3l-6.02 4.14a.3.3 0 0 1-.48-.24V4a.5.5 0 0 1 .5-.5z"/></svg>';
+var savedQueue = [];
+function savedIds(){ try { var v = JSON.parse(localStorage.getItem('gapcheck-saved') || '[]'); return Array.isArray(v) ? v : []; } catch(e){ return []; } }
+function isSaved(id){ return savedIds().indexOf(id) !== -1; }
+
+function saveBar(q){
+  var on = isSaved(q.id);
+  return '<div class="actions savebar"><button class="act save" data-action="save" data-id="' + esc(q.id) + '" aria-pressed="' + on + '">' +
+    BOOKMARK + '<span>' + (on ? 'Saved' : 'Save') + '</span></button></div>';
+}
+
+function toggleSave(id){
+  var list = savedIds(), i = list.indexOf(id), on = i === -1;
+  if (on) list.unshift(id); else list.splice(i, 1);
+  try { localStorage.setItem('gapcheck-saved', JSON.stringify(list.slice(0, 1000))); } catch(e){}
+  feed.querySelectorAll('[data-action="save"]').forEach(function(b){
+    if (b.getAttribute('data-id') !== id) return;
+    b.setAttribute('aria-pressed', String(on));
+    b.querySelector('span').textContent = on ? 'Saved' : 'Save';
+  });
+  var savedTab = tabsEl.querySelector('[data-tab="saved"]');
+  if (savedTab) savedTab.textContent = 'Saved' + (list.length ? ' · ' + list.length : '');
+}
+
+// Saved checks are looked up through the search index (which knows each question's pack and file), so a save
+// from any tab or pack resolves. Saved items ignore "already seen": seeing them again is the point.
+function nextFromSaved(){
+  if (!savedQueue.length) return Promise.resolve(null);
+  return GapSearch.load(versioned('data/search-index.json')).then(function(index){
+    function take(){
+      if (!savedQueue.length) return Promise.resolve(null);
+      var id = savedQueue.shift(), e = null;
+      for (var i = 0; i < index.entries.length; i++) if (index.entries[i][0] === id) { e = index.entries[i]; break; }
+      if (!e) return take(); // a saved question that no longer exists in the bank
+      return fetchQuestion({id: e[0], pack: index.packs[e[1]].id, file: e[2]}).then(function(q){ return q || take(); });
+    }
+    return take();
+  });
+}
+
 function nextFromTag(){
   var key = tab.slice(4);
   return GapSearch.load(versioned('data/search-index.json')).then(function(index){
@@ -261,7 +302,7 @@ function nextFromTag(){
 
 function threadHtml(q, n){
   var start = q.min + Math.round((q.max - q.min) / 2 / q.step) * q.step;
-  var claim = post({who:'feed', id:'q' + n, cls:'has-reply', content: claimCard(q)});
+  var claim = post({who:'feed', id:'q' + n, cls:'has-reply', content: claimCard(q) + saveBar(q)});
   var ask = post({who:'gc', id:'ask' + n, cls:'reply', meta:'replying to The Feed', content:
     '<p class="ask">' + esc(q.question) + '</p>' +
     '<div class="media">' +
@@ -619,6 +660,7 @@ function randomFrom(pack){
 
 function nextQuestion(){
   if (tab.indexOf('tag:') === 0) return nextFromTag();
+  if (tab === 'saved') return nextFromSaved();
   if (tab === 'foryou' || tab === 'featured') {
     var f = nextFeatured();
     if (f || tab === 'featured') return Promise.resolve(f);
@@ -668,6 +710,8 @@ function loadMore(){
 
 function endHtml(){
   var other = generated()[0];
+  if (tab === 'saved') return post({who:'gc', content: '<p class="status">' +
+    (savedIds().length ? 'That’s everything you’ve saved.' : 'Nothing saved yet. Tap <strong>Save</strong> under any viral take to keep it here.') + '</p>'});
   return post({who:'gc', content:
     '<p class="status">You’ve checked every post in this tab.</p>' +
     (tab === 'featured' && other ? '<div class="row" style="margin-top:4px"><button class="ghost" data-action="tab" data-tab="' + esc(other.id) + '">Keep going: ' + esc(other.title) + '</button></div>' : '')
@@ -681,6 +725,8 @@ function nearBottom(){
 
 function renderTabs(){
   var tabs = [{id:'foryou', title:'For you'}].concat(PACKS.map(function(p){ return {id:p.id, title:p.title}; }));
+  var nSaved = savedIds().length;
+  tabs.push({id: 'saved', title: 'Saved' + (nSaved ? ' · ' + nSaved : '')});
   if (tab.indexOf('tag:') === 0) tabs.push({id: tab, title: tagLabel(tab.slice(4))}); // the hashtag being viewed
   tabsEl.innerHTML = tabs.map(function(t){
     return '<button class="tab" role="tab" aria-selected="' + (t.id === tab) + '" data-action="tab" data-tab="' + esc(t.id) + '">' + esc(t.title) + '</button>';
@@ -696,7 +742,9 @@ function showTab(id){
   feedGen++;
   loading = false; // any in-flight load belongs to the previous tab and will discard itself
   renderTabs();
-  feed.innerHTML = (tab === 'foryou' ? composeHtml() + exploreHtml() + introPost() : tab.indexOf('tag:') === 0 ? tagHeader() : '') +
+  if (tab === 'saved') savedQueue = savedIds().slice();
+  feed.innerHTML = (tab === 'foryou' ? composeHtml() + exploreHtml() + introPost() : tab.indexOf('tag:') === 0 ? tagHeader() :
+      tab === 'saved' ? post({who:'gc', id:'taghead', content:'<h2 class="tag-title">Saved</h2><p class="muted" style="margin:0">Checks you saved, newest first. They’re kept on this device only.</p>'}) : '') +
     '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
   window.scrollTo(0, 0);
   loadMore();
@@ -796,6 +844,7 @@ function onAction(e){
   else if (action === 'copy') copyScore(t.getAttribute('data-k'));
   else if (action === 'tab') showTab(t.getAttribute('data-tab'));
   else if (action === 'tag') showTab('tag:' + t.getAttribute('data-tag'));
+  else if (action === 'save') toggleSave(t.getAttribute('data-id'));
   else if (action === 'retry') loadMore();
   else if (action === 'react') reactTo(n, t.getAttribute('data-kind'));
   else if (action === 'request') requestTake(Number(t.getAttribute('data-k')), t);
@@ -818,7 +867,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Data fetched ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.10 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.11 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +

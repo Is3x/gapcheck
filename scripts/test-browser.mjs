@@ -205,10 +205,13 @@ try {
     // Explore: topic chips and hashtags open feeds of matching checks; the country picker opens a country feed.
     await evaluate(`window.scrollTo(0, 0); document.querySelector('[data-tab="foryou"]').click()`);
     check(await waitFor(`document.querySelectorAll('.explore .chip').length >= 5`), 'Explore row shows topic chips');
+    // Let the For you batch land first, or its checks would be counted as part of the next feed.
+    await waitFor('!loading');
     let mark = await evaluate('items.length');
     await evaluate(`[...document.querySelectorAll('.explore .chip')].find(c => c.textContent === '#Migration').click()`);
     check(await waitFor(`/#Migration/.test(document.getElementById('taghead').textContent) && items.length > ${mark} && document.getElementById('q' + (items.length - 1))`), 'a topic chip opens that hashtag feed');
     check(await evaluate(`items.slice(${mark}).every(q => q.category === 'Migration')`), 'every check in a topic feed has that topic');
+    await waitFor('!loading');
     mark = await evaluate('items.length');
     await evaluate(`document.querySelector('#q' + (items.length - 1) + ' .cc-tag[data-tag^="place:"]').click()`);
     check(await waitFor(`/^tag:place:/.test(tab) && items.length > ${mark} && document.getElementById('q' + (items.length - 1))`), "a claim card's country hashtag opens that country's feed");
@@ -217,6 +220,18 @@ try {
     await waitFor(`document.getElementById('placePick')`);
     await evaluate(`(() => { const i = document.getElementById('placePick'); i.value = 'kenya'; i.dispatchEvent(new Event('change', {bubbles: true})); return true; })()`);
     check(await waitFor(`tab === 'tag:place:Kenya'`), 'the country picker opens a country feed (case-insensitive)');
+    // Saved (bookmarks): save from the feed, find it in the Saved tab, unsave, see the empty state.
+    await evaluate(`document.querySelector('[data-tab="foryou"]').click()`);
+    await waitFor(`document.querySelector('#feed [data-action="save"]')`);
+    const savedId = await evaluate(`(() => { const b = document.querySelector('#feed [data-action="save"]'); b.click(); return b.getAttribute('data-id'); })()`);
+    check(await evaluate(`document.querySelector('[data-action="save"][data-id="${savedId}"]').getAttribute('aria-pressed') === 'true' && document.querySelector('[data-tab="saved"]').textContent === 'Saved · 1'`), 'Save marks the post and counts it on the Saved tab');
+    await evaluate(`document.querySelector('[data-tab="saved"]').click()`);
+    check(await waitFor(`tab === 'saved' && items.some((q, i) => q.id === '${savedId}' && document.getElementById('q' + i))`), 'the Saved tab shows the saved check');
+    await evaluate(`[...document.querySelectorAll('#feed [data-action="save"]')].find(b => b.getAttribute('data-id') === '${savedId}').click()`);
+    check(await evaluate(`document.querySelector('[data-tab="saved"]').textContent === 'Saved'`), 'unsaving updates the count');
+    await evaluate(`document.querySelector('[data-tab="foryou"]').click()`); await waitFor(`document.getElementById('intro')`);
+    await evaluate(`document.querySelector('[data-tab="saved"]').click()`);
+    check(await waitFor(`/Nothing saved yet/.test(document.getElementById('feedEnd').textContent)`), 'an empty Saved tab explains how to save');
     check(!(await evaluate('document.documentElement.scrollWidth > document.documentElement.clientWidth')), 'no horizontal overflow');
     await shot(`end-${width}-${scheme}`);
     const csp = await evaluate('window.__csp || []');
