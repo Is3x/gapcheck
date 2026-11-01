@@ -53,6 +53,8 @@ The same standard covers numbers in the `why` text, not just `actual` and `crowd
 - Static site, vanilla JS, no frameworks, no analytics, no build step for now.
 - Any future API or script must return real error statuses on failure. Never a 200 with an error string in the body.
 
+**Amendment to "no analytics" (decided 2026-11-01):** the rule now means *no tracking of people*. Allowed: Cloudflare Web Analytics (cookieless, aggregate only) and anonymous first-party events stored by Gapcheck's own backend: guesses, reactions, share taps, and Ask Gapcheck takes **only when the user taps "Request this"**. Still not allowed: third-party or advertising trackers, cookies used for tracking, accounts, stored IP addresses or any other personal identifier.
+
 ## Project layout
 
 ```
@@ -76,6 +78,8 @@ scripts/search-synonyms.json   search words per topic, place aliases (search aid
 scripts/test-browser.mjs       end-to-end test in headless Chrome (npm run test:browser)
 tests/                         unit and validator tests (npm test)
 .github/workflows/ci.yml       CI: tests on every push, live source re-check every Monday
+_headers                       security headers (CSP etc.) for Cloudflare Pages
+scripts/deploy.mjs             publishes the site files to Cloudflare Pages (npm run deploy)
 ```
 
 ## Run locally
@@ -95,6 +99,17 @@ or
 ```sh
 npx serve .
 ```
+
+## Deploy
+
+The site is hosted on Cloudflare Pages (project `gapcheck`, `https://gapcheck.pages.dev`). One-time setup: `npx wrangler login`. Then:
+
+```sh
+npm run deploy           # runs npm test, packages only the site files, publishes
+npm run deploy -- --dry  # package only, to see what would be uploaded
+```
+
+There's still no build step: `scripts/deploy.mjs` copies `index.html`, `styles.css`, `app.js`, `share.js`, `search.js`, `questions.json`, `_headers` and `data/` as-is, so tests, scripts and docs are never uploaded. `_headers` sets a strict Content-Security-Policy (only our own files, Google Fonts, and Cloudflare's analytics beacon) plus other security headers; the browser test serves the same headers and fails on any policy violation.
 
 ## Tests and checks
 

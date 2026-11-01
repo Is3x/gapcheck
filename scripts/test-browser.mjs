@@ -28,11 +28,27 @@ function findChrome() {
 
 // Minimal static server for the repo.
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.svg': 'image/svg+xml' };
+// Serve the same headers Cloudflare Pages applies from _headers, so a too-strict CSP fails here, not in production.
+const HEADER_RULES = [];
+if (fs.existsSync(path.join(ROOT, '_headers'))) {
+  let rule = null;
+  for (const line of fs.readFileSync(path.join(ROOT, '_headers'), 'utf8').split('\n')) {
+    if (/^\S/.test(line)) {
+      const pattern = line.trim().split('*').map(part => part.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('.*');
+      rule = { re: new RegExp('^' + pattern + '$'), headers: {} };
+      HEADER_RULES.push(rule);
+    } else if (rule && line.includes(':')) {
+      const i = line.indexOf(':');
+      rule.headers[line.slice(0, i).trim()] = line.slice(i + 1).trim();
+    }
+  }
+}
+const headersFor = p => Object.assign({}, ...HEADER_RULES.filter(r => r.re.test(p)).map(r => r.headers));
 const server = http.createServer((req, res) => {
   const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   const file = path.join(ROOT, p === '/' ? 'index.html' : p);
   if (!file.startsWith(ROOT) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end('not found'); return; }
-  res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
+  res.writeHead(200, { ...headersFor(p), 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
@@ -101,6 +117,7 @@ try {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-color-scheme', value: scheme }, { name: 'prefers-reduced-motion', value: 'reduce' }] });
     await send('Page.navigate', { url: BASE });
     check(await waitFor(`document.getElementById('lock0')`), 'feed loads its first thread');
+    await evaluate(`window.__csp = []; document.addEventListener('securitypolicyviolation', e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI))`);
     await evaluate('localStorage.clear()');
     check(await evaluate(`document.querySelectorAll('.tab').length >= 3`), 'pack tabs render');
     check(await evaluate(`/A reality check in [\\d,]+ guesses/.test(document.getElementById('intro').textContent)`), 'intro counts the question bank');
@@ -146,6 +163,8 @@ try {
     check(await evaluate(`/Survey data/.test(document.getElementById('r${firstNew}').textContent)`), 'checks are labelled with their data kind');
     check(!(await evaluate('document.documentElement.scrollWidth > document.documentElement.clientWidth')), 'no horizontal overflow');
     await shot(`end-${width}-${scheme}`);
+    const csp = await evaluate('window.__csp || []');
+    check(csp.length === 0, 'no Content-Security-Policy violations' + (csp.length ? ': ' + csp.join(' | ') : ''));
     check(errors.length === 0, 'no console errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
   }
 

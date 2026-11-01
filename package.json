@@ -10,7 +10,8 @@
     "ingest:dhs": "node scripts/ingest/dhs.mjs",
     "recheck:dhs": "node scripts/recheck-dhs.mjs",
     "check:links": "node scripts/check-links.mjs",
-    "build:index": "node scripts/build-index.mjs"
+    "build:index": "node scripts/build-index.mjs",
+    "deploy": "node scripts/deploy.mjs"
   },
   "engines": {
     "node": ">=18"
