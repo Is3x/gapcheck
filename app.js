@@ -12,6 +12,7 @@ var answers = []; // by thread number: {guess, err}
 var seen = {};    // question ids already shown this session (across tabs)
 var checked = 0, errSum = 0;
 var tab = 'foryou', loading = false, exhausted = false;
+var feedGen = 0; // bumped on every tab switch; a load that finishes for an older tab is discarded
 var BATCH = 3, MILESTONE = 10;
 var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
@@ -111,7 +112,8 @@ function introPost(){
 }
 
 // The Feed's posts lead with a picture: the claim as a bold quote card, coloured by topic.
-var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C'};
+// Each passes 7:1 contrast with the card text (#FAFAF7). tests/release.test.mjs checks every category in the data has one.
+var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C', Gender:'#5E3A6E', 'Family planning':'#6A4A12', Education:'#22577A', Nigeria:'#1B2823'};
 function claimCard(q){
   return '<div class="claimcard" style="--cc:' + (CARD_COLOURS[q.category] || '#1B2823') + '">' +
     '<span class="cc-mark" aria-hidden="true">“</span>' +
@@ -382,18 +384,20 @@ function setStatus(html){ document.getElementById('feedEnd').innerHTML = html; }
 function loadMore(){
   if (loading || exhausted) return;
   loading = true;
+  var gen = feedGen;
   setStatus('<p class="status muted">Loading more checks…</p>');
   var got = [];
   function step(k){
-    if (k === 0) return Promise.resolve();
+    if (k === 0 || gen !== feedGen) return Promise.resolve();
     return nextQuestion().then(function(q){
-      if (!q) { exhausted = true; return; }
+      if (!q) { if (gen === feedGen) exhausted = true; return; }
       seen[q.id] = true;
       got.push(q);
       return step(k - 1);
     });
   }
   step(BATCH).then(function(){
+    if (gen !== feedGen) { got.forEach(function(q){ delete seen[q.id]; }); return; } // user switched tabs mid-load
     var end = document.getElementById('feedEnd');
     got.forEach(function(q){
       var n = items.length;
@@ -404,6 +408,7 @@ function loadMore(){
     if (exhausted) setStatus(endHtml()); else setStatus('');
     if (!exhausted && nearBottom()) loadMore();
   }).catch(function(err){
+    if (gen !== feedGen) return;
     loading = false;
     setStatus(post({who:'gc', content:
       '<p class="status">Couldn’t load more checks.</p><p class="small muted">' + esc(String(err && err.message || err)) + '</p>' +
@@ -435,6 +440,8 @@ function renderTabs(){
 function showTab(id){
   tab = id;
   exhausted = false;
+  feedGen++;
+  loading = false; // any in-flight load belongs to the previous tab and will discard itself
   renderTabs();
   feed.innerHTML = (tab === 'foryou' ? introPost() : '') + '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
   window.scrollTo(0, 0);
@@ -542,7 +549,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Survey data generated ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.6 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.7 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +

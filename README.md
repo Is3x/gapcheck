@@ -16,7 +16,7 @@ The feed is image-led, like a real timeline: every thread opens with a picture, 
 2. **Gapcheck** replies with the survey question and a slider. A generated visual (a 100-dot grid for percentages, a row of ten figures for fertility rates) fills in as you drag.
 3. When you lock in your guess, **Gapcheck** posts the check, led by a result image (your guess, the crowd's average guess where the source measured one, and the reality, side by side), followed by the verdict, explanation, source links and share buttons. The image is rendered on the spot from the data; until it's ready (or if the browser can't draw it) the same comparison shows as an SVG chart.
 
-The feed is endless. Tabs along the top pick where posts come from: **For you** (the Featured posts first, then generated ones), **Featured** (the hand-written questions) or a generated pack such as **Marriage & fertility**. More threads load as you scroll, each from a randomly chosen country so one country doesn't dominate. The top bar shows how many you've checked and your running average, and every ten checks a score card appears with a share line. Each check is labelled **Survey data** or **Official estimate** (see `dataKind`).
+The feed is endless. Tabs along the top pick where posts come from: **For you** (the Featured posts first, then generated ones), **Featured** (the hand-written questions) or a generated pack such as **Family & society**. More threads load as you scroll, each from a randomly chosen country so one country doesn't dominate. The top bar shows how many you've checked and your running average, and every ten checks a score card appears with a share line. Each check is labelled **Survey data** or **Official estimate** (see `dataKind`).
 
 Every check can be shared as media, made from the data in the browser by `share.js`:
 
@@ -58,10 +58,18 @@ data/<pack>/<CC>.json          generated questions for one country (CC = DHS cou
 scripts/validate.js            schema check for every question in every pack (npm run validate)
 scripts/ingest/dhs.mjs         builds the DHS pack from the DHS Program API (npm run ingest:dhs)
 scripts/ingest/dhs-templates.json  hand-reviewed question templates for that pack
+scripts/ingest/lib.mjs         shared ingest helpers (fetching, cleaning, dedupe, diffing)
 scripts/recheck-dhs.mjs        re-fetches a random sample and compares (npm run recheck:dhs)
+scripts/check-links.mjs        checks every source link still works (npm run check:links)
+scripts/test-browser.mjs       end-to-end test in headless Chrome (npm run test:browser)
+tests/                         unit and validator tests (npm test)
+.github/workflows/ci.yml       CI: tests on every push, live source re-check every Monday
 ```
 
 ## Run locally
+
+Asset links in `index.html` carry the version (`app.js?v=0.7.0`) so browsers fetch new code after an update; bump it with `package.json` (a test checks they match).
+
 
 `app.js` loads `data/packs.json`, `questions.json` and the pack files with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:
 
@@ -76,26 +84,49 @@ or
 npx serve .
 ```
 
-## Validate the question bank
+## Tests and checks
+
+Everything needs Node 18 or later and installs no dependencies. Every script exits `0` on success, `1` when a check fails and `2` when it couldn't run (unreadable file, no network, no browser), never a success code with an error message.
+
+| Command | What it checks | Network |
+|---|---|---|
+| `npm test` | Unit tests for the ingest helpers, the validator's own rules (each rule is tested to fail on a bad example), release consistency (asset versions, footer version, a card colour for every category), then the validator over the whole bank | no |
+| `npm run test:browser` | The real site in headless Chrome at phone width (light) and desktop width (dark): feed, tabs, answering, running score and score card, result images, image share, video recording, generated pack, labels, no horizontal overflow, no console errors, and the error screen when a fetch fails. Needs Chrome or Chromium (`CHROME_PATH` to point at one). | no |
+| `npm run recheck:dhs` | Re-fetches a random sample of generated figures from the live DHS API and compares | yes |
+| `npm run check:links` | Every distinct source page/report link, plus a sample of API links, still loads | yes |
+
+CI runs `npm test` and `npm run test:browser` on every push. Every Monday (and on demand from the Actions tab) it runs the recheck and the link check; a red run there means a source revised a figure or a link broke, which needs a re-ingest or a source update, not a code fix.
+
+### The validator
 
 ```sh
 npm run validate
 ```
 
-This needs Node 18 or later and installs no dependencies. It checks `questions.json` and every file of every pack listed in `data/packs.json` (including that each manifest's counts match its files and that it carries a citation). The script checks that required fields are present and typed correctly, that `actual` (and `crowd`, if present) falls within `[min, max]`, that source URLs (including any in `extraSources`) are well-formed http(s), that `actual` can be shown exactly at the slider's precision, and that there are no duplicate ids (across all files) or unknown fields. It exits `0` when everything passes, `1` if any check fails, and `2` if a file can't be read or parsed.
+It It checks `questions.json` and every file of every pack listed in `data/packs.json` (including that each manifest's counts match its files and that it carries a citation). The script checks that required fields are present and typed correctly, that `actual` (and `crowd`, if present) falls within `[min, max]`, that source URLs (including any in `extraSources`) are well-formed http(s), that `actual` can be shown exactly at the slider's precision, and that there are no duplicate ids (across all files) or unknown fields. It also catches template and encoding bugs before they ship: unfilled `{placeholders}`, "undefined"/"NaN"/"null" in text, mojibake, stray or doubled whitespace, implausible survey years, over-long claims, and generated questions without `provenance`. It exits `0` when everything passes, `1` if any check fails, and `2` if a file can't be read or parsed.
 
 ## Generated packs
 
 Hand-writing is how Featured questions are made. Everything else is generated from primary-source APIs by an ingest script, so that each figure is fetched, not typed:
 
 1. **Templates** (`scripts/ingest/<source>-templates.json`) are written and reviewed by a person once each. A template names one indicator and gives the claim, question wording, unit, range and population, with `{place}` and `{year}` filled in per country, region and survey. Question wording must stay within the indicator's official definition, which is copied verbatim into the template from the source's own API.
-2. **The ingest script** fetches every value for those indicators, fills the templates and writes one file per country plus a manifest. Every number in the generated `why` text comes from the same source and survey: the national figure, the previous survey, the highest and lowest region, and a paired indicator where the template names one. Each question records its `provenance` (indicator, survey and record IDs) and links both the survey's report and the exact API query. The script exits `1` and writes nothing if any value is out of range, two records for the same place disagree, or a claim would contain a digit; it exits `2` on any network or HTTP failure.
+2. **The ingest script** fetches every value for those indicators, fills the templates and writes one file per country plus a manifest. Every number in the generated `why` text comes from the same source and survey: the national figure, the previous survey, the highest and lowest region, and a paired indicator where the template names one. Each question records its `provenance` (indicator, survey and record IDs) and links both the survey's report and the exact API query. The script exits `1` and writes nothing if any value is out of range, two records for the same place disagree, a claim would contain a digit, a placeholder can't be filled, or **an indicator's official definition no longer matches the one quoted in the template** (the wording then needs a human re-review). It exits `2` on any network or HTTP failure.
+   Before writing, it compares the new build with the pack on disk and prints what changed (questions added and removed, every value that changed, countries that disappeared). It **refuses to write if the pack shrank by more than 10%**, since a partial API outage can return a normal response with fewer rows; pass `--allow-shrink` only when the shrink is expected. Output is sorted by id so diffs stay readable.
 3. **`npm run validate`** checks every generated question like a hand-written one.
-4. **`npm run recheck:dhs`** re-fetches a random sample (default 50) from the live API and fails on any mismatch. Run it before committing regenerated data.
+4. **`npm run recheck:dhs`** re-fetches a random sample (default 50) from the live API and fails on any mismatch. Run it before committing regenerated data. CI also runs it weekly.
 
-### DHS: Marriage & fertility
+### DHS: Family & society
 
-Built from the [DHS Program Indicator Data API](https://api.dhsprogram.com/) (open access; any app using it must show their citation, which the manifest stores and the footer displays). Ten templates (fertility rate, wanted fertility, ideal family size for women and men, wanting no more children for women and men, teenage childbearing, marriage by 18, median age at first marriage, never married) filled for each country's latest standard DHS survey from 2010 onwards, nationally and for every region. Only rows DHS marks as preferred are used; alternate boundary schemes (regions without a level rank, e.g. "Dhaka before 2015") are skipped.
+Built from the [DHS Program Indicator Data API](https://api.dhsprogram.com/) (open access; any app using it must show their citation, which the manifest stores and the footer displays). Seventeen templates, filled for each country's latest standard DHS survey from 2010 onwards, nationally and for every region:
+
+- **Fertility:** total fertility rate; wanted fertility rate; teenage childbearing
+- **Children:** ideal family size (women, men); wanting no more children (married women, married men); under-five mortality
+- **Marriage:** married by 18 (women 20–24); median age at first marriage; never married; polygyny (co-wives)
+- **Gender:** agreeing a husband is justified in beating his wife (women, men)
+- **Family planning:** modern contraceptive use (married women)
+- **Education:** literacy (women, men)
+
+The pack id stays `dhs-marriage-fertility` (it's in every question id and file path); only its title changed. Only rows DHS marks as preferred are used; alternate boundary schemes (regions without a level rank, e.g. "Dhaka before 2015") are skipped.
 
 ```sh
 npm run ingest:dhs        # fetch + rebuild data/dhs-marriage-fertility (add -- --dry to only print counts)
@@ -103,7 +134,12 @@ npm run validate
 npm run recheck:dhs       # or: npm run recheck:dhs -- 200
 ```
 
-To add a template, add an entry to `dhs-templates.json` using an indicator ID from `https://api.dhsprogram.com/rest/dhs/indicators`, copy its `Definition` verbatim into `definition`, and write question wording that doesn't go beyond it.
+To add a template, add an entry to `dhs-templates.json` using an indicator ID from `https://api.dhsprogram.com/rest/dhs/indicators`, copy its `Definition` verbatim into `definition` (ingest fails if it doesn't match), and write question wording that doesn't go beyond it. Things the DHS data has taught us to check:
+
+- **Age ranges:** use `{ages}`, which comes from the national row's own label (e.g. "Total 15-49"), not the survey's interview range: men are often interviewed up to 59 but indicators are reported for 15–49. Set `"sex": "M"` on men's templates.
+- **Different periods:** if national and regional figures cover different periods (under-five mortality: five years national, ten years regional), give `questionRegional`/`populationRegional` wording and set `regionalPeriodDiffers` so the two are never compared in the explanation.
+- **Ranges:** pick `min`/`max` from the real data; ingest fails if any value falls outside.
+- **New categories** need a card colour in `CARD_COLOURS` in `app.js` (with at least 7:1 contrast against the card text); `npm test` fails otherwise.
 
 ## Add a question
 
