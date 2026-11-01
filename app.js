@@ -15,6 +15,9 @@ var tab = 'foryou', loading = false, exhausted = false;
 var feedGen = 0; // bumped on every tab switch; a load that finishes for an older tab is discarded
 var BATCH = 3, MILESTONE = 10;
 var reduceMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+// The backend (live crowd, reactions, "Request this") exists only where the deployed page declares it with
+// <meta name="gapcheck-api">; scripts/deploy.mjs adds that. Locally there's no backend and no calls are made.
+var API = (function(){ var m = document.querySelector('meta[name="gapcheck-api"]'); return m ? m.getAttribute('content') : null; })();
 
 function fmt(v, step){ return Number(v).toFixed(step < 1 ? Math.round(-Math.log10(step)) : 0); }
 function pct(v, q){ return ((v - q.min) / (q.max - q.min)) * 100; }
@@ -107,7 +110,8 @@ function composeHtml(){
     '<div class="body">' +
       '<label class="compose-label" for="askInput">Ask Gapcheck</label>' +
       '<textarea id="askInput" maxlength="280" rows="2" placeholder="Saw a viral take? Paste it here. Chat, is this real?"></textarea>' +
-      '<div class="compose-row"><span class="small muted">Searches ' + totalQuestions().toLocaleString('en-US') + ' verified checks in your browser. Nothing you type is sent anywhere.</span>' +
+      '<div class="compose-row"><span class="small muted">Searches ' + totalQuestions().toLocaleString('en-US') + ' verified checks in your browser. ' +
+        (API ? 'What you type stays on your device unless you tap “Request this”.' : 'Nothing you type is sent anywhere.') + '</span>' +
       '<button type="submit" id="askBtn">Check it</button></div>' +
     '</div>' +
   '</form>';
@@ -155,7 +159,9 @@ function renderAnswer(k, text, r, qs, err){
   else if (r.mode === 'topic-elsewhere') reply = 'We don’t have verified figures on that for ' + esc(r.places.map(function(p){ return p.region || p.country; }).join(', ')) + ' yet. Here’s the same topic where we do. Guess first.';
   else reply = esc(ASK_REPLIES[r.mode] || ASK_REPLIES.match).replace('{place}', esc(r.places.length ? (r.places[0].region ? r.places[0].region + ', ' + r.places[0].country : r.places[0].country) : ''));
   var html = post({who:'you', id:'you' + k, cls:'has-reply', content:'<p class="ask-text">' + esc(text) + '</p>'}) +
-    post({who:'gc', id:'ans' + k, cls:'reply', meta:'replying to you', focusable:true, content:'<p class="ask-reply">' + reply + '</p>'});
+    post({who:'gc', id:'ans' + k, cls:'reply', meta:'replying to you', focusable:true, content:'<p class="ask-reply">' + reply + '</p>' +
+      (API && !err && !qs.length ? '<div class="actions"><button class="act" data-action="request" data-k="' + k + '">Request this</button><span class="note" id="rq' + k + '" role="status"></span></div>' : '')});
+  asked[k] = text;
   qs.forEach(function(q){
     var n = items.length;
     items.push(q);
@@ -258,7 +264,79 @@ function revealHtml(q, n){
       '<a class="act" href="' + esc(q.sourceUrl) + '" target="_blank" rel="noopener">Open source ↗</a>' +
       '<span class="note" id="note' + n + '" role="status"></span>' +
     '</div>' +
+    (API ? '<p class="small muted gcrowd" id="gc' + n + '" role="status"></p>' +
+      '<div class="reacts" id="re' + n + '" role="group" aria-label="React to this check">' + REACTS.map(function(r){
+        return '<button class="react" data-action="react" data-n="' + n + '" data-kind="' + r.kind + '"><span aria-hidden="true">' + r.icon + '</span> ' + r.label + ' <span class="rc"></span></button>';
+      }).join('') + '</div>' : '') +
     '<div class="mediaout" id="mo' + n + '"></div>'
+  });
+}
+
+// ---- backend: anonymous guesses, live crowd, reactions, requests (only when API is set) ----
+var REACTS = [{kind:'surprised', icon:'😮', label:'Surprised'}, {kind:'expected', icon:'🤷', label:'Expected'}, {kind:'doubt', icon:'🤨', label:'Doubt it'}];
+var asked = {}; // Ask Gapcheck takes by number, kept only in memory until someone taps "Request this"
+
+function api(path, body){
+  return fetch(API + path, body === undefined ? {} : {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)})
+    .then(function(res){
+      return res.json().catch(function(){ return {}; }).then(function(data){
+        if (!res.ok) throw new Error(data.error || ('HTTP ' + res.status));
+        return data;
+      });
+    });
+}
+
+// Remember per device what was already sent, so reloading doesn't count the same person twice.
+function sentBefore(key, id){
+  try {
+    var list = JSON.parse(localStorage.getItem(key) || '[]');
+    if (list.indexOf(id) !== -1) return true;
+    list.push(id);
+    localStorage.setItem(key, JSON.stringify(list.slice(-3000)));
+  } catch(e){}
+  return false;
+}
+
+function crowdLine(q, c){
+  if (!c.n) return 'You’re the first Gapcheck player to check this.';
+  if (c.avg == null) return c.n.toLocaleString('en-US') + ' Gapcheck player' + (c.n === 1 ? ' has' : 's have') + ' checked this. Their average guess shows from ' + c.minForAverage + '.';
+  // Our own players' mean, shown one decimal finer than the slider; it's never presented as survey data.
+  return 'Gapcheck players guessed ' + withUnit(c.avg, {unit: q.unit, step: q.step < 1 ? q.step / 10 : 0.1}) + ' on average, from ' + c.n.toLocaleString('en-US') + ' guesses. Players, not a survey.';
+}
+
+function syncCrowd(n){
+  if (!API) return;
+  var q = items[n], a = answers[n];
+  var send = sentBefore('gapcheck-guessed', q.id) ? Promise.resolve() : api('/guess', {id: q.id, value: a.guess}).catch(function(){});
+  send.then(function(){ return api('/crowd?id=' + encodeURIComponent(q.id)); }).then(function(c){
+    var line = document.getElementById('gc' + n);
+    if (line) line.textContent = crowdLine(q, c);
+    REACTS.forEach(function(r){
+      var b = feed.querySelector('[data-action="react"][data-n="' + n + '"][data-kind="' + r.kind + '"] .rc');
+      if (b && c.reactions[r.kind]) b.textContent = c.reactions[r.kind];
+    });
+  }).catch(function(){}); // the check itself never depends on the backend
+}
+
+function reactTo(n, kind, btn){
+  var q = items[n], group = document.getElementById('re' + n);
+  if (!group || group.getAttribute('data-done')) return;
+  group.setAttribute('data-done', '1');
+  btn.setAttribute('aria-pressed', 'true');
+  var count = btn.querySelector('.rc');
+  count.textContent = String((Number(count.textContent) || 0) + 1);
+  if (!sentBefore('gapcheck-reacted', q.id + ':' + kind)) api('/react', {id: q.id, kind: kind}).catch(function(){});
+}
+
+function requestTake(k, btn){
+  var note = document.getElementById('rq' + k);
+  btn.disabled = true;
+  api('/request', {text: asked[k]}).then(function(){
+    note.textContent = 'Requested. Thanks — we’ll look for a named survey that measures this.';
+    btn.remove();
+  }, function(err){
+    btn.disabled = false;
+    note.textContent = 'Couldn’t send the request: ' + err.message;
   });
 }
 
@@ -536,6 +614,7 @@ function lock(n){
   ask.classList.add('has-reply');
   ask.insertAdjacentHTML('afterend', revealHtml(q, n));
   prepareImages(n);
+  syncCrowd(n);
   if (checked % MILESTONE === 0) document.getElementById('r' + n).insertAdjacentHTML('afterend', milestoneHtml());
   updateProgress();
   var r = document.getElementById('r' + n);
@@ -612,6 +691,8 @@ function onAction(e){
   else if (action === 'copy') copyScore(t.getAttribute('data-k'));
   else if (action === 'tab') showTab(t.getAttribute('data-tab'));
   else if (action === 'retry') loadMore();
+  else if (action === 'react') reactTo(n, t.getAttribute('data-kind'), t);
+  else if (action === 'request') requestTake(Number(t.getAttribute('data-k')), t);
 }
 feed.addEventListener('click', onAction);
 feed.addEventListener('submit', function(e){

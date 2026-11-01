@@ -2,7 +2,9 @@
 // End-to-end test in headless Chrome over the DevTools protocol (no dependencies): serves the site,
 // plays through the feed, checks images, video, tabs, score cards and the load-failure screen.
 // Exit codes: 0 pass, 1 a check failed, 2 couldn't run (no Chrome found, or Chrome didn't start).
-// Usage: node scripts/test-browser.mjs [--shots <dir>]    (CHROME_PATH overrides the browser)
+// Usage: node scripts/test-browser.mjs [--shots <dir>] [--base <url>]    (CHROME_PATH overrides the browser)
+//   --base http://127.0.0.1:8788/  tests an already-running site instead (e.g. `npm run dev:api` or production);
+//   when that page declares a backend, the live crowd, reactions and "Request this" are tested too.
 import http from 'node:http';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -13,6 +15,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const shotsArg = process.argv.indexOf('--shots');
 const SHOTS = shotsArg > -1 ? process.argv[shotsArg + 1] : null;
+const baseArg = process.argv.indexOf('--base');
+const EXTERNAL_BASE = baseArg > -1 ? process.argv[baseArg + 1].replace(/\/?$/, '/') : null;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function findChrome() {
@@ -51,8 +55,8 @@ const server = http.createServer((req, res) => {
   res.writeHead(200, { ...headersFor(p), 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
 });
-await new Promise(r => server.listen(0, '127.0.0.1', r));
-const BASE = 'http://127.0.0.1:' + server.address().port + '/';
+if (!EXTERNAL_BASE) await new Promise(r => server.listen(0, '127.0.0.1', r));
+const BASE = EXTERNAL_BASE || 'http://127.0.0.1:' + server.address().port + '/';
 
 const chromePath = findChrome();
 if (!chromePath) { console.error('test-browser: no Chrome/Chromium found (set CHROME_PATH)'); server.close(); process.exit(2); }
@@ -63,7 +67,7 @@ const chrome = spawn(chromePath, ['--headless=new', '--disable-gpu', '--no-first
 
 let failures = 0;
 const check = (ok, msg) => { console.log((ok ? 'ok    ' : 'FAIL  ') + msg); if (!ok) failures++; };
-function cleanup() { try { chrome.kill(); } catch {} server.close(); try { fs.rmSync(profile, { recursive: true, force: true }); } catch {} }
+function cleanup() { try { chrome.kill(); } catch {} if (server.listening) server.close(); try { fs.rmSync(profile, { recursive: true, force: true }); } catch {} }
 
 let targets;
 for (let i = 0; i < 75 && !(targets && targets.some(t => t.type === 'page')); i++) {
@@ -131,6 +135,13 @@ try {
     await evaluate(`(() => { const i = document.getElementById('askInput'); i.value = '<img src=x onerror="window.__xss=1"> aliens built the pyramids'; document.getElementById('askForm').requestSubmit(); return true; })()`);
     check(await waitFor(`document.getElementById('ans2')`), 'Ask Gapcheck answers a take it has no data for');
     check(await evaluate(`!document.querySelector('#you2 img') && !window.__xss && /No verified data|don’t have verified data/i.test(document.getElementById('ans2').textContent)`), 'pasted HTML is shown as text, and no-match says so');
+    const hasApi = await evaluate('!!API');
+    if (hasApi) {
+      await evaluate(`document.querySelector('[data-action="request"][data-k="2"]').click()`);
+      check(await waitFor(`/^Requested/.test(document.getElementById('rq2').textContent)`, 8000), 'backend: "Request this" sends the unanswered take');
+    } else {
+      check(await evaluate(`!document.querySelector('[data-action="request"]') && !document.querySelector('.reacts')`), 'no backend declared: no backend buttons, no API calls');
+    }
     await evaluate('window.scrollTo(0, 0)');
     for (let n = 0; n < 12; n++) check(await answer(n), `answered thread ${n}`);
     check(await evaluate(`/^12 checked · avg [\\d.]+ off$/.test(document.getElementById('tally').textContent)`), 'tally shows 12 checked with a running average');
@@ -138,6 +149,12 @@ try {
     check(await evaluate(`localStorage.getItem('gapcheck-best') !== null`), 'best score saved');
     check(await waitFor(`[0, 4, 6].every(n => { const i = document.querySelector('#res' + n + '.isimg img'); return i && i.complete && i.naturalWidth === 1080; })`), 'result images render in the feed');
     check(await waitFor(`images[0] && images[0].file && images[0].file.size > 10000`), 'shareable card prepared on lock');
+    if (hasApi) {
+      check(await waitFor(`/Gapcheck player|first Gapcheck player/.test((document.getElementById('gc0') || {}).textContent || '')`, 8000), 'backend: the crowd line appears under a check');
+      check(await evaluate(`!/guessed .+ on average/.test(document.getElementById('gc0').textContent) || /Players, not a survey/.test(document.getElementById('gc0').textContent)`), 'backend: a crowd average is always labelled as players, not a survey');
+      await evaluate(`document.querySelector('[data-action="react"][data-n="0"][data-kind="surprised"]').click()`);
+      check(await evaluate(`document.querySelector('[data-action="react"][data-n="0"][data-kind="surprised"]').getAttribute('aria-pressed') === 'true' && document.getElementById('re0').hasAttribute('data-done')`), 'backend: a reaction registers once');
+    }
     await evaluate(`document.querySelector('[data-action="img"][data-n="0"]').click()`);
     check(await waitFor(`/^Saved gapcheck-.+\\.png$/.test(document.getElementById('note0').textContent)`, 3000), 'Share as image saves a PNG when there is no share sheet');
     let landed = false;

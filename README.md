@@ -79,7 +79,11 @@ scripts/test-browser.mjs       end-to-end test in headless Chrome (npm run test:
 tests/                         unit and validator tests (npm test)
 .github/workflows/ci.yml       CI: tests on every push, live source re-check every Monday
 _headers                       security headers (CSP etc.) for Cloudflare Pages
-scripts/deploy.mjs             publishes the site files to Cloudflare Pages (npm run deploy)
+scripts/deploy.mjs             packages dist/ and publishes to Cloudflare Pages (npm run deploy, npm run dev:api)
+functions/api/                 backend endpoints (Cloudflare Pages Functions)
+lib/api.mjs                    shared backend code: errors, validation, rate limiting
+migrations/                    D1 database schema
+wrangler.toml                  Cloudflare project + database binding
 ```
 
 ## Run locally
@@ -105,11 +109,30 @@ npx serve .
 The site is hosted on Cloudflare Pages (project `gapcheck`, `https://gapcheck.pages.dev`). One-time setup: `npx wrangler login`. Then:
 
 ```sh
-npm run deploy           # runs npm test, packages only the site files, publishes
-npm run deploy -- --dry  # package only, to see what would be uploaded
+npm run deploy           # runs npm test, sets up the database if needed, packages dist/, publishes
+npm run deploy -- --dry  # package dist/ only, to see what would be uploaded
+npm run dev:api          # the whole stack locally (site + functions + local database) on http://127.0.0.1:8788, no login needed
 ```
 
-There's still no build step: `scripts/deploy.mjs` copies `index.html`, `styles.css`, `app.js`, `share.js`, `search.js`, `questions.json`, `_headers` and `data/` as-is, so tests, scripts and docs are never uploaded. `_headers` sets a strict Content-Security-Policy (only our own files, Google Fonts, and Cloudflare's analytics beacon) plus other security headers; the browser test serves the same headers and fails on any policy violation.
+There's still no build step: `scripts/deploy.mjs` copies `index.html`, `styles.css`, `app.js`, `share.js`, `search.js`, `questions.json`, `_headers` and `data/` as-is into `dist/`, so tests, scripts and docs are never uploaded. The one change is a `<meta name="gapcheck-api" content="/api">` tag added to `dist/index.html`: it tells the app a backend exists. Without it (e.g. `python3 -m http.server`) the app makes no backend calls and shows no backend buttons. `_headers` sets a strict Content-Security-Policy (only our own files, Google Fonts, and Cloudflare's analytics beacon) plus other security headers; the browser test serves the same headers and fails on any policy violation.
+
+The first deploy creates the D1 database and writes its id into `wrangler.toml`; commit that change. Schema changes go in a new file in `migrations/`, which deploy applies.
+
+## Backend
+
+Cloudflare Pages Functions (`functions/api/`, shared code in `lib/api.mjs`) with a D1 database (`migrations/`). It exists for the features the [analytics amendment](#engineering-rules) allows, and stores **only** a question id, a value or reaction, and the day: no IP address, no cookie, no time of day, no user id.
+
+| Endpoint | Does | Errors |
+|---|---|---|
+| `POST /api/guess {id, value}` | Records a locked guess (the app sends each question once per device) | 400 value outside the question's range or not a number, 404 unknown question |
+| `GET /api/crowd?id=` | `{n, avg, minForAverage, reactions}`; `avg` stays `null` until 30 guesses | 400 missing id, 404 unknown question |
+| `POST /api/react {id, kind}` | `surprised`, `expected` or `doubt` | 400 unknown kind |
+| `POST /api/request {text}` | An Ask Gapcheck take with no match, sent only when the person taps **Request this** (1–280 characters) | 400 empty or too long |
+| `GET /api/health` | 200 when the database answers | 503 |
+
+Every endpoint returns a real status: 405 (with `Allow`) for the wrong method, 415 if the body isn't JSON, 413 over 2 KB, 429 (with `Retry-After`) for more than 60 writes a minute from one client (the address is hashed with a daily salt and only held in memory), 503 if the database or question index is unavailable. Question ids and ranges are checked against the deployed search index, so impossible guesses can't skew averages.
+
+In the app, the crowd line always reads "Gapcheck players … Players, not a survey" so it can't be mistaken for survey data, and it shows only a count until a question has 30 guesses. `tests/api.test.mjs` runs every endpoint against a real SQL engine (`node:sqlite`); `node scripts/test-browser.mjs --base http://127.0.0.1:8788/` runs the browser test against the local stack, including the crowd line, reactions and "Request this".
 
 ## Tests and checks
 

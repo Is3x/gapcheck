@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds data/search-index.json for Ask Gapcheck from every pack plus scripts/search-synonyms.json.
-// The index only says which verified question matches which words and place; no figures are in it.
+// The index only says which verified question matches which words and place, plus each question's slider
+// range (min, max) so the backend can reject impossible guesses. No survey figures are in it.
 // Exit codes: 0 ok, 1 problem (missing synonyms, or --check found a stale index), 2 couldn't read inputs.
 // Usage: node scripts/build-index.mjs [--check]
 import fs from 'node:fs';
@@ -43,7 +44,7 @@ packs.forEach((pack, packIndex) => {
       const country = syn.featuredPlaces[q.id] || '';
       const region = (syn.featuredRegions || {})[q.id] || '';
       if (country) countries.add(country);
-      entries.push([q.id, packIndex, pack.file, key, country, region, syn.featuredSameAs[q.id] || '']);
+      entries.push([q.id, packIndex, pack.file, key, country, region, syn.featuredSameAs[q.id] || '', q.min, q.max]);
     }
     return;
   }
@@ -54,7 +55,7 @@ packs.forEach((pack, packIndex) => {
       if (!p.template || !p.country) { problems.push(q.id + ': provenance lacks template/country (re-run ingest)'); continue; }
       countries.add(p.country);
       if (p.region) (regionsByCountry[p.country] = regionsByCountry[p.country] || new Set()).add(p.region);
-      entries.push([q.id, packIndex, f.file, p.template, p.country, p.region || '', '']);
+      entries.push([q.id, packIndex, f.file, p.template, p.country, p.region || '', '', q.min, q.max]);
     }
   }
 });

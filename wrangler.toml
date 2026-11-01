@@ -1,0 +1,12 @@
+# Cloudflare Pages project for Gapcheck. `npm run deploy` packages the site into dist/ and publishes it;
+# the functions in functions/ and the D1 database below come along. See the README's "Deploy" section.
+name = "gapcheck"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gapcheck"
+# Filled in by scripts/deploy.mjs the first time it creates the database (the id isn't a secret).
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

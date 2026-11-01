@@ -11,7 +11,8 @@
     "recheck:dhs": "node scripts/recheck-dhs.mjs",
     "check:links": "node scripts/check-links.mjs",
     "build:index": "node scripts/build-index.mjs",
-    "deploy": "node scripts/deploy.mjs"
+    "deploy": "node scripts/deploy.mjs",
+    "dev:api": "node scripts/deploy.mjs --local"
   },
   "engines": {
     "node": ">=18"
