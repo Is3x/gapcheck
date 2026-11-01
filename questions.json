@@ -12,7 +12,7 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "U.S. never-married adults ages 18–34 (sample: 1,495 U.S. adults ages 18–34 with at least one living parent they are in contact with)"
+    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
   },
   {
     "id": "us-young-adults-dont-want-marriage",
@@ -27,7 +27,7 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "U.S. never-married adults ages 18–34 (sample: 1,495 U.S. adults ages 18–34 with at least one living parent they are in contact with)"
+    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
   },
   {
     "id": "us-young-adults-want-children",
@@ -42,7 +42,7 @@
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "U.S. adults ages 18–34 who are not parents (sample: 1,495 U.S. adults ages 18–34 with at least one living parent they are in contact with)"
+    "population": "Respondents without children (n=978). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
   },
   {
     "id": "us-young-women-want-children",
@@ -53,11 +53,11 @@
     "max": 100,
     "step": 1,
     "actual": 45,
-    "why": "45% of young women say yes, against 57% of young men — a 12-point gender gap, and the clearest data point behind the online discourse. Note what it isn’t: most of the rest are unsure, not opposed.",
+    "why": "45% of young women say yes, against 57% of young men — a 12-point gender gap, and the clearest data point behind the online discourse. Across all young non-parents the remainder splits 30% unsure, 18% opposed; Pew did not publish that split for women alone.",
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "U.S. women ages 18–34 who are not parents (sample: 1,495 U.S. adults ages 18–34 with at least one living parent they are in contact with)"
+    "population": "Women without children. U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
   },
   {
     "id": "ng-total-fertility-rate",
@@ -68,11 +68,11 @@
     "max": 10,
     "step": 0.1,
     "actual": 4.8,
-    "why": "4.8 — down from 5.3 in 2018 and about 6 in 1990, yet still among the highest in the world. Both popular stories are wrong: Nigerians are not “done with children”, and the “seven kids each” stereotype is a generation out of date.",
-    "sourceName": "Nigeria DHS 2023–24 (NPC / The DHS Program)",
-    "sourceUrl": "https://dhsprogram.com/",
+    "why": "4.8 — down from 5.3 in 2018 and 6.0 in 1990, yet still more than double the world average of 2.25 (UN World Population Prospects 2024). Both popular stories are wrong: Nigerians are not “done with children”, and the “seven kids each” stereotype outruns the record — the national survey series peaked at 6.0, back in 1990.",
+    "sourceName": "Nigeria DHS 2023–24 Key Indicators Report (NPC/ICF), Table 3 & Fig. 1",
+    "sourceUrl": "https://dhsprogram.com/pubs/pdf/PR157/PR157.pdf",
     "surveyYear": "2023-24",
-    "population": "Women age 15–49 in Nigeria (fieldwork 1 Dec 2023 – 7 May 2024; total fertility rate for the 3 years preceding the interview)"
+    "population": "Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024"
   },
   {
     "id": "ng-yobe-total-fertility-rate",
@@ -83,11 +83,11 @@
     "max": 10,
     "step": 0.1,
     "actual": 7.5,
-    "why": "7.5 in Yobe against 2.9 in Rivers and 3.2 in Abuja — the spread inside Nigeria alone is wider than the gap between most continents. Any single national story about “what Nigerians do” hides more than it shows.",
-    "sourceName": "Nigeria DHS 2023–24 (NPC / The DHS Program)",
-    "sourceUrl": "https://dhsprogram.com/",
+    "why": "7.5 in Yobe against 2.9 in Rivers and 3.2 in Abuja. Rivers sits barely above the world average of 2.25 (UN World Population Prospects 2024) while Yobe more than triples it — any single national story about “what Nigerians do” hides more than it shows.",
+    "sourceName": "Nigeria DHS 2023–24 Key Indicators Report (NPC/ICF), Table 4",
+    "sourceUrl": "https://dhsprogram.com/pubs/pdf/PR157/PR157.pdf",
     "surveyYear": "2023-24",
-    "population": "Women age 15–49 in Yobe State, Nigeria (fieldwork 1 Dec 2023 – 7 May 2024; total fertility rate for the 3 years preceding the interview)"
+    "population": "Yobe State, Nigeria: women 15-49, TFR for 3 years before interview; fieldwork Dec 2023 - May 2024"
   },
   {
     "id": "intl-immigrant-population-share",
@@ -100,28 +100,11 @@
     "actual": 12,
     "crowd": 24,
     "crowdNote": "Average guess across the 10 countries surveyed: 24%",
-    "why": "Reality: 12%. The public’s average guess: 24% — double. This is the pattern this whole app exists for: on emotionally charged topics, perception reliably overshoots the data, everywhere.",
-    "sourceName": "Ipsos, Perils of Perception, 2023",
+    "why": "Reality: 12%. The public’s average guess: 24% — double. And the overshoot appeared in all ten countries surveyed, from Japan to Argentina: on emotionally charged topics, perception runs ahead of the data.",
+    "sourceName": "Ipsos, Perils of Perception 2023 (actuals: IOM World Migration Report 2022)",
     "sourceUrl": "https://www.ipsos.com/en/perils/perils-perception-prejudice-and-conspiracy-theories",
     "surveyYear": "2023",
-    "population": "Adults in 10 countries (10,000 respondents, Ipsos.Digital online panel); “reality” figure as reported by Ipsos"
-  },
-  {
-    "id": "intl-top1-wealth-share",
-    "category": "Wealth",
-    "question": "What share of total household wealth is held by the richest 1% (10-country figure, World Inequality Database)?",
-    "unit": "%",
-    "min": 0,
-    "max": 100,
-    "step": 1,
-    "actual": 13,
-    "crowd": 38,
-    "crowdNote": "Average guess across the 10 countries surveyed: 38%",
-    "why": "Inequality is real — and still overestimated by nearly three times. People guessed 38%; the data says 13%. Strong feelings and accurate numbers are different instruments.",
-    "sourceName": "Ipsos / World Inequality Database, 2023",
-    "sourceUrl": "https://www.ipsos.com/en/perils/perils-perception-prejudice-and-conspiracy-theories",
-    "surveyYear": "2023",
-    "population": "Adults in 10 countries (10,000 respondents, Ipsos.Digital online panel); actual share from the World Inequality Database"
+    "population": "10,000 adults in Australia, UK, Germany, Poland, France, Japan, Argentina, Italy, Turkey, US; Nov 2023"
   },
   {
     "id": "us-12th-grade-girls-want-marriage",
@@ -141,16 +124,16 @@
   {
     "id": "us-young-adults-no-parental-marriage-pressure",
     "category": "Marriage",
-    "question": "How many never-married US young adults say they feel little or no pressure from their parents to get married?",
+    "question": "How many never-married US young adults say they don’t feel much or any pressure from their parents to get married?",
     "unit": "%",
     "min": 0,
     "max": 100,
     "step": 1,
     "actual": 73,
-    "why": "73% feel essentially no parental pressure. The image of a generation fleeing forced expectations is mostly backwards: for most, the choice is genuinely their own — which makes the choices they do report more meaningful, not less.",
+    "why": "73% — 36% “not much” and 37% “none at all”. The image of a generation fleeing forced expectations is mostly backwards: for most, the choice is genuinely their own, which makes the choices they do report more meaningful, not less.",
     "sourceName": "Pew Research Center, 2024",
     "sourceUrl": "https://www.pewresearch.org/short-reads/2024/02/15/among-young-adults-without-children-men-are-more-likely-than-women-to-say-they-want-to-be-parents-someday/",
     "surveyYear": "2023",
-    "population": "U.S. never-married adults ages 18–34 (sample: 1,495 U.S. adults ages 18–34 with at least one living parent they are in contact with)"
+    "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023"
   }
 ]

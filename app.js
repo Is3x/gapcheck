@@ -33,7 +33,7 @@ function intro(){
     '<div class="eyebrow">A reality check in ' + QUESTIONS.length + ' guesses</div>' +
     '<h2>“Chat, is this real?” — answered with actual numbers.</h2>' +
     '<p>Your feed shows you the loudest 5% and makes them feel like the majority. This shows you the other 95%.</p>' +
-    '<p>On marriage, children, wealth and migration, what most people believe about “most people” is measurably wrong — the algorithm amplifies the exception until it feels like the rule.</p>' +
+    '<p>On marriage, children, fertility and migration, what most people believe about “most people” is measurably wrong — the algorithm amplifies the exception until it feels like the rule.</p>' +
     '<p>So: commit to a guess first. Then see the published figure, your gap, and the source. Every number here traces to a named survey you can open.</p>' +
     (best !== null ? '<p class="small muted">Your best run on this device: ' + esc(best) + ' points off reality on average.</p>' : '') +
     '<div class="row"><button id="start">Start guessing</button></div>';
@@ -123,7 +123,7 @@ function results(){
     var e = answers[j].err;
     rows += '<li><span class="d ' + (e <= 8 ? 'good' : 'bad') + '">' + e.toFixed(1) + ' off</span><span class="q">' + esc(QUESTIONS[j].question) + '</span></li>';
   }
-  var share = 'Chat, is this real? I averaged ' + avgTxt + ' points off reality on Gapcheck — ' + QUESTIONS.length + ' guesses about marriage, children, wealth and migration vs. the actual survey data. Guess first, then see the numbers.';
+  var share = 'Chat, is this real? I averaged ' + avgTxt + ' points off reality on Gapcheck — ' + QUESTIONS.length + ' guesses about marriage, children, fertility and migration vs. the actual survey data. Guess first, then see the numbers.';
   app.innerHTML =
     '<div class="eyebrow">Your perception score</div>' +
     '<div class="score"><span class="n">' + avgTxt + '</span><span class="muted">points off reality,<br>averaged across ' + QUESTIONS.length + ' guesses</span></div>' +
@@ -152,11 +152,12 @@ function results(){
 
 function renderFoot(){
   foot.innerHTML =
-    'Gapcheck v0.1 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument.' +
+    'Gapcheck v0.2 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument.' +
     '<ul class="srclist">' +
-    '<li>Pew Research Center — young adults on marriage and parenthood (2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
-    '<li>Nigeria Demographic and Health Survey 2023–24 — National Population Commission / The DHS Program</li>' +
-    '<li>Ipsos — Perils of Perception (2023), with wealth figures from the World Inequality Database</li>' +
+    '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
+    '<li>Nigeria Demographic and Health Survey 2023–24 — Key Indicators Report (NPC/ICF); final report FR395 published Oct 2025 confirms the national rate</li>' +
+    '<li>Ipsos — Perils of Perception (2023), 10,000 adults in 10 countries; immigrant-share actuals from the IOM World Migration Report 2022</li>' +
+    '<li>UN DESA — World Population Prospects 2024 (world average fertility, 2.25)</li>' +
     '</ul>';
 }
 
