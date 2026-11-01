@@ -84,12 +84,27 @@ test('crowd: no average until enough guesses, then the true mean', async () => {
 
 test('react: counts by kind, rejects unknown kinds', async () => {
   const { env } = fresh();
-  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'surprised' })).status, 201);
-  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'surprised' })).status, 201);
-  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'doubt' })).status, 201);
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'surprised' })).status, 200);
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'surprised' })).status, 200);
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'doubt' })).status, 200);
   assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'angry' })).status, 400);
   const r = await call(crowd, env, 'GET', '/api/crowd?id=' + Q);
   assert.deepEqual(r.body.reactions, { surprised: 2, expected: 0, doubt: 1 });
+});
+
+test('react: switching and undoing move one reaction, never below zero', async () => {
+  const { env } = fresh();
+  const counts = async () => (await call(crowd, env, 'GET', '/api/crowd?id=' + Q)).body.reactions;
+  await call(react, env, 'POST', '/api/react', { id: Q, kind: 'surprised' });
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'doubt', previous: 'surprised' })).status, 200);
+  assert.deepEqual(await counts(), { surprised: 0, expected: 0, doubt: 1 });
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: null, previous: 'doubt' })).status, 200);
+  assert.deepEqual(await counts(), { surprised: 0, expected: 0, doubt: 0 });
+  await call(react, env, 'POST', '/api/react', { id: Q, kind: null, previous: 'expected' }); // nothing to remove
+  assert.deepEqual(await counts(), { surprised: 0, expected: 0, doubt: 0 });
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: null, previous: null })).status, 400);
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'doubt', previous: 'doubt' })).status, 400);
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'doubt', previous: 'angry' })).status, 400);
 });
 
 test('request: stores cleaned text only, enforces length', async () => {
@@ -106,7 +121,7 @@ test('rate limit: too many writes from one client get 429 with Retry-After', asy
   for (let i = 0; i < 61; i++) last = await call(react, env, 'POST', '/api/react', { id: Q, kind: 'expected' }, { 'CF-Connecting-IP': '203.0.113.9' });
   assert.equal(last.status, 429);
   assert.equal(last.headers.get('Retry-After'), '60');
-  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'expected' }, { 'CF-Connecting-IP': '203.0.113.10' })).status, 201, 'other clients unaffected');
+  assert.equal((await call(react, env, 'POST', '/api/react', { id: Q, kind: 'expected' }, { 'CF-Connecting-IP': '203.0.113.10' })).status, 200, 'other clients unaffected');
 });
 
 test('database down: 503, never a 200', async () => {

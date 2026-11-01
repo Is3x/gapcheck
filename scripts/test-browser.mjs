@@ -140,6 +140,7 @@ try {
     await evaluate(`(() => { const i = document.getElementById('askInput'); i.value = '<img src=x onerror="window.__xss=1"> aliens built the pyramids'; document.getElementById('askForm').requestSubmit(); return true; })()`);
     check(await waitFor(`document.getElementById('ans2')`), 'Ask Gapcheck answers a take it has no data for');
     check(await evaluate(`!document.querySelector('#you2 img') && !window.__xss && /No verified data|don’t have verified data/i.test(document.getElementById('ans2').textContent)`), 'pasted HTML is shown as text, and no-match says so');
+    check(await evaluate(`!!document.querySelector('#ans2 .chips .chip')`), 'a no-match take offers topics to browse instead of a dead end');
     const hasApi = await evaluate('!!API');
     if (hasApi) {
       await evaluate(`document.querySelector('[data-action="request"][data-k="2"]').click()`);
@@ -157,8 +158,19 @@ try {
     if (hasApi) {
       check(await waitFor(`/Gapcheck player|first Gapcheck player/.test((document.getElementById('gc0') || {}).textContent || '')`, 8000), 'backend: the crowd line appears under a check');
       check(await evaluate(`!/guessed .+ on average/.test(document.getElementById('gc0').textContent) || /Players, not a survey/.test(document.getElementById('gc0').textContent)`), 'backend: a crowd average is always labelled as players, not a survey');
-      await evaluate(`document.querySelector('[data-action="react"][data-n="0"][data-kind="surprised"]').click()`);
-      check(await evaluate(`document.querySelector('[data-action="react"][data-n="0"][data-kind="surprised"]').getAttribute('aria-pressed') === 'true' && document.getElementById('re0').hasAttribute('data-done')`), 'backend: a reaction registers once');
+      // Reactions toggle like a like button: tap, tap again to undo, tap another to switch.
+      const btn = k => `document.querySelector('[data-action="react"][data-n="0"][data-kind="${k}"]')`;
+      const pressed = k => evaluate(btn(k) + ".getAttribute('aria-pressed') === 'true'");
+      const count = k => evaluate('Number(' + btn(k) + ".querySelector('.rc').textContent || 0)");
+      const before = await count('surprised');
+      await evaluate(btn('surprised') + '.click()');
+      check(await pressed('surprised') && await count('surprised') === before + 1, 'backend: a reaction can be added');
+      await evaluate(btn('surprised') + '.click()');
+      check(!(await pressed('surprised')) && await count('surprised') === before, 'backend: tapping it again undoes it');
+      await evaluate(btn('surprised') + '.click()'); await evaluate(btn('doubt') + '.click()');
+      check(!(await pressed('surprised')) && await pressed('doubt'), 'backend: tapping another switches the reaction');
+      await sleep(1500);
+      check(await evaluate(`JSON.parse(localStorage.getItem('gapcheck-reactions') || '{}')[items[0].id] === 'doubt'`), 'backend: the final choice is saved once, after the taps settle');
     }
     await evaluate(`document.querySelector('[data-action="img"][data-n="0"]').click()`);
     check(await waitFor(`/^Saved gapcheck-.+\\.png$/.test(document.getElementById('note0').textContent)`, 3000), 'Share as image saves a PNG when there is no share sheet');
@@ -190,6 +202,21 @@ try {
     check(await answer(wbFirst) && await waitFor(`document.getElementById('r${wbFirst}')`), 'a World Bank question can be answered');
     check(await evaluate(`(() => { const q = items[${wbFirst}], t = document.getElementById('r${wbFirst}').textContent;
       return /Official (estimate|records)|Survey data/.test(t) && (q.actualExact === undefined || t.includes('exact published value is ' + q.actualExact)); })()`), 'World checks carry their label and disclose the exact value');
+    // Explore: topic chips and hashtags open feeds of matching checks; the country picker opens a country feed.
+    await evaluate(`window.scrollTo(0, 0); document.querySelector('[data-tab="foryou"]').click()`);
+    check(await waitFor(`document.querySelectorAll('.explore .chip').length >= 5`), 'Explore row shows topic chips');
+    let mark = await evaluate('items.length');
+    await evaluate(`[...document.querySelectorAll('.explore .chip')].find(c => c.textContent === '#Migration').click()`);
+    check(await waitFor(`/#Migration/.test(document.getElementById('taghead').textContent) && items.length > ${mark} && document.getElementById('q' + (items.length - 1))`), 'a topic chip opens that hashtag feed');
+    check(await evaluate(`items.slice(${mark}).every(q => q.category === 'Migration')`), 'every check in a topic feed has that topic');
+    mark = await evaluate('items.length');
+    await evaluate(`document.querySelector('#q' + (items.length - 1) + ' .cc-tag[data-tag^="place:"]').click()`);
+    check(await waitFor(`/^tag:place:/.test(tab) && items.length > ${mark} && document.getElementById('q' + (items.length - 1))`), "a claim card's country hashtag opens that country's feed");
+    check(await evaluate(`(() => { const c = tab.slice(10); return items.slice(${mark}).every(q => (q.provenance || {}).country === c); })()`), 'every check in a country feed is about that country');
+    await evaluate(`document.querySelector('[data-tab="foryou"]').click()`);
+    await waitFor(`document.getElementById('placePick')`);
+    await evaluate(`(() => { const i = document.getElementById('placePick'); i.value = 'kenya'; i.dispatchEvent(new Event('change', {bubbles: true})); return true; })()`);
+    check(await waitFor(`tab === 'tag:place:Kenya'`), 'the country picker opens a country feed (case-insensitive)');
     check(!(await evaluate('document.documentElement.scrollWidth > document.documentElement.clientWidth')), 'no horizontal overflow');
     await shot(`end-${width}-${scheme}`);
     const csp = await evaluate('window.__csp || []');

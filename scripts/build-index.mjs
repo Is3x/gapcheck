@@ -31,10 +31,12 @@ const problems = [];
 const STOP = new Set(('a an and are as at be been but by can do does for from has have how in is it its just like many most much no not now of on or our out so than that the their them they this to too up very was were what when who why will with you your all any some there here into over get got ' +
   'people person everyone everybody everywhere anyone someone nobody somebody things thing really actually originally basically literally always never still anymore around here').split(' '));
 const topicWords = {};
+const categories = {}; // topic key -> category, for hashtag feeds
 const addWords = (key, words) => { (topicWords[key] = topicWords[key] || new Set()); words.map(norm).filter(w => w && !STOP.has(w)).forEach(w => topicWords[key].add(w)); };
 for (const t of templates) {
   if (!syn.topics[t.key]) problems.push('no search synonyms for template ' + t.key);
   addWords(t.key, (syn.topics[t.key] || []).concat(norm(t.category)));
+  categories[t.key] = t.category;
 }
 
 const entries = [];
@@ -46,6 +48,7 @@ packs.forEach((pack, packIndex) => {
       const key = 'featured:' + q.id;
       if (!syn.topics[key]) problems.push('no search synonyms for featured question ' + q.id);
       addWords(key, (syn.topics[key] || []).concat(norm(q.category)));
+      categories[key] = q.category;
       const country = syn.featuredPlaces[q.id] || '';
       const region = (syn.featuredRegions || {})[q.id] || '';
       if (country) countries.add(country);
@@ -99,13 +102,24 @@ if (problems.length) {
   process.exit(1);
 }
 
-const index = { version: 1, packs: packs.map(p => ({ id: p.id, file: p.file || null, dir: p.manifest ? path.dirname(p.manifest) + '/' : null })), topics, places, entries };
-const json = JSON.stringify(index) + '\n';
+const index = { version: 1, packs: packs.map(p => ({ id: p.id, file: p.file || null, dir: p.manifest ? path.dirname(p.manifest) + '/' : null })), topics, categories, places, entries };
+
+// explore.json: the small list behind the Explore row (topics and countries, with how many checks each has),
+// so it can render before the full index is needed.
+const count = (key) => { const m = new Map(); for (const e of entries) { const k = key(e); if (k) m.set(k, (m.get(k) || 0) + 1); } return [...m].map(([name, n]) => ({ name, n })); };
+const explore = {
+  version: 1,
+  categories: count(e => categories[e[3]]).sort((a, b) => b.n - a.n || (a.name < b.name ? -1 : 1)),
+  countries: count(e => e[4]).sort((a, b) => (a.name < b.name ? -1 : 1)),
+};
+const outputs = [[OUT, JSON.stringify(index) + '\n'], [path.join(ROOT, 'data', 'explore.json'), JSON.stringify(explore) + '\n']];
 if (CHECK) {
-  const current = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
-  if (current !== json) { console.error('build-index: data/search-index.json is stale; run npm run build:index'); process.exit(1); }
-  console.log('build-index: index is up to date (' + entries.length + ' questions)');
+  for (const [file, json] of outputs) {
+    const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+    if (current !== json) { console.error('build-index: ' + path.relative(ROOT, file) + ' is stale; run npm run build:index'); process.exit(1); }
+  }
+  console.log('build-index: index and explore list are up to date (' + entries.length + ' questions)');
 } else {
-  fs.writeFileSync(OUT, json);
-  console.log('build-index: ' + entries.length + ' questions, ' + topicKeys.length + ' topics, ' + places.length + ' place names -> data/search-index.json (' + Math.round(json.length / 1024) + ' KB)');
+  for (const [file, json] of outputs) fs.writeFileSync(file, json);
+  console.log('build-index: ' + entries.length + ' questions, ' + topicKeys.length + ' topics, ' + places.length + ' place names, ' + explore.categories.length + ' categories, ' + explore.countries.length + ' countries -> data/search-index.json (' + Math.round(outputs[0][1].length / 1024) + ' KB), data/explore.json (' + Math.round(outputs[1][1].length / 1024) + ' KB)');
 }

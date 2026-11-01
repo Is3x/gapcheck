@@ -20,7 +20,30 @@ var GapSearch = (function(){
         rest = rest.split(needle).join(' ');
       }
     }
+    if (!hits.length) hits = fuzzyCountries(index, rest);
     return {hits: hits, rest: rest.trim()};
+  }
+
+  // Typo tolerance, only when nothing matched exactly: a word one edit away from a country name or alias of
+  // 5+ letters ("nigria" -> Nigeria). Regions are excluded to avoid false matches.
+  function editDistance(a, b){
+    if (Math.abs(a.length - b.length) > 1) return 2;
+    var prev = [], cur, i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur = [i];
+      for (j = 1; j <= b.length; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+  function fuzzyCountries(index, text){
+    var words = text.split(' ').filter(function(w){ return w.length >= 5; }), hits = [], seenC = {};
+    index.places.forEach(function(p){
+      if (p[2] || p[0].indexOf(' ') !== -1 || p[0].length < 5 || seenC[p[1]]) return;
+      for (var i = 0; i < words.length; i++) if (editDistance(words[i], p[0]) === 1) { hits.push({country: p[1], region: '', fuzzy: true}); seenC[p[1]] = 1; return; }
+    });
+    return hits;
   }
 
   function scoreTopics(index, text){
@@ -112,6 +135,18 @@ var GapSearch = (function(){
     return cache;
   }
 
-  return {norm: norm, match: match, load: load};
+  // Every check for a hashtag: 'cat:<category>' or 'place:<country>'. Shuffled; for a place, national figures
+  // come before regional ones.
+  function entriesFor(index, tag){
+    var colon = tag.indexOf(':'), kind = tag.slice(0, colon), value = tag.slice(colon + 1);
+    var list = index.entries.map(function(e){ return entryObj(index, e); }).filter(function(e){
+      return kind === 'cat' ? index.categories[e.topic] === value : kind === 'place' ? e.country === value : false;
+    });
+    for (var i = list.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = list[i]; list[i] = list[j]; list[j] = t; }
+    if (kind === 'place') list.sort(function(a, b){ return (a.region ? 1 : 0) - (b.region ? 1 : 0); });
+    return list;
+  }
+
+  return {norm: norm, match: match, load: load, entriesFor: entriesFor};
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = GapSearch;

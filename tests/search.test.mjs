@@ -88,3 +88,19 @@ test('ask: every result points at a real question', () => {
   const all = new Set(index.entries.map(e => e[0]));
   for (const q of ['kids in Kenya', 'literacy in Nepal', 'polygamy', 'Lagos']) ask(q).results.forEach(e => assert.ok(all.has(e.id)));
 });
+
+test('ask: a country name one letter off still matches (Nigria, Kenia)', () => {
+  assert.equal(ask('Nigria women have like seven kids').results[0].id, 'ng-total-fertility-rate');
+  assert.ok(/^dhs-polygyny-ke/.test(ask('kenia polygamy').results[0].id));
+  assert.equal(ask('aliens built the pyramids').mode, 'none', 'no fuzzy false positives on ordinary words');
+});
+
+test('hashtag feeds: every check for a topic or a country, national figures first', () => {
+  const mig = GapSearch.entriesFor(index, 'cat:Migration');
+  assert.ok(mig.length > 100 && mig.every(e => index.categories[e.topic] === 'Migration'));
+  const ng = GapSearch.entriesFor(index, 'place:Nigeria');
+  assert.ok(ng.length > 100 && ng.every(e => e.country === 'Nigeria'));
+  const firstRegional = ng.findIndex(e => e.region);
+  assert.ok(firstRegional > 0 && ng.slice(firstRegional).every(e => e.region), 'national first, then regions');
+  assert.deepEqual(GapSearch.entriesFor(index, 'cat:Nonsense'), []);
+});

@@ -25,14 +25,22 @@ Every check can be shared as media, made from the data in the browser by `share.
 
 A recorded video appears under the check with **Share** (the phone's share sheet, where the browser supports sharing files) and **Download**. Nothing is uploaded anywhere.
 
+### Explore and hashtags
+
+Like Twitter, most people browse rather than type exact phrases. Every viral-take card carries its hashtags, a topic (`#Migration`) and, for generated checks, a country (`#Nigeria`). Tapping one opens a feed of every check with that tag, as its own tab with a header ("#Migration · 216 verified checks about migration, from every pack"). Country feeds show national figures before regional ones. At the top of **For you**, an **Explore** row offers every topic as a chip and a **Pick a country** box. The list behind it, `data/explore.json` (topics and countries with check counts, a few KB), is built with the search index.
+
 ### Ask Gapcheck
 
 At the top of the **For you** feed, people can paste a viral take they've seen ("Girls in Jigawa are all married off before 18") and press **Check it**. Their take appears as their own post, Gapcheck replies, and the closest verified checks follow as normal guess-first threads.
 
-- It only ever **picks** verified questions; every figure still comes from the question bank. If nothing matches, it says *"We don't have verified data on that yet"*. It never guesses, and no AI writes an answer.
-- It runs entirely in the browser against `data/search-index.json` (about 140 KB compressed, loaded on first use). Nothing typed is sent anywhere.
-- Matching: places first (country names, demonyms like "Nigerian", region names like "Jigawa"; longest name wins), then topic words. Words come from `scripts/search-synonyms.json` plus each template's claim, and rarer words and multi-word phrases count for more. A place plus a topic gives that place's figure (and the national one for a region); a topic alone gives featured questions or the topic in a few countries; a place alone gives a few checks about that place.
-- Featured questions that duplicate a generated one (Nigeria's fertility rate) are shown once.
+- It only ever **picks** verified questions; every figure still comes from the question bank. If nothing matches, it says *"We don't have verified data on that yet"*, never guesses, and offers every topic as a chip to browse instead (plus the country, if one was recognised). No AI writes an answer.
+- It runs entirely in the browser against `data/search-index.json` (about 150 KB compressed, loaded on first use). What's typed stays on the device unless the person taps **Request this**.
+- Matching: places first (country names, demonyms like "Nigerian", region names like "Jigawa"; longest name wins; a country name one letter off, like "Nigria", still matches when nothing matches exactly), then topic words. Topic words come only from `scripts/search-synonyms.json` and the category name: words lifted from claims were too noisy, and generic words like "people" or "everyone" never count alone. Rarer words and multi-word phrases count for more. A place plus a topic gives that place's figure (and the national one for a region); a topic alone gives featured questions or the topic in a few countries; a place alone gives a few checks about that place.
+- Duplicates of the same measure for the same place are shown once: a featured question beats a generated one, and a survey figure beats a modelled estimate (`templateSameAs`).
+
+### Reactions
+
+Under each check (on the deployed site), 😮 Surprised · 🤷 Expected · 🤨 Doubt it work like a like button: tap to react, tap again to undo, tap another to switch. Counts update immediately; the change is sent once, a second after the last tap, and the device remembers its reaction so it shows on return.
 
 All visuals, in the feed and in shared media, are drawn by the app from the data (SVG and canvas), so there are no images to license or source. Chart colours are separate from text colours (`--mark-*` tokens in `styles.css`) and were picked to stay distinguishable for colour-blind readers in both light and dark mode; if you change them, keep "you" and "reality" far apart in hue and test them.
 
@@ -91,7 +99,7 @@ wrangler.toml                  Cloudflare project + database binding
 
 ## Run locally
 
-Asset links in `index.html` carry the version (`app.js?v=0.9.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
+Asset links in `index.html` carry the version (`app.js?v=0.10.0`) so browsers fetch new code after an update, and `app.js` adds the same `?v=` to every data request (packs, questions, search index), since `_headers` lets browsers cache data for an hour. Bump the version in `package.json` and `index.html` together (a test checks they match).
 
 
 `app.js` loads `data/packs.json`, `questions.json` and the pack files with `fetch`, and browsers block that for `file://` pages. Opening `index.html` by double-clicking it will show a "question bank didn't load" screen, so serve the folder over HTTP instead:
@@ -129,7 +137,7 @@ Cloudflare Pages Functions (`functions/api/`, shared code in `lib/api.mjs`) with
 |---|---|---|
 | `POST /api/guess {id, value}` | Records a locked guess (the app sends each question once per device) | 400 value outside the question's range or not a number, 404 unknown question |
 | `GET /api/crowd?id=` | `{n, avg, minForAverage, reactions}`; `avg` stays `null` until 30 guesses | 400 missing id, 404 unknown question |
-| `POST /api/react {id, kind}` | `surprised`, `expected` or `doubt` | 400 unknown kind |
+| `POST /api/react {id, kind, previous}` | Adds `kind`, removes one `previous`, or both (a switch); `null` for none. Kinds: `surprised`, `expected`, `doubt`. A removal never takes a count below zero | 400 unknown kind, nothing to change, or kind equals previous |
 | `POST /api/request {text}` | An Ask Gapcheck take with no match, sent only when the person taps **Request this** (1–280 characters) | 400 empty or too long |
 | `GET /api/health` | 200 when the database answers | 503 |
 

@@ -138,7 +138,7 @@ var ASK_REPLIES = {
   match: 'Here’s the closest verified data we have. Guess first, then see the numbers.',
   topic: 'Here’s what we have verified on that topic. Guess first, then see the numbers.',
   place: 'We couldn’t tell the topic, so here’s what we can check about {place}. Guess first.',
-  none: 'We don’t have verified data on that yet. Gapcheck only answers with figures traced to a named survey, so nothing is guessed or generated. We cover marriage, children, fertility, family planning, gender, education and migration.'
+  none: 'We don’t have verified data on that yet. Gapcheck only answers with figures traced to a named survey, so nothing is guessed or generated.'
 };
 
 var askSeq = 0;
@@ -170,7 +170,10 @@ function renderAnswer(k, text, r, qs, err){
   else reply = esc(ASK_REPLIES[r.mode] || ASK_REPLIES.match).replace('{place}', esc(r.places.length ? (r.places[0].region ? r.places[0].region + ', ' + r.places[0].country : r.places[0].country) : ''));
   var html = post({who:'you', id:'you' + k, cls:'has-reply', content:'<p class="ask-text">' + esc(text) + '</p>'}) +
     post({who:'gc', id:'ans' + k, cls:'reply', meta:'replying to you', focusable:true, content:'<p class="ask-reply">' + reply + '</p>' +
-      (API && !err && !qs.length ? '<div class="actions"><button class="act" data-action="request" data-k="' + k + '">Request this</button><span class="note" id="rq' + k + '" role="status"></span></div>' : '')});
+      (API && !err && !qs.length ? '<div class="actions"><button class="act" data-action="request" data-k="' + k + '">Request this</button><span class="note" id="rq' + k + '" role="status"></span></div>' : '') +
+      (!err && !qs.length && EXPLORE ? '<p class="small muted browse-label">Browse what we do have:</p><div class="chips">' +
+        (r ? r.places : []).map(function(p){ return tagButton('place:' + p.country, 'chip'); }).join('') +
+        exploreCategories().map(function(c){ return tagButton('cat:' + c.name, 'chip'); }).join('') + '</div>' : '')});
   asked[k] = text;
   qs.forEach(function(q){
     var n = items.length;
@@ -203,11 +206,57 @@ function introPost(){
 var CARD_COLOURS = {Marriage:'#1F5F45', Children:'#8A3B24', Fertility:'#1B2823', Perception:'#33415C', Gender:'#5E3A6E', 'Family planning':'#6A4A12', Education:'#22577A', Nigeria:'#1B2823',
   Migration:'#33415C', Work:'#5C3D1E', Politics:'#6B2D45', Safety:'#3A3D44', Wealth:'#28503A', Health:'#1C5560', Technology:'#363C78', Cities:'#4A4E33'};
 function claimCard(q){
+  var place = q.provenance && q.provenance.country;
   return '<div class="claimcard" style="--cc:' + (CARD_COLOURS[q.category] || '#1B2823') + '">' +
     '<span class="cc-mark" aria-hidden="true">“</span>' +
     '<p class="cc-q">' + esc(q.claim) + '</p>' +
-    '<div class="cc-foot"><span>#' + esc(q.category) + '</span><span>Chat, is this real?</span></div>' +
+    '<div class="cc-foot"><span class="cc-tags">' + tagButton('cat:' + q.category, 'cc-tag') + (place ? tagButton('place:' + place, 'cc-tag') : '') + '</span><span>Chat, is this real?</span></div>' +
   '</div>';
+}
+
+// ---- hashtags and Explore: browse by topic or country instead of typing an exact phrase ----
+var EXPLORE = null; // data/explore.json: categories and countries with check counts
+var tagPools = {};  // hashtag -> remaining index entries for that feed
+// '#FamilyPlanning', '#CoteDIvoire': each word capitalised, spaces and punctuation dropped, as hashtags are written.
+function tagLabel(tag){ return '#' + tag.slice(tag.indexOf(':') + 1).split(/[^A-Za-z0-9]+/).map(function(w){ return w.charAt(0).toUpperCase() + w.slice(1); }).join(''); }
+function tagButton(tag, cls){ return '<button class="' + cls + '" data-action="tag" data-tag="' + esc(tag) + '">' + esc(tagLabel(tag)) + '</button>'; }
+function exploreCategories(){ return EXPLORE ? EXPLORE.categories.filter(function(c){ return c.n >= 5; }) : []; }
+
+function exploreHtml(){
+  if (!EXPLORE) return '';
+  return '<section class="explore" aria-label="Explore by topic or country">' +
+    '<div class="explore-head"><span class="explore-title">Explore</span>' +
+      '<label class="sr-only" for="placePick">Pick a country</label>' +
+      '<input id="placePick" list="placeList" placeholder="Pick a country…" autocomplete="off">' +
+      '<datalist id="placeList">' + EXPLORE.countries.map(function(c){ return '<option value="' + esc(c.name) + '">'; }).join('') + '</datalist>' +
+    '</div>' +
+    '<div class="chips">' + exploreCategories().map(function(c){ return tagButton('cat:' + c.name, 'chip'); }).join('') + '</div>' +
+  '</section>';
+}
+
+function tagHeader(){
+  var key = tab.slice(4), kind = key.slice(0, key.indexOf(':')), name = key.slice(key.indexOf(':') + 1);
+  var list = EXPLORE ? (kind === 'cat' ? EXPLORE.categories : EXPLORE.countries) : [];
+  var found = list.filter(function(c){ return c.name === name; })[0];
+  return post({who:'gc', id:'taghead', content:
+    '<h2 class="tag-title">' + esc(tagLabel(key)) + '</h2>' +
+    '<p class="muted" style="margin:0">' + (found ? found.n.toLocaleString('en-US') + ' verified checks ' : 'Verified checks ') +
+      (kind === 'cat' ? 'about ' + esc(name.toLowerCase()) + ', from every pack.' : 'about ' + esc(name) + (kind === 'place' ? ', national figures first.' : '.')) + '</p>'
+  });
+}
+
+function nextFromTag(){
+  var key = tab.slice(4);
+  return GapSearch.load(versioned('data/search-index.json')).then(function(index){
+    if (!tagPools[key]) tagPools[key] = GapSearch.entriesFor(index, key);
+    var pool = tagPools[key];
+    function take(){
+      while (pool.length && seen[pool[0].id]) pool.shift();
+      if (!pool.length) return Promise.resolve(null);
+      return fetchQuestion(pool.shift()).then(function(q){ return q || take(); });
+    }
+    return take();
+  });
 }
 
 function threadHtml(q, n){
@@ -318,25 +367,65 @@ function crowdLine(q, c){
 function syncCrowd(n){
   if (!API) return;
   var q = items[n], a = answers[n];
+  showReactions(n);
   var send = sentBefore('gapcheck-guessed', q.id) ? Promise.resolve() : api('/guess', {id: q.id, value: a.guess}).catch(function(){});
   send.then(function(){ return api('/crowd?id=' + encodeURIComponent(q.id)); }).then(function(c){
     var line = document.getElementById('gc' + n);
     if (line) line.textContent = crowdLine(q, c);
-    REACTS.forEach(function(r){
-      var b = feed.querySelector('[data-action="react"][data-n="' + n + '"][data-kind="' + r.kind + '"] .rc');
-      if (b && c.reactions[r.kind]) b.textContent = c.reactions[r.kind];
-    });
+    // Server counts already include this device's saved reaction; showReactions adjusts for unsaved changes.
+    reactionBase[n] = c.reactions;
+    showReactions(n);
   }).catch(function(){}); // the check itself never depends on the backend
 }
 
-function reactTo(n, kind, btn){
-  var q = items[n], group = document.getElementById('re' + n);
-  if (!group || group.getAttribute('data-done')) return;
-  group.setAttribute('data-done', '1');
-  btn.setAttribute('aria-pressed', 'true');
-  var count = btn.querySelector('.rc');
-  count.textContent = String((Number(count.textContent) || 0) + 1);
-  if (!sentBefore('gapcheck-reacted', q.id + ':' + kind)) api('/react', {id: q.id, kind: kind}).catch(function(){});
+// Reactions toggle like a like button: tap to react, tap again to undo, tap another to switch.
+// The device remembers its saved reaction per question; changes are sent once, a moment after the last tap.
+var reactionBase = {};   // thread number -> counts from the server (includes this device's saved reaction)
+var reactionNow = {};    // thread number -> this device's current choice (kind or null)
+var reactionTimers = {};
+function savedReactions(){ try { return JSON.parse(localStorage.getItem('gapcheck-reactions') || '{}'); } catch(e){ return {}; } }
+function saveReaction(id, kind){
+  try {
+    var all = savedReactions();
+    if (kind) all[id] = kind; else delete all[id];
+    var keys = Object.keys(all);
+    if (keys.length > 3000) keys.slice(0, keys.length - 3000).forEach(function(k){ delete all[k]; });
+    localStorage.setItem('gapcheck-reactions', JSON.stringify(all));
+  } catch(e){}
+}
+
+function showReactions(n){
+  var q = items[n], saved = savedReactions()[q.id] || null;
+  if (!(n in reactionNow)) reactionNow[n] = saved;
+  var now = reactionNow[n], base = reactionBase[n] || {};
+  REACTS.forEach(function(r){
+    var btn = feed.querySelector('[data-action="react"][data-n="' + n + '"][data-kind="' + r.kind + '"]');
+    if (!btn) return;
+    var count = (base[r.kind] || 0) - (saved === r.kind && reactionBase[n] ? 1 : 0) + (now === r.kind ? 1 : 0);
+    btn.setAttribute('aria-pressed', String(now === r.kind));
+    btn.querySelector('.rc').textContent = count > 0 ? String(count) : '';
+  });
+}
+
+function reactTo(n, kind){
+  var q = items[n];
+  if (!(n in reactionNow)) reactionNow[n] = savedReactions()[q.id] || null;
+  reactionNow[n] = reactionNow[n] === kind ? null : kind;
+  showReactions(n);
+  clearTimeout(reactionTimers[n]);
+  reactionTimers[n] = setTimeout(function(){
+    var saved = savedReactions()[q.id] || null, now = reactionNow[n];
+    if (saved === now) return;
+    api('/react', {id: q.id, kind: now, previous: saved}).then(function(){
+      saveReaction(q.id, now);
+      // the server now holds the new reaction, so the base counts move with it
+      if (reactionBase[n]) {
+        if (saved) reactionBase[n][saved] = Math.max(0, (reactionBase[n][saved] || 0) - 1);
+        if (now) reactionBase[n][now] = (reactionBase[n][now] || 0) + 1;
+      }
+      showReactions(n);
+    }, function(){}); // unsaved: the next tap will try again
+  }, 1000);
 }
 
 function requestTake(k, btn){
@@ -529,6 +618,7 @@ function randomFrom(pack){
 }
 
 function nextQuestion(){
+  if (tab.indexOf('tag:') === 0) return nextFromTag();
   if (tab === 'foryou' || tab === 'featured') {
     var f = nextFeatured();
     if (f || tab === 'featured') return Promise.resolve(f);
@@ -591,10 +681,13 @@ function nearBottom(){
 
 function renderTabs(){
   var tabs = [{id:'foryou', title:'For you'}].concat(PACKS.map(function(p){ return {id:p.id, title:p.title}; }));
+  if (tab.indexOf('tag:') === 0) tabs.push({id: tab, title: tagLabel(tab.slice(4))}); // the hashtag being viewed
   tabsEl.innerHTML = tabs.map(function(t){
     return '<button class="tab" role="tab" aria-selected="' + (t.id === tab) + '" data-action="tab" data-tab="' + esc(t.id) + '">' + esc(t.title) + '</button>';
   }).join('');
   tabsEl.hidden = false;
+  var current = tabsEl.querySelector('[aria-selected="true"]');
+  if (current && current.scrollIntoView) current.scrollIntoView({block: 'nearest', inline: 'nearest'});
 }
 
 function showTab(id){
@@ -603,7 +696,8 @@ function showTab(id){
   feedGen++;
   loading = false; // any in-flight load belongs to the previous tab and will discard itself
   renderTabs();
-  feed.innerHTML = (tab === 'foryou' ? composeHtml() + introPost() : '') + '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
+  feed.innerHTML = (tab === 'foryou' ? composeHtml() + exploreHtml() + introPost() : tab.indexOf('tag:') === 0 ? tagHeader() : '') +
+    '<div id="feedEnd"></div><div id="sentinel" aria-hidden="true"></div>';
   window.scrollTo(0, 0);
   loadMore();
 }
@@ -701,11 +795,18 @@ function onAction(e){
   else if (action === 'sharefile') shareFile(n);
   else if (action === 'copy') copyScore(t.getAttribute('data-k'));
   else if (action === 'tab') showTab(t.getAttribute('data-tab'));
+  else if (action === 'tag') showTab('tag:' + t.getAttribute('data-tag'));
   else if (action === 'retry') loadMore();
-  else if (action === 'react') reactTo(n, t.getAttribute('data-kind'), t);
+  else if (action === 'react') reactTo(n, t.getAttribute('data-kind'));
   else if (action === 'request') requestTake(Number(t.getAttribute('data-k')), t);
 }
 feed.addEventListener('click', onAction);
+feed.addEventListener('change', function(e){
+  if (e.target.id !== 'placePick' || !EXPLORE) return;
+  var v = e.target.value.trim().toLowerCase();
+  var c = EXPLORE.countries.filter(function(x){ return x.name.toLowerCase() === v; })[0];
+  if (c) showTab('tag:place:' + c.name);
+});
 feed.addEventListener('submit', function(e){
   if (e.target.id !== 'askForm') return;
   e.preventDefault();
@@ -717,7 +818,7 @@ window.addEventListener('scroll', function(){ if (nearBottom()) loadMore(); }, {
 function renderFoot(){
   var cites = generated().map(function(p){ return '<li>' + esc(p.title) + ': ' + esc(p.manifest.citation) + ' Data fetched ' + esc(p.manifest.generated) + '.</li>'; }).join('');
   foot.innerHTML =
-    'Gapcheck v0.9 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
+    'Gapcheck v0.10 · Every figure links to its primary source; nothing here is estimated or paraphrased from memory. Surveys are snapshots of their time and country — read the source before quoting a number in an argument. “The Feed” is not a real account: its posts paraphrase common online takes, and contain no data.' +
     '<ul class="srclist">' +
     '<li>Pew Research Center — young adults on marriage and parenthood (survey of U.S. adults 18–34 with at least one living parent they have contact with, fielded Oct–Nov 2023; published 2024); 12th-graders on marriage (2025, Monitoring the Future data)</li>' +
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +
@@ -755,6 +856,9 @@ getJSON('data/packs.json').then(function(list){
   }));
 }).then(function(packs){
   PACKS = packs;
+  // Explore is optional: if its list doesn't load, the feed still works without it.
+  return getJSON('data/explore.json').then(function(e){ EXPLORE = e; }, function(){ EXPLORE = null; });
+}).then(function(){
   renderFoot();
   showTab('foryou');
   updateProgress();
