@@ -4,9 +4,9 @@
 // Numbers only appear once their visual has finished filling, so no frame shows a figure that isn't the data.
 var GapShare = (function(){
   var C = {bg:'#FAFAF7', fg:'#1B2823', muted:'#5C6B64', line:'#DCE1DB', truthText:'#1F6B47', gapText:'#C04A33', gapSoft:'#F6E4DF',
-           you:'#C2410C', truth:'#0B8A6B', crowd:'#8A968F', empty:'#E4E9E3'};
+           you:'#C2410C', truth:'#0B8A6B', crowd:'#8A968F', empty:'#E4E9E3', axis:'#9AA39D', gapBand:'#B9B3A8'};
   var DISPLAY = "Fraunces, Georgia, serif", BODY = "'Public Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif";
-  var W = 1080, PAD = 72, VIDEO_H = 1920, IMAGE_H = 1350, COMPACT_H = 900, DUR = 8.5, FPS = 30;
+  var W = 1080, PAD = 72, VIDEO_H = 1920, IMAGE_H = 1350, COMPACT_H = 680, DUR = 8.5, FPS = 30;
   // Timeline (seconds): claim (already visible on frame 0, which platforms use as the thumbnail), question,
   // your guess fills, crowd + reality fill, verdict + source.
   var T = {claim:[-1, 0], question:[0.9, 1.5], you:[2.4, 3.6], crowd:[3.8, 4.2], truth:[4.2, 5.8], verdict:[6.0, 6.6], foot:[6.6, 7.2]};
@@ -80,49 +80,86 @@ var GapShare = (function(){
     return L;
   }
 
-  function drawWaffle(ctx, x, y, size, value, color, shown){
-    var n = Math.round(value), on = Math.round(n * shown), cell = size / 10, r = cell * 0.38;
-    for (var i = 0; i < 100; i++) {
-      ctx.fillStyle = i < on ? color : C.empty;
-      ctx.beginPath(); ctx.arc(x + (i % 10 + 0.5) * cell, y + (Math.floor(i / 10) + 0.5) * cell, r, 0, Math.PI * 2); ctx.fill();
+  // "Nice" tick spacing: roughly 5–10 ticks across the scale, at 1, 2 or 5 × 10^n.
+  function tickStep(range){
+    var raw = range / 8, mag = Math.pow(10, Math.floor(Math.log10(raw))), n = raw / mag;
+    return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * mag;
+  }
+  function dashed(ctx, x, y1, y2, color, width){
+    ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = width; ctx.setLineDash([width * 2.5, width * 2.5]);
+    ctx.beginPath(); ctx.moveTo(x, y1); ctx.lineTo(x, y2); ctx.stroke(); ctx.restore();
+  }
+
+  // The gap line: the question's whole scale as a number line (never a cropped window), You and Reality
+  // (and the crowd, where measured) as dots, and the band between You and Reality labelled "The gap".
+  // Labels carry numbers, so each appears only once its dot has landed.
+  function drawGap(ctx, L, t){
+    var card = L.card, s = L.compact ? 1.3 : L.tall ? 1.5 : 1.3;
+    var x0 = PAD + 24 * s, x1 = W - PAD - 24 * s, w = x1 - x0;
+    var X = function(v){ return x0 + (Math.max(card.min, Math.min(card.max, v)) - card.min) / (card.max - card.min) * w; };
+    var labelSize = Math.round(36 * s), tickSize = Math.round(22 * s), dotR = 15 * s, bandH = 24 * s, rowGap = labelSize * 1.45;
+    var pct = card.unit === '%' ? '%' : '';
+    var blockH = labelSize * 2 + rowGap + 70 * s + bandH / 2 + 26 * s + tickSize * (pct ? 1 : 2.7) + (card.crowd != null ? labelSize * 1.5 : 0);
+    var top = L.visY + Math.max(0, (L.visH - blockH) / 2);
+    var axisY = top + labelSize + rowGap + 70 * s;
+    var pYou = phase(t, T.you), pCrowd = phase(t, T.crowd), pTruth = phase(t, T.truth);
+
+    // axis, ticks and scale numbers
+    ctx.globalAlpha = 1; ctx.strokeStyle = C.axis; ctx.lineWidth = 2 * s;
+    ctx.beginPath(); ctx.moveTo(x0, axisY); ctx.lineTo(x1, axisY); ctx.stroke();
+    var step = tickStep(card.max - card.min);
+    ctx.font = '500 ' + tickSize + 'px ' + BODY; ctx.fillStyle = C.muted; ctx.textAlign = 'center';
+    for (var v = Math.ceil(card.min / step) * step; v <= card.max + 1e-9; v += step) {
+      var tx = X(v);
+      ctx.beginPath(); ctx.moveTo(tx, axisY - 9 * s); ctx.lineTo(tx, axisY + 9 * s); ctx.stroke();
+      ctx.fillText(String(Number(v.toFixed(6))), tx, axisY + 22 * s + tickSize);
     }
-  }
-  function person(ctx, x, w, y, h){
-    var u = w / 10; // one figure fits in a 10-unit slot: head + rounded body
-    ctx.beginPath(); ctx.arc(x + 5 * u, y + 2.6 * u, 2.3 * u, 0, Math.PI * 2); ctx.fill();
-    roundRect(ctx, x + 2.1 * u, y + 5.7 * u, 5.8 * u, 7.3 * u, 2.6 * u); ctx.fill();
-  }
-  function drawIcons(ctx, x, y, w, value, color, shown){
-    var slot = w / 10, h = slot * 1.3, v = Math.max(0, Math.min(10, value)) * shown, whole = Math.floor(v);
-    var fillW = (whole * 10 + (v > whole ? 2.1 + (v - whole) * 5.8 : 0)) * slot / 10;
-    ctx.fillStyle = C.empty;
-    for (var i = 0; i < 10; i++) person(ctx, x + i * slot, slot, y, h);
-    ctx.save(); ctx.beginPath(); ctx.rect(x, y, fillW, h); ctx.clip();
-    ctx.fillStyle = color;
-    for (var j = 0; j < 10; j++) person(ctx, x + j * slot, slot, y, h);
-    ctx.restore();
-    return h;
-  }
-  function drawBar(ctx, x, y, w, h, frac, color, shown){
-    ctx.fillStyle = C.empty; roundRect(ctx, x, y, w, h, h / 2); ctx.fill();
-    var fw = Math.max(0, Math.min(1, frac)) * w * shown;
-    if (fw > 0) { ctx.save(); roundRect(ctx, x, y, w, h, h / 2); ctx.clip(); ctx.fillStyle = color; ctx.fillRect(x, y, fw, h); ctx.restore(); }
-  }
-  function label(ctx, x, y, text, color, size){
-    ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x + size * 0.45, y - size * 0.36, size * 0.42, 0, Math.PI * 2); ctx.fill();
-    ctx.font = '700 ' + size + 'px ' + BODY; spacing(ctx, '2px'); ctx.fillStyle = C.muted;
-    ctx.fillText(text.toUpperCase(), x + size * 1.3, y); spacing(ctx, '0px');
-  }
-  function number(ctx, x, y, text, unit, size, alpha, align){
-    if (alpha <= 0) return;
-    ctx.globalAlpha = alpha;
-    ctx.font = '600 ' + size + 'px ' + DISPLAY; ctx.fillStyle = C.fg;
-    var w = ctx.measureText(text).width, uw = 0;
-    if (unit) { ctx.font = '500 ' + Math.round(size * 0.36) + 'px ' + BODY; uw = ctx.measureText(unit).width + 6; }
-    var x0 = align === 'right' ? x - w - uw : x;
-    ctx.font = '600 ' + size + 'px ' + DISPLAY; ctx.fillText(text, x0, y);
-    if (unit) { ctx.font = '500 ' + Math.round(size * 0.36) + 'px ' + BODY; ctx.fillStyle = C.muted; ctx.fillText(unit, x0 + w + 6, y); }
-    ctx.globalAlpha = 1;
+    var below = axisY + 22 * s + tickSize;
+    if (!pct) { below += tickSize * 1.7; ctx.fillText(card.unit, (x0 + x1) / 2, below); }
+
+    // the gap: grows from your guess towards reality
+    if (pTruth > 0 && card.actual !== card.guess) {
+      var end = card.guess + (card.actual - card.guess) * pTruth;
+      var bx = Math.min(X(card.guess), X(end)), bw = Math.abs(X(end) - X(card.guess));
+      ctx.fillStyle = C.gapBand; roundRect(ctx, bx, axisY - bandH / 2, Math.max(bw, bandH), bandH, bandH / 2); ctx.fill();
+    }
+    var dot = function(val, color, p, r){
+      if (p <= 0) return;
+      ctx.globalAlpha = p; ctx.fillStyle = color; ctx.beginPath(); ctx.arc(X(val), axisY, r, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = C.bg; ctx.lineWidth = 3 * s; ctx.stroke(); ctx.globalAlpha = 1;
+    };
+    if (card.crowd != null) dot(card.crowd, C.crowd, pCrowd, dotR * 0.8);
+    dot(card.guess, C.you, pYou, dotR);
+    dot(card.actual, C.truth, pTruth, dotR);
+
+    // "The gap", centred over the band when there's room
+    if (pTruth >= 1 && card.actual !== card.guess) {
+      ctx.font = 'italic 500 ' + Math.round(labelSize * 0.95) + 'px ' + DISPLAY; ctx.fillStyle = C.fg;
+      var gw = Math.abs(X(card.actual) - X(card.guess));
+      if (gw > ctx.measureText('The gap').width + 20 * s) ctx.fillText('The gap', (X(card.actual) + X(card.guess)) / 2, axisY - bandH / 2 - 14 * s);
+    }
+
+    // You / Reality labels with dashed leaders; when they'd overlap, Reality moves up a row.
+    ctx.font = '700 ' + labelSize + 'px ' + BODY;
+    var labels = [
+      {text: 'You ' + card.guessTxt + pct, x: X(card.guess), color: C.gapText, p: pYou, row: 0},
+      {text: 'Reality ' + card.actualTxt + pct, x: X(card.actual), color: C.truthText, p: pTruth, row: 0}
+    ];
+    labels.forEach(function(l){ l.w = ctx.measureText(l.text).width; l.cx = Math.max(PAD + l.w / 2, Math.min(W - PAD - l.w / 2, l.x)); });
+    if (Math.abs(labels[0].cx - labels[1].cx) < (labels[0].w + labels[1].w) / 2 + 24 * s) labels[1].row = 1;
+    var shown = labels.filter(function(l){ return l.p >= 1; });
+    shown.forEach(function(l){ l.y = axisY - 70 * s - l.row * rowGap; dashed(ctx, l.x, l.y + 12 * s, axisY - dotR - 6 * s, C.axis, 2 * s); });
+    // Labels go on top of every leader, on a background patch, so a stacked label's line passes behind the other.
+    shown.forEach(function(l){
+      ctx.fillStyle = C.bg; ctx.fillRect(l.cx - l.w / 2 - 6 * s, l.y - labelSize * 0.85, l.w + 12 * s, labelSize * 1.05);
+      ctx.fillStyle = l.color; ctx.fillText(l.text, l.cx, l.y);
+    });
+    if (card.crowd != null && pCrowd >= 1) {
+      ctx.font = '600 ' + Math.round(labelSize * 0.75) + 'px ' + BODY; ctx.fillStyle = C.muted;
+      var ct = 'Crowd guess ' + card.crowdTxt + pct, cw = ctx.measureText(ct).width;
+      ctx.fillText(ct, Math.max(PAD + cw / 2, Math.min(W - PAD - cw / 2, X(card.crowd))), below + labelSize * 1.3);
+    }
+    ctx.textAlign = 'left';
   }
 
   function draw(ctx, L, t){
@@ -153,41 +190,7 @@ var GapShare = (function(){
       ctx.globalAlpha = 1;
     }
 
-    // You / Crowd / Reality
-    var series = [{name:'You', v:card.guess, txt:card.guessTxt, color:C.you, p:phase(t, T.you)}];
-    if (card.crowd != null) series.push({name:'Crowd', v:card.crowd, txt:card.crowdTxt, color:C.crowd, p:phase(t, T.crowd)});
-    series.push({name:'Reality', v:card.actual, txt:card.actualTxt, color:C.truth, p:phase(t, T.truth)});
-    var labelSize = L.compact ? 38 : L.tall ? 26 : 22;
-    if (card.shape === 'waffle') {
-      var n = series.length, colGap = 40, numSize = L.compact ? 104 : L.tall ? 76 : 60;
-      var size = Math.min((inner - (n - 1) * colGap) / n, L.visH - labelSize - 30 - numSize - 24, L.compact ? 360 : L.tall ? 300 : 270);
-      var total = n * size + (n - 1) * colGap, x0 = PAD + (inner - total) / 2;
-      var top = L.visY + Math.max(0, (L.visH - (labelSize + 22 + size + numSize + 14)) / 2); // centre the block in its space
-      var gy = top + labelSize + 22;
-      series.forEach(function(s, k){
-        var x = x0 + k * (size + colGap);
-        if (s.p > 0 || k === 0) label(ctx, x, top + labelSize, s.name, s.color, labelSize);
-        drawWaffle(ctx, x, gy, size, s.v, s.color, s.p);
-        number(ctx, x, gy + size + numSize + 10, s.txt, card.unit, numSize, s.p >= 1 ? 1 : 0, 'left');
-      });
-    } else {
-      var rows = series.length, numW = L.compact ? 170 : L.tall ? 190 : 170, lblW = L.compact ? 250 : L.tall ? 230 : 200;
-      var trackW = inner - lblW - numW - 24, rowH = Math.min(L.visH / rows, L.compact ? 200 : L.tall ? 170 : 130);
-      var rtop = L.visY + Math.max(0, (L.visH - rows * rowH - 40) / 2);
-      series.forEach(function(s, k){
-        var cy = rtop + k * rowH + rowH / 2;
-        label(ctx, PAD, cy + labelSize * 0.35, s.name, s.color, labelSize);
-        if (card.shape === 'icons') {
-          var ih = trackW / 10 * 1.3;
-          drawIcons(ctx, PAD + lblW, cy - ih / 2, trackW, s.v, s.color, s.p);
-        } else {
-          drawBar(ctx, PAD + lblW, cy - 14, trackW, 28, (s.v - card.min) / (card.max - card.min), s.color, s.p);
-        }
-        number(ctx, W - PAD, cy + (L.compact ? 32 : L.tall ? 24 : 20), s.txt, '', L.compact ? 88 : L.tall ? 64 : 52, s.p >= 1 ? 1 : 0, 'right');
-      });
-      ctx.font = '500 ' + (L.compact ? 32 : L.tall ? 26 : 22) + 'px ' + BODY; ctx.fillStyle = C.muted;
-      ctx.fillText(card.unit + (card.shape === 'bar' ? ' · scale ' + card.min + '–' + card.max : ''), PAD + lblW, rtop + rows * rowH + (L.tall ? 10 : 4));
-    }
+    drawGap(ctx, L, t);
 
     if (L.compact) return;
 
@@ -215,8 +218,7 @@ var GapShare = (function(){
     return c;
   }
 
-  // Rows of figures or bars need less height than dot grids.
-  function compactHeight(card){ return card.shape === 'waffle' ? COMPACT_H : 640; }
+  function compactHeight(){ return COMPACT_H; }
 
   // Full shareable card (1080×1350), or with compact = true the result-only image (1080×900) shown in the feed.
   function image(card, compact){
