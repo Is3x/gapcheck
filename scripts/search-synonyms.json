@@ -440,6 +440,26 @@
       "rural",
       "countryside",
       "farmers"
+    ],
+    "featured:zw-voters-policies": [
+      "vote on policies",
+      "votes on policies",
+      "policies",
+      "policy",
+      "manifesto",
+      "manifestos",
+      "campaign promises",
+      "why people vote",
+      "vote",
+      "votes",
+      "money for votes",
+      "voters",
+      "voting",
+      "handouts",
+      "vote buying",
+      "tribe",
+      "tribalism",
+      "ethnic voting"
     ]
   },
   "featuredPlaces": {
@@ -450,7 +470,8 @@
     "ng-total-fertility-rate": "Nigeria",
     "ng-yobe-total-fertility-rate": "Nigeria",
     "us-12th-grade-girls-want-marriage": "United States",
-    "us-young-adults-no-parental-marriage-pressure": "United States"
+    "us-young-adults-no-parental-marriage-pressure": "United States",
+    "zw-voters-policies": "Zimbabwe"
   },
   "featuredRegions": {
     "ng-yobe-total-fertility-rate": "Yobe"

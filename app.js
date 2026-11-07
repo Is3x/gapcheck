@@ -1064,6 +1064,7 @@ function renderFoot(){
     '<li>Nigeria Demographic and Health Survey 2024 (fieldwork Dec 2023 – May 2024) — final report FR395 (NPC/ICF), September 2025</li>' +
     '<li>Ipsos — Perils of Perception (2023), 10,000 adults in 10 countries; immigrant-share actuals from the IOM World Migration Report 2022</li>' +
     '<li>UN DESA — World Population Prospects 2024 (world average fertility, 2.25)</li>' +
+    '<li>Afrobarometer — Round 9 Zimbabwe survey (1,200 adults, fieldwork Mar–Apr 2022; MPOI), Dispatch No. 630, April 2023</li>' +
     cites +
     '</ul>';
 }

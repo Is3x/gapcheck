@@ -171,5 +171,22 @@
     "surveyYear": "2023",
     "population": "Never-married respondents (n=894). U.S. adults 18-34 with at least one living parent they have contact with; fielded Oct 24 - Nov 5, 2023",
     "dataKind": "survey"
+  },
+  {
+    "id": "zw-voters-policies",
+    "category": "Politics",
+    "claim": "Nobody actually votes on policies. It’s all tribe and handouts.",
+    "question": "Out of 100 Zimbabwean adults who might vote in 2023, how many agree: “I will vote for candidates who have policies that I agree with”?",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "actual": 83,
+    "why": "83% agree, and fewer pick the reasons the cynical take expects: 33% say they’ll vote for candidates who give them gifts or money, 29% for their own ethnic group and 20% for their own religion. But 54% also say they’ll vote for someone from their own province, so people back several reasons at once. This measures what voters say drives their choice, not why any vote was actually cast; no survey can see that.",
+    "sourceName": "Afrobarometer Dispatch No. 630, 2023",
+    "sourceUrl": "https://www.afrobarometer.org/wp-content/uploads/2023/04/AD630-Zimbabweans-look-to-policy-choices-in-upcoming-election-Afrobarometer-11april23.pdf",
+    "surveyYear": "2022",
+    "population": "Zimbabwean adults (Afrobarometer Round 9, n=1,200, face-to-face, margin of error ±3 points), excluding those who said they would probably or definitely not vote in 2023; % who agree or strongly agree; fieldwork 28 Mar - 10 Apr 2022",
+    "dataKind": "survey"
   }
 ]

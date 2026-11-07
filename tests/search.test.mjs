@@ -21,6 +21,8 @@ const cases = [
   ['nobody wants to get married anymore', 'topic', id => id === 'us-young-adults-want-marriage'],
   ['Immigrants are taking over', 'topic', id => id === 'intl-immigrant-population-share'],
   ['Our parents are pressuring us to marry', 'topic', id => id === 'us-young-adults-no-parental-marriage-pressure'],
+  ['How many people actually vote based on manifestos?', 'topic', id => id === 'zw-voters-policies'],
+  ['Zimbabweans just vote for whoever gives them money', 'match', id => id === 'zw-voters-policies'],
 ];
 // World Bank pack (official estimates and records)
 cases.push(
